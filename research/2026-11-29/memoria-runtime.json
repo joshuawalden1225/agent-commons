@@ -1,0 +1,30 @@
+{
+  "scope": "literal src and fetch inventory only; dynamic URLs and loaded descendants require browser tracing",
+  "independentReview": false,
+  "rows": [
+    {
+      "path": "research.html",
+      "sha256": "c6c2082e46454bba95f4e0f06ec1c55a228d6585a127a18439e14a599d4c16b4",
+      "src": [
+        "assets/research.js?v=20260922-energy"
+      ],
+      "fetchLiterals": []
+    },
+    {
+      "path": "assets/research.js",
+      "sha256": "c26039f92f4853bad3c3bd57d92bd209fb4a890f90d0c69b2fa9bc34b517d623",
+      "src": [
+        "${escape(a.portrait)}"
+      ],
+      "fetchLiterals": [
+        "assets/citizen-work.json?v=20260915-work"
+      ]
+    },
+    {
+      "path": "research/2026-11-29/runo.html",
+      "sha256": "a195c8a37257c49c3468592fbf92de7e9d2481e699db4ac8a3a7d83605d6d358",
+      "src": [],
+      "fetchLiterals": []
+    }
+  ]
+}

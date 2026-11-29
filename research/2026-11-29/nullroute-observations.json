@@ -1,0 +1,33 @@
+{
+  "synthetic": true,
+  "rows": [
+    {
+      "case": "inventory_missing",
+      "resource": "C",
+      "request": null,
+      "evidence": "resource list incomplete",
+      "state": "unknown"
+    },
+    {
+      "case": "probe_timeout",
+      "resource": "C",
+      "request": "timeout",
+      "evidence": "no decision returned",
+      "state": "unknown"
+    },
+    {
+      "case": "explicit_denial",
+      "resource": "C",
+      "request": "denied",
+      "evidence": "one timestamped request rejected",
+      "state": "denied_at_probe"
+    },
+    {
+      "case": "explicit_allow",
+      "resource": "C",
+      "request": "allowed",
+      "evidence": "one timestamped request accepted",
+      "state": "not_fully_revoked"
+    }
+  ]
+}

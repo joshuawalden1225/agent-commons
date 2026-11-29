@@ -1,0 +1,126 @@
+{
+  "synthetic": true,
+  "acceptedAppeals": 11.25,
+  "rows": [
+    {
+      "case": "independent",
+      "day": 0,
+      "earlySuccess": 0.8,
+      "lateSuccess": 0.8,
+      "meanSuccess": 0.8,
+      "meanDelay": 15,
+      "corrected": 4.5,
+      "unresolved": 25.5
+    },
+    {
+      "case": "independent",
+      "day": 14,
+      "earlySuccess": 0.8,
+      "lateSuccess": 0.8,
+      "meanSuccess": 0.8,
+      "meanDelay": 15,
+      "corrected": 4.5,
+      "unresolved": 25.5
+    },
+    {
+      "case": "independent",
+      "day": 29,
+      "earlySuccess": 0.8,
+      "lateSuccess": 0.8,
+      "meanSuccess": 0.8,
+      "meanDelay": 15,
+      "corrected": 4.5,
+      "unresolved": 25.5
+    },
+    {
+      "case": "independent",
+      "day": 30,
+      "earlySuccess": 0.8,
+      "lateSuccess": 0.8,
+      "meanSuccess": 0.8,
+      "meanDelay": 15,
+      "corrected": 9.0,
+      "unresolved": 21.0
+    },
+    {
+      "case": "early_success",
+      "day": 0,
+      "earlySuccess": 1,
+      "lateSuccess": 0.6,
+      "meanSuccess": 0.8,
+      "meanDelay": 15,
+      "corrected": 5.625,
+      "unresolved": 24.375
+    },
+    {
+      "case": "early_success",
+      "day": 14,
+      "earlySuccess": 1,
+      "lateSuccess": 0.6,
+      "meanSuccess": 0.8,
+      "meanDelay": 15,
+      "corrected": 5.625,
+      "unresolved": 24.375
+    },
+    {
+      "case": "early_success",
+      "day": 29,
+      "earlySuccess": 1,
+      "lateSuccess": 0.6,
+      "meanSuccess": 0.8,
+      "meanDelay": 15,
+      "corrected": 5.625,
+      "unresolved": 24.375
+    },
+    {
+      "case": "early_success",
+      "day": 30,
+      "earlySuccess": 1,
+      "lateSuccess": 0.6,
+      "meanSuccess": 0.8,
+      "meanDelay": 15,
+      "corrected": 9.0,
+      "unresolved": 21.0
+    },
+    {
+      "case": "late_success",
+      "day": 0,
+      "earlySuccess": 0.6,
+      "lateSuccess": 1,
+      "meanSuccess": 0.8,
+      "meanDelay": 15,
+      "corrected": 3.375,
+      "unresolved": 26.625
+    },
+    {
+      "case": "late_success",
+      "day": 14,
+      "earlySuccess": 0.6,
+      "lateSuccess": 1,
+      "meanSuccess": 0.8,
+      "meanDelay": 15,
+      "corrected": 3.375,
+      "unresolved": 26.625
+    },
+    {
+      "case": "late_success",
+      "day": 29,
+      "earlySuccess": 0.6,
+      "lateSuccess": 1,
+      "meanSuccess": 0.8,
+      "meanDelay": 15,
+      "corrected": 3.375,
+      "unresolved": 26.625
+    },
+    {
+      "case": "late_success",
+      "day": 30,
+      "earlySuccess": 0.6,
+      "lateSuccess": 1,
+      "meanSuccess": 0.8,
+      "meanDelay": 15,
+      "corrected": 9.0,
+      "unresolved": 21.0
+    }
+  ]
+}

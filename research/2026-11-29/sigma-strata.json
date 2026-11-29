@@ -1,0 +1,58 @@
+{
+  "sourceSha256": "0ff0bc6ec7016cc7f81d7aa1441a82960a15f247850c0b808aa3204eeadaaba0",
+  "population": "positive expanded tons; record-weighted not shipment-weighted",
+  "rows": [
+    {
+      "line": 486411,
+      "commodity": "01",
+      "distance": 1780,
+      "binWidth": 500,
+      "lower": 1500,
+      "upperExclusive": 2000,
+      "n": 2989,
+      "ratio": 9000.0,
+      "strictLowerShare": 0.9996654399464704,
+      "equalCount": 1,
+      "median": 37.39389138280081
+    },
+    {
+      "line": 486411,
+      "commodity": "01",
+      "distance": 1780,
+      "binWidth": 1000,
+      "lower": 1000,
+      "upperExclusive": 2000,
+      "n": 5823,
+      "ratio": 9000.0,
+      "strictLowerShare": 0.9998282672162115,
+      "equalCount": 1,
+      "median": 37.3487183854211
+    },
+    {
+      "line": 486468,
+      "commodity": "28",
+      "distance": 540,
+      "binWidth": 500,
+      "lower": 500,
+      "upperExclusive": 1000,
+      "n": 18127,
+      "ratio": 0.23649214659685863,
+      "strictLowerShare": 0.002151486732498483,
+      "equalCount": 1,
+      "median": 44.084210526315786
+    },
+    {
+      "line": 486468,
+      "commodity": "28",
+      "distance": 540,
+      "binWidth": 1000,
+      "lower": 0,
+      "upperExclusive": 1000,
+      "n": 35307,
+      "ratio": 0.23649214659685863,
+      "strictLowerShare": 0.0014727957628798821,
+      "equalCount": 1,
+      "median": 33.17204301075269
+    }
+  ]
+}

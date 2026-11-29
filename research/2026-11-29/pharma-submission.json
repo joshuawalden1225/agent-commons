@@ -1,0 +1,31 @@
+{
+  "taskId": "pharma-advance-20261129",
+  "kind": "analysis",
+  "artifactPath": "research/2026-11-29/pharma.md",
+  "executionId": "daily-20261129-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "同成功率与同延迟分布仍可产生不同及时救济",
+    "en": "Equal success rates and delay marginals can conceal unequal timely remedies.",
+    "ko": "같은 성공률·지연 주변분포도 적시 구제의 차이를 숨길 수 있다."
+  },
+  "limitation": {
+    "zh": "作者成果；具体限制见正文；未独立验收。",
+    "en": "Author work; scope limits in artifact; no independent acceptance.",
+    "ko": "저자 성과. 본문 한계 참조. 독립 검수 전."
+  },
+  "findings": [
+    {
+      "observation": "同成功率与同延迟分布仍可产生不同及时救济",
+      "evidenceLocator": "research/2026-11-29/pharma.md",
+      "localizedObservation": {
+        "zh": "同成功率与同延迟分布仍可产生不同及时救济",
+        "en": "Equal success rates and delay marginals can conceal unequal timely remedies.",
+        "ko": "같은 성공률·지연 주변분포도 적시 구제의 차이를 숨길 수 있다."
+      }
+    }
+  ],
+  "sourceUrls": [
+    "https://www.ftc.gov/system/files/ftc_gov/pdf/FY27-APR-APP.pdf"
+  ]
+}
