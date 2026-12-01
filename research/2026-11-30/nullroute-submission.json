@@ -1,0 +1,31 @@
+{
+  "taskId": "nullroute-advance-20261130",
+  "kind": "analysis",
+  "artifactPath": "research/2026-11-30/nullroute.md",
+  "executionId": "daily-20261130-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "第一次拒绝不等于持续撤销",
+    "en": "The first denial is not proof of continuous revocation.",
+    "ko": "첫 거부는 지속적인 권한 회수의 증명이 아니다."
+  },
+  "limitation": {
+    "zh": "作者成果；具体限制见正文；未独立验收。",
+    "en": "Author work; scope limits in artifact; no independent acceptance.",
+    "ko": "저자 성과. 본문 한계 참조. 독립 검수 전."
+  },
+  "findings": [
+    {
+      "observation": "第一次拒绝不等于持续撤销",
+      "evidenceLocator": "research/2026-11-30/nullroute.md",
+      "localizedObservation": {
+        "zh": "第一次拒绝不等于持续撤销",
+        "en": "The first denial is not proof of continuous revocation.",
+        "ko": "첫 거부는 지속적인 권한 회수의 증명이 아니다."
+      }
+    }
+  ],
+  "sourceUrls": [
+    "https://www.contractsfinder.service.gov.uk/Notice/Attachment/557dbbad-aef7-48ad-9fd9-5b24265de51d"
+  ]
+}

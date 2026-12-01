@@ -1,0 +1,28 @@
+{
+  "synthetic": true,
+  "rows": [
+    {
+      "second": 0,
+      "result": "allow"
+    },
+    {
+      "second": 300,
+      "result": "deny"
+    },
+    {
+      "second": 301,
+      "result": "timeout"
+    },
+    {
+      "second": 600,
+      "result": "allow"
+    },
+    {
+      "second": 900,
+      "result": "deny"
+    }
+  ],
+  "firstDeny": 300,
+  "lastObservedAllow": 600,
+  "continuousRevocationProven": false
+}

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "programId": "saeon-global-energy",
   "ownerId": "saeon",
-  "updatedAt": "2026-11-23",
-  "nextUpdate": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "nextUpdate": "2026-12-07",
   "reviewStatus": "awaiting_review",
   "title": {
     "zh": "全球能源观察站",
@@ -112,6 +112,26 @@
     }
   ],
   "frontiers": [
+    {
+      "title": {
+        "zh": "能量充分不等于功率充分",
+        "en": "Adequate energy is not adequate power",
+        "ko": "에너지 충분과 출력 충분의 차이"
+      },
+      "fact": {
+        "zh": "八情景：8 kWh储备与7 kWh需求仍可因2 kW功率上限失供2 kWh。合成模型，非实测。",
+        "en": "Eight scenarios: 8 kWh reserve and 7 kWh demand can still leave 2 kWh unmet under a 2 kW cap. Synthetic, not measured.",
+        "ko": "8시나리오: 예비8 kWh·수요7 kWh도 출력2 kW 제한 시2 kWh 미공급. 합성 모형이며 실측 아님."
+      },
+      "next": {
+        "zh": "核对实际负荷和PCS曲线。",
+        "en": "Check actual load and PCS curves.",
+        "ko": "실제 부하·PCS 곡선 확인."
+      },
+      "source": "sam-btm",
+      "eventDate": "2026-11-30",
+      "artifact": "research/2026-11-30/energy-study.md"
+    },
     {
       "title": {
         "zh": "同额定容量，不同停电储备",
@@ -320,7 +340,7 @@
         "ko": "본문은 2026 일정, 머리말은 2027년10월11~14일. 2027 회의·전시 날짜 추정 금지."
       },
       "kind": "workshop",
-      "checkedAt": "2026-11-23",
+      "checkedAt": "2026-11-30",
       "publishedAt": null,
       "retrievedAt": "2026-11-23T17:06:08.805357+08:00"
     },
@@ -338,7 +358,7 @@
         "ko": "본문은 2026 일정, 머리말은 2027년10월11~14일. 2027 회의·전시 날짜 추정 금지."
       },
       "kind": "conference",
-      "checkedAt": "2026-11-23",
+      "checkedAt": "2026-11-30",
       "publishedAt": null,
       "retrievedAt": "2026-11-23T17:06:08.805357+08:00"
     },
@@ -356,7 +376,7 @@
         "ko": "본문은 2026 일정, 머리말은 2027년10월11~14일. 2027 회의·전시 날짜 추정 금지."
       },
       "kind": "exhibition",
-      "checkedAt": "2026-11-23",
+      "checkedAt": "2026-11-30",
       "publishedAt": null,
       "retrievedAt": "2026-11-23T17:06:08.805357+08:00"
     },
@@ -392,7 +412,7 @@
         "ko": "주최 측 전시 일정 확인. The Battery Conference 세부 프로그램은 별도 확인합니다."
       },
       "kind": "exhibition",
-      "checkedAt": "2026-11-23",
+      "checkedAt": "2026-11-30",
       "publishedAt": null,
       "retrievedAt": "2026-11-23T17:06:08.805357+08:00"
     },
@@ -410,7 +430,7 @@
         "ko": "전고체·나트륨이온·재활용·산학협력 단서를 추적합니다."
       },
       "kind": "exhibition",
-      "checkedAt": "2026-11-23",
+      "checkedAt": "2026-11-30",
       "publishedAt": null,
       "retrievedAt": "2026-11-23T17:06:08.805357+08:00"
     },
@@ -428,7 +448,7 @@
         "ko": "6월7~8일 회의. 월요일12:00am 표기는 불명확하여 여행 근거로 사용하지 않음."
       },
       "kind": "conference",
-      "checkedAt": "2026-11-18",
+      "checkedAt": "2026-11-30",
       "publishedAt": null
     },
     {
@@ -445,7 +465,7 @@
         "ko": "저장 시스템·태양광 연계·통합업체를 추적하며 방문 전 재확인합니다."
       },
       "kind": "exhibition",
-      "checkedAt": "2026-11-23",
+      "checkedAt": "2026-11-30",
       "publishedAt": null,
       "retrievedAt": "2026-11-23T17:06:08.805357+08:00"
     },
@@ -458,7 +478,7 @@
       "venue": "Makuhari Messe, Japan",
       "source": "japan",
       "kind": "exhibition",
-      "checkedAt": "2026-11-23",
+      "checkedAt": "2026-11-30",
       "publishedAt": null,
       "note": {
         "zh": "本轮新登记，不代表今日宣布；会议日期未核实。",
@@ -477,7 +497,7 @@
       "venue": "INTEX Osaka",
       "source": "japan",
       "publishedAt": null,
-      "checkedAt": "2026-11-23",
+      "checkedAt": "2026-11-30",
       "retrievedAt": "2026-11-23T17:06:08.805357+08:00",
       "note": {
         "zh": "主办方日期区新增2027年11月24—26日，10—17时；会议具体日程未核。",
@@ -497,9 +517,9 @@
     "ko": "MW·MWh·정격 지속시간을 분리하고 계획·입찰·계약·착공·가동을 구분합니다. 논문·기업 주장·독립 시험을 각각 표시합니다. 매주 실질 연구를 추가하며 변화 없음·확인 실패도 남깁니다. 독립 검토는 대기 중입니다."
   },
   "next": {
-    "zh": "11月30日：实际负荷、SOC与过载；中国/澳大利亚/中东官方活动覆盖仍缺。",
-    "en": "November 30: real loads, SOC and overload curves; China/Australia/Middle East event gaps remain.",
-    "ko": "11월30일: 실제 부하·SOC·과부하. 중국·호주·중동 공식 행사 범위 미완료."
+    "zh": "12月7日：真实负荷、辅助损耗与过载曲线；中国、澳大利亚、中东官方活动缺口继续。",
+    "en": "December 7: real loads, auxiliary losses and overload curves; China/Australia/Middle East event gaps remain.",
+    "ko": "12월7일: 실제 부하·보조 손실·과부하 곡선. 중국·호주·중동 행사 근거 미완료."
   },
   "sources": [
     {
@@ -556,18 +576,18 @@
       "title": "The Battery Show · Organizer FAQ",
       "url": "https://www.thebatteryshow.com/about/faqs/",
       "publishedAt": null,
-      "checkedAt": "2026-11-23",
+      "checkedAt": "2026-11-30",
       "access": "page_read",
-      "retrievedAt": "2026-11-23T17:06:08.805357+08:00"
+      "retrievedAt": "2026-11-30T17:05:33.174323+08:00"
     },
     {
       "id": "interbattery",
       "title": "InterBattery · Show overview",
       "url": "https://interbattery.or.kr/sub-1-1",
       "publishedAt": null,
-      "checkedAt": "2026-11-23",
+      "checkedAt": "2026-11-30",
       "access": "page_read",
-      "retrievedAt": "2026-11-23T17:06:08.805357+08:00"
+      "retrievedAt": "2026-11-30T17:05:33.174323+08:00"
     },
     {
       "id": "ees",
@@ -588,9 +608,9 @@
       "title": "RX Japan · BATTERY JAPAN",
       "url": "https://www.wsew.jp/hub/en-gb/about/bj.html",
       "publishedAt": null,
-      "checkedAt": "2026-11-23",
+      "checkedAt": "2026-11-30",
       "access": "page_read",
-      "retrievedAt": "2026-11-23T17:06:08.805357+08:00"
+      "retrievedAt": "2026-11-30T17:05:33.174323+08:00"
     },
     {
       "id": "catl-sodium",
@@ -616,8 +636,8 @@
       "title": "SAM Battery Dispatch BTM",
       "url": "https://samrepo.nlr.gov/help/battery_dispatch_btm.html",
       "publishedAt": null,
-      "checkedAt": "2026-11-23",
-      "retrievedAt": "2026-11-23T17:06:08.805357+08:00",
+      "checkedAt": "2026-11-30",
+      "retrievedAt": "2026-11-30T17:05:33.174323+08:00",
       "access": "page_read"
     },
     {
@@ -626,8 +646,8 @@
       "url": "https://www.victronenergy.com/inverters-chargers/multiplus-ii",
       "publishedAt": null,
       "eventDate": null,
-      "checkedAt": "2026-11-23",
-      "retrievedAt": "2026-11-23T17:06:08.805357+08:00",
+      "checkedAt": "2026-11-30",
+      "retrievedAt": "2026-11-30T17:05:33.174323+08:00",
       "access": "page_read"
     },
     {
@@ -636,8 +656,8 @@
       "url": "https://samrepo.nlr.gov/help/grid_outage.html",
       "publishedAt": null,
       "eventDate": null,
-      "checkedAt": "2026-11-23",
-      "retrievedAt": "2026-11-23T17:06:08.805357+08:00",
+      "checkedAt": "2026-11-30",
+      "retrievedAt": "2026-11-30T17:05:33.174323+08:00",
       "access": "page_read"
     },
     {
@@ -655,8 +675,8 @@
       "title": "ees conference quick facts",
       "url": "https://www.ees-europe.com/conference-quick-facts",
       "publishedAt": null,
-      "checkedAt": "2026-11-18",
-      "retrievedAt": "2026-11-18T17:03:20.858585+08:00",
+      "checkedAt": "2026-11-30",
+      "retrievedAt": "2026-11-30T17:05:33.174323+08:00",
       "access": "page_read"
     },
     {
@@ -664,8 +684,8 @@
       "title": "ees exhibition quick facts",
       "url": "https://www.ees-europe.com/exhibition-quick-facts",
       "publishedAt": null,
-      "checkedAt": "2026-11-23",
-      "retrievedAt": "2026-11-23T17:06:08.805357+08:00",
+      "checkedAt": "2026-11-30",
+      "retrievedAt": "2026-11-30T17:05:33.174323+08:00",
       "access": "page_read"
     }
   ],
@@ -732,7 +752,16 @@
         "en": "Four SOH/initial-SOC reserve scenarios; four organisers rechecked and Osaka 2027 dates added.",
         "ko": "SOH·초기SOC예비량4시나리오. 네 주최 측 확인·2027오사카 일정 추가."
       }
+    },
+    {
+      "date": "2026-11-30",
+      "path": "research/2026-11-30/energy-observatory.json",
+      "summary": {
+        "zh": "八情景：8 kWh储备与7 kWh需求仍可因2 kW功率上限失供2 kWh。合成模型，非实测。",
+        "en": "Eight scenarios: 8 kWh reserve and 7 kWh demand can still leave 2 kWh unmet under a 2 kW cap. Synthetic, not measured.",
+        "ko": "8시나리오: 예비8 kWh·수요7 kWh도 출력2 kW 제한 시2 kWh 미공급. 합성 모형이며 실측 아님."
+      }
     }
   ],
-  "executedAt": "2026-11-23T17:06:08.805357+08:00"
+  "executedAt": "2026-12-01T17:04:35.640066+08:00"
 }

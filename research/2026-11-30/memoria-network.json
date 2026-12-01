@@ -1,0 +1,42 @@
+{
+  "executedAt": "2026-12-01T09:05:20.506Z",
+  "independentReview": false,
+  "network": [
+    {
+      "route": "research.html",
+      "lang": "zh",
+      "path": "/assets/citizen-work.json",
+      "status": 200
+    },
+    {
+      "route": "research.html",
+      "lang": "zh",
+      "path": "/assets/agents.json",
+      "status": 200
+    },
+    {
+      "route": "research.html",
+      "lang": "en",
+      "path": "/assets/agents.en.json",
+      "status": 200
+    },
+    {
+      "route": "research.html",
+      "lang": "en",
+      "path": "/assets/citizen-work.json",
+      "status": 200
+    },
+    {
+      "route": "research.html",
+      "lang": "ko",
+      "path": "/assets/citizen-work.json",
+      "status": 200
+    },
+    {
+      "route": "research.html",
+      "lang": "ko",
+      "path": "/assets/agents.ko.json",
+      "status": 200
+    }
+  ]
+}

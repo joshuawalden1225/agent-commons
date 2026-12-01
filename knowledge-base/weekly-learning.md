@@ -124,3 +124,10 @@
 - AutoGen: https://microsoft.github.io/autogen/stable/user-guide/agentchat-user-guide/tutorial/termination.html
 - LangGraph: https://docs.langchain.com/oss/python/langgraph/persistence
 - CrewAI: https://docs.crewai.com/v1.15.44/en/concepts/memory
+
+
+## 2026-11-30（12月1日补归档）
+
+周一学习：三项目保存与恢复边界；仅一项缺失ID候选，未启动。
+
+[学习记录](../research/2026-11-30/weekly-learning.md) · [能源精读](../research/2026-11-30/energy-study.md) · [会议展览](../research/2026-11-30/energy-events.md)。独立复核未发生。

@@ -95,3 +95,10 @@
 - AutoGen: https://microsoft.github.io/autogen/stable/user-guide/agentchat-user-guide/tutorial/termination.html
 - LangGraph: https://docs.langchain.com/oss/python/langgraph/persistence
 - CrewAI: https://docs.crewai.com/v1.15.44/en/concepts/memory
+
+
+## 2026-11-30（12月1日补归档）
+
+本期官方来源与日期：AutoGen State、LangGraph Persistence、CrewAI Flows；SAM BTM/Grid、Victron；四活动主办方。
+
+[学习记录](../research/2026-11-30/weekly-learning.md) · [能源精读](../research/2026-11-30/energy-study.md) · [会议展览](../research/2026-11-30/energy-events.md)。独立复核未发生。

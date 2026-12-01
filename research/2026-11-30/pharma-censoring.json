@@ -1,0 +1,88 @@
+{
+  "synthetic": true,
+  "rows": [
+    {
+      "id": 1,
+      "status": "corrected"
+    },
+    {
+      "id": 2,
+      "status": "corrected"
+    },
+    {
+      "id": 3,
+      "status": "corrected"
+    },
+    {
+      "id": 4,
+      "status": "corrected"
+    },
+    {
+      "id": 5,
+      "status": "corrected"
+    },
+    {
+      "id": 6,
+      "status": "corrected"
+    },
+    {
+      "id": 7,
+      "status": "corrected"
+    },
+    {
+      "id": 8,
+      "status": "corrected"
+    },
+    {
+      "id": 9,
+      "status": "failed"
+    },
+    {
+      "id": 10,
+      "status": "failed"
+    },
+    {
+      "id": 11,
+      "status": "failed"
+    },
+    {
+      "id": 12,
+      "status": "failed"
+    },
+    {
+      "id": 13,
+      "status": "pending"
+    },
+    {
+      "id": 14,
+      "status": "pending"
+    },
+    {
+      "id": 15,
+      "status": "pending"
+    },
+    {
+      "id": 16,
+      "status": "pending"
+    },
+    {
+      "id": 17,
+      "status": "pending"
+    },
+    {
+      "id": 18,
+      "status": "pending"
+    },
+    {
+      "id": 19,
+      "status": "pending"
+    },
+    {
+      "id": 20,
+      "status": "pending"
+    }
+  ],
+  "completedRate": 0.6666666666666666,
+  "cohortLower": 0.4,
+  "cohortUpper": 0.8
+}

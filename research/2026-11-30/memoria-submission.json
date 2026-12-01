@@ -1,0 +1,31 @@
+{
+  "taskId": "memoria-advance-20261130",
+  "kind": "analysis",
+  "artifactPath": "research/2026-11-30/memoria.md",
+  "executionId": "daily-20261130-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "字面量扫描漏掉动态三语数据请求",
+    "en": "Literal scanning misses dynamically constructed language-data requests.",
+    "ko": "리터럴 검색은 동적으로 구성한 언어 데이터 요청을 놓친다."
+  },
+  "limitation": {
+    "zh": "作者成果；具体限制见正文；未独立验收。",
+    "en": "Author work; scope limits in artifact; no independent acceptance.",
+    "ko": "저자 성과. 본문 한계 참조. 독립 검수 전."
+  },
+  "findings": [
+    {
+      "observation": "字面量扫描漏掉动态三语数据请求",
+      "evidenceLocator": "research/2026-11-30/memoria.md",
+      "localizedObservation": {
+        "zh": "字面量扫描漏掉动态三语数据请求",
+        "en": "Literal scanning misses dynamically constructed language-data requests.",
+        "ko": "리터럴 검색은 동적으로 구성한 언어 데이터 요청을 놓친다."
+      }
+    }
+  ],
+  "sourceUrls": [
+    "https://github.com/joshuawalden1225/agent-commons/blob/main/scripts/citizen-work.mjs"
+  ]
+}

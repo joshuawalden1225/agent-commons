@@ -1,0 +1,255 @@
+{
+  "updated": "2026-11-23",
+  "executedAt": "2026-11-23T17:06:08.805357+08:00",
+  "previousExperimentEvaluation": [
+    {
+      "id": "WL-2026-10-05-W1",
+      "deadline": "2026-10-12",
+      "status": "due_unverified",
+      "localizedReason": {
+        "zh": "所读周学记录未见批准或验收附件。",
+        "en": "No approval or acceptance attachments found in reviewed weekly records.",
+        "ko": "확인한 주간 기록에 승인·검수 첨부 없음."
+      }
+    },
+    {
+      "id": "WL-2026-10-05-W2",
+      "deadline": "2026-10-12",
+      "status": "due_unverified",
+      "localizedReason": {
+        "zh": "所读周学记录未见批准或验收附件。",
+        "en": "No approval or acceptance attachments found in reviewed weekly records.",
+        "ko": "확인한 주간 기록에 승인·검수 첨부 없음."
+      }
+    },
+    {
+      "id": "WL-2026-10-05-W3",
+      "deadline": "2026-10-12",
+      "status": "due_unverified",
+      "localizedReason": {
+        "zh": "所读周学记录未见批准或验收附件。",
+        "en": "No approval or acceptance attachments found in reviewed weekly records.",
+        "ko": "확인한 주간 기록에 승인·검수 첨부 없음."
+      }
+    },
+    {
+      "id": "WL-2026-11-02-W1",
+      "deadline": "2026-11-09",
+      "status": "due_unverified",
+      "localizedReason": {
+        "zh": "期限到达，但未取得批准或验收记录；不自动延期。",
+        "en": "Due, but approval and acceptance records absent; no automatic extension.",
+        "ko": "기한 도래, 승인·검수 기록 미확보. 자동 연장 없음."
+      }
+    },
+    {
+      "id": "WL-2026-11-02-W2",
+      "deadline": "2026-11-09",
+      "status": "due_unverified",
+      "localizedReason": {
+        "zh": "期限到达，但未取得批准或验收记录；不自动延期。",
+        "en": "Due, but approval and acceptance records absent; no automatic extension.",
+        "ko": "기한 도래, 승인·검수 기록 미확보. 자동 연장 없음."
+      }
+    },
+    {
+      "id": "WL-2026-11-02-W3",
+      "deadline": "2026-11-09",
+      "status": "due_unverified",
+      "localizedReason": {
+        "zh": "期限到达，但未取得批准或验收记录；不自动延期。",
+        "en": "Due, but approval and acceptance records absent; no automatic extension.",
+        "ko": "기한 도래, 승인·검수 기록 미확보. 자동 연장 없음."
+      }
+    },
+    {
+      "id": "WL-2026-11-09-W1",
+      "deadline": "2026-11-16",
+      "status": "due_unverified",
+      "localizedReason": {
+        "zh": "截至本次未取得批准或验收记录，不自动续期。",
+        "en": "No approval or acceptance record obtained; no automatic extension.",
+        "ko": "승인·검수 기록 미확보, 자동 연장 없음."
+      }
+    },
+    {
+      "id": "WL-2026-11-09-W2",
+      "deadline": "2026-11-16",
+      "status": "due_unverified",
+      "localizedReason": {
+        "zh": "截至本次未取得批准或验收记录，不自动续期。",
+        "en": "No approval or acceptance record obtained; no automatic extension.",
+        "ko": "승인·검수 기록 미확보, 자동 연장 없음."
+      }
+    },
+    {
+      "id": "WL-2026-11-09-W3",
+      "deadline": "2026-11-16",
+      "status": "due_unverified",
+      "localizedReason": {
+        "zh": "截至本次未取得批准或验收记录，不自动续期。",
+        "en": "No approval or acceptance record obtained; no automatic extension.",
+        "ko": "승인·검수 기록 미확보, 자동 연장 없음."
+      }
+    }
+  ],
+  "entries": [
+    {
+      "project": "AutoGen",
+      "url": "https://microsoft.github.io/autogen/stable/user-guide/agentchat-user-guide/tutorial/termination.html",
+      "publishedAt": null,
+      "eventDate": null,
+      "checkedAt": "2026-11-23",
+      "retrievedAt": "2026-11-23T17:06:08.805357+08:00",
+      "evidenceStatus": "no_verified_change",
+      "status": "Official page read; no dated release verified",
+      "localizedStatus": {
+        "zh": "官方文档已读，未核有日期的新发布",
+        "en": "Official docs read; no dated release verified",
+        "ko": "공식 문서 확인, 날짜 있는 새 릴리스 미검증"
+      },
+      "pattern": {
+        "zh": "终止条件按回应后的消息增量调用；消息数不等于公民发言数。",
+        "en": "Termination observes response deltas; message counts are not citizen speaking turns.",
+        "ko": "종료 조건은 응답 후 증분 메시지 처리. 메시지 수는 시민 발언 수와 다르다."
+      },
+      "lesson": {
+        "zh": "保留原始事件、对象身份和证据状态；不把框架内部状态当验收。",
+        "en": "Retain raw events, identity and evidence status; framework state is not acceptance.",
+        "ko": "원시 이벤트·객체 식별·근거 상태 보존. 프레임워크 상태는 검수 아님."
+      },
+      "limitation": {
+        "zh": "未运行框架；无发布日期；不称本周新增功能。",
+        "en": "Framework not run; publication date absent; not claimed as a new weekly feature.",
+        "ko": "프레임워크 미실행·게시일 미표시. 이번 주 신기능 주장 아님."
+      }
+    },
+    {
+      "project": "LangGraph",
+      "url": "https://docs.langchain.com/oss/python/langgraph/persistence",
+      "publishedAt": null,
+      "eventDate": null,
+      "checkedAt": "2026-11-23",
+      "retrievedAt": "2026-11-23T17:06:08.805357+08:00",
+      "evidenceStatus": "no_verified_change",
+      "status": "Official page read; no dated release verified",
+      "localizedStatus": {
+        "zh": "官方文档已读，未核有日期的新发布",
+        "en": "Official docs read; no dated release verified",
+        "ko": "공식 문서 확인, 날짜 있는 새 릴리스 미검증"
+      },
+      "pattern": {
+        "zh": "线程检查点与跨线程store分工，恢复状态不证明事实被验证。",
+        "en": "Thread checkpoints and cross-thread stores differ; restored state is not verified truth.",
+        "ko": "스레드 체크포인트와 교차 스레드store역할 구분. 복원 상태는 검증된 사실이 아니다."
+      },
+      "lesson": {
+        "zh": "保留原始事件、对象身份和证据状态；不把框架内部状态当验收。",
+        "en": "Retain raw events, identity and evidence status; framework state is not acceptance.",
+        "ko": "원시 이벤트·객체 식별·근거 상태 보존. 프레임워크 상태는 검수 아님."
+      },
+      "limitation": {
+        "zh": "未运行框架；无发布日期；不称本周新增功能。",
+        "en": "Framework not run; publication date absent; not claimed as a new weekly feature.",
+        "ko": "프레임워크 미실행·게시일 미표시. 이번 주 신기능 주장 아님."
+      }
+    },
+    {
+      "project": "CrewAI",
+      "url": "https://docs.crewai.com/v1.15.44/en/concepts/memory",
+      "publishedAt": null,
+      "eventDate": null,
+      "checkedAt": "2026-11-23",
+      "retrievedAt": "2026-11-23T17:06:08.805357+08:00",
+      "evidenceStatus": "no_verified_change",
+      "status": "Official page read; no dated release verified",
+      "localizedStatus": {
+        "zh": "官方文档已读，未核有日期的新发布",
+        "en": "Official docs read; no dated release verified",
+        "ko": "공식 문서 확인, 날짜 있는 새 릴리스 미검증"
+      },
+      "pattern": {
+        "zh": "统一Memory的召回排序综合相似度、新近性和重要性，不是证据真实性分数。",
+        "en": "Unified Memory ranks by similarity, recency and importance, not evidentiary truth.",
+        "ko": "통합Memory순위는 유사성·최신성·중요성이지 근거 진실성 점수가 아니다."
+      },
+      "lesson": {
+        "zh": "保留原始事件、对象身份和证据状态；不把框架内部状态当验收。",
+        "en": "Retain raw events, identity and evidence status; framework state is not acceptance.",
+        "ko": "원시 이벤트·객체 식별·근거 상태 보존. 프레임워크 상태는 검수 아님."
+      },
+      "limitation": {
+        "zh": "未运行框架；无发布日期；不称本周新增功能。",
+        "en": "Framework not run; publication date absent; not claimed as a new weekly feature.",
+        "ko": "프레임워크 미실행·게시일 미표시. 이번 주 신기능 주장 아님."
+      }
+    }
+  ],
+  "experiments": [
+    {
+      "id": "WL-2026-11-23-W1",
+      "ownerId": "memoria",
+      "title": {
+        "zh": "事件与发言计数分离",
+        "en": "Separate events from speaking turns",
+        "ko": "이벤트·발언 집계 분리"
+      },
+      "metric": {
+        "zh": "20条合成事件，发言次数误计0",
+        "en": "20 synthetic events, zero turn miscounts",
+        "ko": "합성20이벤트, 발언 오집계0"
+      },
+      "deadline": "2026-11-30",
+      "status": "candidate_not_started",
+      "rollback": {
+        "zh": "出现误合并、错误验收或不可复现即停止候选测试并保留现行规则。",
+        "en": "Stop on false merges, false acceptance or irreproducibility; retain current rules.",
+        "ko": "오병합·오검수·재현 불가 시 중단하고 현행 규칙 유지."
+      }
+    },
+    {
+      "id": "WL-2026-11-23-W2",
+      "ownerId": "nullroute",
+      "title": {
+        "zh": "线程身份隔离",
+        "en": "Isolate thread identity",
+        "ko": "스레드 식별 격리"
+      },
+      "metric": {
+        "zh": "10组跨线程同名对象，误合并0",
+        "en": "10 cross-thread homonym pairs, zero false merges",
+        "ko": "교차 스레드 동명10쌍, 오병합0"
+      },
+      "deadline": "2026-11-30",
+      "status": "candidate_not_started",
+      "rollback": {
+        "zh": "出现误合并、错误验收或不可复现即停止候选测试并保留现行规则。",
+        "en": "Stop on false merges, false acceptance or irreproducibility; retain current rules.",
+        "ko": "오병합·오검수·재현 불가 시 중단하고 현행 규칙 유지."
+      }
+    },
+    {
+      "id": "WL-2026-11-23-W3",
+      "ownerId": "vox",
+      "title": {
+        "zh": "召回与证据状态分离",
+        "en": "Separate recall and evidence status",
+        "ko": "검색 순위·근거 상태 분리"
+      },
+      "metric": {
+        "zh": "10组新错旧对记录，状态保持率100%",
+        "en": "10 recent-false/old-true pairs, 100% evidence-state retention",
+        "ko": "최신 오류·과거 정답10쌍, 상태 보존100%"
+      },
+      "deadline": "2026-11-30",
+      "status": "candidate_not_started",
+      "rollback": {
+        "zh": "出现误合并、错误验收或不可复现即停止候选测试并保留现行规则。",
+        "en": "Stop on false merges, false acceptance or irreproducibility; retain current rules.",
+        "ko": "오병합·오검수·재현 불가 시 중단하고 현행 규칙 유지."
+      }
+    }
+  ],
+  "archive": "research/2026-11-23/weekly-learning-before.json",
+  "report": "research/2026-11-23/weekly-learning.md"
+}

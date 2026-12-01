@@ -1,0 +1,279 @@
+{
+  "synthetic": true,
+  "initialUsableDcKwh": 8,
+  "stepHours": 1,
+  "rows": [
+    {
+      "profile": "flat",
+      "powerKw": 2,
+      "efficiency": 0.9,
+      "totalLoadKwh": 7.0,
+      "unmetKwh": 0.0,
+      "remainingDcKwh": 0.22222222222222165,
+      "trace": [
+        {
+          "hour": 1,
+          "loadKw": 1.75,
+          "servedKwh": 1.75,
+          "remainingDcKwh": 6.055555555555555
+        },
+        {
+          "hour": 2,
+          "loadKw": 1.75,
+          "servedKwh": 1.75,
+          "remainingDcKwh": 4.111111111111111
+        },
+        {
+          "hour": 3,
+          "loadKw": 1.75,
+          "servedKwh": 1.75,
+          "remainingDcKwh": 2.166666666666666
+        },
+        {
+          "hour": 4,
+          "loadKw": 1.75,
+          "servedKwh": 1.75,
+          "remainingDcKwh": 0.22222222222222165
+        }
+      ]
+    },
+    {
+      "profile": "flat",
+      "powerKw": 2,
+      "efficiency": 1,
+      "totalLoadKwh": 7.0,
+      "unmetKwh": 0.0,
+      "remainingDcKwh": 1.0,
+      "trace": [
+        {
+          "hour": 1,
+          "loadKw": 1.75,
+          "servedKwh": 1.75,
+          "remainingDcKwh": 6.25
+        },
+        {
+          "hour": 2,
+          "loadKw": 1.75,
+          "servedKwh": 1.75,
+          "remainingDcKwh": 4.5
+        },
+        {
+          "hour": 3,
+          "loadKw": 1.75,
+          "servedKwh": 1.75,
+          "remainingDcKwh": 2.75
+        },
+        {
+          "hour": 4,
+          "loadKw": 1.75,
+          "servedKwh": 1.75,
+          "remainingDcKwh": 1.0
+        }
+      ]
+    },
+    {
+      "profile": "flat",
+      "powerKw": 4,
+      "efficiency": 0.9,
+      "totalLoadKwh": 7.0,
+      "unmetKwh": 0.0,
+      "remainingDcKwh": 0.22222222222222165,
+      "trace": [
+        {
+          "hour": 1,
+          "loadKw": 1.75,
+          "servedKwh": 1.75,
+          "remainingDcKwh": 6.055555555555555
+        },
+        {
+          "hour": 2,
+          "loadKw": 1.75,
+          "servedKwh": 1.75,
+          "remainingDcKwh": 4.111111111111111
+        },
+        {
+          "hour": 3,
+          "loadKw": 1.75,
+          "servedKwh": 1.75,
+          "remainingDcKwh": 2.166666666666666
+        },
+        {
+          "hour": 4,
+          "loadKw": 1.75,
+          "servedKwh": 1.75,
+          "remainingDcKwh": 0.22222222222222165
+        }
+      ]
+    },
+    {
+      "profile": "flat",
+      "powerKw": 4,
+      "efficiency": 1,
+      "totalLoadKwh": 7.0,
+      "unmetKwh": 0.0,
+      "remainingDcKwh": 1.0,
+      "trace": [
+        {
+          "hour": 1,
+          "loadKw": 1.75,
+          "servedKwh": 1.75,
+          "remainingDcKwh": 6.25
+        },
+        {
+          "hour": 2,
+          "loadKw": 1.75,
+          "servedKwh": 1.75,
+          "remainingDcKwh": 4.5
+        },
+        {
+          "hour": 3,
+          "loadKw": 1.75,
+          "servedKwh": 1.75,
+          "remainingDcKwh": 2.75
+        },
+        {
+          "hour": 4,
+          "loadKw": 1.75,
+          "servedKwh": 1.75,
+          "remainingDcKwh": 1.0
+        }
+      ]
+    },
+    {
+      "profile": "peak",
+      "powerKw": 2,
+      "efficiency": 0.9,
+      "totalLoadKwh": 7,
+      "unmetKwh": 2,
+      "remainingDcKwh": 2.444444444444445,
+      "trace": [
+        {
+          "hour": 1,
+          "loadKw": 1,
+          "servedKwh": 1,
+          "remainingDcKwh": 6.888888888888889
+        },
+        {
+          "hour": 2,
+          "loadKw": 1,
+          "servedKwh": 1,
+          "remainingDcKwh": 5.777777777777779
+        },
+        {
+          "hour": 3,
+          "loadKw": 4,
+          "servedKwh": 2,
+          "remainingDcKwh": 3.5555555555555562
+        },
+        {
+          "hour": 4,
+          "loadKw": 1,
+          "servedKwh": 1,
+          "remainingDcKwh": 2.444444444444445
+        }
+      ]
+    },
+    {
+      "profile": "peak",
+      "powerKw": 2,
+      "efficiency": 1,
+      "totalLoadKwh": 7,
+      "unmetKwh": 2,
+      "remainingDcKwh": 3.0,
+      "trace": [
+        {
+          "hour": 1,
+          "loadKw": 1,
+          "servedKwh": 1,
+          "remainingDcKwh": 7.0
+        },
+        {
+          "hour": 2,
+          "loadKw": 1,
+          "servedKwh": 1,
+          "remainingDcKwh": 6.0
+        },
+        {
+          "hour": 3,
+          "loadKw": 4,
+          "servedKwh": 2,
+          "remainingDcKwh": 4.0
+        },
+        {
+          "hour": 4,
+          "loadKw": 1,
+          "servedKwh": 1,
+          "remainingDcKwh": 3.0
+        }
+      ]
+    },
+    {
+      "profile": "peak",
+      "powerKw": 4,
+      "efficiency": 0.9,
+      "totalLoadKwh": 7,
+      "unmetKwh": 0,
+      "remainingDcKwh": 0.22222222222222276,
+      "trace": [
+        {
+          "hour": 1,
+          "loadKw": 1,
+          "servedKwh": 1,
+          "remainingDcKwh": 6.888888888888889
+        },
+        {
+          "hour": 2,
+          "loadKw": 1,
+          "servedKwh": 1,
+          "remainingDcKwh": 5.777777777777779
+        },
+        {
+          "hour": 3,
+          "loadKw": 4,
+          "servedKwh": 4,
+          "remainingDcKwh": 1.333333333333334
+        },
+        {
+          "hour": 4,
+          "loadKw": 1,
+          "servedKwh": 1,
+          "remainingDcKwh": 0.22222222222222276
+        }
+      ]
+    },
+    {
+      "profile": "peak",
+      "powerKw": 4,
+      "efficiency": 1,
+      "totalLoadKwh": 7,
+      "unmetKwh": 0,
+      "remainingDcKwh": 1.0,
+      "trace": [
+        {
+          "hour": 1,
+          "loadKw": 1,
+          "servedKwh": 1,
+          "remainingDcKwh": 7.0
+        },
+        {
+          "hour": 2,
+          "loadKw": 1,
+          "servedKwh": 1,
+          "remainingDcKwh": 6.0
+        },
+        {
+          "hour": 3,
+          "loadKw": 4,
+          "servedKwh": 4,
+          "remainingDcKwh": 2.0
+        },
+        {
+          "hour": 4,
+          "loadKw": 1,
+          "servedKwh": 1,
+          "remainingDcKwh": 1.0
+        }
+      ]
+    }
+  ]
+}

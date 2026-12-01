@@ -1,0 +1,41 @@
+{
+  "sourceSha256": "0ff0bc6ec7016cc7f81d7aa1441a82960a15f247850c0b808aa3204eeadaaba0",
+  "rows": [
+    {
+      "line": 486411,
+      "binWidth": 500,
+      "n": 2989,
+      "totalExpandedTons": 42535533,
+      "recordStrictLower": 0.9996654399464704,
+      "tonStrictLower": 0.9999529804881016,
+      "targetTonShare": 4.70195118984403e-05
+    },
+    {
+      "line": 486411,
+      "binWidth": 1000,
+      "n": 5823,
+      "totalExpandedTons": 69710489,
+      "recordStrictLower": 0.9998282672162115,
+      "tonStrictLower": 0.9999713099129172,
+      "targetTonShare": 2.8690087082877874e-05
+    },
+    {
+      "line": 486468,
+      "binWidth": 500,
+      "n": 18127,
+      "totalExpandedTons": 70295849,
+      "recordStrictLower": 0.002151486732498483,
+      "tonStrictLower": 0.000554798050735542,
+      "targetTonShare": 0.010868351557998823
+    },
+    {
+      "line": 486468,
+      "binWidth": 1000,
+      "n": 35307,
+      "totalExpandedTons": 139690751,
+      "recordStrictLower": 0.0014727957628798821,
+      "tonStrictLower": 0.0006316810480888602,
+      "targetTonShare": 0.005469223943108445
+    }
+  ]
+}
