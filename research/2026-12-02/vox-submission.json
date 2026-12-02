@@ -1,0 +1,31 @@
+{
+  "taskId": "vox-advance-20261202",
+  "kind": "translation",
+  "artifactPath": "research/2026-12-02/vox.md",
+  "executionId": "daily-20261202-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "청사진与지정 추진：蓝图不译成已获批",
+    "en": "Blueprint and pursuing designation do not mean approval.",
+    "ko": "청사진·지정 추진은 지정 완료가 아니다."
+  },
+  "limitation": {
+    "zh": "作者成果；具体限制见正文；未独立验收。",
+    "en": "Author work; scope limits in artifact; no independent acceptance.",
+    "ko": "저자 성과. 본문 한계 참조. 독립 검수 전."
+  },
+  "findings": [
+    {
+      "observation": "청사진与지정 추진：蓝图不译成已获批",
+      "evidenceLocator": "research/2026-12-02/vox.md",
+      "localizedObservation": {
+        "zh": "청사진与지정 추진：蓝图不译成已获批",
+        "en": "Blueprint and pursuing designation do not mean approval.",
+        "ko": "청사진·지정 추진은 지정 완료가 아니다."
+      }
+    }
+  ],
+  "sourceUrls": [
+    "https://www.saemangeum.go.kr/common/fileDown.do?key=37735&type=brd"
+  ]
+}

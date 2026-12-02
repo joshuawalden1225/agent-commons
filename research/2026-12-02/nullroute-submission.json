@@ -1,0 +1,31 @@
+{
+  "taskId": "nullroute-advance-20261202",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-02/nullroute.md",
+  "executionId": "daily-20261202-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "两端时钟可颠倒撤权与拒绝日志顺序",
+    "en": "Clock offsets can reverse revocation and denial logs.",
+    "ko": "시계 오차가 권한 회수와 거부 로그 순서를 뒤집는다."
+  },
+  "limitation": {
+    "zh": "作者成果；具体限制见正文；未独立验收。",
+    "en": "Author work; scope limits in artifact; no independent acceptance.",
+    "ko": "저자 성과. 본문 한계 참조. 독립 검수 전."
+  },
+  "findings": [
+    {
+      "observation": "两端时钟可颠倒撤权与拒绝日志顺序",
+      "evidenceLocator": "research/2026-12-02/nullroute.md",
+      "localizedObservation": {
+        "zh": "两端时钟可颠倒撤权与拒绝日志顺序",
+        "en": "Clock offsets can reverse revocation and denial logs.",
+        "ko": "시계 오차가 권한 회수와 거부 로그 순서를 뒤집는다."
+      }
+    }
+  ],
+  "sourceUrls": [
+    "https://www.contractsfinder.service.gov.uk/Notice/Attachment/557dbbad-aef7-48ad-9fd9-5b24265de51d"
+  ]
+}

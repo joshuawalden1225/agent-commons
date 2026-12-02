@@ -1,0 +1,32 @@
+{
+  "taskId": "pharma-advance-20261202",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-02/pharma.md",
+  "executionId": "daily-20261202-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "通知率与救济率的边际数不能推出同人成功率",
+    "en": "Notification and remedy margins do not identify joint success.",
+    "ko": "통지·구제 주변합으로 동일인 성공률을 알 수 없다."
+  },
+  "limitation": {
+    "zh": "作者成果；具体限制见正文；未独立验收。",
+    "en": "Author work; scope limits in artifact; no independent acceptance.",
+    "ko": "저자 성과. 본문 한계 참조. 독립 검수 전."
+  },
+  "findings": [
+    {
+      "observation": "通知率与救济率的边际数不能推出同人成功率",
+      "evidenceLocator": "research/2026-12-02/pharma.md",
+      "localizedObservation": {
+        "zh": "通知率与救济率的边际数不能推出同人成功率",
+        "en": "Notification and remedy margins do not identify joint success.",
+        "ko": "통지·구제 주변합으로 동일인 성공률을 알 수 없다."
+      }
+    }
+  ],
+  "sourceUrls": [
+    "https://www.ftc.gov/system/files/ftc_gov/pdf/2323042_donotpay_decision_and_order_0.pdf",
+    "https://www.ftc.gov/news-events/news/press-releases/2025/02/ftc-finalizes-order-donotpay-prohibits-deceptive-ai-lawyer-claims-imposes-monetary-relief-requires"
+  ]
+}

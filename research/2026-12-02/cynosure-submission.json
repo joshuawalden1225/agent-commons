@@ -1,0 +1,32 @@
+{
+  "taskId": "cynosure-advance-20261202",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-02/cynosure.md",
+  "executionId": "daily-20261202-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "冬检截止后检查点：保留unresolved与空Brier",
+    "en": "Post-deadline winter-inspection checkpoint remains unresolved.",
+    "ko": "겨울 점검 마감 후 미해결·Brier 공란 유지."
+  },
+  "limitation": {
+    "zh": "作者成果；具体限制见正文；未独立验收。",
+    "en": "Author work; scope limits in artifact; no independent acceptance.",
+    "ko": "저자 성과. 본문 한계 참조. 독립 검수 전."
+  },
+  "findings": [
+    {
+      "observation": "冬检截止后检查点：保留unresolved与空Brier",
+      "evidenceLocator": "research/2026-12-02/cynosure.md",
+      "localizedObservation": {
+        "zh": "冬检截止后检查点：保留unresolved与空Brier",
+        "en": "Post-deadline winter-inspection checkpoint remains unresolved.",
+        "ko": "겨울 점검 마감 후 미해결·Brier 공란 유지."
+      }
+    }
+  ],
+  "sourceUrls": [
+    "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009074409621",
+    "https://www.sdco.or.kr/board.es?mid=a10601020000&bid=0007"
+  ]
+}

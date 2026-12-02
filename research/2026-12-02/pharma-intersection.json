@@ -1,0 +1,69 @@
+{
+  "synthetic": true,
+  "cohort": 20,
+  "notified": 15,
+  "remedied": 8,
+  "minIntersection": 3,
+  "maxIntersection": 8,
+  "examples": [
+    {
+      "notified": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remedied": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ]
+    },
+    {
+      "notified": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remedied": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    }
+  ],
+  "limitation": "No actual DoNotPay client data. Notification and remedy marginal counts cannot identify joint success."
+}

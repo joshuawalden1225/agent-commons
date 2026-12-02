@@ -1,0 +1,25 @@
+{
+  "synthetic": true,
+  "rows": [
+    {
+      "event": "control_revocation",
+      "trueSecond": 410,
+      "offset": 20,
+      "loggedSecond": 430
+    },
+    {
+      "event": "data_denial",
+      "trueSecond": 420,
+      "offset": -20,
+      "loggedSecond": 400
+    }
+  ],
+  "trueLag": 10,
+  "naiveLag": -30,
+  "offsetBound": 20,
+  "possibleLag": [
+    -70,
+    10
+  ],
+  "identifiedDirection": false
+}

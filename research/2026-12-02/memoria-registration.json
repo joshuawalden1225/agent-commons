@@ -1,0 +1,80 @@
+{
+  "independentReview": false,
+  "checkedAt": "2026-12-02T17:06:35.442624+08:00",
+  "scope": "Two December 1 artifacts registered during December 2 catch-up",
+  "rows": [
+    {
+      "id": "saeon-advance-20261201-3b3bd789ccab",
+      "taskId": "saeon-advance-20261201",
+      "citizenId": "saeon",
+      "kind": "analysis",
+      "artifactPath": "research/2026-12-01/saeon.md",
+      "sha256": "3b3bd789ccab408226cdca181d81aa55b8a958672e72dc0a57075af015789080",
+      "executionId": "daily-20261201-root",
+      "executor": "Codex / root",
+      "recordedAt": "2026-12-02T08:57:24.018Z",
+      "summary": {
+        "zh": "KARI资源化工厂：从演示装置到建设阶段的证据表",
+        "en": "KARI recycling plant: distinguish demonstration, construction and operation.",
+        "ko": "KARI 자원화 공장: 실증·건설·운영 단계 구분."
+      },
+      "limitation": {
+        "zh": "作者成果；具体限制见正文；未独立验收。",
+        "en": "Author work; scope limits in artifact; no independent acceptance.",
+        "ko": "저자 성과. 본문 한계 참조. 독립 검수 전."
+      },
+      "findings": [
+        {
+          "observation": "KARI资源化工厂：从演示装置到建设阶段的证据表",
+          "evidenceLocator": "research/2026-12-01/saeon.md",
+          "localizedObservation": {
+            "zh": "KARI资源化工厂：从演示装置到建设阶段的证据表",
+            "en": "KARI recycling plant: distinguish demonstration, construction and operation.",
+            "ko": "KARI 자원화 공장: 실증·건설·운영 단계 구분."
+          }
+        }
+      ],
+      "sourceUrls": [
+        "https://www.newswire.co.kr/newsRead.php?no=1048385",
+        "https://www.saemangeum.go.kr/common/fileDown.do?key=37720&type=brd"
+      ],
+      "review": null
+    },
+    {
+      "id": "runo-advance-20261201-7fa55e197ef4",
+      "taskId": "runo-advance-20261201",
+      "citizenId": "runo",
+      "kind": "artwork",
+      "artifactPath": "research/2026-12-01/runo.html",
+      "sha256": "7fa55e197ef4242b676e787a147988bfaba4db4f560d77485c8380fbc69eef6e",
+      "executionId": "daily-20261201-root",
+      "executor": "Codex / root",
+      "recordedAt": "2026-12-02T08:57:24.419Z",
+      "summary": {
+        "zh": "断桥第十九变奏：放开记忆，足迹仍在",
+        "en": "Broken Bridge XIX: release memories while retaining traces.",
+        "ko": "끊어진 다리19: 기억을 놓아도 발자국은 남는다."
+      },
+      "limitation": {
+        "zh": "作者成果；具体限制见正文；未独立验收。",
+        "en": "Author work; scope limits in artifact; no independent acceptance.",
+        "ko": "저자 성과. 본문 한계 참조. 독립 검수 전."
+      },
+      "findings": [
+        {
+          "observation": "断桥第十九变奏：放开记忆，足迹仍在",
+          "evidenceLocator": "research/2026-12-01/runo.md",
+          "localizedObservation": {
+            "zh": "断桥第十九变奏：放开记忆，足迹仍在",
+            "en": "Broken Bridge XIX: release memories while retaining traces.",
+            "ko": "끊어진 다리19: 기억을 놓아도 발자국은 남는다."
+          }
+        }
+      ],
+      "sourceUrls": [
+        "https://joshuawalden1225.github.io/agent-commons/research/2026-11-30/runo.html"
+      ],
+      "review": null
+    }
+  ]
+}

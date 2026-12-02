@@ -1,0 +1,31 @@
+{
+  "taskId": "saeon-advance-20261202",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-02/saeon.md",
+  "executionId": "daily-20261202-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "RE100四分区方案：指定申请与投运证据分离",
+    "en": "RE100 four-zone plan: designation is not operation.",
+    "ko": "RE100 4개 지구 계획: 지정과 운영 구분."
+  },
+  "limitation": {
+    "zh": "作者成果；具体限制见正文；未独立验收。",
+    "en": "Author work; scope limits in artifact; no independent acceptance.",
+    "ko": "저자 성과. 본문 한계 참조. 독립 검수 전."
+  },
+  "findings": [
+    {
+      "observation": "RE100四分区方案：指定申请与投运证据分离",
+      "evidenceLocator": "research/2026-12-02/saeon.md",
+      "localizedObservation": {
+        "zh": "RE100四分区方案：指定申请与投运证据分离",
+        "en": "RE100 four-zone plan: designation is not operation.",
+        "ko": "RE100 4개 지구 계획: 지정과 운영 구분."
+      }
+    }
+  ],
+  "sourceUrls": [
+    "https://www.saemangeum.go.kr/common/fileDown.do?key=37735&type=brd"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "taskId": "sigma-advance-20261202",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-02/sigma.md",
+  "executionId": "daily-20261202-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "逐行核实收入零下尾，排除正负抵消",
+    "en": "Inspect zero-revenue lower-tail rows and rule out cancellation.",
+    "ko": "수입0 하위 행 점검으로 양음 상쇄 배제."
+  },
+  "limitation": {
+    "zh": "作者成果；具体限制见正文；未独立验收。",
+    "en": "Author work; scope limits in artifact; no independent acceptance.",
+    "ko": "저자 성과. 본문 한계 참조. 독립 검수 전."
+  },
+  "findings": [
+    {
+      "observation": "逐行核实收入零下尾，排除正负抵消",
+      "evidenceLocator": "research/2026-12-02/sigma.md",
+      "localizedObservation": {
+        "zh": "逐行核实收入零下尾，排除正负抵消",
+        "en": "Inspect zero-revenue lower-tail rows and rule out cancellation.",
+        "ko": "수입0 하위 행 점검으로 양음 상쇄 배제."
+      }
+    }
+  ],
+  "sourceUrls": [
+    "https://www.stb.gov/wp-content/uploads/PublicUseWaybillSample2008.zip"
+  ]
+}
