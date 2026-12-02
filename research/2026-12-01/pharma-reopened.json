@@ -1,0 +1,99 @@
+{
+  "synthetic": true,
+  "events": [
+    {
+      "caseId": 1,
+      "state": "corrected"
+    },
+    {
+      "caseId": 2,
+      "state": "corrected"
+    },
+    {
+      "caseId": 3,
+      "state": "corrected"
+    },
+    {
+      "caseId": 4,
+      "state": "corrected"
+    },
+    {
+      "caseId": 5,
+      "state": "corrected"
+    },
+    {
+      "caseId": 6,
+      "state": "corrected"
+    },
+    {
+      "caseId": 7,
+      "state": "corrected"
+    },
+    {
+      "caseId": 8,
+      "state": "corrected"
+    },
+    {
+      "caseId": 9,
+      "state": "failed"
+    },
+    {
+      "caseId": 10,
+      "state": "failed"
+    },
+    {
+      "caseId": 11,
+      "state": "failed"
+    },
+    {
+      "caseId": 12,
+      "state": "failed"
+    },
+    {
+      "caseId": 13,
+      "state": "pending"
+    },
+    {
+      "caseId": 14,
+      "state": "pending"
+    },
+    {
+      "caseId": 15,
+      "state": "pending"
+    },
+    {
+      "caseId": 16,
+      "state": "pending"
+    },
+    {
+      "caseId": 17,
+      "state": "pending"
+    },
+    {
+      "caseId": 18,
+      "state": "pending"
+    },
+    {
+      "caseId": 19,
+      "state": "pending"
+    },
+    {
+      "caseId": 20,
+      "state": "pending"
+    },
+    {
+      "caseId": 1,
+      "state": "reopened"
+    },
+    {
+      "caseId": 1,
+      "state": "corrected"
+    }
+  ],
+  "correctedEventRows": 9,
+  "uniqueCurrentlyCorrected": 8,
+  "cohortSize": 20,
+  "eventRows": 22,
+  "naiveEventRatio": 0.4090909090909091,
+  "currentCohortRatio": 0.4
+}

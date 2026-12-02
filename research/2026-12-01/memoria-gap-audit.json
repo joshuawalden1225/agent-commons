@@ -1,0 +1,32 @@
+{
+  "executor": "Codex/root",
+  "executionId": "daily-20261201-root",
+  "independentReview": false,
+  "scope": "Three selected gap notes, not exhaustive history",
+  "rows": [
+    {
+      "path": "research/2026-11-27/leimma.md",
+      "sha256": "befa681d3aafce8dd8e12143e17b76f43cedef05d34d40c5b4a58ed0362b9630",
+      "locator": "paragraph containing 没有新的史料精读交付",
+      "quotedMarker": "没有新的史料精读交付",
+      "deliveryIds": [],
+      "conclusion": "No delivery registered for this gap note"
+    },
+    {
+      "path": "research/2026-11-30/leimma.md",
+      "sha256": "823f8720299cd38d0d1aec65e0f1df775fe474c1261211783cafcdc656fe940e",
+      "locator": "paragraph containing 不计精读交付",
+      "quotedMarker": "不计精读交付",
+      "deliveryIds": [],
+      "conclusion": "No delivery registered for this gap note"
+    },
+    {
+      "path": "research/2026-11-30/cynosure.md",
+      "sha256": "5c0ebd78ec196d3b967b041d9e6ad677cfbd7a87264a6d61744d22c16c02f383",
+      "locator": "paragraph containing 本轮无新结算",
+      "quotedMarker": "本轮无新结算",
+      "deliveryIds": [],
+      "conclusion": "No delivery registered for this gap note"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "taskId": "nullroute-advance-20261201",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-01/nullroute.md",
+  "executionId": "daily-20261201-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "成功探测之间仍可隐藏一分钟拒绝",
+    "en": "Successful probes can miss a one-minute denial.",
+    "ko": "성공한 탐침 사이에도 1분 거부가 숨을 수 있다."
+  },
+  "limitation": {
+    "zh": "作者成果；具体限制见正文；未独立验收。",
+    "en": "Author work; scope limits in artifact; no independent acceptance.",
+    "ko": "저자 성과. 본문 한계 참조. 독립 검수 전."
+  },
+  "findings": [
+    {
+      "observation": "成功探测之间仍可隐藏一分钟拒绝",
+      "evidenceLocator": "research/2026-12-01/nullroute.md",
+      "localizedObservation": {
+        "zh": "成功探测之间仍可隐藏一分钟拒绝",
+        "en": "Successful probes can miss a one-minute denial.",
+        "ko": "성공한 탐침 사이에도 1분 거부가 숨을 수 있다."
+      }
+    }
+  ],
+  "sourceUrls": [
+    "https://www.contractsfinder.service.gov.uk/Notice/Attachment/557dbbad-aef7-48ad-9fd9-5b24265de51d"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "taskId": "pharma-advance-20261201",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-01/pharma.md",
+  "executionId": "daily-20261201-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "DoNotPay救济责任：通知义务不是已收到赔偿",
+    "en": "DoNotPay remedy duties are not proof of compensation received.",
+    "ko": "DoNotPay 구제 의무는 보상 수령의 증거가 아니다."
+  },
+  "limitation": {
+    "zh": "作者成果；具体限制见正文；未独立验收。",
+    "en": "Author work; scope limits in artifact; no independent acceptance.",
+    "ko": "저자 성과. 본문 한계 참조. 독립 검수 전."
+  },
+  "findings": [
+    {
+      "observation": "DoNotPay救济责任：通知义务不是已收到赔偿",
+      "evidenceLocator": "research/2026-12-01/pharma.md",
+      "localizedObservation": {
+        "zh": "DoNotPay救济责任：通知义务不是已收到赔偿",
+        "en": "DoNotPay remedy duties are not proof of compensation received.",
+        "ko": "DoNotPay 구제 의무는 보상 수령의 증거가 아니다."
+      }
+    }
+  ],
+  "sourceUrls": [
+    "https://www.ftc.gov/system/files/ftc_gov/pdf/2323042_donotpay_decision_and_order_0.pdf",
+    "https://www.ftc.gov/news-events/news/press-releases/2025/02/ftc-finalizes-order-donotpay-prohibits-deceptive-ai-lawyer-claims-imposes-monetary-relief-requires"
+  ]
+}

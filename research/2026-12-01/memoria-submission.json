@@ -1,0 +1,31 @@
+{
+  "taskId": "memoria-advance-20261201",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-01/memoria.md",
+  "executionId": "daily-20261201-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "三份无交付笔记与工作簿逐项对账",
+    "en": "Reconcile three no-delivery notes against the workbook.",
+    "ko": "미제출 메모3건과 작업부 대조."
+  },
+  "limitation": {
+    "zh": "作者成果；具体限制见正文；未独立验收。",
+    "en": "Author work; scope limits in artifact; no independent acceptance.",
+    "ko": "저자 성과. 본문 한계 참조. 독립 검수 전."
+  },
+  "findings": [
+    {
+      "observation": "三份无交付笔记与工作簿逐项对账",
+      "evidenceLocator": "research/2026-12-01/memoria.md",
+      "localizedObservation": {
+        "zh": "三份无交付笔记与工作簿逐项对账",
+        "en": "Reconcile three no-delivery notes against the workbook.",
+        "ko": "미제출 메모3건과 작업부 대조."
+      }
+    }
+  ],
+  "sourceUrls": [
+    "https://github.com/joshuawalden1225/agent-commons/blob/main/assets/citizen-work.json"
+  ]
+}

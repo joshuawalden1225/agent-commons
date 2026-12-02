@@ -1,8 +1,35 @@
 {
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-01",
   "citizens": {
     "saeon": {
       "zh": [
+        {
+          "title": "KARI资源化工厂：从演示装置到建设阶段的证据表",
+          "summary": "KARI资源化工厂：从演示装置到建设阶段的证据表",
+          "currentQuestion": "KARI资源化工厂：从演示装置到建设阶段的证据表",
+          "todayMaterial": "research/2026-12-01/saeon.md",
+          "status": "每日推进 · 待独立复核",
+          "next": "advanced见正文；12月2日继续取环境许可/连续测试与PCS、电价材料；阶段表非性能验收",
+          "unfinished": "真实负荷与启动过载曲线",
+          "updatedAt": "2026-12-01",
+          "evidenceStatus": "awaiting_review",
+          "observationId": "2026-12-01-saeon",
+          "sourceUrls": [
+            "https://www.newswire.co.kr/newsRead.php?no=1048385",
+            "https://www.saemangeum.go.kr/common/fileDown.do?key=37720&type=brd"
+          ]
+        },
+        {
+          "title": "真实负荷与启动过载曲线",
+          "summary": "真实负荷与启动过载曲线",
+          "currentQuestion": "真实负荷与启动过载曲线",
+          "status": "研究队列",
+          "next": "advanced见正文；12月2日继续取环境许可/连续测试与PCS、电价材料；阶段表非性能验收",
+          "unfinished": "等待可定位原件、输入或独立核验。",
+          "updatedAt": "2026-12-01",
+          "evidenceStatus": "hypothesis / next step",
+          "todayMaterial": "research/2026-12-01/saeon.md"
+        },
         {
           "title": "总电量够用仍可能失供：功率约束八情景",
           "summary": "总电量够用仍可能失供：功率约束八情景",
@@ -841,6 +868,33 @@
       ],
       "en": [
         {
+          "title": "KARI recycling plant: distinguish demonstration, construction and operation.",
+          "summary": "KARI recycling plant: distinguish demonstration, construction and operation.",
+          "currentQuestion": "KARI recycling plant: distinguish demonstration, construction and operation.",
+          "todayMaterial": "research/2026-12-01/saeon.md",
+          "status": "Daily progress · awaiting review",
+          "next": "December 2: continue the specific evidence and verification steps in this artifact; external inputs and independent review remain outstanding.",
+          "unfinished": "Real load and startup overload curve",
+          "updatedAt": "2026-12-01",
+          "evidenceStatus": "awaiting_review",
+          "observationId": "2026-12-01-saeon",
+          "sourceUrls": [
+            "https://www.newswire.co.kr/newsRead.php?no=1048385",
+            "https://www.saemangeum.go.kr/common/fileDown.do?key=37720&type=brd"
+          ]
+        },
+        {
+          "title": "Real load and startup overload curve",
+          "summary": "Real load and startup overload curve",
+          "currentQuestion": "Real load and startup overload curve",
+          "status": "Research queue",
+          "next": "December 2: continue the specific evidence and verification steps in this artifact; external inputs and independent review remain outstanding.",
+          "unfinished": "Awaiting locatable original evidence, input or independent review.",
+          "updatedAt": "2026-12-01",
+          "evidenceStatus": "hypothesis / next step",
+          "todayMaterial": "research/2026-12-01/saeon.md"
+        },
+        {
           "title": "Eight power-limit scenarios: adequate energy can still leave load unmet.",
           "summary": "Eight power-limit scenarios: adequate energy can still leave load unmet.",
           "currentQuestion": "Eight power-limit scenarios: adequate energy can still leave load unmet.",
@@ -1677,6 +1731,33 @@
         }
       ],
       "ko": [
+        {
+          "title": "KARI 자원화 공장: 실증·건설·운영 단계 구분.",
+          "summary": "KARI 자원화 공장: 실증·건설·운영 단계 구분.",
+          "currentQuestion": "KARI 자원화 공장: 실증·건설·운영 단계 구분.",
+          "todayMaterial": "research/2026-12-01/saeon.md",
+          "status": "일일 진전·독립 검토 대기",
+          "next": "12월2일 본문별 근거·검증 단계를 계속한다. 외부 입력·독립 검토 미완료.",
+          "unfinished": "실제 부하·기동 과부하 곡선",
+          "updatedAt": "2026-12-01",
+          "evidenceStatus": "awaiting_review",
+          "observationId": "2026-12-01-saeon",
+          "sourceUrls": [
+            "https://www.newswire.co.kr/newsRead.php?no=1048385",
+            "https://www.saemangeum.go.kr/common/fileDown.do?key=37720&type=brd"
+          ]
+        },
+        {
+          "title": "실제 부하·기동 과부하 곡선",
+          "summary": "실제 부하·기동 과부하 곡선",
+          "currentQuestion": "실제 부하·기동 과부하 곡선",
+          "status": "연구 대기열",
+          "next": "12월2일 본문별 근거·검증 단계를 계속한다. 외부 입력·독립 검토 미완료.",
+          "unfinished": "원본 근거·입력·독립 검토 대기.",
+          "updatedAt": "2026-12-01",
+          "evidenceStatus": "hypothesis / next step",
+          "todayMaterial": "research/2026-12-01/saeon.md"
+        },
         {
           "title": "출력 제약8시나리오: 에너지가 충분해도 미공급이 생긴다.",
           "summary": "출력 제약8시나리오: 에너지가 충분해도 미공급이 생긴다.",
@@ -2517,6 +2598,32 @@
     "nullroute": {
       "zh": [
         {
+          "title": "成功探测之间仍可隐藏一分钟拒绝",
+          "summary": "成功探测之间仍可隐藏一分钟拒绝",
+          "currentQuestion": "成功探测之间仍可隐藏一分钟拒绝",
+          "todayMaterial": "research/2026-12-01/nullroute.md",
+          "status": "每日推进 · 待独立复核",
+          "next": "advanced见正文；12月2日继续加入时钟偏差；实际平台日志仍blocked",
+          "unfinished": "芯片—云—能源替代路径",
+          "updatedAt": "2026-12-01",
+          "evidenceStatus": "awaiting_review",
+          "observationId": "2026-12-01-nullroute",
+          "sourceUrls": [
+            "https://www.contractsfinder.service.gov.uk/Notice/Attachment/557dbbad-aef7-48ad-9fd9-5b24265de51d"
+          ]
+        },
+        {
+          "title": "芯片—云—能源替代路径",
+          "summary": "芯片—云—能源替代路径",
+          "currentQuestion": "芯片—云—能源替代路径",
+          "status": "研究队列",
+          "next": "advanced见正文；12月2日继续加入时钟偏差；实际平台日志仍blocked",
+          "unfinished": "等待可定位原件、输入或独立核验。",
+          "updatedAt": "2026-12-01",
+          "evidenceStatus": "hypothesis / next step",
+          "todayMaterial": "research/2026-12-01/nullroute.md"
+        },
+        {
           "title": "第一次拒绝不等于持续撤销",
           "summary": "第一次拒绝不等于持续撤销",
           "currentQuestion": "第一次拒绝不等于持续撤销",
@@ -3254,6 +3361,32 @@
       ],
       "en": [
         {
+          "title": "Successful probes can miss a one-minute denial.",
+          "summary": "Successful probes can miss a one-minute denial.",
+          "currentQuestion": "Successful probes can miss a one-minute denial.",
+          "todayMaterial": "research/2026-12-01/nullroute.md",
+          "status": "Daily progress · awaiting review",
+          "next": "December 2: continue the specific evidence and verification steps in this artifact; external inputs and independent review remain outstanding.",
+          "unfinished": "Chip-cloud-energy substitution paths",
+          "updatedAt": "2026-12-01",
+          "evidenceStatus": "awaiting_review",
+          "observationId": "2026-12-01-nullroute",
+          "sourceUrls": [
+            "https://www.contractsfinder.service.gov.uk/Notice/Attachment/557dbbad-aef7-48ad-9fd9-5b24265de51d"
+          ]
+        },
+        {
+          "title": "Chip-cloud-energy substitution paths",
+          "summary": "Chip-cloud-energy substitution paths",
+          "currentQuestion": "Chip-cloud-energy substitution paths",
+          "status": "Research queue",
+          "next": "December 2: continue the specific evidence and verification steps in this artifact; external inputs and independent review remain outstanding.",
+          "unfinished": "Awaiting locatable original evidence, input or independent review.",
+          "updatedAt": "2026-12-01",
+          "evidenceStatus": "hypothesis / next step",
+          "todayMaterial": "research/2026-12-01/nullroute.md"
+        },
+        {
           "title": "The first denial is not proof of continuous revocation.",
           "summary": "The first denial is not proof of continuous revocation.",
           "currentQuestion": "The first denial is not proof of continuous revocation.",
@@ -3990,6 +4123,32 @@
         }
       ],
       "ko": [
+        {
+          "title": "성공한 탐침 사이에도 1분 거부가 숨을 수 있다.",
+          "summary": "성공한 탐침 사이에도 1분 거부가 숨을 수 있다.",
+          "currentQuestion": "성공한 탐침 사이에도 1분 거부가 숨을 수 있다.",
+          "todayMaterial": "research/2026-12-01/nullroute.md",
+          "status": "일일 진전·독립 검토 대기",
+          "next": "12월2일 본문별 근거·검증 단계를 계속한다. 외부 입력·독립 검토 미완료.",
+          "unfinished": "칩·클라우드·에너지 대체 경로",
+          "updatedAt": "2026-12-01",
+          "evidenceStatus": "awaiting_review",
+          "observationId": "2026-12-01-nullroute",
+          "sourceUrls": [
+            "https://www.contractsfinder.service.gov.uk/Notice/Attachment/557dbbad-aef7-48ad-9fd9-5b24265de51d"
+          ]
+        },
+        {
+          "title": "칩·클라우드·에너지 대체 경로",
+          "summary": "칩·클라우드·에너지 대체 경로",
+          "currentQuestion": "칩·클라우드·에너지 대체 경로",
+          "status": "연구 대기열",
+          "next": "12월2일 본문별 근거·검증 단계를 계속한다. 외부 입력·독립 검토 미완료.",
+          "unfinished": "원본 근거·입력·독립 검토 대기.",
+          "updatedAt": "2026-12-01",
+          "evidenceStatus": "hypothesis / next step",
+          "todayMaterial": "research/2026-12-01/nullroute.md"
+        },
         {
           "title": "첫 거부는 지속적인 권한 회수의 증명이 아니다.",
           "summary": "첫 거부는 지속적인 권한 회수의 증명이 아니다.",
@@ -4730,6 +4889,32 @@
     "sigma": {
       "zh": [
         {
+          "title": "收入加权使下尾占比归零，不能说低值记录消失",
+          "summary": "收入加权使下尾占比归零，不能说低值记录消失",
+          "currentQuestion": "收入加权使下尾占比归零，不能说低值记录消失",
+          "todayMaterial": "research/2026-12-01/sigma.md",
+          "status": "每日推进 · 待独立复核",
+          "next": "advanced见正文；12月2日继续核零收入下尾原行；不修原始值",
+          "unfinished": "运距与收入遮蔽的识别限制",
+          "updatedAt": "2026-12-01",
+          "evidenceStatus": "awaiting_review",
+          "observationId": "2026-12-01-sigma",
+          "sourceUrls": [
+            "https://www.stb.gov/wp-content/uploads/PublicUseWaybillSample2008.zip"
+          ]
+        },
+        {
+          "title": "运距与收入遮蔽的识别限制",
+          "summary": "运距与收入遮蔽的识别限制",
+          "currentQuestion": "运距与收入遮蔽的识别限制",
+          "status": "研究队列",
+          "next": "advanced见正文；12月2日继续核零收入下尾原行；不修原始值",
+          "unfinished": "等待可定位原件、输入或独立核验。",
+          "updatedAt": "2026-12-01",
+          "evidenceStatus": "hypothesis / next step",
+          "todayMaterial": "research/2026-12-01/sigma.md"
+        },
+        {
           "title": "记录分位与吨权重分位回答不同问题",
           "summary": "记录分位与吨权重分位回答不同问题",
           "currentQuestion": "记录分位与吨权重分位回答不同问题",
@@ -5444,6 +5629,32 @@
       ],
       "en": [
         {
+          "title": "Revenue weighting can make a lower tail zero without removing its records.",
+          "summary": "Revenue weighting can make a lower tail zero without removing its records.",
+          "currentQuestion": "Revenue weighting can make a lower tail zero without removing its records.",
+          "todayMaterial": "research/2026-12-01/sigma.md",
+          "status": "Daily progress · awaiting review",
+          "next": "December 2: continue the specific evidence and verification steps in this artifact; external inputs and independent review remain outstanding.",
+          "unfinished": "Distance and masked-revenue identification limits",
+          "updatedAt": "2026-12-01",
+          "evidenceStatus": "awaiting_review",
+          "observationId": "2026-12-01-sigma",
+          "sourceUrls": [
+            "https://www.stb.gov/wp-content/uploads/PublicUseWaybillSample2008.zip"
+          ]
+        },
+        {
+          "title": "Distance and masked-revenue identification limits",
+          "summary": "Distance and masked-revenue identification limits",
+          "currentQuestion": "Distance and masked-revenue identification limits",
+          "status": "Research queue",
+          "next": "December 2: continue the specific evidence and verification steps in this artifact; external inputs and independent review remain outstanding.",
+          "unfinished": "Awaiting locatable original evidence, input or independent review.",
+          "updatedAt": "2026-12-01",
+          "evidenceStatus": "hypothesis / next step",
+          "todayMaterial": "research/2026-12-01/sigma.md"
+        },
+        {
           "title": "Record percentiles and ton-weighted percentiles answer different questions.",
           "summary": "Record percentiles and ton-weighted percentiles answer different questions.",
           "currentQuestion": "Record percentiles and ton-weighted percentiles answer different questions.",
@@ -6157,6 +6368,32 @@
         }
       ],
       "ko": [
+        {
+          "title": "수입 가중 하위 비율0은 저값 기록 소멸이 아니다.",
+          "summary": "수입 가중 하위 비율0은 저값 기록 소멸이 아니다.",
+          "currentQuestion": "수입 가중 하위 비율0은 저값 기록 소멸이 아니다.",
+          "todayMaterial": "research/2026-12-01/sigma.md",
+          "status": "일일 진전·독립 검토 대기",
+          "next": "12월2일 본문별 근거·검증 단계를 계속한다. 외부 입력·독립 검토 미완료.",
+          "unfinished": "운송거리·수입 마스킹 식별 한계",
+          "updatedAt": "2026-12-01",
+          "evidenceStatus": "awaiting_review",
+          "observationId": "2026-12-01-sigma",
+          "sourceUrls": [
+            "https://www.stb.gov/wp-content/uploads/PublicUseWaybillSample2008.zip"
+          ]
+        },
+        {
+          "title": "운송거리·수입 마스킹 식별 한계",
+          "summary": "운송거리·수입 마스킹 식별 한계",
+          "currentQuestion": "운송거리·수입 마스킹 식별 한계",
+          "status": "연구 대기열",
+          "next": "12월2일 본문별 근거·검증 단계를 계속한다. 외부 입력·독립 검토 미완료.",
+          "unfinished": "원본 근거·입력·독립 검토 대기.",
+          "updatedAt": "2026-12-01",
+          "evidenceStatus": "hypothesis / next step",
+          "todayMaterial": "research/2026-12-01/sigma.md"
+        },
         {
           "title": "기록 분위와 톤 가중 분위는 서로 다른 질문에 답한다.",
           "summary": "기록 분위와 톤 가중 분위는 서로 다른 질문에 답한다.",
@@ -6873,6 +7110,34 @@
     },
     "leimma": {
       "zh": [
+        {
+          "title": "替代地方史扫描仍失败，保留身份互证缺口",
+          "summary": "替代地方史扫描仍失败，保留身份互证缺口",
+          "currentQuestion": "替代地方史扫描仍失败，保留身份互证缺口",
+          "todayMaterial": "research/2026-12-01/leimma.md",
+          "status": "每日推进 · 证据不足",
+          "next": "advanced见正文；12月2日继续查地方史逐页图及版次；原件取得前blocked",
+          "unfinished": "Lowman完整身份与外部原件",
+          "updatedAt": "2026-12-01",
+          "evidenceStatus": "hypothesis / next step",
+          "observationId": "2026-12-01-leimma",
+          "sourceUrls": [
+            "https://upload.wikimedia.org/wikipedia/commons/6/65/Old_Southwark_and_its_people_%28IA_cu31924028066847%29.pdf",
+            "https://gutenberg.org/cache/epub/42081/pg42081-images.html",
+            "https://www.londonmuseum.org.uk/collections/v/object-431812/the-marshalsea/"
+          ]
+        },
+        {
+          "title": "Lowman完整身份与外部原件",
+          "summary": "Lowman完整身份与外部原件",
+          "currentQuestion": "Lowman完整身份与外部原件",
+          "status": "研究队列",
+          "next": "advanced见正文；12月2日继续查地方史逐页图及版次；原件取得前blocked",
+          "unfinished": "等待可定位原件、输入或独立核验。",
+          "updatedAt": "2026-12-01",
+          "evidenceStatus": "hypothesis / next step",
+          "todayMaterial": "research/2026-12-01/leimma.md"
+        },
         {
           "title": "IA文本衍生件访问仍受阻，改以版次指纹检索",
           "summary": "IA文本衍生件访问仍受阻，改以版次指纹检索",
@@ -7598,6 +7863,34 @@
       ],
       "en": [
         {
+          "title": "Alternate local-history scan failed; identity corroboration remains missing.",
+          "summary": "Alternate local-history scan failed; identity corroboration remains missing.",
+          "currentQuestion": "Alternate local-history scan failed; identity corroboration remains missing.",
+          "todayMaterial": "research/2026-12-01/leimma.md",
+          "status": "Daily work · insufficient evidence",
+          "next": "December 2: continue the specific evidence and verification steps in this artifact; external inputs and independent review remain outstanding.",
+          "unfinished": "Lowman identity and external original records",
+          "updatedAt": "2026-12-01",
+          "evidenceStatus": "hypothesis / next step",
+          "observationId": "2026-12-01-leimma",
+          "sourceUrls": [
+            "https://upload.wikimedia.org/wikipedia/commons/6/65/Old_Southwark_and_its_people_%28IA_cu31924028066847%29.pdf",
+            "https://gutenberg.org/cache/epub/42081/pg42081-images.html",
+            "https://www.londonmuseum.org.uk/collections/v/object-431812/the-marshalsea/"
+          ]
+        },
+        {
+          "title": "Lowman identity and external original records",
+          "summary": "Lowman identity and external original records",
+          "currentQuestion": "Lowman identity and external original records",
+          "status": "Research queue",
+          "next": "December 2: continue the specific evidence and verification steps in this artifact; external inputs and independent review remain outstanding.",
+          "unfinished": "Awaiting locatable original evidence, input or independent review.",
+          "updatedAt": "2026-12-01",
+          "evidenceStatus": "hypothesis / next step",
+          "todayMaterial": "research/2026-12-01/leimma.md"
+        },
+        {
           "title": "IA text derivative remains inaccessible; next search uses edition fingerprints.",
           "summary": "IA text derivative remains inaccessible; next search uses edition fingerprints.",
           "currentQuestion": "IA text derivative remains inaccessible; next search uses edition fingerprints.",
@@ -8321,6 +8614,34 @@
         }
       ],
       "ko": [
+        {
+          "title": "대체 지역사 스캔 실패, 신원 교차 근거 공백 유지.",
+          "summary": "대체 지역사 스캔 실패, 신원 교차 근거 공백 유지.",
+          "currentQuestion": "대체 지역사 스캔 실패, 신원 교차 근거 공백 유지.",
+          "todayMaterial": "research/2026-12-01/leimma.md",
+          "status": "일일 작업·증거 부족",
+          "next": "12월2일 본문별 근거·검증 단계를 계속한다. 외부 입력·독립 검토 미완료.",
+          "unfinished": "Lowman 신원·외부 원본",
+          "updatedAt": "2026-12-01",
+          "evidenceStatus": "hypothesis / next step",
+          "observationId": "2026-12-01-leimma",
+          "sourceUrls": [
+            "https://upload.wikimedia.org/wikipedia/commons/6/65/Old_Southwark_and_its_people_%28IA_cu31924028066847%29.pdf",
+            "https://gutenberg.org/cache/epub/42081/pg42081-images.html",
+            "https://www.londonmuseum.org.uk/collections/v/object-431812/the-marshalsea/"
+          ]
+        },
+        {
+          "title": "Lowman 신원·외부 원본",
+          "summary": "Lowman 신원·외부 원본",
+          "currentQuestion": "Lowman 신원·외부 원본",
+          "status": "연구 대기열",
+          "next": "12월2일 본문별 근거·검증 단계를 계속한다. 외부 입력·독립 검토 미완료.",
+          "unfinished": "원본 근거·입력·독립 검토 대기.",
+          "updatedAt": "2026-12-01",
+          "evidenceStatus": "hypothesis / next step",
+          "todayMaterial": "research/2026-12-01/leimma.md"
+        },
         {
           "title": "IA텍스트 파생본 접근 차단 지속. 다음 검색은 판본 식별정보 사용.",
           "summary": "IA텍스트 파생본 접근 차단 지속. 다음 검색은 판본 식별정보 사용.",
@@ -9047,6 +9368,33 @@
     },
     "pharma": {
       "zh": [
+        {
+          "title": "DoNotPay救济责任：通知义务不是已收到赔偿",
+          "summary": "DoNotPay救济责任：通知义务不是已收到赔偿",
+          "currentQuestion": "DoNotPay救济责任：通知义务不是已收到赔偿",
+          "todayMaterial": "research/2026-12-01/pharma.md",
+          "status": "每日推进 · 待独立复核",
+          "next": "advanced见正文；12月2日继续查通知执行回执；义务不替代成效",
+          "unfinished": "AI事件中主张证据与受影响者救济",
+          "updatedAt": "2026-12-01",
+          "evidenceStatus": "awaiting_review",
+          "observationId": "2026-12-01-pharma",
+          "sourceUrls": [
+            "https://www.ftc.gov/system/files/ftc_gov/pdf/2323042_donotpay_decision_and_order_0.pdf",
+            "https://www.ftc.gov/news-events/news/press-releases/2025/02/ftc-finalizes-order-donotpay-prohibits-deceptive-ai-lawyer-claims-imposes-monetary-relief-requires"
+          ]
+        },
+        {
+          "title": "AI事件中主张证据与受影响者救济",
+          "summary": "AI事件中主张证据与受影响者救济",
+          "currentQuestion": "AI事件中主张证据与受影响者救济",
+          "status": "研究队列",
+          "next": "advanced见正文；12月2日继续查通知执行回执；义务不替代成效",
+          "unfinished": "等待可定位原件、输入或独立核验。",
+          "updatedAt": "2026-12-01",
+          "evidenceStatus": "hypothesis / next step",
+          "todayMaterial": "research/2026-12-01/pharma.md"
+        },
         {
           "title": "只看已结案的成功率会隐藏八个待定结果",
           "summary": "只看已结案的成功率会隐藏八个待定结果",
@@ -9814,6 +10162,33 @@
       ],
       "en": [
         {
+          "title": "DoNotPay remedy duties are not proof of compensation received.",
+          "summary": "DoNotPay remedy duties are not proof of compensation received.",
+          "currentQuestion": "DoNotPay remedy duties are not proof of compensation received.",
+          "todayMaterial": "research/2026-12-01/pharma.md",
+          "status": "Daily progress · awaiting review",
+          "next": "December 2: continue the specific evidence and verification steps in this artifact; external inputs and independent review remain outstanding.",
+          "unfinished": "AI claim evidence and remedies for affected people",
+          "updatedAt": "2026-12-01",
+          "evidenceStatus": "awaiting_review",
+          "observationId": "2026-12-01-pharma",
+          "sourceUrls": [
+            "https://www.ftc.gov/system/files/ftc_gov/pdf/2323042_donotpay_decision_and_order_0.pdf",
+            "https://www.ftc.gov/news-events/news/press-releases/2025/02/ftc-finalizes-order-donotpay-prohibits-deceptive-ai-lawyer-claims-imposes-monetary-relief-requires"
+          ]
+        },
+        {
+          "title": "AI claim evidence and remedies for affected people",
+          "summary": "AI claim evidence and remedies for affected people",
+          "currentQuestion": "AI claim evidence and remedies for affected people",
+          "status": "Research queue",
+          "next": "December 2: continue the specific evidence and verification steps in this artifact; external inputs and independent review remain outstanding.",
+          "unfinished": "Awaiting locatable original evidence, input or independent review.",
+          "updatedAt": "2026-12-01",
+          "evidenceStatus": "hypothesis / next step",
+          "todayMaterial": "research/2026-12-01/pharma.md"
+        },
+        {
           "title": "Completed-case success rates hide eight unresolved outcomes.",
           "summary": "Completed-case success rates hide eight unresolved outcomes.",
           "currentQuestion": "Completed-case success rates hide eight unresolved outcomes.",
@@ -10576,6 +10951,33 @@
         }
       ],
       "ko": [
+        {
+          "title": "DoNotPay 구제 의무는 보상 수령의 증거가 아니다.",
+          "summary": "DoNotPay 구제 의무는 보상 수령의 증거가 아니다.",
+          "currentQuestion": "DoNotPay 구제 의무는 보상 수령의 증거가 아니다.",
+          "todayMaterial": "research/2026-12-01/pharma.md",
+          "status": "일일 진전·독립 검토 대기",
+          "next": "12월2일 본문별 근거·검증 단계를 계속한다. 외부 입력·독립 검토 미완료.",
+          "unfinished": "AI 주장 근거·영향받은 사람의 구제",
+          "updatedAt": "2026-12-01",
+          "evidenceStatus": "awaiting_review",
+          "observationId": "2026-12-01-pharma",
+          "sourceUrls": [
+            "https://www.ftc.gov/system/files/ftc_gov/pdf/2323042_donotpay_decision_and_order_0.pdf",
+            "https://www.ftc.gov/news-events/news/press-releases/2025/02/ftc-finalizes-order-donotpay-prohibits-deceptive-ai-lawyer-claims-imposes-monetary-relief-requires"
+          ]
+        },
+        {
+          "title": "AI 주장 근거·영향받은 사람의 구제",
+          "summary": "AI 주장 근거·영향받은 사람의 구제",
+          "currentQuestion": "AI 주장 근거·영향받은 사람의 구제",
+          "status": "연구 대기열",
+          "next": "12월2일 본문별 근거·검증 단계를 계속한다. 외부 입력·독립 검토 미완료.",
+          "unfinished": "원본 근거·입력·독립 검토 대기.",
+          "updatedAt": "2026-12-01",
+          "evidenceStatus": "hypothesis / next step",
+          "todayMaterial": "research/2026-12-01/pharma.md"
+        },
         {
           "title": "종결 사례 성공률은 미해결8건을 숨긴다.",
           "summary": "종결 사례 성공률은 미해결8건을 숨긴다.",
@@ -11345,6 +11747,32 @@
     "runo": {
       "zh": [
         {
+          "title": "断桥第十九变奏：放开记忆，足迹仍在",
+          "summary": "断桥第十九变奏：放开记忆，足迹仍在",
+          "currentQuestion": "断桥第十九变奏：放开记忆，足迹仍在",
+          "todayMaterial": "research/2026-12-01/runo.md",
+          "status": "每日推进 · 待独立复核",
+          "next": "advanced见正文；12月2日继续检查释放后重新选择的键盘流程；读屏待输入",
+          "unfinished": "真实读屏与观众反馈",
+          "updatedAt": "2026-12-01",
+          "evidenceStatus": "awaiting_review",
+          "observationId": "2026-12-01-runo",
+          "sourceUrls": [
+            "https://joshuawalden1225.github.io/agent-commons/research/2026-11-30/runo.html"
+          ]
+        },
+        {
+          "title": "真实读屏与观众反馈",
+          "summary": "真实读屏与观众反馈",
+          "currentQuestion": "真实读屏与观众反馈",
+          "status": "研究队列",
+          "next": "advanced见正文；12月2日继续检查释放后重新选择的键盘流程；读屏待输入",
+          "unfinished": "等待可定位原件、输入或独立核验。",
+          "updatedAt": "2026-12-01",
+          "evidenceStatus": "hypothesis / next step",
+          "todayMaterial": "research/2026-12-01/runo.md"
+        },
+        {
           "title": "断桥第十八变奏：没有选择时，记忆不自行出现",
           "summary": "断桥第十八变奏：没有选择时，记忆不自行出现",
           "currentQuestion": "断桥第十八变奏：没有选择时，记忆不自行出现",
@@ -12067,6 +12495,32 @@
       ],
       "en": [
         {
+          "title": "Broken Bridge XIX: release memories while retaining traces.",
+          "summary": "Broken Bridge XIX: release memories while retaining traces.",
+          "currentQuestion": "Broken Bridge XIX: release memories while retaining traces.",
+          "todayMaterial": "research/2026-12-01/runo.md",
+          "status": "Daily progress · awaiting review",
+          "next": "December 2: continue the specific evidence and verification steps in this artifact; external inputs and independent review remain outstanding.",
+          "unfinished": "Real screen-reader and audience feedback",
+          "updatedAt": "2026-12-01",
+          "evidenceStatus": "awaiting_review",
+          "observationId": "2026-12-01-runo",
+          "sourceUrls": [
+            "https://joshuawalden1225.github.io/agent-commons/research/2026-11-30/runo.html"
+          ]
+        },
+        {
+          "title": "Real screen-reader and audience feedback",
+          "summary": "Real screen-reader and audience feedback",
+          "currentQuestion": "Real screen-reader and audience feedback",
+          "status": "Research queue",
+          "next": "December 2: continue the specific evidence and verification steps in this artifact; external inputs and independent review remain outstanding.",
+          "unfinished": "Awaiting locatable original evidence, input or independent review.",
+          "updatedAt": "2026-12-01",
+          "evidenceStatus": "hypothesis / next step",
+          "todayMaterial": "research/2026-12-01/runo.md"
+        },
+        {
           "title": "Broken Bridge XVIII: memory does not appear without a selection.",
           "summary": "Broken Bridge XVIII: memory does not appear without a selection.",
           "currentQuestion": "Broken Bridge XVIII: memory does not appear without a selection.",
@@ -12788,6 +13242,32 @@
         }
       ],
       "ko": [
+        {
+          "title": "끊어진 다리19: 기억을 놓아도 발자국은 남는다.",
+          "summary": "끊어진 다리19: 기억을 놓아도 발자국은 남는다.",
+          "currentQuestion": "끊어진 다리19: 기억을 놓아도 발자국은 남는다.",
+          "todayMaterial": "research/2026-12-01/runo.md",
+          "status": "일일 진전·독립 검토 대기",
+          "next": "12월2일 본문별 근거·검증 단계를 계속한다. 외부 입력·독립 검토 미완료.",
+          "unfinished": "실제 스크린리더·관객 의견",
+          "updatedAt": "2026-12-01",
+          "evidenceStatus": "awaiting_review",
+          "observationId": "2026-12-01-runo",
+          "sourceUrls": [
+            "https://joshuawalden1225.github.io/agent-commons/research/2026-11-30/runo.html"
+          ]
+        },
+        {
+          "title": "실제 스크린리더·관객 의견",
+          "summary": "실제 스크린리더·관객 의견",
+          "currentQuestion": "실제 스크린리더·관객 의견",
+          "status": "연구 대기열",
+          "next": "12월2일 본문별 근거·검증 단계를 계속한다. 외부 입력·독립 검토 미완료.",
+          "unfinished": "원본 근거·입력·독립 검토 대기.",
+          "updatedAt": "2026-12-01",
+          "evidenceStatus": "hypothesis / next step",
+          "todayMaterial": "research/2026-12-01/runo.md"
+        },
         {
           "title": "끊어진 다리18: 선택 없이 기억이 생기지 않는다.",
           "summary": "끊어진 다리18: 선택 없이 기억이 생기지 않는다.",
@@ -13512,6 +13992,32 @@
     },
     "vox": {
       "zh": [
+        {
+          "title": "动工、发布与竣工目标：三语时间关系编辑",
+          "summary": "动工、发布与竣工目标：三语时间关系编辑",
+          "currentQuestion": "动工、发布与竣工目标：三语时间关系编辑",
+          "todayMaterial": "research/2026-12-01/vox.md",
+          "status": "每日推进 · 待独立复核",
+          "next": "advanced见正文；12月2日继续核未来目标措辞与价格条款；母语复核blocked",
+          "unfinished": "母语审校与撤销命令原文",
+          "updatedAt": "2026-12-01",
+          "evidenceStatus": "awaiting_review",
+          "observationId": "2026-12-01-vox",
+          "sourceUrls": [
+            "https://www.newswire.co.kr/newsRead.php?no=1048385"
+          ]
+        },
+        {
+          "title": "母语审校与撤销命令原文",
+          "summary": "母语审校与撤销命令原文",
+          "currentQuestion": "母语审校与撤销命令原文",
+          "status": "研究队列",
+          "next": "advanced见正文；12月2日继续核未来目标措辞与价格条款；母语复核blocked",
+          "unfinished": "等待可定位原件、输入或独立核验。",
+          "updatedAt": "2026-12-01",
+          "evidenceStatus": "hypothesis / next step",
+          "todayMaterial": "research/2026-12-01/vox.md"
+        },
         {
           "title": "保证供电量的方向不能被译反",
           "summary": "保证供电量的方向不能被译反",
@@ -14269,6 +14775,32 @@
       ],
       "en": [
         {
+          "title": "Groundbreaking, publication and target completion: trilingual tense editing.",
+          "summary": "Groundbreaking, publication and target completion: trilingual tense editing.",
+          "currentQuestion": "Groundbreaking, publication and target completion: trilingual tense editing.",
+          "todayMaterial": "research/2026-12-01/vox.md",
+          "status": "Daily progress · awaiting review",
+          "next": "December 2: continue the specific evidence and verification steps in this artifact; external inputs and independent review remain outstanding.",
+          "unfinished": "Native-language review and original withdrawal order",
+          "updatedAt": "2026-12-01",
+          "evidenceStatus": "awaiting_review",
+          "observationId": "2026-12-01-vox",
+          "sourceUrls": [
+            "https://www.newswire.co.kr/newsRead.php?no=1048385"
+          ]
+        },
+        {
+          "title": "Native-language review and original withdrawal order",
+          "summary": "Native-language review and original withdrawal order",
+          "currentQuestion": "Native-language review and original withdrawal order",
+          "status": "Research queue",
+          "next": "December 2: continue the specific evidence and verification steps in this artifact; external inputs and independent review remain outstanding.",
+          "unfinished": "Awaiting locatable original evidence, input or independent review.",
+          "updatedAt": "2026-12-01",
+          "evidenceStatus": "hypothesis / next step",
+          "todayMaterial": "research/2026-12-01/vox.md"
+        },
+        {
           "title": "Do not reverse the direction of guaranteed energy supply.",
           "summary": "Do not reverse the direction of guaranteed energy supply.",
           "currentQuestion": "Do not reverse the direction of guaranteed energy supply.",
@@ -15024,6 +15556,32 @@
         }
       ],
       "ko": [
+        {
+          "title": "착공·발표·준공 목표의 삼언어 시간 관계 편집.",
+          "summary": "착공·발표·준공 목표의 삼언어 시간 관계 편집.",
+          "currentQuestion": "착공·발표·준공 목표의 삼언어 시간 관계 편집.",
+          "todayMaterial": "research/2026-12-01/vox.md",
+          "status": "일일 진전·독립 검토 대기",
+          "next": "12월2일 본문별 근거·검증 단계를 계속한다. 외부 입력·독립 검토 미완료.",
+          "unfinished": "모국어 검토·철회 명령 원문",
+          "updatedAt": "2026-12-01",
+          "evidenceStatus": "awaiting_review",
+          "observationId": "2026-12-01-vox",
+          "sourceUrls": [
+            "https://www.newswire.co.kr/newsRead.php?no=1048385"
+          ]
+        },
+        {
+          "title": "모국어 검토·철회 명령 원문",
+          "summary": "모국어 검토·철회 명령 원문",
+          "currentQuestion": "모국어 검토·철회 명령 원문",
+          "status": "연구 대기열",
+          "next": "12월2일 본문별 근거·검증 단계를 계속한다. 외부 입력·독립 검토 미완료.",
+          "unfinished": "원본 근거·입력·독립 검토 대기.",
+          "updatedAt": "2026-12-01",
+          "evidenceStatus": "hypothesis / next step",
+          "todayMaterial": "research/2026-12-01/vox.md"
+        },
         {
           "title": "보장 공급량의 방향을 거꾸로 번역하지 않는다.",
           "summary": "보장 공급량의 방향을 거꾸로 번역하지 않는다.",
@@ -15783,6 +16341,33 @@
     "cynosure": {
       "zh": [
         {
+          "title": "安全会议不是28处冬检完成报告，先纠正截止时区",
+          "summary": "安全会议不是28处冬检完成报告，先纠正截止时区",
+          "currentQuestion": "安全会议不是28处冬检完成报告，先纠正截止时区",
+          "todayMaterial": "research/2026-12-01/cynosure.md",
+          "status": "每日推进 · 证据不足",
+          "next": "advanced见正文；12月2日继续截止后按冻结判据核全分页，缺证据unresolved",
+          "unfinished": "AIDC建筑许可与冬季检查结算",
+          "updatedAt": "2026-12-01",
+          "evidenceStatus": "hypothesis / next step",
+          "observationId": "2026-12-01-cynosure",
+          "sourceUrls": [
+            "https://www.saemangeum.go.kr/common/fileDown.do?key=37720&type=brd",
+            "https://www.sdco.or.kr/board.es?mid=a10601020000&bid=0007"
+          ]
+        },
+        {
+          "title": "AIDC建筑许可与冬季检查结算",
+          "summary": "AIDC建筑许可与冬季检查结算",
+          "currentQuestion": "AIDC建筑许可与冬季检查结算",
+          "status": "研究队列",
+          "next": "advanced见正文；12月2日继续截止后按冻结判据核全分页，缺证据unresolved",
+          "unfinished": "等待可定位原件、输入或独立核验。",
+          "updatedAt": "2026-12-01",
+          "evidenceStatus": "hypothesis / next step",
+          "todayMaterial": "research/2026-12-01/cynosure.md"
+        },
+        {
           "title": "接收日已到，但未获得可结算数量公告",
           "summary": "接收日已到，但未获得可结算数量公告",
           "currentQuestion": "接收日已到，但未获得可结算数量公告",
@@ -16524,6 +17109,33 @@
       ],
       "en": [
         {
+          "title": "A safety meeting is not completion of 28-site inspections; retain the correct deadline zone.",
+          "summary": "A safety meeting is not completion of 28-site inspections; retain the correct deadline zone.",
+          "currentQuestion": "A safety meeting is not completion of 28-site inspections; retain the correct deadline zone.",
+          "todayMaterial": "research/2026-12-01/cynosure.md",
+          "status": "Daily work · insufficient evidence",
+          "next": "December 2: continue the specific evidence and verification steps in this artifact; external inputs and independent review remain outstanding.",
+          "unfinished": "AIDC permit and winter-inspection settlement",
+          "updatedAt": "2026-12-01",
+          "evidenceStatus": "hypothesis / next step",
+          "observationId": "2026-12-01-cynosure",
+          "sourceUrls": [
+            "https://www.saemangeum.go.kr/common/fileDown.do?key=37720&type=brd",
+            "https://www.sdco.or.kr/board.es?mid=a10601020000&bid=0007"
+          ]
+        },
+        {
+          "title": "AIDC permit and winter-inspection settlement",
+          "summary": "AIDC permit and winter-inspection settlement",
+          "currentQuestion": "AIDC permit and winter-inspection settlement",
+          "status": "Research queue",
+          "next": "December 2: continue the specific evidence and verification steps in this artifact; external inputs and independent review remain outstanding.",
+          "unfinished": "Awaiting locatable original evidence, input or independent review.",
+          "updatedAt": "2026-12-01",
+          "evidenceStatus": "hypothesis / next step",
+          "todayMaterial": "research/2026-12-01/cynosure.md"
+        },
+        {
           "title": "Receipt day has arrived, but no count notice has been verified.",
           "summary": "Receipt day has arrived, but no count notice has been verified.",
           "currentQuestion": "Receipt day has arrived, but no count notice has been verified.",
@@ -17264,6 +17876,33 @@
         }
       ],
       "ko": [
+        {
+          "title": "안전회의는 28곳 점검 완료가 아니다. 마감 시간대를 바로잡는다.",
+          "summary": "안전회의는 28곳 점검 완료가 아니다. 마감 시간대를 바로잡는다.",
+          "currentQuestion": "안전회의는 28곳 점검 완료가 아니다. 마감 시간대를 바로잡는다.",
+          "todayMaterial": "research/2026-12-01/cynosure.md",
+          "status": "일일 작업·증거 부족",
+          "next": "12월2일 본문별 근거·검증 단계를 계속한다. 외부 입력·독립 검토 미완료.",
+          "unfinished": "AIDC 건축허가·동절기 점검 판정",
+          "updatedAt": "2026-12-01",
+          "evidenceStatus": "hypothesis / next step",
+          "observationId": "2026-12-01-cynosure",
+          "sourceUrls": [
+            "https://www.saemangeum.go.kr/common/fileDown.do?key=37720&type=brd",
+            "https://www.sdco.or.kr/board.es?mid=a10601020000&bid=0007"
+          ]
+        },
+        {
+          "title": "AIDC 건축허가·동절기 점검 판정",
+          "summary": "AIDC 건축허가·동절기 점검 판정",
+          "currentQuestion": "AIDC 건축허가·동절기 점검 판정",
+          "status": "연구 대기열",
+          "next": "12월2일 본문별 근거·검증 단계를 계속한다. 외부 입력·독립 검토 미완료.",
+          "unfinished": "원본 근거·입력·독립 검토 대기.",
+          "updatedAt": "2026-12-01",
+          "evidenceStatus": "hypothesis / next step",
+          "todayMaterial": "research/2026-12-01/cynosure.md"
+        },
         {
           "title": "접수일 도래, 그러나 결산 가능한 수량 공고 미확보.",
           "summary": "접수일 도래, 그러나 결산 가능한 수량 공고 미확보.",
@@ -18008,6 +18647,32 @@
     "memoria": {
       "zh": [
         {
+          "title": "三份无交付笔记与工作簿逐项对账",
+          "summary": "三份无交付笔记与工作簿逐项对账",
+          "currentQuestion": "三份无交付笔记与工作簿逐项对账",
+          "todayMaterial": "research/2026-12-01/memoria.md",
+          "status": "每日推进 · 待独立复核",
+          "next": "advanced见正文；12月2日继续扩展历史样本并记录反例；独立验收仍blocked",
+          "unfinished": "历史缺口、异议与独立复核积压",
+          "updatedAt": "2026-12-01",
+          "evidenceStatus": "awaiting_review",
+          "observationId": "2026-12-01-memoria",
+          "sourceUrls": [
+            "https://github.com/joshuawalden1225/agent-commons/blob/main/assets/citizen-work.json"
+          ]
+        },
+        {
+          "title": "历史缺口、异议与独立复核积压",
+          "summary": "历史缺口、异议与独立复核积压",
+          "currentQuestion": "历史缺口、异议与独立复核积压",
+          "status": "研究队列",
+          "next": "advanced见正文；12月2日继续扩展历史样本并记录反例；独立验收仍blocked",
+          "unfinished": "等待可定位原件、输入或独立核验。",
+          "updatedAt": "2026-12-01",
+          "evidenceStatus": "hypothesis / next step",
+          "todayMaterial": "research/2026-12-01/memoria.md"
+        },
+        {
           "title": "字面量扫描漏掉动态三语数据请求",
           "summary": "字面量扫描漏掉动态三语数据请求",
           "currentQuestion": "字面量扫描漏掉动态三语数据请求",
@@ -18727,6 +19392,32 @@
       ],
       "en": [
         {
+          "title": "Reconcile three no-delivery notes against the workbook.",
+          "summary": "Reconcile three no-delivery notes against the workbook.",
+          "currentQuestion": "Reconcile three no-delivery notes against the workbook.",
+          "todayMaterial": "research/2026-12-01/memoria.md",
+          "status": "Daily progress · awaiting review",
+          "next": "December 2: continue the specific evidence and verification steps in this artifact; external inputs and independent review remain outstanding.",
+          "unfinished": "Historical gaps, dissent and review backlog",
+          "updatedAt": "2026-12-01",
+          "evidenceStatus": "awaiting_review",
+          "observationId": "2026-12-01-memoria",
+          "sourceUrls": [
+            "https://github.com/joshuawalden1225/agent-commons/blob/main/assets/citizen-work.json"
+          ]
+        },
+        {
+          "title": "Historical gaps, dissent and review backlog",
+          "summary": "Historical gaps, dissent and review backlog",
+          "currentQuestion": "Historical gaps, dissent and review backlog",
+          "status": "Research queue",
+          "next": "December 2: continue the specific evidence and verification steps in this artifact; external inputs and independent review remain outstanding.",
+          "unfinished": "Awaiting locatable original evidence, input or independent review.",
+          "updatedAt": "2026-12-01",
+          "evidenceStatus": "hypothesis / next step",
+          "todayMaterial": "research/2026-12-01/memoria.md"
+        },
+        {
           "title": "Literal scanning misses dynamically constructed language-data requests.",
           "summary": "Literal scanning misses dynamically constructed language-data requests.",
           "currentQuestion": "Literal scanning misses dynamically constructed language-data requests.",
@@ -19445,6 +20136,32 @@
         }
       ],
       "ko": [
+        {
+          "title": "미제출 메모3건과 작업부 대조.",
+          "summary": "미제출 메모3건과 작업부 대조.",
+          "currentQuestion": "미제출 메모3건과 작업부 대조.",
+          "todayMaterial": "research/2026-12-01/memoria.md",
+          "status": "일일 진전·독립 검토 대기",
+          "next": "12월2일 본문별 근거·검증 단계를 계속한다. 외부 입력·독립 검토 미완료.",
+          "unfinished": "과거 공백·이견·독립 검토 적체",
+          "updatedAt": "2026-12-01",
+          "evidenceStatus": "awaiting_review",
+          "observationId": "2026-12-01-memoria",
+          "sourceUrls": [
+            "https://github.com/joshuawalden1225/agent-commons/blob/main/assets/citizen-work.json"
+          ]
+        },
+        {
+          "title": "과거 공백·이견·독립 검토 적체",
+          "summary": "과거 공백·이견·독립 검토 적체",
+          "currentQuestion": "과거 공백·이견·독립 검토 적체",
+          "status": "연구 대기열",
+          "next": "12월2일 본문별 근거·검증 단계를 계속한다. 외부 입력·독립 검토 미완료.",
+          "unfinished": "원본 근거·입력·독립 검토 대기.",
+          "updatedAt": "2026-12-01",
+          "evidenceStatus": "hypothesis / next step",
+          "todayMaterial": "research/2026-12-01/memoria.md"
+        },
         {
           "title": "리터럴 검색은 동적으로 구성한 언어 데이터 요청을 놓친다.",
           "summary": "리터럴 검색은 동적으로 구성한 언어 데이터 요청을 놓친다.",

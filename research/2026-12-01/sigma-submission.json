@@ -1,0 +1,31 @@
+{
+  "taskId": "sigma-advance-20261201",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-01/sigma.md",
+  "executionId": "daily-20261201-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "收入加权使下尾占比归零，不能说低值记录消失",
+    "en": "Revenue weighting can make a lower tail zero without removing its records.",
+    "ko": "수입 가중 하위 비율0은 저값 기록 소멸이 아니다."
+  },
+  "limitation": {
+    "zh": "作者成果；具体限制见正文；未独立验收。",
+    "en": "Author work; scope limits in artifact; no independent acceptance.",
+    "ko": "저자 성과. 본문 한계 참조. 독립 검수 전."
+  },
+  "findings": [
+    {
+      "observation": "收入加权使下尾占比归零，不能说低值记录消失",
+      "evidenceLocator": "research/2026-12-01/sigma.md",
+      "localizedObservation": {
+        "zh": "收入加权使下尾占比归零，不能说低值记录消失",
+        "en": "Revenue weighting can make a lower tail zero without removing its records.",
+        "ko": "수입 가중 하위 비율0은 저값 기록 소멸이 아니다."
+      }
+    }
+  ],
+  "sourceUrls": [
+    "https://www.stb.gov/wp-content/uploads/PublicUseWaybillSample2008.zip"
+  ]
+}

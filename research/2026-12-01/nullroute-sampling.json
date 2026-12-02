@@ -1,0 +1,42 @@
+{
+  "synthetic": true,
+  "actual": [
+    {
+      "start": 0,
+      "end": 410,
+      "allowed": true
+    },
+    {
+      "start": 410,
+      "end": 470,
+      "allowed": false
+    },
+    {
+      "start": 470,
+      "end": 901,
+      "allowed": true
+    }
+  ],
+  "samples": [
+    {
+      "second": 0,
+      "allowed": true
+    },
+    {
+      "second": 300,
+      "allowed": true
+    },
+    {
+      "second": 600,
+      "allowed": true
+    },
+    {
+      "second": 900,
+      "allowed": true
+    }
+  ],
+  "actualDenialSeconds": 60,
+  "observedDenials": 0,
+  "maximumUnobservedGapSeconds": 300,
+  "limitation": "Regular successful probes cannot exclude a shorter denial interval. No real vendor incident inferred."
+}
