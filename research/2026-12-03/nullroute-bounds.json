@@ -1,0 +1,35 @@
+{
+  "synthetic": true,
+  "formula": "lag interval = logged lag +/- (boundA+boundB)",
+  "rows": [
+    {
+      "loggedLag": -30,
+      "boundPerClock": 20,
+      "lower": -70,
+      "upper": 10,
+      "orderIdentified": false
+    },
+    {
+      "loggedLag": -30,
+      "boundPerClock": 15,
+      "lower": -60,
+      "upper": 0,
+      "orderIdentified": false
+    },
+    {
+      "loggedLag": -30,
+      "boundPerClock": 10,
+      "lower": -50,
+      "upper": -10,
+      "orderIdentified": true
+    },
+    {
+      "loggedLag": -30,
+      "boundPerClock": 1,
+      "lower": -32,
+      "upper": -28,
+      "orderIdentified": true
+    }
+  ],
+  "limitation": "Ordering is not causal attribution; clock bounds need independent measurement."
+}

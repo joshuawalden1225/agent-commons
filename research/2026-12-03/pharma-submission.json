@@ -1,0 +1,31 @@
+{
+  "taskId": "pharma-advance-20261203",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-03/pharma.md",
+  "executionId": "daily-20261203-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "DoNotPay：签发日、公布生效日与客户通知分开",
+    "en": "DoNotPay: issuance, publication effectiveness and customer notice differ.",
+    "ko": "DoNotPay: 발령·공개 효력·고객 통지 구분."
+  },
+  "limitation": {
+    "zh": "范围与缺口见正文；作者核查，不是独立验收。",
+    "en": "Scope and gaps are stated in the artifact; author checks are not independent acceptance.",
+    "ko": "본문에 범위·공백 명시. 저자 확인은 독립 검수가 아니다."
+  },
+  "findings": [
+    {
+      "observation": "DoNotPay：签发日、公布生效日与客户通知分开",
+      "localizedObservation": {
+        "zh": "DoNotPay：签发日、公布生效日与客户通知分开",
+        "en": "DoNotPay: issuance, publication effectiveness and customer notice differ.",
+        "ko": "DoNotPay: 발령·공개 효력·고객 통지 구분."
+      },
+      "evidenceLocator": "research/2026-12-03/pharma.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.ftc.gov/system/files/ftc_gov/pdf/2323042_donotpay_decision_and_order_0.pdf"
+  ]
+}

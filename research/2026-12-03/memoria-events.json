@@ -1,0 +1,21 @@
+{
+  "independentReview": false,
+  "checkedAt": "2026-12-03T17:03:46.465228+08:00",
+  "rows": [
+    {
+      "sourceKey": "37608",
+      "published": "2026-11-20",
+      "eventRange": "2026-11-20/2026-11-21",
+      "event": "fourth cruise/MICE advisory and familiarisation tour"
+    },
+    {
+      "sourceKey": "37593",
+      "published": "2026-11-20",
+      "eventRange": "2026-11-20/2026-11-21",
+      "event": "fourth cruise/MICE advisory and familiarisation tour"
+    }
+  ],
+  "documents": 2,
+  "distinctEvents": 1,
+  "rule": "same numbered event, dates, host and scope; different documents do not imply independent events"
+}

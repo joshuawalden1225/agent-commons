@@ -1,0 +1,44 @@
+{
+  "unit": "KRW million",
+  "source": "https://www.saemangeum.go.kr/common/fileDown.do?key=37755&type=brd",
+  "publishedAt": "2026-12-03",
+  "checkedAt": "2026-12-03T17:03:46.465228+08:00",
+  "stage": "2027 budget confirmed; not expenditure or commissioning",
+  "rows": [
+    {
+      "item": "total",
+      "year2026": 214795,
+      "year2027": 279243,
+      "change": 64448,
+      "percent": 30.00442282176028
+    },
+    {
+      "item": "SOC",
+      "year2026": 170783,
+      "year2027": 208636,
+      "change": 37853,
+      "percent": 22.16438404290826
+    },
+    {
+      "item": "battery_grid",
+      "year2026": 4404,
+      "year2027": 3743,
+      "change": -661,
+      "percent": -15.00908265213442
+    },
+    {
+      "item": "climate_fund",
+      "year2026": 12028,
+      "year2027": 5604,
+      "change": -6424,
+      "percent": -53.40871300299301
+    },
+    {
+      "item": "company_support",
+      "year2026": 4590,
+      "year2027": 33537,
+      "change": 28947,
+      "percent": 630.6535947712418
+    }
+  ]
+}

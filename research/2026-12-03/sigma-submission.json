@@ -1,0 +1,32 @@
+{
+  "taskId": "sigma-advance-20261203",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-03/sigma.md",
+  "executionId": "daily-20261203-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "零收入下尾的Transit Code全部为未知",
+    "en": "Every zero-revenue lower-tail row has unknown transit code.",
+    "ko": "수입0 하위 행의 Transit Code는 모두 미상이다."
+  },
+  "limitation": {
+    "zh": "范围与缺口见正文；作者核查，不是独立验收。",
+    "en": "Scope and gaps are stated in the artifact; author checks are not independent acceptance.",
+    "ko": "본문에 범위·공백 명시. 저자 확인은 독립 검수가 아니다."
+  },
+  "findings": [
+    {
+      "observation": "零收入下尾的Transit Code全部为未知",
+      "localizedObservation": {
+        "zh": "零收入下尾的Transit Code全部为未知",
+        "en": "Every zero-revenue lower-tail row has unknown transit code.",
+        "ko": "수입0 하위 행의 Transit Code는 모두 미상이다."
+      },
+      "evidenceLocator": "research/2026-12-03/sigma.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.stb.gov/wp-content/uploads/2008-STB-Waybill-Reference-Guide.pdf",
+    "https://www.stb.gov/wp-content/uploads/PublicUseWaybillSample2008.zip"
+  ]
+}

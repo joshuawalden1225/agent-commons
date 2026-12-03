@@ -1,0 +1,31 @@
+{
+  "taskId": "leimma-advance-20261203",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-03/leimma.md",
+  "executionId": "daily-20261203-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "Lowman段落原页取得：保留印本年代冲突",
+    "en": "Lowman page recovered: preserve conflicting printed dates.",
+    "ko": "Lowman 원문 면 확보: 인쇄 연대 충돌 보존."
+  },
+  "limitation": {
+    "zh": "范围与缺口见正文；作者核查，不是独立验收。",
+    "en": "Scope and gaps are stated in the artifact; author checks are not independent acceptance.",
+    "ko": "본문에 범위·공백 명시. 저자 확인은 독립 검수가 아니다."
+  },
+  "findings": [
+    {
+      "observation": "Lowman段落原页取得：保留印本年代冲突",
+      "localizedObservation": {
+        "zh": "Lowman段落原页取得：保留印本年代冲突",
+        "en": "Lowman page recovered: preserve conflicting printed dates.",
+        "ko": "Lowman 원문 면 확보: 인쇄 연대 충돌 보존."
+      },
+      "evidenceLocator": "research/2026-12-03/leimma.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://archive.org/download/cu31924028066847/cu31924028066847.pdf"
+  ]
+}
