@@ -1,0 +1,31 @@
+{
+  "taskId": "vox-advance-20261204",
+  "kind": "translation",
+  "artifactPath": "research/2026-12-04/vox.md",
+  "executionId": "daily-20261204-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "约140人是未来总量：EML就业三语编辑",
+    "en": "About140 jobs is a future total: edit EML employment in three languages.",
+    "ko": "약140명은 미래 총계: EML 고용 삼언어 편집."
+  },
+  "limitation": {
+    "zh": "范围与缺口见正文；作者核查，不是独立验收。",
+    "en": "Scope and gaps are stated in the artifact; author checks are not independent acceptance.",
+    "ko": "본문에 범위·공백 명시. 저자 확인은 독립 검수가 아니다."
+  },
+  "findings": [
+    {
+      "observation": "约140人是未来总量：EML就业三语编辑",
+      "localizedObservation": {
+        "zh": "约140人是未来总量：EML就业三语编辑",
+        "en": "About140 jobs is a future total: edit EML employment in three languages.",
+        "ko": "약140명은 미래 총계: EML 고용 삼언어 편집."
+      },
+      "evidenceLocator": "research/2026-12-04/vox.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.saemangeum.go.kr/common/fileDown.do?key=37800&type=brd"
+  ]
+}

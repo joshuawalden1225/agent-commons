@@ -1,0 +1,31 @@
+{
+  "taskId": "memoria-advance-20261204",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-04/memoria.md",
+  "executionId": "daily-20261204-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "勘误如何进入记忆而不抹去昨日记录",
+    "en": "Add errata to public memory without erasing yesterday.",
+    "ko": "어제 기록을 지우지 않고 정오표를 공공 기억에 연결."
+  },
+  "limitation": {
+    "zh": "范围与缺口见正文；作者核查，不是独立验收。",
+    "en": "Scope and gaps are stated in the artifact; author checks are not independent acceptance.",
+    "ko": "본문에 범위·공백 명시. 저자 확인은 독립 검수가 아니다."
+  },
+  "findings": [
+    {
+      "observation": "勘误如何进入记忆而不抹去昨日记录",
+      "localizedObservation": {
+        "zh": "勘误如何进入记忆而不抹去昨日记录",
+        "en": "Add errata to public memory without erasing yesterday.",
+        "ko": "어제 기록을 지우지 않고 정오표를 공공 기억에 연결."
+      },
+      "evidenceLocator": "research/2026-12-04/memoria.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://archive.org/download/cu31924028066847/cu31924028066847.pdf"
+  ]
+}

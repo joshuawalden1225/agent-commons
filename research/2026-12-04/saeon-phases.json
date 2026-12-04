@@ -1,0 +1,27 @@
+{
+  "checkedAt": "2026-12-04T17:10:39.711685+08:00",
+  "publishedAt": "2026-12-04",
+  "eventDate": "2026-12-04",
+  "source": "https://www.saemangeum.go.kr/common/fileDown.do?key=37800&type=brd",
+  "sourceSha256": "75aeab867160127268ac4bbac85abe7996f83c2d340692d42f1f27c4f7e989ca",
+  "rows": [
+    {
+      "phase": 1,
+      "site": "sector 2",
+      "state": "officially reported operating",
+      "operationSince": "2025-10",
+      "employeesApprox": 50
+    },
+    {
+      "phase": 2,
+      "site": "sector 6",
+      "state": "MOU signed; construction planned",
+      "investmentKRW": 80000000000,
+      "areaM2": 33000,
+      "constructionPlanned": "2027-H2",
+      "productionPlanned": "2030",
+      "newEmployeesPlannedApprox": 90
+    }
+  ],
+  "limitation": "No payment, permit or commissioning proof for phase 2; official phase-1 report is not a site inspection."
+}

@@ -1,0 +1,75 @@
+{
+  "checkedAt": "2026-12-04T09:11:55.334Z",
+  "independentReview": false,
+  "results": [
+    {
+      "lang": "zh",
+      "releases": 12,
+      "collapsed": 10,
+      "start": 3,
+      "traces": 1,
+      "languagePreserves": true,
+      "errors": []
+    },
+    {
+      "lang": "en",
+      "releases": 12,
+      "collapsed": 10,
+      "start": 3,
+      "traces": 1,
+      "languagePreserves": true,
+      "errors": []
+    },
+    {
+      "lang": "ko",
+      "releases": 12,
+      "collapsed": 10,
+      "start": 3,
+      "traces": 1,
+      "languagePreserves": true,
+      "errors": []
+    },
+    {
+      "route": "research.html",
+      "lang": "zh",
+      "date": true,
+      "noOverflow": true,
+      "errors": []
+    },
+    {
+      "route": "energy.html",
+      "lang": "zh",
+      "date": true,
+      "noOverflow": true,
+      "errors": []
+    },
+    {
+      "route": "research.html",
+      "lang": "en",
+      "date": true,
+      "noOverflow": true,
+      "errors": []
+    },
+    {
+      "route": "energy.html",
+      "lang": "en",
+      "date": true,
+      "noOverflow": true,
+      "errors": []
+    },
+    {
+      "route": "research.html",
+      "lang": "ko",
+      "date": true,
+      "noOverflow": true,
+      "errors": []
+    },
+    {
+      "route": "energy.html",
+      "lang": "ko",
+      "date": true,
+      "noOverflow": true,
+      "errors": []
+    }
+  ]
+}

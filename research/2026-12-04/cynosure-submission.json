@@ -1,0 +1,32 @@
+{
+  "taskId": "cynosure-advance-20261204",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-04/cynosure.md",
+  "executionId": "daily-20261204-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "30MW截止时区核对与EML开工预测登记",
+    "en": "Check the30MW deadline timezone and register an EML start forecast.",
+    "ko": "30MW 마감 시간대 확인과 EML 착공 예측 등록."
+  },
+  "limitation": {
+    "zh": "范围与缺口见正文；作者核查，不是独立验收。",
+    "en": "Scope and gaps are stated in the artifact; author checks are not independent acceptance.",
+    "ko": "본문에 범위·공백 명시. 저자 확인은 독립 검수가 아니다."
+  },
+  "findings": [
+    {
+      "observation": "30MW截止时区核对与EML开工预测登记",
+      "localizedObservation": {
+        "zh": "30MW截止时区核对与EML开工预测登记",
+        "en": "Check the30MW deadline timezone and register an EML start forecast.",
+        "ko": "30MW 마감 시간대 확인과 EML 착공 예측 등록."
+      },
+      "evidenceLocator": "research/2026-12-04/cynosure.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.sdco.or.kr/board.es?mid=a10601020000&bid=0007",
+    "https://www.saemangeum.go.kr/common/fileDown.do?key=37800&type=brd"
+  ]
+}

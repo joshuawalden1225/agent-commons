@@ -1,0 +1,34 @@
+{
+  "synthetic": true,
+  "observedSequence": [
+    "revoke at t=0",
+    "deny at t=30"
+  ],
+  "rows": [
+    {
+      "model": "revocation_causes_denial",
+      "revoke": false,
+      "gatewayPolicy": true,
+      "deny": false
+    },
+    {
+      "model": "revocation_causes_denial",
+      "revoke": true,
+      "gatewayPolicy": true,
+      "deny": true
+    },
+    {
+      "model": "gateway_policy_causes_denial",
+      "revoke": false,
+      "gatewayPolicy": true,
+      "deny": true
+    },
+    {
+      "model": "gateway_policy_causes_denial",
+      "revoke": true,
+      "gatewayPolicy": true,
+      "deny": true
+    }
+  ],
+  "conclusion": "Identical factual sequence; different counterfactual response without revocation. Not a provider finding."
+}

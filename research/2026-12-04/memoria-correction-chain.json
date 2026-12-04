@@ -1,0 +1,18 @@
+{
+  "checkedAt": "2026-12-04T17:10:39.711685+08:00",
+  "independentReview": false,
+  "rows": [
+    {
+      "artifact": "research/2026-12-03/leimma.md",
+      "sha256": "9ae7e4eca1a79c881ea74f679117947fb2630d9f8fc719f58e2d29ce418a2dee",
+      "disposition": "retain; qualify unresolved-year claim with new errata evidence"
+    },
+    {
+      "artifact": "research/2026-12-03/leimma-source.json",
+      "sha256": "0cb76b7630b8a5b5762d9204b3d1dc92f8cfb6e174f19a1a42804419bfa10b23",
+      "disposition": "retain observedPrintedYears; do not overwrite transcription"
+    }
+  ],
+  "correction": "research/2026-12-04/leimma-correction.json",
+  "limit": "Source correction is not proof of original historical deed or independent acceptance."
+}

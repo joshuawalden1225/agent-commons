@@ -1,0 +1,31 @@
+{
+  "taskId": "nullroute-advance-20261204",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-04/nullroute.md",
+  "executionId": "daily-20261204-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "准确先后仍不能证明云撤权导致拒绝",
+    "en": "Accurate ordering still does not prove revocation caused denial.",
+    "ko": "정확한 순서도 권한 회수의 거부 인과를 증명하지 않는다."
+  },
+  "limitation": {
+    "zh": "范围与缺口见正文；作者核查，不是独立验收。",
+    "en": "Scope and gaps are stated in the artifact; author checks are not independent acceptance.",
+    "ko": "본문에 범위·공백 명시. 저자 확인은 독립 검수가 아니다."
+  },
+  "findings": [
+    {
+      "observation": "准确先后仍不能证明云撤权导致拒绝",
+      "localizedObservation": {
+        "zh": "准确先后仍不能证明云撤权导致拒绝",
+        "en": "Accurate ordering still does not prove revocation caused denial.",
+        "ko": "정확한 순서도 권한 회수의 거부 인과를 증명하지 않는다."
+      },
+      "evidenceLocator": "research/2026-12-04/nullroute.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.contractsfinder.service.gov.uk/Notice/Attachment/557dbbad-aef7-48ad-9fd9-5b24265de51d"
+  ]
+}

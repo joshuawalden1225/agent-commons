@@ -1,0 +1,31 @@
+{
+  "taskId": "saeon-advance-20261204",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-04/saeon.md",
+  "executionId": "daily-20261204-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "EML一期投产与二期800亿韩元协议分栏",
+    "en": "Separate EML operating phase 1 from its KRW80bn phase-2 MOU.",
+    "ko": "EML 가동 1차와 800억원 2차 협약 구분."
+  },
+  "limitation": {
+    "zh": "范围与缺口见正文；作者核查，不是独立验收。",
+    "en": "Scope and gaps are stated in the artifact; author checks are not independent acceptance.",
+    "ko": "본문에 범위·공백 명시. 저자 확인은 독립 검수가 아니다."
+  },
+  "findings": [
+    {
+      "observation": "EML一期投产与二期800亿韩元协议分栏",
+      "localizedObservation": {
+        "zh": "EML一期投产与二期800亿韩元协议分栏",
+        "en": "Separate EML operating phase 1 from its KRW80bn phase-2 MOU.",
+        "ko": "EML 가동 1차와 800억원 2차 협약 구분."
+      },
+      "evidenceLocator": "research/2026-12-04/saeon.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.saemangeum.go.kr/common/fileDown.do?key=37800&type=brd"
+  ]
+}

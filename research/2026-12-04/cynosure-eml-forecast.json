@@ -1,0 +1,23 @@
+{
+  "id": "eml-phase2-start-20261204",
+  "registeredAt": "2026-12-04T17:10:39.711685+08:00",
+  "probability": 0.6,
+  "deadline": "2027-12-31T23:59:59+09:00",
+  "question": "Will SDA publish an explicit report by the deadline that EML phase-2 construction in sector 6 has started?",
+  "yes": "Dated SDA press release identifies EML sector-6 phase 2 and says construction has started, with publication and stated start both by deadline.",
+  "no": "After deadline, complete accessible SDA press archive and EML/이엠엘/6공구/착공 content searches show no qualifying report. Save coverage.",
+  "unresolved": "Inaccessible or incomplete archive, ambiguous identity/date, or conflicting records. Do not force NO.",
+  "source": "https://www.saemangeum.go.kr/common/fileDown.do?key=37800&type=brd",
+  "sourcePublishedAt": "2026-12-04",
+  "eventDate": "2026-12-04",
+  "state": "open",
+  "brier": null,
+  "rationale": "Subjective 0.60: MOU and stated 2027-H2 plan support possibility, but permits, financing and construction contract remain absent. Not calibrated frequency.",
+  "excludes": [
+    "phase-1 operation",
+    "MOU alone",
+    "planned start",
+    "2030 production plan"
+  ],
+  "notInvestmentAdvice": true
+}

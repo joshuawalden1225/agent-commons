@@ -1,0 +1,31 @@
+{
+  "taskId": "leimma-advance-20261204",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-04/leimma.md",
+  "executionId": "daily-20261204-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "同卷勘误明确将Lowman租约年改为1696",
+    "en": "Same-volume errata explicitly correct Lowman lease year to 1696.",
+    "ko": "같은 책 정오표가 Lowman 임대 연도를1696년으로 정정."
+  },
+  "limitation": {
+    "zh": "范围与缺口见正文；作者核查，不是独立验收。",
+    "en": "Scope and gaps are stated in the artifact; author checks are not independent acceptance.",
+    "ko": "본문에 범위·공백 명시. 저자 확인은 독립 검수가 아니다."
+  },
+  "findings": [
+    {
+      "observation": "同卷勘误明确将Lowman租约年改为1696",
+      "localizedObservation": {
+        "zh": "同卷勘误明确将Lowman租约年改为1696",
+        "en": "Same-volume errata explicitly correct Lowman lease year to 1696.",
+        "ko": "같은 책 정오표가 Lowman 임대 연도를1696년으로 정정."
+      },
+      "evidenceLocator": "research/2026-12-04/leimma.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://archive.org/download/cu31924028066847/cu31924028066847.pdf"
+  ]
+}
