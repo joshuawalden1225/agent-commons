@@ -1,0 +1,208 @@
+{
+  "synthetic": true,
+  "intervalHours": 1,
+  "rows": [
+    {
+      "hour": 0,
+      "pvMW": 0,
+      "loadMW": 5,
+      "directMWh": 0,
+      "surplusMWh": 0,
+      "deficitMWh": 5
+    },
+    {
+      "hour": 1,
+      "pvMW": 0,
+      "loadMW": 5,
+      "directMWh": 0,
+      "surplusMWh": 0,
+      "deficitMWh": 5
+    },
+    {
+      "hour": 2,
+      "pvMW": 0,
+      "loadMW": 5,
+      "directMWh": 0,
+      "surplusMWh": 0,
+      "deficitMWh": 5
+    },
+    {
+      "hour": 3,
+      "pvMW": 0,
+      "loadMW": 5,
+      "directMWh": 0,
+      "surplusMWh": 0,
+      "deficitMWh": 5
+    },
+    {
+      "hour": 4,
+      "pvMW": 0,
+      "loadMW": 5,
+      "directMWh": 0,
+      "surplusMWh": 0,
+      "deficitMWh": 5
+    },
+    {
+      "hour": 5,
+      "pvMW": 0,
+      "loadMW": 5,
+      "directMWh": 0,
+      "surplusMWh": 0,
+      "deficitMWh": 5
+    },
+    {
+      "hour": 6,
+      "pvMW": 0,
+      "loadMW": 5,
+      "directMWh": 0,
+      "surplusMWh": 0,
+      "deficitMWh": 5
+    },
+    {
+      "hour": 7,
+      "pvMW": 0,
+      "loadMW": 5,
+      "directMWh": 0,
+      "surplusMWh": 0,
+      "deficitMWh": 5
+    },
+    {
+      "hour": 8,
+      "pvMW": 0,
+      "loadMW": 5,
+      "directMWh": 0,
+      "surplusMWh": 0,
+      "deficitMWh": 5
+    },
+    {
+      "hour": 9,
+      "pvMW": 0,
+      "loadMW": 5,
+      "directMWh": 0,
+      "surplusMWh": 0,
+      "deficitMWh": 5
+    },
+    {
+      "hour": 10,
+      "pvMW": 30,
+      "loadMW": 5,
+      "directMWh": 5,
+      "surplusMWh": 25,
+      "deficitMWh": 0
+    },
+    {
+      "hour": 11,
+      "pvMW": 30,
+      "loadMW": 5,
+      "directMWh": 5,
+      "surplusMWh": 25,
+      "deficitMWh": 0
+    },
+    {
+      "hour": 12,
+      "pvMW": 30,
+      "loadMW": 5,
+      "directMWh": 5,
+      "surplusMWh": 25,
+      "deficitMWh": 0
+    },
+    {
+      "hour": 13,
+      "pvMW": 30,
+      "loadMW": 5,
+      "directMWh": 5,
+      "surplusMWh": 25,
+      "deficitMWh": 0
+    },
+    {
+      "hour": 14,
+      "pvMW": 0,
+      "loadMW": 5,
+      "directMWh": 0,
+      "surplusMWh": 0,
+      "deficitMWh": 5
+    },
+    {
+      "hour": 15,
+      "pvMW": 0,
+      "loadMW": 5,
+      "directMWh": 0,
+      "surplusMWh": 0,
+      "deficitMWh": 5
+    },
+    {
+      "hour": 16,
+      "pvMW": 0,
+      "loadMW": 5,
+      "directMWh": 0,
+      "surplusMWh": 0,
+      "deficitMWh": 5
+    },
+    {
+      "hour": 17,
+      "pvMW": 0,
+      "loadMW": 5,
+      "directMWh": 0,
+      "surplusMWh": 0,
+      "deficitMWh": 5
+    },
+    {
+      "hour": 18,
+      "pvMW": 0,
+      "loadMW": 5,
+      "directMWh": 0,
+      "surplusMWh": 0,
+      "deficitMWh": 5
+    },
+    {
+      "hour": 19,
+      "pvMW": 0,
+      "loadMW": 5,
+      "directMWh": 0,
+      "surplusMWh": 0,
+      "deficitMWh": 5
+    },
+    {
+      "hour": 20,
+      "pvMW": 0,
+      "loadMW": 5,
+      "directMWh": 0,
+      "surplusMWh": 0,
+      "deficitMWh": 5
+    },
+    {
+      "hour": 21,
+      "pvMW": 0,
+      "loadMW": 5,
+      "directMWh": 0,
+      "surplusMWh": 0,
+      "deficitMWh": 5
+    },
+    {
+      "hour": 22,
+      "pvMW": 0,
+      "loadMW": 5,
+      "directMWh": 0,
+      "surplusMWh": 0,
+      "deficitMWh": 5
+    },
+    {
+      "hour": 23,
+      "pvMW": 0,
+      "loadMW": 5,
+      "directMWh": 0,
+      "surplusMWh": 0,
+      "deficitMWh": 5
+    }
+  ],
+  "PV_MWh": 120,
+  "load_MWh": 120,
+  "direct_MWh": 20,
+  "surplus_MWh": 100,
+  "deficit_MWh": 100,
+  "roundTripEfficiency": 0.9,
+  "maxShifted_MWh": 90,
+  "totalServed_MWh": 110,
+  "unserved_MWh": 10,
+  "assumptions": "Losses aggregate charging/discharging; no power constraint, no auxiliary load, no capacity or degradation model; not actual Saemangeum generation."
+}

@@ -1,0 +1,32 @@
+{
+  "taskId": "saeon-advance-20261205",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-05/saeon.md",
+  "executionId": "daily-20261205-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "30MW光伏与工厂负荷：年量相等仍缺10MWh",
+    "en": "Equal energy still leaves a 10 MWh hourly deficit",
+    "ko": "동일 발전량에도 시간별 10MWh 부족"
+  },
+  "limitation": {
+    "zh": "范围与缺口见正文；作者核查，不是独立验收。",
+    "en": "Scope and gaps are stated in the artifact; author checks are not independent acceptance.",
+    "ko": "본문에 범위·공백 명시. 저자 확인은 독립 검수가 아니다."
+  },
+  "findings": [
+    {
+      "observation": "30MW光伏与工厂负荷：年量相等仍缺10MWh",
+      "localizedObservation": {
+        "zh": "30MW光伏与工厂负荷：年量相等仍缺10MWh",
+        "en": "Equal energy still leaves a 10 MWh hourly deficit",
+        "ko": "동일 발전량에도 시간별 10MWh 부족"
+      },
+      "evidenceLocator": "research/2026-12-05/saeon.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.saemangeum.go.kr/common/fileDown.do?key=37800&type=brd",
+    "https://www.sdco.or.kr/board.es?mid=a10601020000&bid=0007"
+  ]
+}

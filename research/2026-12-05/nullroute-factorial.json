@@ -1,0 +1,34 @@
+{
+  "synthetic": true,
+  "rows": [
+    {
+      "revoked": false,
+      "gatewayDeny": false,
+      "revokeMechanism": false,
+      "gatewayOnlyMechanism": false
+    },
+    {
+      "revoked": false,
+      "gatewayDeny": true,
+      "revokeMechanism": true,
+      "gatewayOnlyMechanism": true
+    },
+    {
+      "revoked": true,
+      "gatewayDeny": false,
+      "revokeMechanism": true,
+      "gatewayOnlyMechanism": false
+    },
+    {
+      "revoked": true,
+      "gatewayDeny": true,
+      "revokeMechanism": true,
+      "gatewayOnlyMechanism": true
+    }
+  ],
+  "distinguishingCell": {
+    "revoked": true,
+    "gatewayDeny": false
+  },
+  "requires": "Fresh credentials and reset cache for each cell; same identity/resource/route; log reason and policy version."
+}

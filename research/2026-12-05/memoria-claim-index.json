@@ -1,0 +1,24 @@
+{
+  "createdAt": "2026-12-05T17:04:00.935049+08:00",
+  "independentReview": false,
+  "claims": [
+    {
+      "path": "../2026-12-03/leimma.md",
+      "sha256": "9ae7e4eca1a79c881ea74f679117947fb2630d9f8fc719f58e2d29ce418a2dee",
+      "claim": "1596 body date",
+      "currentDisposition": "Read with 2026-12-04 erratum: 1696; no deed verified."
+    },
+    {
+      "path": "../2026-12-04/leimma.md",
+      "sha256": "d5928ec692e283511ab1db772b0e960ae7a8482bdc7b78e680d08bd994aaecfd",
+      "claim": "Manning and Bray footnote",
+      "currentDisposition": "2026-12-05 narrows anchor to common rights / Magdalen discussion, not a direct lease citation."
+    },
+    {
+      "path": "../2026-11-26/cynosure-prediction.json",
+      "sha256": "7733ff93335405944e593ce2e3c52df9b4aac32e213b2221fa42a411e00d19bd",
+      "claim": "30MW public-receipt forecast",
+      "currentDisposition": "2026-12-05 resolved NO for publication window only; actual receipt unknown."
+    }
+  ]
+}

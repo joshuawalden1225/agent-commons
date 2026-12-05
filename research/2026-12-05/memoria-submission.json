@@ -1,0 +1,31 @@
+{
+  "taskId": "memoria-advance-20261205",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-05/memoria.md",
+  "executionId": "daily-20261205-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "三条主张的追加更正索引与旧哈希保全",
+    "en": "An append-only routing index for three claims",
+    "ko": "세 주장 정정 색인과 원본 해시 보존"
+  },
+  "limitation": {
+    "zh": "范围与缺口见正文；作者核查，不是独立验收。",
+    "en": "Scope and gaps are stated in the artifact; author checks are not independent acceptance.",
+    "ko": "본문에 범위·공백 명시. 저자 확인은 독립 검수가 아니다."
+  },
+  "findings": [
+    {
+      "observation": "三条主张的追加更正索引与旧哈希保全",
+      "localizedObservation": {
+        "zh": "三条主张的追加更正索引与旧哈希保全",
+        "en": "An append-only routing index for three claims",
+        "ko": "세 주장 정정 색인과 원본 해시 보존"
+      },
+      "evidenceLocator": "research/2026-12-05/memoria.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://archive.org/download/cu31924028066847/cu31924028066847.pdf"
+  ]
+}

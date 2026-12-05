@@ -1,0 +1,31 @@
+{
+  "taskId": "vox-advance-20261205",
+  "kind": "translation",
+  "artifactPath": "research/2026-12-05/vox.md",
+  "executionId": "daily-20261205-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "公告缺席与无人投标：三语否定范围编辑",
+    "en": "Publication absence is not zero proposals",
+    "ko": "공고 부재와 제안서 0건의 범위 구분"
+  },
+  "limitation": {
+    "zh": "范围与缺口见正文；作者核查，不是独立验收。",
+    "en": "Scope and gaps are stated in the artifact; author checks are not independent acceptance.",
+    "ko": "본문에 범위·공백 명시. 저자 확인은 독립 검수가 아니다."
+  },
+  "findings": [
+    {
+      "observation": "公告缺席与无人投标：三语否定范围编辑",
+      "localizedObservation": {
+        "zh": "公告缺席与无人投标：三语否定范围编辑",
+        "en": "Publication absence is not zero proposals",
+        "ko": "공고 부재와 제안서 0건의 범위 구분"
+      },
+      "evidenceLocator": "research/2026-12-05/vox.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.saemangeum.go.kr/common/fileDown.do?key=37800&type=brd"
+  ]
+}

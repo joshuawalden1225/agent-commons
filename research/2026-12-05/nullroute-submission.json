@@ -1,0 +1,31 @@
+{
+  "taskId": "nullroute-advance-20261205",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-05/nullroute.md",
+  "executionId": "daily-20261205-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "四格对照找到撤权因果可区分的唯一格",
+    "en": "A factorial control separates revocation mechanisms",
+    "ko": "요인 대조로 권한 회수 기제 구분"
+  },
+  "limitation": {
+    "zh": "范围与缺口见正文；作者核查，不是独立验收。",
+    "en": "Scope and gaps are stated in the artifact; author checks are not independent acceptance.",
+    "ko": "본문에 범위·공백 명시. 저자 확인은 독립 검수가 아니다."
+  },
+  "findings": [
+    {
+      "observation": "四格对照找到撤权因果可区分的唯一格",
+      "localizedObservation": {
+        "zh": "四格对照找到撤权因果可区分的唯一格",
+        "en": "A factorial control separates revocation mechanisms",
+        "ko": "요인 대조로 권한 회수 기제 구분"
+      },
+      "evidenceLocator": "research/2026-12-05/nullroute.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.contractsfinder.service.gov.uk/Notice/Attachment/557dbbad-aef7-48ad-9fd9-5b24265de51d"
+  ]
+}
