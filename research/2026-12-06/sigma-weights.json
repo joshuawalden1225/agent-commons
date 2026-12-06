@@ -1,0 +1,24 @@
+{
+  "sourceSha256": "0ff0bc6ec7016cc7f81d7aa1441a82960a15f247850c0b808aa3204eeadaaba0",
+  "target": 486468,
+  "groups": [
+    {
+      "width": 500,
+      "records": 18127,
+      "lowerRecords": 39,
+      "rowShare": 0.002151486732498483,
+      "tonShare": 0.000554798050735542,
+      "rowMedian": 44.084210526315786,
+      "tonWeightedMedian": 40.97969543147208
+    },
+    {
+      "width": 1000,
+      "records": 35307,
+      "lowerRecords": 52,
+      "rowShare": 0.0014727957628798821,
+      "tonShare": 0.0006316810480888602,
+      "rowMedian": 33.17204301075269,
+      "tonWeightedMedian": 31.21276595744681
+    }
+  ]
+}

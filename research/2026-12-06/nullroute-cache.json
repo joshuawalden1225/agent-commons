@@ -1,0 +1,26 @@
+{
+  "synthetic": true,
+  "rows": [
+    {
+      "reset": false,
+      "revoked": true,
+      "denied": true
+    },
+    {
+      "reset": false,
+      "revoked": false,
+      "denied": true
+    },
+    {
+      "reset": true,
+      "revoked": true,
+      "denied": true
+    },
+    {
+      "reset": true,
+      "revoked": false,
+      "denied": false
+    }
+  ],
+  "assumption": "Deny cache persists for the two requests. No provider measurement."
+}

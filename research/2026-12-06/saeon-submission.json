@@ -1,0 +1,32 @@
+{
+  "taskId": "saeon-advance-20261206",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-06/saeon.md",
+  "executionId": "daily-20261206-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "空电池首日与稳态上界：四组逐时调度",
+    "en": "Empty-start dispatch versus a steady-cycle bound",
+    "ko": "빈 배터리 시작과 정상 주기 상한"
+  },
+  "limitation": {
+    "zh": "范围与缺口见正文；作者核查，不是独立验收。",
+    "en": "Scope and gaps are stated in the artifact; author checks are not independent acceptance.",
+    "ko": "본문에 범위·공백 명시. 저자 확인은 독립 검수가 아니다."
+  },
+  "findings": [
+    {
+      "observation": "空电池首日与稳态上界：四组逐时调度",
+      "localizedObservation": {
+        "zh": "空电池首日与稳态上界：四组逐时调度",
+        "en": "Empty-start dispatch versus a steady-cycle bound",
+        "ko": "빈 배터리 시작과 정상 주기 상한"
+      },
+      "evidenceLocator": "research/2026-12-06/saeon.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009074409621",
+    "https://www.sdco.or.kr/board.es?mid=a10601020000&bid=0007"
+  ]
+}

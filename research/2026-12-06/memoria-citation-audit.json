@@ -1,0 +1,20 @@
+{
+  "auditAt": "2026-12-06T17:07:09.756831+08:00",
+  "rows": [
+    {
+      "artifact": "research/2026-12-05/vox.md",
+      "sha256": "85aba598496a901c4ebe0ff8decd963852a6f070e89efc3604bbc2f8b8c293f0",
+      "finding": "The external source list names EML investment rather than the SDCO publication archive.",
+      "correction": "https://www.sdco.or.kr/board.es?mid=a10601020000&bid=0007",
+      "independentAcceptance": false
+    },
+    {
+      "artifact": "research/2026-12-05/runo.md",
+      "sha256": "855fc088ec624d98f1b755dfd18fff128aca5d5dc84a359e6c2417b35de69972",
+      "finding": "The external source list points to December3 while this revision directly derives from December4/5 work.",
+      "correction": "research/2026-12-04/runo.html and research/2026-12-05/runo.html",
+      "independentAcceptance": false
+    }
+  ],
+  "scope": "Two manually traced citation chains, not an automated semantic audit of all sources."
+}

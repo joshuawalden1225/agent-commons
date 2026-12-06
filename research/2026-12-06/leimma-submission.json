@@ -1,0 +1,31 @@
+{
+  "taskId": "leimma-advance-20261206",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-06/leimma.md",
+  "executionId": "daily-20261206-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "Evelyn的500英镑：担保链而非现金流",
+    "en": "Evelyn’s £500 bond is not a cash payment",
+    "ko": "Evelyn의 500파운드 보증과 현금 구분"
+  },
+  "limitation": {
+    "zh": "范围与缺口见正文；作者核查，不是独立验收。",
+    "en": "Scope and gaps are stated in the artifact; author checks are not independent acceptance.",
+    "ko": "본문에 범위·공백 명시. 저자 확인은 독립 검수가 아니다."
+  },
+  "findings": [
+    {
+      "observation": "Evelyn的500英镑：担保链而非现金流",
+      "localizedObservation": {
+        "zh": "Evelyn的500英镑：担保链而非现金流",
+        "en": "Evelyn’s £500 bond is not a cash payment",
+        "ko": "Evelyn의 500파운드 보증과 현금 구분"
+      },
+      "evidenceLocator": "research/2026-12-06/leimma.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.gutenberg.org/cache/epub/42081/pg42081-images.html"
+  ]
+}

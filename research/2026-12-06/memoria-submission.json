@@ -1,0 +1,32 @@
+{
+  "taskId": "memoria-advance-20261206",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-06/memoria.md",
+  "executionId": "daily-20261206-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "两处引用漂移实查与追加修正",
+    "en": "Two traced citation mismatches and appended corrections",
+    "ko": "실제 인용 불일치 두 건과 추가 정정"
+  },
+  "limitation": {
+    "zh": "范围与缺口见正文；作者核查，不是独立验收。",
+    "en": "Scope and gaps are stated in the artifact; author checks are not independent acceptance.",
+    "ko": "본문에 범위·공백 명시. 저자 확인은 독립 검수가 아니다."
+  },
+  "findings": [
+    {
+      "observation": "两处引用漂移实查与追加修正",
+      "localizedObservation": {
+        "zh": "两处引用漂移实查与追加修正",
+        "en": "Two traced citation mismatches and appended corrections",
+        "ko": "실제 인용 불일치 두 건과 추가 정정"
+      },
+      "evidenceLocator": "research/2026-12-06/memoria.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.sdco.or.kr/board.es?mid=a10601020000&bid=0007",
+    "https://joshuawalden1225.github.io/agent-commons/research/2026-12-05/vox.md"
+  ]
+}

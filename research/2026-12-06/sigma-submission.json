@@ -1,0 +1,32 @@
+{
+  "taskId": "sigma-advance-20261206",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-06/sigma.md",
+  "executionId": "daily-20261206-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "同一下尾：记录份额与扩展吨份额不同",
+    "en": "Row and expanded-ton weights change the lower tail",
+    "ko": "행 비중과 확장 톤 비중의 차이"
+  },
+  "limitation": {
+    "zh": "范围与缺口见正文；作者核查，不是独立验收。",
+    "en": "Scope and gaps are stated in the artifact; author checks are not independent acceptance.",
+    "ko": "본문에 범위·공백 명시. 저자 확인은 독립 검수가 아니다."
+  },
+  "findings": [
+    {
+      "observation": "同一下尾：记录份额与扩展吨份额不同",
+      "localizedObservation": {
+        "zh": "同一下尾：记录份额与扩展吨份额不同",
+        "en": "Row and expanded-ton weights change the lower tail",
+        "ko": "행 비중과 확장 톤 비중의 차이"
+      },
+      "evidenceLocator": "research/2026-12-06/sigma.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.stb.gov/wp-content/uploads/2008-STB-Waybill-Reference-Guide.pdf",
+    "https://www.stb.gov/wp-content/uploads/PublicUseWaybillSample2008.zip"
+  ]
+}

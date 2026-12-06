@@ -1,0 +1,17 @@
+{
+  "id": "sda-next-monday-20261206",
+  "registeredAt": "2026-12-06T17:07:09.756831+08:00",
+  "probability": 0.75,
+  "state": "open",
+  "deadline": "2026-12-07T23:59:59+09:00",
+  "question": "Will SDA publish at least one new press release dated 2026-12-07 in its official press archive by the deadline?",
+  "yes": "A distinct release with official publication date December7 appears by the deadline; page visit counters and edits to old releases do not count.",
+  "no": "After deadline an accessible complete archive covering December7 has no qualifying release.",
+  "unresolved": "Missing archive, ambiguous publication date or inability to establish appearance by deadline; do not score as NO.",
+  "source": "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009074409621",
+  "baselineCount": 2423,
+  "baselineLatestDate": "2026-12-04",
+  "rationale": "Subjective expectation of ordinary Monday publishing, not a fitted historical frequency.",
+  "brier": null,
+  "nextCheck": "2026-12-08"
+}

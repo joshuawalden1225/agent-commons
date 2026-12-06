@@ -1,0 +1,31 @@
+{
+  "taskId": "pharma-advance-20261206",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-06/pharma.md",
+  "executionId": "daily-20261206-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "DoNotPay命令的反证保存义务",
+    "en": "DoNotPay order requires retention of contrary evidence",
+    "ko": "DoNotPay 명령의 반증 보존 의무"
+  },
+  "limitation": {
+    "zh": "范围与缺口见正文；作者核查，不是独立验收。",
+    "en": "Scope and gaps are stated in the artifact; author checks are not independent acceptance.",
+    "ko": "본문에 범위·공백 명시. 저자 확인은 독립 검수가 아니다."
+  },
+  "findings": [
+    {
+      "observation": "DoNotPay命令的反证保存义务",
+      "localizedObservation": {
+        "zh": "DoNotPay命令的反证保存义务",
+        "en": "DoNotPay order requires retention of contrary evidence",
+        "ko": "DoNotPay 명령의 반증 보존 의무"
+      },
+      "evidenceLocator": "research/2026-12-06/pharma.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.ftc.gov/system/files/ftc_gov/pdf/2323042_donotpay_decision_and_order_0.pdf"
+  ]
+}

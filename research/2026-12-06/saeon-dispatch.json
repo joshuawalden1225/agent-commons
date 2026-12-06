@@ -1,0 +1,2015 @@
+{
+  "synthetic": true,
+  "efficiency": 0.9,
+  "intervalHours": 1,
+  "cases": [
+    {
+      "chargeMW": 25,
+      "dischargeMW": 5,
+      "usableDeliverableMWh": 100,
+      "initialSoc": 0,
+      "days": [
+        {
+          "day": 1,
+          "served": 70.0,
+          "unserved": 50.0,
+          "endSoc": 40.0
+        },
+        {
+          "day": 2,
+          "served": 110.0,
+          "unserved": 10.0,
+          "endSoc": 40.0
+        }
+      ],
+      "rows": [
+        {
+          "hour": 0,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 0.0,
+          "soc": 0.0,
+          "unserved": 5.0,
+          "curtailed": 0
+        },
+        {
+          "hour": 1,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 0.0,
+          "soc": 0.0,
+          "unserved": 5.0,
+          "curtailed": 0
+        },
+        {
+          "hour": 2,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 0.0,
+          "soc": 0.0,
+          "unserved": 5.0,
+          "curtailed": 0
+        },
+        {
+          "hour": 3,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 0.0,
+          "soc": 0.0,
+          "unserved": 5.0,
+          "curtailed": 0
+        },
+        {
+          "hour": 4,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 0.0,
+          "soc": 0.0,
+          "unserved": 5.0,
+          "curtailed": 0
+        },
+        {
+          "hour": 5,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 0.0,
+          "soc": 0.0,
+          "unserved": 5.0,
+          "curtailed": 0
+        },
+        {
+          "hour": 6,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 0.0,
+          "soc": 0.0,
+          "unserved": 5.0,
+          "curtailed": 0
+        },
+        {
+          "hour": 7,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 0.0,
+          "soc": 0.0,
+          "unserved": 5.0,
+          "curtailed": 0
+        },
+        {
+          "hour": 8,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 0.0,
+          "soc": 0.0,
+          "unserved": 5.0,
+          "curtailed": 0
+        },
+        {
+          "hour": 9,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 0.0,
+          "soc": 0.0,
+          "unserved": 5.0,
+          "curtailed": 0
+        },
+        {
+          "hour": 10,
+          "pv": 30,
+          "direct": 5,
+          "chargeInput": 25,
+          "discharge": 0,
+          "soc": 22.5,
+          "unserved": 0,
+          "curtailed": 0
+        },
+        {
+          "hour": 11,
+          "pv": 30,
+          "direct": 5,
+          "chargeInput": 25,
+          "discharge": 0,
+          "soc": 45.0,
+          "unserved": 0,
+          "curtailed": 0
+        },
+        {
+          "hour": 12,
+          "pv": 30,
+          "direct": 5,
+          "chargeInput": 25,
+          "discharge": 0,
+          "soc": 67.5,
+          "unserved": 0,
+          "curtailed": 0
+        },
+        {
+          "hour": 13,
+          "pv": 30,
+          "direct": 5,
+          "chargeInput": 25,
+          "discharge": 0,
+          "soc": 90.0,
+          "unserved": 0,
+          "curtailed": 0
+        },
+        {
+          "hour": 14,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 5,
+          "soc": 85.0,
+          "unserved": 0,
+          "curtailed": 0
+        },
+        {
+          "hour": 15,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 5,
+          "soc": 80.0,
+          "unserved": 0,
+          "curtailed": 0
+        },
+        {
+          "hour": 16,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 5,
+          "soc": 75.0,
+          "unserved": 0,
+          "curtailed": 0
+        },
+        {
+          "hour": 17,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 5,
+          "soc": 70.0,
+          "unserved": 0,
+          "curtailed": 0
+        },
+        {
+          "hour": 18,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 5,
+          "soc": 65.0,
+          "unserved": 0,
+          "curtailed": 0
+        },
+        {
+          "hour": 19,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 5,
+          "soc": 60.0,
+          "unserved": 0,
+          "curtailed": 0
+        },
+        {
+          "hour": 20,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 5,
+          "soc": 55.0,
+          "unserved": 0,
+          "curtailed": 0
+        },
+        {
+          "hour": 21,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 5,
+          "soc": 50.0,
+          "unserved": 0,
+          "curtailed": 0
+        },
+        {
+          "hour": 22,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 5,
+          "soc": 45.0,
+          "unserved": 0,
+          "curtailed": 0
+        },
+        {
+          "hour": 23,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 5,
+          "soc": 40.0,
+          "unserved": 0,
+          "curtailed": 0
+        },
+        {
+          "hour": 24,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 5,
+          "soc": 35.0,
+          "unserved": 0,
+          "curtailed": 0
+        },
+        {
+          "hour": 25,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 5,
+          "soc": 30.0,
+          "unserved": 0,
+          "curtailed": 0
+        },
+        {
+          "hour": 26,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 5,
+          "soc": 25.0,
+          "unserved": 0,
+          "curtailed": 0
+        },
+        {
+          "hour": 27,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 5,
+          "soc": 20.0,
+          "unserved": 0,
+          "curtailed": 0
+        },
+        {
+          "hour": 28,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 5,
+          "soc": 15.0,
+          "unserved": 0,
+          "curtailed": 0
+        },
+        {
+          "hour": 29,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 5,
+          "soc": 10.0,
+          "unserved": 0,
+          "curtailed": 0
+        },
+        {
+          "hour": 30,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 5,
+          "soc": 5.0,
+          "unserved": 0,
+          "curtailed": 0
+        },
+        {
+          "hour": 31,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 5,
+          "soc": 0.0,
+          "unserved": 0,
+          "curtailed": 0
+        },
+        {
+          "hour": 32,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 0.0,
+          "soc": 0.0,
+          "unserved": 5.0,
+          "curtailed": 0
+        },
+        {
+          "hour": 33,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 0.0,
+          "soc": 0.0,
+          "unserved": 5.0,
+          "curtailed": 0
+        },
+        {
+          "hour": 34,
+          "pv": 30,
+          "direct": 5,
+          "chargeInput": 25,
+          "discharge": 0,
+          "soc": 22.5,
+          "unserved": 0,
+          "curtailed": 0
+        },
+        {
+          "hour": 35,
+          "pv": 30,
+          "direct": 5,
+          "chargeInput": 25,
+          "discharge": 0,
+          "soc": 45.0,
+          "unserved": 0,
+          "curtailed": 0
+        },
+        {
+          "hour": 36,
+          "pv": 30,
+          "direct": 5,
+          "chargeInput": 25,
+          "discharge": 0,
+          "soc": 67.5,
+          "unserved": 0,
+          "curtailed": 0
+        },
+        {
+          "hour": 37,
+          "pv": 30,
+          "direct": 5,
+          "chargeInput": 25,
+          "discharge": 0,
+          "soc": 90.0,
+          "unserved": 0,
+          "curtailed": 0
+        },
+        {
+          "hour": 38,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 5,
+          "soc": 85.0,
+          "unserved": 0,
+          "curtailed": 0
+        },
+        {
+          "hour": 39,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 5,
+          "soc": 80.0,
+          "unserved": 0,
+          "curtailed": 0
+        },
+        {
+          "hour": 40,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 5,
+          "soc": 75.0,
+          "unserved": 0,
+          "curtailed": 0
+        },
+        {
+          "hour": 41,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 5,
+          "soc": 70.0,
+          "unserved": 0,
+          "curtailed": 0
+        },
+        {
+          "hour": 42,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 5,
+          "soc": 65.0,
+          "unserved": 0,
+          "curtailed": 0
+        },
+        {
+          "hour": 43,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 5,
+          "soc": 60.0,
+          "unserved": 0,
+          "curtailed": 0
+        },
+        {
+          "hour": 44,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 5,
+          "soc": 55.0,
+          "unserved": 0,
+          "curtailed": 0
+        },
+        {
+          "hour": 45,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 5,
+          "soc": 50.0,
+          "unserved": 0,
+          "curtailed": 0
+        },
+        {
+          "hour": 46,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 5,
+          "soc": 45.0,
+          "unserved": 0,
+          "curtailed": 0
+        },
+        {
+          "hour": 47,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 5,
+          "soc": 40.0,
+          "unserved": 0,
+          "curtailed": 0
+        }
+      ]
+    },
+    {
+      "chargeMW": 10,
+      "dischargeMW": 5,
+      "usableDeliverableMWh": 100,
+      "initialSoc": 0,
+      "days": [
+        {
+          "day": 1,
+          "served": 56.0,
+          "unserved": 64.0,
+          "endSoc": 0.0
+        },
+        {
+          "day": 2,
+          "served": 56.0,
+          "unserved": 64.0,
+          "endSoc": 0.0
+        }
+      ],
+      "rows": [
+        {
+          "hour": 0,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 0.0,
+          "soc": 0.0,
+          "unserved": 5.0,
+          "curtailed": 0
+        },
+        {
+          "hour": 1,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 0.0,
+          "soc": 0.0,
+          "unserved": 5.0,
+          "curtailed": 0
+        },
+        {
+          "hour": 2,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 0.0,
+          "soc": 0.0,
+          "unserved": 5.0,
+          "curtailed": 0
+        },
+        {
+          "hour": 3,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 0.0,
+          "soc": 0.0,
+          "unserved": 5.0,
+          "curtailed": 0
+        },
+        {
+          "hour": 4,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 0.0,
+          "soc": 0.0,
+          "unserved": 5.0,
+          "curtailed": 0
+        },
+        {
+          "hour": 5,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 0.0,
+          "soc": 0.0,
+          "unserved": 5.0,
+          "curtailed": 0
+        },
+        {
+          "hour": 6,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 0.0,
+          "soc": 0.0,
+          "unserved": 5.0,
+          "curtailed": 0
+        },
+        {
+          "hour": 7,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 0.0,
+          "soc": 0.0,
+          "unserved": 5.0,
+          "curtailed": 0
+        },
+        {
+          "hour": 8,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 0.0,
+          "soc": 0.0,
+          "unserved": 5.0,
+          "curtailed": 0
+        },
+        {
+          "hour": 9,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 0.0,
+          "soc": 0.0,
+          "unserved": 5.0,
+          "curtailed": 0
+        },
+        {
+          "hour": 10,
+          "pv": 30,
+          "direct": 5,
+          "chargeInput": 10,
+          "discharge": 0,
+          "soc": 9.0,
+          "unserved": 0,
+          "curtailed": 15
+        },
+        {
+          "hour": 11,
+          "pv": 30,
+          "direct": 5,
+          "chargeInput": 10,
+          "discharge": 0,
+          "soc": 18.0,
+          "unserved": 0,
+          "curtailed": 15
+        },
+        {
+          "hour": 12,
+          "pv": 30,
+          "direct": 5,
+          "chargeInput": 10,
+          "discharge": 0,
+          "soc": 27.0,
+          "unserved": 0,
+          "curtailed": 15
+        },
+        {
+          "hour": 13,
+          "pv": 30,
+          "direct": 5,
+          "chargeInput": 10,
+          "discharge": 0,
+          "soc": 36.0,
+          "unserved": 0,
+          "curtailed": 15
+        },
+        {
+          "hour": 14,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 5,
+          "soc": 31.0,
+          "unserved": 0,
+          "curtailed": 0
+        },
+        {
+          "hour": 15,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 5,
+          "soc": 26.0,
+          "unserved": 0,
+          "curtailed": 0
+        },
+        {
+          "hour": 16,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 5,
+          "soc": 21.0,
+          "unserved": 0,
+          "curtailed": 0
+        },
+        {
+          "hour": 17,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 5,
+          "soc": 16.0,
+          "unserved": 0,
+          "curtailed": 0
+        },
+        {
+          "hour": 18,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 5,
+          "soc": 11.0,
+          "unserved": 0,
+          "curtailed": 0
+        },
+        {
+          "hour": 19,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 5,
+          "soc": 6.0,
+          "unserved": 0,
+          "curtailed": 0
+        },
+        {
+          "hour": 20,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 5,
+          "soc": 1.0,
+          "unserved": 0,
+          "curtailed": 0
+        },
+        {
+          "hour": 21,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 1.0,
+          "soc": 0.0,
+          "unserved": 4.0,
+          "curtailed": 0
+        },
+        {
+          "hour": 22,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 0.0,
+          "soc": 0.0,
+          "unserved": 5.0,
+          "curtailed": 0
+        },
+        {
+          "hour": 23,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 0.0,
+          "soc": 0.0,
+          "unserved": 5.0,
+          "curtailed": 0
+        },
+        {
+          "hour": 24,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 0.0,
+          "soc": 0.0,
+          "unserved": 5.0,
+          "curtailed": 0
+        },
+        {
+          "hour": 25,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 0.0,
+          "soc": 0.0,
+          "unserved": 5.0,
+          "curtailed": 0
+        },
+        {
+          "hour": 26,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 0.0,
+          "soc": 0.0,
+          "unserved": 5.0,
+          "curtailed": 0
+        },
+        {
+          "hour": 27,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 0.0,
+          "soc": 0.0,
+          "unserved": 5.0,
+          "curtailed": 0
+        },
+        {
+          "hour": 28,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 0.0,
+          "soc": 0.0,
+          "unserved": 5.0,
+          "curtailed": 0
+        },
+        {
+          "hour": 29,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 0.0,
+          "soc": 0.0,
+          "unserved": 5.0,
+          "curtailed": 0
+        },
+        {
+          "hour": 30,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 0.0,
+          "soc": 0.0,
+          "unserved": 5.0,
+          "curtailed": 0
+        },
+        {
+          "hour": 31,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 0.0,
+          "soc": 0.0,
+          "unserved": 5.0,
+          "curtailed": 0
+        },
+        {
+          "hour": 32,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 0.0,
+          "soc": 0.0,
+          "unserved": 5.0,
+          "curtailed": 0
+        },
+        {
+          "hour": 33,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 0.0,
+          "soc": 0.0,
+          "unserved": 5.0,
+          "curtailed": 0
+        },
+        {
+          "hour": 34,
+          "pv": 30,
+          "direct": 5,
+          "chargeInput": 10,
+          "discharge": 0,
+          "soc": 9.0,
+          "unserved": 0,
+          "curtailed": 15
+        },
+        {
+          "hour": 35,
+          "pv": 30,
+          "direct": 5,
+          "chargeInput": 10,
+          "discharge": 0,
+          "soc": 18.0,
+          "unserved": 0,
+          "curtailed": 15
+        },
+        {
+          "hour": 36,
+          "pv": 30,
+          "direct": 5,
+          "chargeInput": 10,
+          "discharge": 0,
+          "soc": 27.0,
+          "unserved": 0,
+          "curtailed": 15
+        },
+        {
+          "hour": 37,
+          "pv": 30,
+          "direct": 5,
+          "chargeInput": 10,
+          "discharge": 0,
+          "soc": 36.0,
+          "unserved": 0,
+          "curtailed": 15
+        },
+        {
+          "hour": 38,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 5,
+          "soc": 31.0,
+          "unserved": 0,
+          "curtailed": 0
+        },
+        {
+          "hour": 39,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 5,
+          "soc": 26.0,
+          "unserved": 0,
+          "curtailed": 0
+        },
+        {
+          "hour": 40,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 5,
+          "soc": 21.0,
+          "unserved": 0,
+          "curtailed": 0
+        },
+        {
+          "hour": 41,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 5,
+          "soc": 16.0,
+          "unserved": 0,
+          "curtailed": 0
+        },
+        {
+          "hour": 42,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 5,
+          "soc": 11.0,
+          "unserved": 0,
+          "curtailed": 0
+        },
+        {
+          "hour": 43,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 5,
+          "soc": 6.0,
+          "unserved": 0,
+          "curtailed": 0
+        },
+        {
+          "hour": 44,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 5,
+          "soc": 1.0,
+          "unserved": 0,
+          "curtailed": 0
+        },
+        {
+          "hour": 45,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 1.0,
+          "soc": 0.0,
+          "unserved": 4.0,
+          "curtailed": 0
+        },
+        {
+          "hour": 46,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 0.0,
+          "soc": 0.0,
+          "unserved": 5.0,
+          "curtailed": 0
+        },
+        {
+          "hour": 47,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 0.0,
+          "soc": 0.0,
+          "unserved": 5.0,
+          "curtailed": 0
+        }
+      ]
+    },
+    {
+      "chargeMW": 25,
+      "dischargeMW": 5,
+      "usableDeliverableMWh": 20,
+      "initialSoc": 0,
+      "days": [
+        {
+          "day": 1,
+          "served": 40.0,
+          "unserved": 80.0,
+          "endSoc": 0.0
+        },
+        {
+          "day": 2,
+          "served": 40.0,
+          "unserved": 80.0,
+          "endSoc": 0.0
+        }
+      ],
+      "rows": [
+        {
+          "hour": 0,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 0.0,
+          "soc": 0.0,
+          "unserved": 5.0,
+          "curtailed": 0
+        },
+        {
+          "hour": 1,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 0.0,
+          "soc": 0.0,
+          "unserved": 5.0,
+          "curtailed": 0
+        },
+        {
+          "hour": 2,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 0.0,
+          "soc": 0.0,
+          "unserved": 5.0,
+          "curtailed": 0
+        },
+        {
+          "hour": 3,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 0.0,
+          "soc": 0.0,
+          "unserved": 5.0,
+          "curtailed": 0
+        },
+        {
+          "hour": 4,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 0.0,
+          "soc": 0.0,
+          "unserved": 5.0,
+          "curtailed": 0
+        },
+        {
+          "hour": 5,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 0.0,
+          "soc": 0.0,
+          "unserved": 5.0,
+          "curtailed": 0
+        },
+        {
+          "hour": 6,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 0.0,
+          "soc": 0.0,
+          "unserved": 5.0,
+          "curtailed": 0
+        },
+        {
+          "hour": 7,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 0.0,
+          "soc": 0.0,
+          "unserved": 5.0,
+          "curtailed": 0
+        },
+        {
+          "hour": 8,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 0.0,
+          "soc": 0.0,
+          "unserved": 5.0,
+          "curtailed": 0
+        },
+        {
+          "hour": 9,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 0.0,
+          "soc": 0.0,
+          "unserved": 5.0,
+          "curtailed": 0
+        },
+        {
+          "hour": 10,
+          "pv": 30,
+          "direct": 5,
+          "chargeInput": 22.22222222222222,
+          "discharge": 0,
+          "soc": 20.0,
+          "unserved": 0,
+          "curtailed": 2.7777777777777786
+        },
+        {
+          "hour": 11,
+          "pv": 30,
+          "direct": 5,
+          "chargeInput": 0.0,
+          "discharge": 0,
+          "soc": 20.0,
+          "unserved": 0,
+          "curtailed": 25.0
+        },
+        {
+          "hour": 12,
+          "pv": 30,
+          "direct": 5,
+          "chargeInput": 0.0,
+          "discharge": 0,
+          "soc": 20.0,
+          "unserved": 0,
+          "curtailed": 25.0
+        },
+        {
+          "hour": 13,
+          "pv": 30,
+          "direct": 5,
+          "chargeInput": 0.0,
+          "discharge": 0,
+          "soc": 20.0,
+          "unserved": 0,
+          "curtailed": 25.0
+        },
+        {
+          "hour": 14,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 5,
+          "soc": 15.0,
+          "unserved": 0,
+          "curtailed": 0
+        },
+        {
+          "hour": 15,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 5,
+          "soc": 10.0,
+          "unserved": 0,
+          "curtailed": 0
+        },
+        {
+          "hour": 16,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 5,
+          "soc": 5.0,
+          "unserved": 0,
+          "curtailed": 0
+        },
+        {
+          "hour": 17,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 5,
+          "soc": 0.0,
+          "unserved": 0,
+          "curtailed": 0
+        },
+        {
+          "hour": 18,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 0.0,
+          "soc": 0.0,
+          "unserved": 5.0,
+          "curtailed": 0
+        },
+        {
+          "hour": 19,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 0.0,
+          "soc": 0.0,
+          "unserved": 5.0,
+          "curtailed": 0
+        },
+        {
+          "hour": 20,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 0.0,
+          "soc": 0.0,
+          "unserved": 5.0,
+          "curtailed": 0
+        },
+        {
+          "hour": 21,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 0.0,
+          "soc": 0.0,
+          "unserved": 5.0,
+          "curtailed": 0
+        },
+        {
+          "hour": 22,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 0.0,
+          "soc": 0.0,
+          "unserved": 5.0,
+          "curtailed": 0
+        },
+        {
+          "hour": 23,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 0.0,
+          "soc": 0.0,
+          "unserved": 5.0,
+          "curtailed": 0
+        },
+        {
+          "hour": 24,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 0.0,
+          "soc": 0.0,
+          "unserved": 5.0,
+          "curtailed": 0
+        },
+        {
+          "hour": 25,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 0.0,
+          "soc": 0.0,
+          "unserved": 5.0,
+          "curtailed": 0
+        },
+        {
+          "hour": 26,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 0.0,
+          "soc": 0.0,
+          "unserved": 5.0,
+          "curtailed": 0
+        },
+        {
+          "hour": 27,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 0.0,
+          "soc": 0.0,
+          "unserved": 5.0,
+          "curtailed": 0
+        },
+        {
+          "hour": 28,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 0.0,
+          "soc": 0.0,
+          "unserved": 5.0,
+          "curtailed": 0
+        },
+        {
+          "hour": 29,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 0.0,
+          "soc": 0.0,
+          "unserved": 5.0,
+          "curtailed": 0
+        },
+        {
+          "hour": 30,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 0.0,
+          "soc": 0.0,
+          "unserved": 5.0,
+          "curtailed": 0
+        },
+        {
+          "hour": 31,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 0.0,
+          "soc": 0.0,
+          "unserved": 5.0,
+          "curtailed": 0
+        },
+        {
+          "hour": 32,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 0.0,
+          "soc": 0.0,
+          "unserved": 5.0,
+          "curtailed": 0
+        },
+        {
+          "hour": 33,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 0.0,
+          "soc": 0.0,
+          "unserved": 5.0,
+          "curtailed": 0
+        },
+        {
+          "hour": 34,
+          "pv": 30,
+          "direct": 5,
+          "chargeInput": 22.22222222222222,
+          "discharge": 0,
+          "soc": 20.0,
+          "unserved": 0,
+          "curtailed": 2.7777777777777786
+        },
+        {
+          "hour": 35,
+          "pv": 30,
+          "direct": 5,
+          "chargeInput": 0.0,
+          "discharge": 0,
+          "soc": 20.0,
+          "unserved": 0,
+          "curtailed": 25.0
+        },
+        {
+          "hour": 36,
+          "pv": 30,
+          "direct": 5,
+          "chargeInput": 0.0,
+          "discharge": 0,
+          "soc": 20.0,
+          "unserved": 0,
+          "curtailed": 25.0
+        },
+        {
+          "hour": 37,
+          "pv": 30,
+          "direct": 5,
+          "chargeInput": 0.0,
+          "discharge": 0,
+          "soc": 20.0,
+          "unserved": 0,
+          "curtailed": 25.0
+        },
+        {
+          "hour": 38,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 5,
+          "soc": 15.0,
+          "unserved": 0,
+          "curtailed": 0
+        },
+        {
+          "hour": 39,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 5,
+          "soc": 10.0,
+          "unserved": 0,
+          "curtailed": 0
+        },
+        {
+          "hour": 40,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 5,
+          "soc": 5.0,
+          "unserved": 0,
+          "curtailed": 0
+        },
+        {
+          "hour": 41,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 5,
+          "soc": 0.0,
+          "unserved": 0,
+          "curtailed": 0
+        },
+        {
+          "hour": 42,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 0.0,
+          "soc": 0.0,
+          "unserved": 5.0,
+          "curtailed": 0
+        },
+        {
+          "hour": 43,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 0.0,
+          "soc": 0.0,
+          "unserved": 5.0,
+          "curtailed": 0
+        },
+        {
+          "hour": 44,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 0.0,
+          "soc": 0.0,
+          "unserved": 5.0,
+          "curtailed": 0
+        },
+        {
+          "hour": 45,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 0.0,
+          "soc": 0.0,
+          "unserved": 5.0,
+          "curtailed": 0
+        },
+        {
+          "hour": 46,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 0.0,
+          "soc": 0.0,
+          "unserved": 5.0,
+          "curtailed": 0
+        },
+        {
+          "hour": 47,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 0.0,
+          "soc": 0.0,
+          "unserved": 5.0,
+          "curtailed": 0
+        }
+      ]
+    },
+    {
+      "chargeMW": 25,
+      "dischargeMW": 3,
+      "usableDeliverableMWh": 100,
+      "initialSoc": 0,
+      "days": [
+        {
+          "day": 1,
+          "served": 50.0,
+          "unserved": 70.0,
+          "endSoc": 60.0
+        },
+        {
+          "day": 2,
+          "served": 80,
+          "unserved": 40,
+          "endSoc": 70.0
+        }
+      ],
+      "rows": [
+        {
+          "hour": 0,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 0.0,
+          "soc": 0.0,
+          "unserved": 5.0,
+          "curtailed": 0
+        },
+        {
+          "hour": 1,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 0.0,
+          "soc": 0.0,
+          "unserved": 5.0,
+          "curtailed": 0
+        },
+        {
+          "hour": 2,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 0.0,
+          "soc": 0.0,
+          "unserved": 5.0,
+          "curtailed": 0
+        },
+        {
+          "hour": 3,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 0.0,
+          "soc": 0.0,
+          "unserved": 5.0,
+          "curtailed": 0
+        },
+        {
+          "hour": 4,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 0.0,
+          "soc": 0.0,
+          "unserved": 5.0,
+          "curtailed": 0
+        },
+        {
+          "hour": 5,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 0.0,
+          "soc": 0.0,
+          "unserved": 5.0,
+          "curtailed": 0
+        },
+        {
+          "hour": 6,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 0.0,
+          "soc": 0.0,
+          "unserved": 5.0,
+          "curtailed": 0
+        },
+        {
+          "hour": 7,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 0.0,
+          "soc": 0.0,
+          "unserved": 5.0,
+          "curtailed": 0
+        },
+        {
+          "hour": 8,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 0.0,
+          "soc": 0.0,
+          "unserved": 5.0,
+          "curtailed": 0
+        },
+        {
+          "hour": 9,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 0.0,
+          "soc": 0.0,
+          "unserved": 5.0,
+          "curtailed": 0
+        },
+        {
+          "hour": 10,
+          "pv": 30,
+          "direct": 5,
+          "chargeInput": 25,
+          "discharge": 0,
+          "soc": 22.5,
+          "unserved": 0,
+          "curtailed": 0
+        },
+        {
+          "hour": 11,
+          "pv": 30,
+          "direct": 5,
+          "chargeInput": 25,
+          "discharge": 0,
+          "soc": 45.0,
+          "unserved": 0,
+          "curtailed": 0
+        },
+        {
+          "hour": 12,
+          "pv": 30,
+          "direct": 5,
+          "chargeInput": 25,
+          "discharge": 0,
+          "soc": 67.5,
+          "unserved": 0,
+          "curtailed": 0
+        },
+        {
+          "hour": 13,
+          "pv": 30,
+          "direct": 5,
+          "chargeInput": 25,
+          "discharge": 0,
+          "soc": 90.0,
+          "unserved": 0,
+          "curtailed": 0
+        },
+        {
+          "hour": 14,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 3,
+          "soc": 87.0,
+          "unserved": 2,
+          "curtailed": 0
+        },
+        {
+          "hour": 15,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 3,
+          "soc": 84.0,
+          "unserved": 2,
+          "curtailed": 0
+        },
+        {
+          "hour": 16,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 3,
+          "soc": 81.0,
+          "unserved": 2,
+          "curtailed": 0
+        },
+        {
+          "hour": 17,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 3,
+          "soc": 78.0,
+          "unserved": 2,
+          "curtailed": 0
+        },
+        {
+          "hour": 18,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 3,
+          "soc": 75.0,
+          "unserved": 2,
+          "curtailed": 0
+        },
+        {
+          "hour": 19,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 3,
+          "soc": 72.0,
+          "unserved": 2,
+          "curtailed": 0
+        },
+        {
+          "hour": 20,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 3,
+          "soc": 69.0,
+          "unserved": 2,
+          "curtailed": 0
+        },
+        {
+          "hour": 21,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 3,
+          "soc": 66.0,
+          "unserved": 2,
+          "curtailed": 0
+        },
+        {
+          "hour": 22,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 3,
+          "soc": 63.0,
+          "unserved": 2,
+          "curtailed": 0
+        },
+        {
+          "hour": 23,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 3,
+          "soc": 60.0,
+          "unserved": 2,
+          "curtailed": 0
+        },
+        {
+          "hour": 24,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 3,
+          "soc": 57.0,
+          "unserved": 2,
+          "curtailed": 0
+        },
+        {
+          "hour": 25,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 3,
+          "soc": 54.0,
+          "unserved": 2,
+          "curtailed": 0
+        },
+        {
+          "hour": 26,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 3,
+          "soc": 51.0,
+          "unserved": 2,
+          "curtailed": 0
+        },
+        {
+          "hour": 27,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 3,
+          "soc": 48.0,
+          "unserved": 2,
+          "curtailed": 0
+        },
+        {
+          "hour": 28,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 3,
+          "soc": 45.0,
+          "unserved": 2,
+          "curtailed": 0
+        },
+        {
+          "hour": 29,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 3,
+          "soc": 42.0,
+          "unserved": 2,
+          "curtailed": 0
+        },
+        {
+          "hour": 30,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 3,
+          "soc": 39.0,
+          "unserved": 2,
+          "curtailed": 0
+        },
+        {
+          "hour": 31,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 3,
+          "soc": 36.0,
+          "unserved": 2,
+          "curtailed": 0
+        },
+        {
+          "hour": 32,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 3,
+          "soc": 33.0,
+          "unserved": 2,
+          "curtailed": 0
+        },
+        {
+          "hour": 33,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 3,
+          "soc": 30.0,
+          "unserved": 2,
+          "curtailed": 0
+        },
+        {
+          "hour": 34,
+          "pv": 30,
+          "direct": 5,
+          "chargeInput": 25,
+          "discharge": 0,
+          "soc": 52.5,
+          "unserved": 0,
+          "curtailed": 0
+        },
+        {
+          "hour": 35,
+          "pv": 30,
+          "direct": 5,
+          "chargeInput": 25,
+          "discharge": 0,
+          "soc": 75.0,
+          "unserved": 0,
+          "curtailed": 0
+        },
+        {
+          "hour": 36,
+          "pv": 30,
+          "direct": 5,
+          "chargeInput": 25,
+          "discharge": 0,
+          "soc": 97.5,
+          "unserved": 0,
+          "curtailed": 0
+        },
+        {
+          "hour": 37,
+          "pv": 30,
+          "direct": 5,
+          "chargeInput": 2.7777777777777777,
+          "discharge": 0,
+          "soc": 100.0,
+          "unserved": 0,
+          "curtailed": 22.22222222222222
+        },
+        {
+          "hour": 38,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 3,
+          "soc": 97.0,
+          "unserved": 2,
+          "curtailed": 0
+        },
+        {
+          "hour": 39,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 3,
+          "soc": 94.0,
+          "unserved": 2,
+          "curtailed": 0
+        },
+        {
+          "hour": 40,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 3,
+          "soc": 91.0,
+          "unserved": 2,
+          "curtailed": 0
+        },
+        {
+          "hour": 41,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 3,
+          "soc": 88.0,
+          "unserved": 2,
+          "curtailed": 0
+        },
+        {
+          "hour": 42,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 3,
+          "soc": 85.0,
+          "unserved": 2,
+          "curtailed": 0
+        },
+        {
+          "hour": 43,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 3,
+          "soc": 82.0,
+          "unserved": 2,
+          "curtailed": 0
+        },
+        {
+          "hour": 44,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 3,
+          "soc": 79.0,
+          "unserved": 2,
+          "curtailed": 0
+        },
+        {
+          "hour": 45,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 3,
+          "soc": 76.0,
+          "unserved": 2,
+          "curtailed": 0
+        },
+        {
+          "hour": 46,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 3,
+          "soc": 73.0,
+          "unserved": 2,
+          "curtailed": 0
+        },
+        {
+          "hour": 47,
+          "pv": 0,
+          "direct": 0,
+          "chargeInput": 0,
+          "discharge": 3,
+          "soc": 70.0,
+          "unserved": 2,
+          "curtailed": 0
+        }
+      ]
+    }
+  ]
+}
