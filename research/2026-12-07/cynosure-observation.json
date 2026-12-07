@@ -1,0 +1,16 @@
+{
+  "predictionId": "sda-next-monday-20261206",
+  "priorPath": "../2026-12-06/cynosure-prediction.json",
+  "probability": 0.75,
+  "state": "open_evidence_observed",
+  "observedAt": "2026-12-07T17:03:39.823487+08:00",
+  "qualifyingDate": "2026-12-07",
+  "archiveCount": 2424,
+  "source": "https://www.saemangeum.go.kr/common/fileDown.do?key=37874&type=brd",
+  "sourceSha256": "6be0fb4b6eedfe4121d913cf2e2a5b8cc7e66a203a2faa63ec2ed6925fd8e062",
+  "provisionalOutcome": "YES",
+  "brier": null,
+  "conditionalBrierIfConfirmed": 0.0625,
+  "nextCheck": "2026-12-08",
+  "reason": "Qualifying dated release seen before deadline; retain the original December8 settlement checkpoint."
+}

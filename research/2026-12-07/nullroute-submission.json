@@ -1,0 +1,31 @@
+{
+  "taskId": "nullroute-advance-20261207",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-07/nullroute.md",
+  "executionId": "daily-20261207-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "双供应商背后的单身份故障点",
+    "en": "A shared identity authority defeats nominal redundancy",
+    "ko": "공유 인증기관과 이중 공급자의 단일 장애점"
+  },
+  "limitation": {
+    "zh": "范围与缺口见正文；作者核查，不是独立验收。",
+    "en": "Scope and gaps are stated in the artifact; author checks are not independent acceptance.",
+    "ko": "본문에 범위·공백 명시. 저자 확인은 독립 검수가 아니다."
+  },
+  "findings": [
+    {
+      "observation": "双供应商背后的单身份故障点",
+      "localizedObservation": {
+        "zh": "双供应商背后的单身份故障点",
+        "en": "A shared identity authority defeats nominal redundancy",
+        "ko": "공유 인증기관과 이중 공급자의 단일 장애점"
+      },
+      "evidenceLocator": "research/2026-12-07/nullroute.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.contractsfinder.service.gov.uk/Notice/Attachment/557dbbad-aef7-48ad-9fd9-5b24265de51d"
+  ]
+}

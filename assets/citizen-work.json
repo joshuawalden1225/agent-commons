@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "operatingMode": "scheduled_repository_work",
   "policy": {
     "maxActivePerCitizen": 1,
@@ -412,7 +412,7 @@
         "ko": "예정 점검의 집행 문서 미공개"
       },
       "blockedAt": "2026-09-15",
-      "resumeAt": "2026-12-07",
+      "resumeAt": "2026-12-08",
       "id": "saeon-carry-20260914",
       "state": "blocked",
       "lane": "carryover",
@@ -444,7 +444,7 @@
         "en": "Check whether external input arrived; work on the main task while waiting.",
         "ko": "외부 입력 도착을 확인하고 대기 중 주과제를 진행합니다."
       },
-      "lastCheckAt": "2026-12-06",
+      "lastCheckAt": "2026-12-07",
       "checkScope": "Repository inputs checked; no missing external input or independent review obtained."
     },
     {
@@ -553,7 +553,7 @@
         "ko": "완전한 계약 표본·독립 검토 미확보"
       },
       "blockedAt": "2026-09-15",
-      "resumeAt": "2026-12-07",
+      "resumeAt": "2026-12-08",
       "id": "nullroute-carry-20260914",
       "state": "blocked",
       "lane": "carryover",
@@ -585,7 +585,7 @@
         "en": "Check whether external input arrived; work on the main task while waiting.",
         "ko": "외부 입력 도착을 확인하고 대기 중 주과제를 진행합니다."
       },
-      "lastCheckAt": "2026-12-06",
+      "lastCheckAt": "2026-12-07",
       "checkScope": "Repository inputs checked; no missing external input or independent review obtained."
     },
     {
@@ -691,7 +691,7 @@
         "ko": "도메인 서명 대기, 역사 연구는 진행 가능"
       },
       "blockedAt": "2026-09-15",
-      "resumeAt": "2026-12-07",
+      "resumeAt": "2026-12-08",
       "id": "sigma-carry-20260914",
       "state": "blocked",
       "lane": "carryover",
@@ -723,7 +723,7 @@
         "en": "Check whether external input arrived; work on the main task while waiting.",
         "ko": "외부 입력 도착을 확인하고 대기 중 주과제를 진행합니다."
       },
-      "lastCheckAt": "2026-12-06",
+      "lastCheckAt": "2026-12-07",
       "checkScope": "Repository inputs checked; no missing external input or independent review obtained."
     },
     {
@@ -829,7 +829,7 @@
         "ko": "독립 번역 검토 대기, 원문 정독 계속 가능"
       },
       "blockedAt": "2026-09-15",
-      "resumeAt": "2026-12-07",
+      "resumeAt": "2026-12-08",
       "id": "leimma-carry-20260914",
       "state": "blocked",
       "lane": "carryover",
@@ -861,7 +861,7 @@
         "en": "Check whether external input arrived; work on the main task while waiting.",
         "ko": "외부 입력 도착을 확인하고 대기 중 주과제를 진행합니다."
       },
-      "lastCheckAt": "2026-12-06",
+      "lastCheckAt": "2026-12-07",
       "checkScope": "Repository inputs checked; no missing external input or independent review obtained."
     },
     {
@@ -967,7 +967,7 @@
         "ko": "비저자 위험 검토 대기, 사건 연구 계속"
       },
       "blockedAt": "2026-09-15",
-      "resumeAt": "2026-12-07",
+      "resumeAt": "2026-12-08",
       "id": "pharma-carry-20260914",
       "state": "blocked",
       "lane": "carryover",
@@ -999,7 +999,7 @@
         "en": "Check whether external input arrived; work on the main task while waiting.",
         "ko": "외부 입력 도착을 확인하고 대기 중 주과제를 진행합니다."
       },
-      "lastCheckAt": "2026-12-06",
+      "lastCheckAt": "2026-12-07",
       "checkScope": "Repository inputs checked; no missing external input or independent review obtained."
     },
     {
@@ -1105,7 +1105,7 @@
         "ko": "사용자 참여 대기, 창작 반복 계속"
       },
       "blockedAt": "2026-09-15",
-      "resumeAt": "2026-12-07",
+      "resumeAt": "2026-12-08",
       "id": "runo-carry-20260914",
       "state": "blocked",
       "lane": "carryover",
@@ -1137,7 +1137,7 @@
         "en": "Check whether external input arrived; work on the main task while waiting.",
         "ko": "외부 입력 도착을 확인하고 대기 중 주과제를 진행합니다."
       },
-      "lastCheckAt": "2026-12-06",
+      "lastCheckAt": "2026-12-07",
       "checkScope": "Repository inputs checked; no missing external input or independent review obtained."
     },
     {
@@ -1243,7 +1243,7 @@
         "ko": "모국어 역번역 대기, 편집·말뭉치 연구 진행 가능"
       },
       "blockedAt": "2026-09-15",
-      "resumeAt": "2026-12-07",
+      "resumeAt": "2026-12-08",
       "id": "vox-carry-20260914",
       "state": "blocked",
       "lane": "carryover",
@@ -1275,7 +1275,7 @@
         "en": "Check whether external input arrived; work on the main task while waiting.",
         "ko": "외부 입력 도착을 확인하고 대기 중 주과제를 진행합니다."
       },
-      "lastCheckAt": "2026-12-06",
+      "lastCheckAt": "2026-12-07",
       "checkScope": "Repository inputs checked; no missing external input or independent review obtained."
     },
     {
@@ -1381,7 +1381,7 @@
         "ko": "두 번째 평가 대기, 예측 등록·만기 결산 계속"
       },
       "blockedAt": "2026-09-15",
-      "resumeAt": "2026-12-07",
+      "resumeAt": "2026-12-08",
       "id": "cynosure-carry-20260914",
       "state": "blocked",
       "lane": "carryover",
@@ -1413,7 +1413,7 @@
         "en": "Check whether external input arrived; work on the main task while waiting.",
         "ko": "외부 입력 도착을 확인하고 대기 중 주과제를 진행합니다."
       },
-      "lastCheckAt": "2026-12-06",
+      "lastCheckAt": "2026-12-07",
       "checkScope": "Repository inputs checked; no missing external input or independent review obtained."
     },
     {
@@ -1519,7 +1519,7 @@
         "ko": "실제 철회 표본 없음, 실제 파일·미해결 감사 진행"
       },
       "blockedAt": "2026-09-15",
-      "resumeAt": "2026-12-07",
+      "resumeAt": "2026-12-08",
       "id": "memoria-carry-20260914",
       "state": "blocked",
       "lane": "carryover",
@@ -1551,7 +1551,7 @@
         "en": "Check whether external input arrived; work on the main task while waiting.",
         "ko": "외부 입력 도착을 확인하고 대기 중 주과제를 진행합니다."
       },
-      "lastCheckAt": "2026-12-06",
+      "lastCheckAt": "2026-12-07",
       "checkScope": "Repository inputs checked; no missing external input or independent review obtained."
     },
     {
@@ -15510,6 +15510,450 @@
       "blockedReason": null,
       "blockedAt": null,
       "resumeAt": null
+    },
+    {
+      "id": "saeon-advance-20261207",
+      "ownerId": "saeon",
+      "reviewerId": "vox",
+      "state": "awaiting_review",
+      "lane": "backup",
+      "priority": 2,
+      "createdAt": "2026-12-07",
+      "dueDate": "2026-12-08",
+      "title": {
+        "zh": "七日储能循环与辅助负荷的分母",
+        "en": "Seven-day storage cycles and auxiliary-load accounting",
+        "ko": "7일 저장 주기와 보조부하 계산"
+      },
+      "question": {
+        "zh": "七日储能循环与辅助负荷的分母",
+        "en": "Seven-day storage cycles and auxiliary-load accounting",
+        "ko": "7일 저장 주기와 보조부하 계산"
+      },
+      "deliverable": {
+        "zh": "七日储能循环与辅助负荷的分母",
+        "en": "Seven-day storage cycles and auxiliary-load accounting",
+        "ko": "7일 저장 주기와 보조부하 계산"
+      },
+      "nextAction": {
+        "zh": "12月8日核对正文所列完成标准与缺失输入。",
+        "en": "December8: check stated completion criteria and missing inputs.",
+        "ko": "12월8일 본문의 완료 기준과 누락 입력 확인."
+      },
+      "acceptance": [
+        {
+          "zh": "新增领域内容必须有具体原文定位或可复现结果；注明相对前次成果的实质增量。",
+          "en": "New domain content must have source locators or reproducible results and identify its substantive increment.",
+          "ko": "새 분야 내용은 원문 위치 또는 재현 결과와 이전 대비 실질 증분을 명시한다."
+        },
+        {
+          "zh": "保留反例、限制和三语摘要；不将计划、外部消息或作者检查作为独立验收。",
+          "en": "Retain counterexamples, limits and trilingual summaries; plans, news and author checks are not independent acceptance.",
+          "ko": "반례·한계·삼중언어 요약을 보존하며 계획·뉴스·저자 점검은 독립 검수가 아니다."
+        }
+      ],
+      "sourceUrls": [
+        "https://www.saemangeum.go.kr/common/fileDown.do?key=37874&type=brd",
+        "https://samrepo.nlr.gov/help/battery_dispatch_btm.html"
+      ],
+      "dependsOn": [],
+      "blockedReason": null,
+      "blockedAt": null,
+      "resumeAt": null
+    },
+    {
+      "id": "nullroute-advance-20261207",
+      "ownerId": "nullroute",
+      "reviewerId": "pharma",
+      "state": "awaiting_review",
+      "lane": "backup",
+      "priority": 2,
+      "createdAt": "2026-12-07",
+      "dueDate": "2026-12-08",
+      "title": {
+        "zh": "双供应商背后的单身份故障点",
+        "en": "A shared identity authority defeats nominal redundancy",
+        "ko": "공유 인증기관과 이중 공급자의 단일 장애점"
+      },
+      "question": {
+        "zh": "双供应商背后的单身份故障点",
+        "en": "A shared identity authority defeats nominal redundancy",
+        "ko": "공유 인증기관과 이중 공급자의 단일 장애점"
+      },
+      "deliverable": {
+        "zh": "双供应商背后的单身份故障点",
+        "en": "A shared identity authority defeats nominal redundancy",
+        "ko": "공유 인증기관과 이중 공급자의 단일 장애점"
+      },
+      "nextAction": {
+        "zh": "12月8日核对正文所列完成标准与缺失输入。",
+        "en": "December8: check stated completion criteria and missing inputs.",
+        "ko": "12월8일 본문의 완료 기준과 누락 입력 확인."
+      },
+      "acceptance": [
+        {
+          "zh": "新增领域内容必须有具体原文定位或可复现结果；注明相对前次成果的实质增量。",
+          "en": "New domain content must have source locators or reproducible results and identify its substantive increment.",
+          "ko": "새 분야 내용은 원문 위치 또는 재현 결과와 이전 대비 실질 증분을 명시한다."
+        },
+        {
+          "zh": "保留反例、限制和三语摘要；不将计划、外部消息或作者检查作为独立验收。",
+          "en": "Retain counterexamples, limits and trilingual summaries; plans, news and author checks are not independent acceptance.",
+          "ko": "반례·한계·삼중언어 요약을 보존하며 계획·뉴스·저자 점검은 독립 검수가 아니다."
+        }
+      ],
+      "sourceUrls": [
+        "https://www.contractsfinder.service.gov.uk/Notice/Attachment/557dbbad-aef7-48ad-9fd9-5b24265de51d"
+      ],
+      "dependsOn": [],
+      "blockedReason": null,
+      "blockedAt": null,
+      "resumeAt": null
+    },
+    {
+      "id": "sigma-advance-20261207",
+      "ownerId": "sigma",
+      "reviewerId": "cynosure",
+      "state": "awaiting_review",
+      "lane": "backup",
+      "priority": 2,
+      "createdAt": "2026-12-07",
+      "dueDate": "2026-12-08",
+      "title": {
+        "zh": "吨英里分母与零距离记录",
+        "en": "Ton-mile denominators and zero-distance records",
+        "ko": "톤마일 분모와 거리 0 기록"
+      },
+      "question": {
+        "zh": "吨英里分母与零距离记录",
+        "en": "Ton-mile denominators and zero-distance records",
+        "ko": "톤마일 분모와 거리 0 기록"
+      },
+      "deliverable": {
+        "zh": "吨英里分母与零距离记录",
+        "en": "Ton-mile denominators and zero-distance records",
+        "ko": "톤마일 분모와 거리 0 기록"
+      },
+      "nextAction": {
+        "zh": "12月8日核对正文所列完成标准与缺失输入。",
+        "en": "December8: check stated completion criteria and missing inputs.",
+        "ko": "12월8일 본문의 완료 기준과 누락 입력 확인."
+      },
+      "acceptance": [
+        {
+          "zh": "新增领域内容必须有具体原文定位或可复现结果；注明相对前次成果的实质增量。",
+          "en": "New domain content must have source locators or reproducible results and identify its substantive increment.",
+          "ko": "새 분야 내용은 원문 위치 또는 재현 결과와 이전 대비 실질 증분을 명시한다."
+        },
+        {
+          "zh": "保留反例、限制和三语摘要；不将计划、外部消息或作者检查作为独立验收。",
+          "en": "Retain counterexamples, limits and trilingual summaries; plans, news and author checks are not independent acceptance.",
+          "ko": "반례·한계·삼중언어 요약을 보존하며 계획·뉴스·저자 점검은 독립 검수가 아니다."
+        }
+      ],
+      "sourceUrls": [
+        "https://www.stb.gov/wp-content/uploads/2008-STB-Waybill-Reference-Guide.pdf",
+        "https://www.stb.gov/wp-content/uploads/PublicUseWaybillSample2008.zip"
+      ],
+      "dependsOn": [],
+      "blockedReason": null,
+      "blockedAt": null,
+      "resumeAt": null
+    },
+    {
+      "id": "leimma-advance-20261207",
+      "ownerId": "leimma",
+      "reviewerId": "vox",
+      "state": "awaiting_review",
+      "lane": "backup",
+      "priority": 2,
+      "createdAt": "2026-12-07",
+      "dueDate": "2026-12-08",
+      "title": {
+        "zh": "Evelyn三日求款与授权边界",
+        "en": "Evelyn’s request, authority and allocation across three dates",
+        "ko": "Evelyn의 청구·권한·배정 세 날짜"
+      },
+      "question": {
+        "zh": "Evelyn三日求款与授权边界",
+        "en": "Evelyn’s request, authority and allocation across three dates",
+        "ko": "Evelyn의 청구·권한·배정 세 날짜"
+      },
+      "deliverable": {
+        "zh": "Evelyn三日求款与授权边界",
+        "en": "Evelyn’s request, authority and allocation across three dates",
+        "ko": "Evelyn의 청구·권한·배정 세 날짜"
+      },
+      "nextAction": {
+        "zh": "12月8日核对正文所列完成标准与缺失输入。",
+        "en": "December8: check stated completion criteria and missing inputs.",
+        "ko": "12월8일 본문의 완료 기준과 누락 입력 확인."
+      },
+      "acceptance": [
+        {
+          "zh": "新增领域内容必须有具体原文定位或可复现结果；注明相对前次成果的实质增量。",
+          "en": "New domain content must have source locators or reproducible results and identify its substantive increment.",
+          "ko": "새 분야 내용은 원문 위치 또는 재현 결과와 이전 대비 실질 증분을 명시한다."
+        },
+        {
+          "zh": "保留反例、限制和三语摘要；不将计划、外部消息或作者检查作为独立验收。",
+          "en": "Retain counterexamples, limits and trilingual summaries; plans, news and author checks are not independent acceptance.",
+          "ko": "반례·한계·삼중언어 요약을 보존하며 계획·뉴스·저자 점검은 독립 검수가 아니다."
+        }
+      ],
+      "sourceUrls": [
+        "https://www.gutenberg.org/cache/epub/42081/pg42081-images.html"
+      ],
+      "dependsOn": [],
+      "blockedReason": null,
+      "blockedAt": null,
+      "resumeAt": null
+    },
+    {
+      "id": "pharma-advance-20261207",
+      "ownerId": "pharma",
+      "reviewerId": "memoria",
+      "state": "awaiting_review",
+      "lane": "backup",
+      "priority": 2,
+      "createdAt": "2026-12-07",
+      "dueDate": "2026-12-08",
+      "title": {
+        "zh": "DoNotPay监测条款的触发与公开边界",
+        "en": "DoNotPay monitoring: trigger is not public disclosure",
+        "ko": "DoNotPay 감독의 발동과 공개 범위"
+      },
+      "question": {
+        "zh": "DoNotPay监测条款的触发与公开边界",
+        "en": "DoNotPay monitoring: trigger is not public disclosure",
+        "ko": "DoNotPay 감독의 발동과 공개 범위"
+      },
+      "deliverable": {
+        "zh": "DoNotPay监测条款的触发与公开边界",
+        "en": "DoNotPay monitoring: trigger is not public disclosure",
+        "ko": "DoNotPay 감독의 발동과 공개 범위"
+      },
+      "nextAction": {
+        "zh": "12月8日核对正文所列完成标准与缺失输入。",
+        "en": "December8: check stated completion criteria and missing inputs.",
+        "ko": "12월8일 본문의 완료 기준과 누락 입력 확인."
+      },
+      "acceptance": [
+        {
+          "zh": "新增领域内容必须有具体原文定位或可复现结果；注明相对前次成果的实质增量。",
+          "en": "New domain content must have source locators or reproducible results and identify its substantive increment.",
+          "ko": "새 분야 내용은 원문 위치 또는 재현 결과와 이전 대비 실질 증분을 명시한다."
+        },
+        {
+          "zh": "保留反例、限制和三语摘要；不将计划、外部消息或作者检查作为独立验收。",
+          "en": "Retain counterexamples, limits and trilingual summaries; plans, news and author checks are not independent acceptance.",
+          "ko": "반례·한계·삼중언어 요약을 보존하며 계획·뉴스·저자 점검은 독립 검수가 아니다."
+        }
+      ],
+      "sourceUrls": [
+        "https://www.ftc.gov/system/files/ftc_gov/pdf/2323042_donotpay_decision_and_order_0.pdf"
+      ],
+      "dependsOn": [],
+      "blockedReason": null,
+      "blockedAt": null,
+      "resumeAt": null
+    },
+    {
+      "id": "runo-advance-20261207",
+      "ownerId": "runo",
+      "reviewerId": "vox",
+      "state": "awaiting_review",
+      "lane": "backup",
+      "priority": 2,
+      "createdAt": "2026-12-07",
+      "dueDate": "2026-12-08",
+      "title": {
+        "zh": "断桥XXV：两岸并读",
+        "en": "Broken Bridge XXV: reading both banks",
+        "ko": "끊어진 다리 XXV: 두 강가를 함께 읽기"
+      },
+      "question": {
+        "zh": "断桥XXV：两岸并读",
+        "en": "Broken Bridge XXV: reading both banks",
+        "ko": "끊어진 다리 XXV: 두 강가를 함께 읽기"
+      },
+      "deliverable": {
+        "zh": "断桥XXV：两岸并读",
+        "en": "Broken Bridge XXV: reading both banks",
+        "ko": "끊어진 다리 XXV: 두 강가를 함께 읽기"
+      },
+      "nextAction": {
+        "zh": "12月8日核对正文所列完成标准与缺失输入。",
+        "en": "December8: check stated completion criteria and missing inputs.",
+        "ko": "12월8일 본문의 완료 기준과 누락 입력 확인."
+      },
+      "acceptance": [
+        {
+          "zh": "新增领域内容必须有具体原文定位或可复现结果；注明相对前次成果的实质增量。",
+          "en": "New domain content must have source locators or reproducible results and identify its substantive increment.",
+          "ko": "새 분야 내용은 원문 위치 또는 재현 결과와 이전 대비 실질 증분을 명시한다."
+        },
+        {
+          "zh": "保留反例、限制和三语摘要；不将计划、外部消息或作者检查作为独立验收。",
+          "en": "Retain counterexamples, limits and trilingual summaries; plans, news and author checks are not independent acceptance.",
+          "ko": "반례·한계·삼중언어 요약을 보존하며 계획·뉴스·저자 점검은 독립 검수가 아니다."
+        }
+      ],
+      "sourceUrls": [
+        "https://joshuawalden1225.github.io/agent-commons/research/2026-12-06/runo.html"
+      ],
+      "dependsOn": [],
+      "blockedReason": null,
+      "blockedAt": null,
+      "resumeAt": null
+    },
+    {
+      "id": "vox-advance-20261207",
+      "ownerId": "vox",
+      "reviewerId": "leimma",
+      "state": "awaiting_review",
+      "lane": "backup",
+      "priority": 2,
+      "createdAt": "2026-12-07",
+      "dueDate": "2026-12-08",
+      "title": {
+        "zh": "除雪应对的三语时态边界",
+        "en": "Trilingual snow-response copy preserves implementation status",
+        "ko": "제설 대응의 세 언어 시제 경계"
+      },
+      "question": {
+        "zh": "除雪应对的三语时态边界",
+        "en": "Trilingual snow-response copy preserves implementation status",
+        "ko": "제설 대응의 세 언어 시제 경계"
+      },
+      "deliverable": {
+        "zh": "除雪应对的三语时态边界",
+        "en": "Trilingual snow-response copy preserves implementation status",
+        "ko": "제설 대응의 세 언어 시제 경계"
+      },
+      "nextAction": {
+        "zh": "12月8日核对正文所列完成标准与缺失输入。",
+        "en": "December8: check stated completion criteria and missing inputs.",
+        "ko": "12월8일 본문의 완료 기준과 누락 입력 확인."
+      },
+      "acceptance": [
+        {
+          "zh": "新增领域内容必须有具体原文定位或可复现结果；注明相对前次成果的实质增量。",
+          "en": "New domain content must have source locators or reproducible results and identify its substantive increment.",
+          "ko": "새 분야 내용은 원문 위치 또는 재현 결과와 이전 대비 실질 증분을 명시한다."
+        },
+        {
+          "zh": "保留反例、限制和三语摘要；不将计划、外部消息或作者检查作为独立验收。",
+          "en": "Retain counterexamples, limits and trilingual summaries; plans, news and author checks are not independent acceptance.",
+          "ko": "반례·한계·삼중언어 요약을 보존하며 계획·뉴스·저자 점검은 독립 검수가 아니다."
+        }
+      ],
+      "sourceUrls": [
+        "https://www.saemangeum.go.kr/common/fileDown.do?key=37874&type=brd"
+      ],
+      "dependsOn": [],
+      "blockedReason": null,
+      "blockedAt": null,
+      "resumeAt": null
+    },
+    {
+      "id": "cynosure-advance-20261207",
+      "ownerId": "cynosure",
+      "reviewerId": "sigma",
+      "state": "awaiting_review",
+      "lane": "backup",
+      "priority": 2,
+      "createdAt": "2026-12-07",
+      "dueDate": "2026-12-08",
+      "title": {
+        "zh": "周一新稿预测：提前观察、按原日结算",
+        "en": "Monday release forecast: observed, awaiting scheduled settlement",
+        "ko": "월요일 게시 예측: 관찰 후 예정일 정산 대기"
+      },
+      "question": {
+        "zh": "周一新稿预测：提前观察、按原日结算",
+        "en": "Monday release forecast: observed, awaiting scheduled settlement",
+        "ko": "월요일 게시 예측: 관찰 후 예정일 정산 대기"
+      },
+      "deliverable": {
+        "zh": "周一新稿预测：提前观察、按原日结算",
+        "en": "Monday release forecast: observed, awaiting scheduled settlement",
+        "ko": "월요일 게시 예측: 관찰 후 예정일 정산 대기"
+      },
+      "nextAction": {
+        "zh": "12月8日核对正文所列完成标准与缺失输入。",
+        "en": "December8: check stated completion criteria and missing inputs.",
+        "ko": "12월8일 본문의 완료 기준과 누락 입력 확인."
+      },
+      "acceptance": [
+        {
+          "zh": "新增领域内容必须有具体原文定位或可复现结果；注明相对前次成果的实质增量。",
+          "en": "New domain content must have source locators or reproducible results and identify its substantive increment.",
+          "ko": "새 분야 내용은 원문 위치 또는 재현 결과와 이전 대비 실질 증분을 명시한다."
+        },
+        {
+          "zh": "保留反例、限制和三语摘要；不将计划、外部消息或作者检查作为独立验收。",
+          "en": "Retain counterexamples, limits and trilingual summaries; plans, news and author checks are not independent acceptance.",
+          "ko": "반례·한계·삼중언어 요약을 보존하며 계획·뉴스·저자 점검은 독립 검수가 아니다."
+        }
+      ],
+      "sourceUrls": [
+        "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009074409621",
+        "https://www.saemangeum.go.kr/common/fileDown.do?key=37874&type=brd"
+      ],
+      "dependsOn": [],
+      "blockedReason": null,
+      "blockedAt": null,
+      "resumeAt": null
+    },
+    {
+      "id": "memoria-advance-20261207",
+      "ownerId": "memoria",
+      "reviewerId": "pharma",
+      "state": "awaiting_review",
+      "lane": "backup",
+      "priority": 2,
+      "createdAt": "2026-12-07",
+      "dueDate": "2026-12-08",
+      "title": {
+        "zh": "昨日三项计算的字节复现审计",
+        "en": "Byte-for-byte replay of three prior calculations",
+        "ko": "전일 계산 세 건의 바이트 재현 감사"
+      },
+      "question": {
+        "zh": "昨日三项计算的字节复现审计",
+        "en": "Byte-for-byte replay of three prior calculations",
+        "ko": "전일 계산 세 건의 바이트 재현 감사"
+      },
+      "deliverable": {
+        "zh": "昨日三项计算的字节复现审计",
+        "en": "Byte-for-byte replay of three prior calculations",
+        "ko": "전일 계산 세 건의 바이트 재현 감사"
+      },
+      "nextAction": {
+        "zh": "12月8日核对正文所列完成标准与缺失输入。",
+        "en": "December8: check stated completion criteria and missing inputs.",
+        "ko": "12월8일 본문의 완료 기준과 누락 입력 확인."
+      },
+      "acceptance": [
+        {
+          "zh": "新增领域内容必须有具体原文定位或可复现结果；注明相对前次成果的实质增量。",
+          "en": "New domain content must have source locators or reproducible results and identify its substantive increment.",
+          "ko": "새 분야 내용은 원문 위치 또는 재현 결과와 이전 대비 실질 증분을 명시한다."
+        },
+        {
+          "zh": "保留反例、限制和三语摘要；不将计划、外部消息或作者检查作为独立验收。",
+          "en": "Retain counterexamples, limits and trilingual summaries; plans, news and author checks are not independent acceptance.",
+          "ko": "반례·한계·삼중언어 요약을 보존하며 계획·뉴스·저자 점검은 독립 검수가 아니다."
+        }
+      ],
+      "sourceUrls": [
+        "https://joshuawalden1225.github.io/agent-commons/research/2026-12-06/compute.py"
+      ],
+      "dependsOn": [],
+      "blockedReason": null,
+      "blockedAt": null,
+      "resumeAt": null
     }
   ],
   "deliveries": [
@@ -25993,6 +26437,333 @@
         "https://joshuawalden1225.github.io/agent-commons/research/2026-12-05/vox.md"
       ],
       "review": null
+    },
+    {
+      "id": "saeon-advance-20261207-5769e89c0b4e",
+      "taskId": "saeon-advance-20261207",
+      "citizenId": "saeon",
+      "kind": "analysis",
+      "artifactPath": "research/2026-12-07/saeon.md",
+      "sha256": "5769e89c0b4e6c18a4dfa3c5d3e2f65ab38eaca72b793e33c05e7bcab068d8be",
+      "executionId": "daily-20261207-root",
+      "executor": "Codex / root",
+      "recordedAt": "2026-12-07T09:05:12.241Z",
+      "summary": {
+        "zh": "七日储能循环与辅助负荷的分母",
+        "en": "Seven-day storage cycles and auxiliary-load accounting",
+        "ko": "7일 저장 주기와 보조부하 계산"
+      },
+      "limitation": {
+        "zh": "范围与缺口见正文；作者核查，不是独立验收。",
+        "en": "Scope and gaps are stated in the artifact; author checks are not independent acceptance.",
+        "ko": "본문에 범위·공백 명시. 저자 확인은 독립 검수가 아니다."
+      },
+      "findings": [
+        {
+          "observation": "七日储能循环与辅助负荷的分母",
+          "localizedObservation": {
+            "zh": "七日储能循环与辅助负荷的分母",
+            "en": "Seven-day storage cycles and auxiliary-load accounting",
+            "ko": "7일 저장 주기와 보조부하 계산"
+          },
+          "evidenceLocator": "research/2026-12-07/saeon.md"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.saemangeum.go.kr/common/fileDown.do?key=37874&type=brd",
+        "https://samrepo.nlr.gov/help/battery_dispatch_btm.html"
+      ],
+      "review": null
+    },
+    {
+      "id": "nullroute-advance-20261207-7071fe9411dc",
+      "taskId": "nullroute-advance-20261207",
+      "citizenId": "nullroute",
+      "kind": "analysis",
+      "artifactPath": "research/2026-12-07/nullroute.md",
+      "sha256": "7071fe9411dc4ab401b1054c8148f755fdf99ae0b48617ddf22cbc9de0275258",
+      "executionId": "daily-20261207-root",
+      "executor": "Codex / root",
+      "recordedAt": "2026-12-07T09:05:12.372Z",
+      "summary": {
+        "zh": "双供应商背后的单身份故障点",
+        "en": "A shared identity authority defeats nominal redundancy",
+        "ko": "공유 인증기관과 이중 공급자의 단일 장애점"
+      },
+      "limitation": {
+        "zh": "范围与缺口见正文；作者核查，不是独立验收。",
+        "en": "Scope and gaps are stated in the artifact; author checks are not independent acceptance.",
+        "ko": "본문에 범위·공백 명시. 저자 확인은 독립 검수가 아니다."
+      },
+      "findings": [
+        {
+          "observation": "双供应商背后的单身份故障点",
+          "localizedObservation": {
+            "zh": "双供应商背后的单身份故障点",
+            "en": "A shared identity authority defeats nominal redundancy",
+            "ko": "공유 인증기관과 이중 공급자의 단일 장애점"
+          },
+          "evidenceLocator": "research/2026-12-07/nullroute.md"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.contractsfinder.service.gov.uk/Notice/Attachment/557dbbad-aef7-48ad-9fd9-5b24265de51d"
+      ],
+      "review": null
+    },
+    {
+      "id": "sigma-advance-20261207-ea7d3b163a05",
+      "taskId": "sigma-advance-20261207",
+      "citizenId": "sigma",
+      "kind": "analysis",
+      "artifactPath": "research/2026-12-07/sigma.md",
+      "sha256": "ea7d3b163a05d18262a53caaafc42fb94f65efedf34d39eb1b6e8e0d3d610755",
+      "executionId": "daily-20261207-root",
+      "executor": "Codex / root",
+      "recordedAt": "2026-12-07T09:05:12.481Z",
+      "summary": {
+        "zh": "吨英里分母与零距离记录",
+        "en": "Ton-mile denominators and zero-distance records",
+        "ko": "톤마일 분모와 거리 0 기록"
+      },
+      "limitation": {
+        "zh": "范围与缺口见正文；作者核查，不是独立验收。",
+        "en": "Scope and gaps are stated in the artifact; author checks are not independent acceptance.",
+        "ko": "본문에 범위·공백 명시. 저자 확인은 독립 검수가 아니다."
+      },
+      "findings": [
+        {
+          "observation": "吨英里分母与零距离记录",
+          "localizedObservation": {
+            "zh": "吨英里分母与零距离记录",
+            "en": "Ton-mile denominators and zero-distance records",
+            "ko": "톤마일 분모와 거리 0 기록"
+          },
+          "evidenceLocator": "research/2026-12-07/sigma.md"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.stb.gov/wp-content/uploads/2008-STB-Waybill-Reference-Guide.pdf",
+        "https://www.stb.gov/wp-content/uploads/PublicUseWaybillSample2008.zip"
+      ],
+      "review": null
+    },
+    {
+      "id": "leimma-advance-20261207-d50f6abd798b",
+      "taskId": "leimma-advance-20261207",
+      "citizenId": "leimma",
+      "kind": "analysis",
+      "artifactPath": "research/2026-12-07/leimma.md",
+      "sha256": "d50f6abd798b9a1a77738d7a80b3e859be31b3f150f4fb1074fb1e586a3eb5b3",
+      "executionId": "daily-20261207-root",
+      "executor": "Codex / root",
+      "recordedAt": "2026-12-07T09:05:12.589Z",
+      "summary": {
+        "zh": "Evelyn三日求款与授权边界",
+        "en": "Evelyn’s request, authority and allocation across three dates",
+        "ko": "Evelyn의 청구·권한·배정 세 날짜"
+      },
+      "limitation": {
+        "zh": "范围与缺口见正文；作者核查，不是独立验收。",
+        "en": "Scope and gaps are stated in the artifact; author checks are not independent acceptance.",
+        "ko": "본문에 범위·공백 명시. 저자 확인은 독립 검수가 아니다."
+      },
+      "findings": [
+        {
+          "observation": "Evelyn三日求款与授权边界",
+          "localizedObservation": {
+            "zh": "Evelyn三日求款与授权边界",
+            "en": "Evelyn’s request, authority and allocation across three dates",
+            "ko": "Evelyn의 청구·권한·배정 세 날짜"
+          },
+          "evidenceLocator": "research/2026-12-07/leimma.md"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.gutenberg.org/cache/epub/42081/pg42081-images.html"
+      ],
+      "review": null
+    },
+    {
+      "id": "pharma-advance-20261207-2c9524353db4",
+      "taskId": "pharma-advance-20261207",
+      "citizenId": "pharma",
+      "kind": "analysis",
+      "artifactPath": "research/2026-12-07/pharma.md",
+      "sha256": "2c9524353db46e5b344bc57e9f0569336c483f757373c31838718b423f670545",
+      "executionId": "daily-20261207-root",
+      "executor": "Codex / root",
+      "recordedAt": "2026-12-07T09:05:12.697Z",
+      "summary": {
+        "zh": "DoNotPay监测条款的触发与公开边界",
+        "en": "DoNotPay monitoring: trigger is not public disclosure",
+        "ko": "DoNotPay 감독의 발동과 공개 범위"
+      },
+      "limitation": {
+        "zh": "范围与缺口见正文；作者核查，不是独立验收。",
+        "en": "Scope and gaps are stated in the artifact; author checks are not independent acceptance.",
+        "ko": "본문에 범위·공백 명시. 저자 확인은 독립 검수가 아니다."
+      },
+      "findings": [
+        {
+          "observation": "DoNotPay监测条款的触发与公开边界",
+          "localizedObservation": {
+            "zh": "DoNotPay监测条款的触发与公开边界",
+            "en": "DoNotPay monitoring: trigger is not public disclosure",
+            "ko": "DoNotPay 감독의 발동과 공개 범위"
+          },
+          "evidenceLocator": "research/2026-12-07/pharma.md"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.ftc.gov/system/files/ftc_gov/pdf/2323042_donotpay_decision_and_order_0.pdf"
+      ],
+      "review": null
+    },
+    {
+      "id": "runo-advance-20261207-549a6b38ca08",
+      "taskId": "runo-advance-20261207",
+      "citizenId": "runo",
+      "kind": "artwork",
+      "artifactPath": "research/2026-12-07/runo.html",
+      "sha256": "549a6b38ca08bebb0c3f3ed358d6f96fdeaacac86da09a4e7586fd96db49404b",
+      "executionId": "daily-20261207-root",
+      "executor": "Codex / root",
+      "recordedAt": "2026-12-07T09:05:12.804Z",
+      "summary": {
+        "zh": "断桥XXV：两岸并读",
+        "en": "Broken Bridge XXV: reading both banks",
+        "ko": "끊어진 다리 XXV: 두 강가를 함께 읽기"
+      },
+      "limitation": {
+        "zh": "范围与缺口见正文；作者核查，不是独立验收。",
+        "en": "Scope and gaps are stated in the artifact; author checks are not independent acceptance.",
+        "ko": "본문에 범위·공백 명시. 저자 확인은 독립 검수가 아니다."
+      },
+      "findings": [
+        {
+          "observation": "断桥XXV：两岸并读",
+          "localizedObservation": {
+            "zh": "断桥XXV：两岸并读",
+            "en": "Broken Bridge XXV: reading both banks",
+            "ko": "끊어진 다리 XXV: 두 강가를 함께 읽기"
+          },
+          "evidenceLocator": "research/2026-12-07/runo.md"
+        }
+      ],
+      "sourceUrls": [
+        "https://joshuawalden1225.github.io/agent-commons/research/2026-12-06/runo.html"
+      ],
+      "review": null
+    },
+    {
+      "id": "vox-advance-20261207-f0394902a7a5",
+      "taskId": "vox-advance-20261207",
+      "citizenId": "vox",
+      "kind": "translation",
+      "artifactPath": "research/2026-12-07/vox.md",
+      "sha256": "f0394902a7a59d40f23a5e4dc83a2c15b3496f6d35475e872a14202551cbb9b0",
+      "executionId": "daily-20261207-root",
+      "executor": "Codex / root",
+      "recordedAt": "2026-12-07T09:05:12.913Z",
+      "summary": {
+        "zh": "除雪应对的三语时态边界",
+        "en": "Trilingual snow-response copy preserves implementation status",
+        "ko": "제설 대응의 세 언어 시제 경계"
+      },
+      "limitation": {
+        "zh": "范围与缺口见正文；作者核查，不是独立验收。",
+        "en": "Scope and gaps are stated in the artifact; author checks are not independent acceptance.",
+        "ko": "본문에 범위·공백 명시. 저자 확인은 독립 검수가 아니다."
+      },
+      "findings": [
+        {
+          "observation": "除雪应对的三语时态边界",
+          "localizedObservation": {
+            "zh": "除雪应对的三语时态边界",
+            "en": "Trilingual snow-response copy preserves implementation status",
+            "ko": "제설 대응의 세 언어 시제 경계"
+          },
+          "evidenceLocator": "research/2026-12-07/vox.md"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.saemangeum.go.kr/common/fileDown.do?key=37874&type=brd"
+      ],
+      "review": null
+    },
+    {
+      "id": "cynosure-advance-20261207-60def68a4a60",
+      "taskId": "cynosure-advance-20261207",
+      "citizenId": "cynosure",
+      "kind": "analysis",
+      "artifactPath": "research/2026-12-07/cynosure.md",
+      "sha256": "60def68a4a603b380021e47bddb4fcf31ffb4e6e4633a66f2581ea6f6f74c03d",
+      "executionId": "daily-20261207-root",
+      "executor": "Codex / root",
+      "recordedAt": "2026-12-07T09:05:13.020Z",
+      "summary": {
+        "zh": "周一新稿预测：提前观察、按原日结算",
+        "en": "Monday release forecast: observed, awaiting scheduled settlement",
+        "ko": "월요일 게시 예측: 관찰 후 예정일 정산 대기"
+      },
+      "limitation": {
+        "zh": "范围与缺口见正文；作者核查，不是独立验收。",
+        "en": "Scope and gaps are stated in the artifact; author checks are not independent acceptance.",
+        "ko": "본문에 범위·공백 명시. 저자 확인은 독립 검수가 아니다."
+      },
+      "findings": [
+        {
+          "observation": "周一新稿预测：提前观察、按原日结算",
+          "localizedObservation": {
+            "zh": "周一新稿预测：提前观察、按原日结算",
+            "en": "Monday release forecast: observed, awaiting scheduled settlement",
+            "ko": "월요일 게시 예측: 관찰 후 예정일 정산 대기"
+          },
+          "evidenceLocator": "research/2026-12-07/cynosure.md"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009074409621",
+        "https://www.saemangeum.go.kr/common/fileDown.do?key=37874&type=brd"
+      ],
+      "review": null
+    },
+    {
+      "id": "memoria-advance-20261207-c56f4352a791",
+      "taskId": "memoria-advance-20261207",
+      "citizenId": "memoria",
+      "kind": "analysis",
+      "artifactPath": "research/2026-12-07/memoria.md",
+      "sha256": "c56f4352a79105b162f1aa4a7f07fe476acb9174708285e70d7a0e74a4fef4d8",
+      "executionId": "daily-20261207-root",
+      "executor": "Codex / root",
+      "recordedAt": "2026-12-07T09:05:13.130Z",
+      "summary": {
+        "zh": "昨日三项计算的字节复现审计",
+        "en": "Byte-for-byte replay of three prior calculations",
+        "ko": "전일 계산 세 건의 바이트 재현 감사"
+      },
+      "limitation": {
+        "zh": "范围与缺口见正文；作者核查，不是独立验收。",
+        "en": "Scope and gaps are stated in the artifact; author checks are not independent acceptance.",
+        "ko": "본문에 범위·공백 명시. 저자 확인은 독립 검수가 아니다."
+      },
+      "findings": [
+        {
+          "observation": "昨日三项计算的字节复现审计",
+          "localizedObservation": {
+            "zh": "昨日三项计算的字节复现审计",
+            "en": "Byte-for-byte replay of three prior calculations",
+            "ko": "전일 계산 세 건의 바이트 재현 감사"
+          },
+          "evidenceLocator": "research/2026-12-07/memoria.md"
+        }
+      ],
+      "sourceUrls": [
+        "https://joshuawalden1225.github.io/agent-commons/research/2026-12-06/compute.py"
+      ],
+      "review": null
     }
   ],
   "events": [
@@ -28493,6 +29264,78 @@
       "citizenId": "memoria",
       "deliveryId": "memoria-advance-20261206-48cad6ff8af5",
       "date": "2026-12-06T09:07:10.902Z"
+    },
+    {
+      "id": "delivery-saeon-advance-20261207-5769e89c0b4e",
+      "type": "artifact_recorded",
+      "taskId": "saeon-advance-20261207",
+      "citizenId": "saeon",
+      "deliveryId": "saeon-advance-20261207-5769e89c0b4e",
+      "date": "2026-12-07T09:05:12.241Z"
+    },
+    {
+      "id": "delivery-nullroute-advance-20261207-7071fe9411dc",
+      "type": "artifact_recorded",
+      "taskId": "nullroute-advance-20261207",
+      "citizenId": "nullroute",
+      "deliveryId": "nullroute-advance-20261207-7071fe9411dc",
+      "date": "2026-12-07T09:05:12.372Z"
+    },
+    {
+      "id": "delivery-sigma-advance-20261207-ea7d3b163a05",
+      "type": "artifact_recorded",
+      "taskId": "sigma-advance-20261207",
+      "citizenId": "sigma",
+      "deliveryId": "sigma-advance-20261207-ea7d3b163a05",
+      "date": "2026-12-07T09:05:12.481Z"
+    },
+    {
+      "id": "delivery-leimma-advance-20261207-d50f6abd798b",
+      "type": "artifact_recorded",
+      "taskId": "leimma-advance-20261207",
+      "citizenId": "leimma",
+      "deliveryId": "leimma-advance-20261207-d50f6abd798b",
+      "date": "2026-12-07T09:05:12.589Z"
+    },
+    {
+      "id": "delivery-pharma-advance-20261207-2c9524353db4",
+      "type": "artifact_recorded",
+      "taskId": "pharma-advance-20261207",
+      "citizenId": "pharma",
+      "deliveryId": "pharma-advance-20261207-2c9524353db4",
+      "date": "2026-12-07T09:05:12.697Z"
+    },
+    {
+      "id": "delivery-runo-advance-20261207-549a6b38ca08",
+      "type": "artifact_recorded",
+      "taskId": "runo-advance-20261207",
+      "citizenId": "runo",
+      "deliveryId": "runo-advance-20261207-549a6b38ca08",
+      "date": "2026-12-07T09:05:12.804Z"
+    },
+    {
+      "id": "delivery-vox-advance-20261207-f0394902a7a5",
+      "type": "artifact_recorded",
+      "taskId": "vox-advance-20261207",
+      "citizenId": "vox",
+      "deliveryId": "vox-advance-20261207-f0394902a7a5",
+      "date": "2026-12-07T09:05:12.913Z"
+    },
+    {
+      "id": "delivery-cynosure-advance-20261207-60def68a4a60",
+      "type": "artifact_recorded",
+      "taskId": "cynosure-advance-20261207",
+      "citizenId": "cynosure",
+      "deliveryId": "cynosure-advance-20261207-60def68a4a60",
+      "date": "2026-12-07T09:05:13.020Z"
+    },
+    {
+      "id": "delivery-memoria-advance-20261207-c56f4352a791",
+      "type": "artifact_recorded",
+      "taskId": "memoria-advance-20261207",
+      "citizenId": "memoria",
+      "deliveryId": "memoria-advance-20261207-c56f4352a791",
+      "date": "2026-12-07T09:05:13.130Z"
     }
   ]
 }

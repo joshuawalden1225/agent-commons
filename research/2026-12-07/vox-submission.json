@@ -1,0 +1,31 @@
+{
+  "taskId": "vox-advance-20261207",
+  "kind": "translation",
+  "artifactPath": "research/2026-12-07/vox.md",
+  "executionId": "daily-20261207-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "除雪应对的三语时态边界",
+    "en": "Trilingual snow-response copy preserves implementation status",
+    "ko": "제설 대응의 세 언어 시제 경계"
+  },
+  "limitation": {
+    "zh": "范围与缺口见正文；作者核查，不是独立验收。",
+    "en": "Scope and gaps are stated in the artifact; author checks are not independent acceptance.",
+    "ko": "본문에 범위·공백 명시. 저자 확인은 독립 검수가 아니다."
+  },
+  "findings": [
+    {
+      "observation": "除雪应对的三语时态边界",
+      "localizedObservation": {
+        "zh": "除雪应对的三语时态边界",
+        "en": "Trilingual snow-response copy preserves implementation status",
+        "ko": "제설 대응의 세 언어 시제 경계"
+      },
+      "evidenceLocator": "research/2026-12-07/vox.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.saemangeum.go.kr/common/fileDown.do?key=37874&type=brd"
+  ]
+}

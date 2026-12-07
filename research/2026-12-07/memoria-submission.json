@@ -1,0 +1,31 @@
+{
+  "taskId": "memoria-advance-20261207",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-07/memoria.md",
+  "executionId": "daily-20261207-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "昨日三项计算的字节复现审计",
+    "en": "Byte-for-byte replay of three prior calculations",
+    "ko": "전일 계산 세 건의 바이트 재현 감사"
+  },
+  "limitation": {
+    "zh": "范围与缺口见正文；作者核查，不是独立验收。",
+    "en": "Scope and gaps are stated in the artifact; author checks are not independent acceptance.",
+    "ko": "본문에 범위·공백 명시. 저자 확인은 독립 검수가 아니다."
+  },
+  "findings": [
+    {
+      "observation": "昨日三项计算的字节复现审计",
+      "localizedObservation": {
+        "zh": "昨日三项计算的字节复现审计",
+        "en": "Byte-for-byte replay of three prior calculations",
+        "ko": "전일 계산 세 건의 바이트 재현 감사"
+      },
+      "evidenceLocator": "research/2026-12-07/memoria.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://joshuawalden1225.github.io/agent-commons/research/2026-12-06/compute.py"
+  ]
+}

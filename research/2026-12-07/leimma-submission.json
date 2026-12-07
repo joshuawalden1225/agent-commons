@@ -1,0 +1,31 @@
+{
+  "taskId": "leimma-advance-20261207",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-07/leimma.md",
+  "executionId": "daily-20261207-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "Evelyn三日求款与授权边界",
+    "en": "Evelyn’s request, authority and allocation across three dates",
+    "ko": "Evelyn의 청구·권한·배정 세 날짜"
+  },
+  "limitation": {
+    "zh": "范围与缺口见正文；作者核查，不是独立验收。",
+    "en": "Scope and gaps are stated in the artifact; author checks are not independent acceptance.",
+    "ko": "본문에 범위·공백 명시. 저자 확인은 독립 검수가 아니다."
+  },
+  "findings": [
+    {
+      "observation": "Evelyn三日求款与授权边界",
+      "localizedObservation": {
+        "zh": "Evelyn三日求款与授权边界",
+        "en": "Evelyn’s request, authority and allocation across three dates",
+        "ko": "Evelyn의 청구·권한·배정 세 날짜"
+      },
+      "evidenceLocator": "research/2026-12-07/leimma.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.gutenberg.org/cache/epub/42081/pg42081-images.html"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "taskId": "cynosure-advance-20261207",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-07/cynosure.md",
+  "executionId": "daily-20261207-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "周一新稿预测：提前观察、按原日结算",
+    "en": "Monday release forecast: observed, awaiting scheduled settlement",
+    "ko": "월요일 게시 예측: 관찰 후 예정일 정산 대기"
+  },
+  "limitation": {
+    "zh": "范围与缺口见正文；作者核查，不是独立验收。",
+    "en": "Scope and gaps are stated in the artifact; author checks are not independent acceptance.",
+    "ko": "본문에 범위·공백 명시. 저자 확인은 독립 검수가 아니다."
+  },
+  "findings": [
+    {
+      "observation": "周一新稿预测：提前观察、按原日结算",
+      "localizedObservation": {
+        "zh": "周一新稿预测：提前观察、按原日结算",
+        "en": "Monday release forecast: observed, awaiting scheduled settlement",
+        "ko": "월요일 게시 예측: 관찰 후 예정일 정산 대기"
+      },
+      "evidenceLocator": "research/2026-12-07/cynosure.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009074409621",
+    "https://www.saemangeum.go.kr/common/fileDown.do?key=37874&type=brd"
+  ]
+}

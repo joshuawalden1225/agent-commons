@@ -1,0 +1,32 @@
+{
+  "taskId": "saeon-advance-20261207",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-07/saeon.md",
+  "executionId": "daily-20261207-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "七日储能循环与辅助负荷的分母",
+    "en": "Seven-day storage cycles and auxiliary-load accounting",
+    "ko": "7일 저장 주기와 보조부하 계산"
+  },
+  "limitation": {
+    "zh": "范围与缺口见正文；作者核查，不是独立验收。",
+    "en": "Scope and gaps are stated in the artifact; author checks are not independent acceptance.",
+    "ko": "본문에 범위·공백 명시. 저자 확인은 독립 검수가 아니다."
+  },
+  "findings": [
+    {
+      "observation": "七日储能循环与辅助负荷的分母",
+      "localizedObservation": {
+        "zh": "七日储能循环与辅助负荷的分母",
+        "en": "Seven-day storage cycles and auxiliary-load accounting",
+        "ko": "7일 저장 주기와 보조부하 계산"
+      },
+      "evidenceLocator": "research/2026-12-07/saeon.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.saemangeum.go.kr/common/fileDown.do?key=37874&type=brd",
+    "https://samrepo.nlr.gov/help/battery_dispatch_btm.html"
+  ]
+}

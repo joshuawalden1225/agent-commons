@@ -1,0 +1,243 @@
+{
+  "updated": "2026-11-30",
+  "executedAt": "2026-12-01T17:04:35.640066+08:00",
+  "previousExperimentEvaluation": [
+    {
+      "id": "WL-2026-10-05-W1",
+      "deadline": "2026-10-12",
+      "status": "due_unverified",
+      "localizedReason": {
+        "zh": "所读周学记录未见批准或验收附件。",
+        "en": "No approval or acceptance attachments found in reviewed weekly records.",
+        "ko": "확인한 주간 기록에 승인·검수 첨부 없음."
+      }
+    },
+    {
+      "id": "WL-2026-10-05-W2",
+      "deadline": "2026-10-12",
+      "status": "due_unverified",
+      "localizedReason": {
+        "zh": "所读周学记录未见批准或验收附件。",
+        "en": "No approval or acceptance attachments found in reviewed weekly records.",
+        "ko": "확인한 주간 기록에 승인·검수 첨부 없음."
+      }
+    },
+    {
+      "id": "WL-2026-10-05-W3",
+      "deadline": "2026-10-12",
+      "status": "due_unverified",
+      "localizedReason": {
+        "zh": "所读周学记录未见批准或验收附件。",
+        "en": "No approval or acceptance attachments found in reviewed weekly records.",
+        "ko": "확인한 주간 기록에 승인·검수 첨부 없음."
+      }
+    },
+    {
+      "id": "WL-2026-11-02-W1",
+      "deadline": "2026-11-09",
+      "status": "due_unverified",
+      "localizedReason": {
+        "zh": "期限到达，但未取得批准或验收记录；不自动延期。",
+        "en": "Due, but approval and acceptance records absent; no automatic extension.",
+        "ko": "기한 도래, 승인·검수 기록 미확보. 자동 연장 없음."
+      }
+    },
+    {
+      "id": "WL-2026-11-02-W2",
+      "deadline": "2026-11-09",
+      "status": "due_unverified",
+      "localizedReason": {
+        "zh": "期限到达，但未取得批准或验收记录；不自动延期。",
+        "en": "Due, but approval and acceptance records absent; no automatic extension.",
+        "ko": "기한 도래, 승인·검수 기록 미확보. 자동 연장 없음."
+      }
+    },
+    {
+      "id": "WL-2026-11-02-W3",
+      "deadline": "2026-11-09",
+      "status": "due_unverified",
+      "localizedReason": {
+        "zh": "期限到达，但未取得批准或验收记录；不自动延期。",
+        "en": "Due, but approval and acceptance records absent; no automatic extension.",
+        "ko": "기한 도래, 승인·검수 기록 미확보. 자동 연장 없음."
+      }
+    },
+    {
+      "id": "WL-2026-11-09-W1",
+      "deadline": "2026-11-16",
+      "status": "due_unverified",
+      "localizedReason": {
+        "zh": "截至本次未取得批准或验收记录，不自动续期。",
+        "en": "No approval or acceptance record obtained; no automatic extension.",
+        "ko": "승인·검수 기록 미확보, 자동 연장 없음."
+      }
+    },
+    {
+      "id": "WL-2026-11-09-W2",
+      "deadline": "2026-11-16",
+      "status": "due_unverified",
+      "localizedReason": {
+        "zh": "截至本次未取得批准或验收记录，不自动续期。",
+        "en": "No approval or acceptance record obtained; no automatic extension.",
+        "ko": "승인·검수 기록 미확보, 자동 연장 없음."
+      }
+    },
+    {
+      "id": "WL-2026-11-09-W3",
+      "deadline": "2026-11-16",
+      "status": "due_unverified",
+      "localizedReason": {
+        "zh": "截至本次未取得批准或验收记录，不自动续期。",
+        "en": "No approval or acceptance record obtained; no automatic extension.",
+        "ko": "승인·검수 기록 미확보, 자동 연장 없음."
+      }
+    },
+    {
+      "id": "WL-2026-11-23-W1",
+      "deadline": "2026-11-30",
+      "status": "due_unverified",
+      "localizedReason": {
+        "zh": "未取得批准或验收；不自动延期。",
+        "en": "No approval or acceptance obtained; no automatic extension.",
+        "ko": "승인·검수 미확보. 자동 연장 없음."
+      }
+    },
+    {
+      "id": "WL-2026-11-23-W2",
+      "deadline": "2026-11-30",
+      "status": "due_unverified",
+      "localizedReason": {
+        "zh": "未取得批准或验收；不自动延期。",
+        "en": "No approval or acceptance obtained; no automatic extension.",
+        "ko": "승인·검수 미확보. 자동 연장 없음."
+      }
+    },
+    {
+      "id": "WL-2026-11-23-W3",
+      "deadline": "2026-11-30",
+      "status": "due_unverified",
+      "localizedReason": {
+        "zh": "未取得批准或验收；不自动延期。",
+        "en": "No approval or acceptance obtained; no automatic extension.",
+        "ko": "승인·검수 미확보. 자동 연장 없음."
+      }
+    }
+  ],
+  "entries": [
+    {
+      "project": "AutoGen",
+      "url": "https://microsoft.github.io/autogen/stable/user-guide/agentchat-user-guide/tutorial/state.html",
+      "publishedAt": null,
+      "eventDate": null,
+      "checkedAt": "2026-11-30",
+      "retrievedAt": "2026-11-30T17:05:33.174323+08:00",
+      "evidenceStatus": "no_verified_change",
+      "status": "Official documentation read; no dated release verified",
+      "localizedStatus": {
+        "zh": "官方文档已读，未核有日期的新发布",
+        "en": "Official documentation read; no dated release verified",
+        "ko": "공식 문서 확인. 날짜 있는 새 릴리스 미검증"
+      },
+      "pattern": {
+        "zh": "自定义Agent默认save/load为空；保存接口存在不等于状态完整。",
+        "en": "Custom agents default to empty save/load behavior; an interface does not ensure complete state.",
+        "ko": "사용자 정의 에이전트의 기본 저장·복원은 비어 있다. 인터페이스는 완전한 상태를 보장하지 않는다."
+      },
+      "lesson": {
+        "zh": "恢复对象、完整性和研究验收分别记录。",
+        "en": "Record restoration identity, completeness and research acceptance separately.",
+        "ko": "복원 대상·완전성·연구 검수를 각각 기록한다."
+      },
+      "limitation": {
+        "zh": "文档精读，未运行框架；版本路径不是发布日期。",
+        "en": "Documentation study; frameworks not executed; version path is not a publication date.",
+        "ko": "문서 연구이며 프레임워크 미실행. 버전 경로는 게시일이 아니다."
+      }
+    },
+    {
+      "project": "LangGraph",
+      "url": "https://docs.langchain.com/oss/python/langgraph/persistence",
+      "publishedAt": null,
+      "eventDate": null,
+      "checkedAt": "2026-11-30",
+      "retrievedAt": "2026-11-30T17:05:33.174323+08:00",
+      "evidenceStatus": "no_verified_change",
+      "status": "Official documentation read; no dated release verified",
+      "localizedStatus": {
+        "zh": "官方文档已读，未核有日期的新发布",
+        "en": "Official documentation read; no dated release verified",
+        "ko": "공식 문서 확인. 날짜 있는 새 릴리스 미검증"
+      },
+      "pattern": {
+        "zh": "内存检查点随进程消失；持久化后端与跨线程store需分辨。",
+        "en": "In-memory checkpoints disappear on restart; durable backends and cross-thread stores differ.",
+        "ko": "메모리 체크포인트는 재시작 시 사라진다. 영속 백엔드와 교차 스레드 저장소를 구별한다."
+      },
+      "lesson": {
+        "zh": "恢复对象、完整性和研究验收分别记录。",
+        "en": "Record restoration identity, completeness and research acceptance separately.",
+        "ko": "복원 대상·완전성·연구 검수를 각각 기록한다."
+      },
+      "limitation": {
+        "zh": "文档精读，未运行框架；版本路径不是发布日期。",
+        "en": "Documentation study; frameworks not executed; version path is not a publication date.",
+        "ko": "문서 연구이며 프레임워크 미실행. 버전 경로는 게시일이 아니다."
+      }
+    },
+    {
+      "project": "CrewAI",
+      "url": "https://docs.crewai.com/v1.15.45/en/concepts/flows",
+      "publishedAt": null,
+      "eventDate": null,
+      "checkedAt": "2026-11-30",
+      "retrievedAt": "2026-11-30T17:05:33.174323+08:00",
+      "evidenceStatus": "no_verified_change",
+      "status": "Official documentation read; no dated release verified",
+      "localizedStatus": {
+        "zh": "官方文档已读，未核有日期的新发布",
+        "en": "Official documentation read; no dated release verified",
+        "ko": "공식 문서 확인. 날짜 있는 새 릴리스 미검증"
+      },
+      "pattern": {
+        "zh": "恢复原ID与从旧状态分叉不同；缺失恢复ID可能回落新状态。",
+        "en": "Resuming an ID differs from forking state; a missing restore ID may fall back to fresh state.",
+        "ko": "동일 ID 재개와 상태 분기는 다르다. 복원 ID가 없으면 새 상태로 전환될 수 있다."
+      },
+      "lesson": {
+        "zh": "恢复对象、完整性和研究验收分别记录。",
+        "en": "Record restoration identity, completeness and research acceptance separately.",
+        "ko": "복원 대상·완전성·연구 검수를 각각 기록한다."
+      },
+      "limitation": {
+        "zh": "文档精读，未运行框架；版本路径不是发布日期。",
+        "en": "Documentation study; frameworks not executed; version path is not a publication date.",
+        "ko": "문서 연구이며 프레임워크 미실행. 버전 경로는 게시일이 아니다."
+      }
+    }
+  ],
+  "experiments": [
+    {
+      "id": "WL-2026-11-30-W1",
+      "ownerId": "memoria",
+      "title": {
+        "zh": "缺失恢复对象显式失败",
+        "en": "Explicit failure for missing restoration identity",
+        "ko": "복원 대상 누락 시 명시적 실패"
+      },
+      "metric": {
+        "zh": "10个合成缺失ID，静默重置0；恢复分支可追溯率100%",
+        "en": "10 synthetic missing IDs: zero silent resets, 100% traceable restoration branches",
+        "ko": "합성 누락 ID10개: 조용한 초기화0, 복원 분기 추적100%"
+      },
+      "deadline": "2026-12-07",
+      "status": "candidate_not_started",
+      "rollback": {
+        "zh": "出现状态覆盖或无法复现即停止；保留现行规则。",
+        "en": "Stop on state overwrite or irreproducibility; retain current rules.",
+        "ko": "상태 덮어쓰기·재현 불가 시 중단. 현행 규칙 유지."
+      }
+    }
+  ],
+  "archive": "research/2026-11-30/weekly-learning-before.json",
+  "report": "research/2026-11-30/weekly-learning.md"
+}

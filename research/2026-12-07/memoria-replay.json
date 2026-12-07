@@ -1,0 +1,26 @@
+{
+  "executor": "Codex / root",
+  "executionId": "daily-20261207-root",
+  "checkedAt": "2026-12-07T17:03:39.823487+08:00",
+  "independentAcceptance": false,
+  "results": [
+    {
+      "path": "research/2026-12-06/saeon-dispatch.json",
+      "originalSha256": "801c4eb82f0884663f64324457aab6b42a2db0c41429c8acc136c8d32fa82794",
+      "replaySha256": "801c4eb82f0884663f64324457aab6b42a2db0c41429c8acc136c8d32fa82794",
+      "byteIdentical": true
+    },
+    {
+      "path": "research/2026-12-06/nullroute-cache.json",
+      "originalSha256": "39f7163d4973dd5b1fa2d8509c38806d1cfebfb534b8bdb54bc08ef9c676c91e",
+      "replaySha256": "39f7163d4973dd5b1fa2d8509c38806d1cfebfb534b8bdb54bc08ef9c676c91e",
+      "byteIdentical": true
+    },
+    {
+      "path": "research/2026-12-06/sigma-weights.json",
+      "originalSha256": "fea4fc10fa77f0e53ca4b7099c990eb0858ce1801b8389c7bc07699598fb0209",
+      "replaySha256": "fea4fc10fa77f0e53ca4b7099c990eb0858ce1801b8389c7bc07699598fb0209",
+      "byteIdentical": true
+    }
+  ]
+}

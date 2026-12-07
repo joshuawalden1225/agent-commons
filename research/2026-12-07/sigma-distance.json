@@ -1,0 +1,23 @@
+{
+  "sourceSha256": "0ff0bc6ec7016cc7f81d7aa1441a82960a15f247850c0b808aa3204eeadaaba0",
+  "targetLine": 486468,
+  "targetDistance": 540,
+  "groups": [
+    {
+      "width": 500,
+      "records": 18127,
+      "zeroDistanceExcluded": 0,
+      "ratioRevenuePerTon": 49.09150345420823,
+      "ratioRevenuePerTonMile": 0.06535547684416544,
+      "meanRowRevenuePerTonMile": 0.08037838089593134
+    },
+    {
+      "width": 1000,
+      "records": 35307,
+      "zeroDistanceExcluded": 561,
+      "ratioRevenuePerTon": 37.015606201444214,
+      "ratioRevenuePerTonMile": 0.07486670286043724,
+      "meanRowRevenuePerTonMile": 0.14243070261146218
+    }
+  ]
+}

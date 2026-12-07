@@ -102,3 +102,8 @@
 本期官方来源与日期：AutoGen State、LangGraph Persistence、CrewAI Flows；SAM BTM/Grid、Victron；四活动主办方。
 
 [学习记录](../research/2026-11-30/weekly-learning.md) · [能源精读](../research/2026-11-30/energy-study.md) · [会议展览](../research/2026-11-30/energy-events.md)。独立复核未发生。
+
+
+## 2026-12-07 实际执行记录
+
+执行时间2026-12-07T17:05:11.825667+08:00北京时间。[三项目周度精读](../research/2026-12-07/weekly-learning.md)；[能源周刊与四主办方复核](../research/2026-12-07/energy-weekly.md)。均awaiting_review。旧实验due_unverified；新候选1项，未启动；未变更正式制度。

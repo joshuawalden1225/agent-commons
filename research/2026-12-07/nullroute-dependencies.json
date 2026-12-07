@@ -1,0 +1,62 @@
+{
+  "synthetic": true,
+  "rows": [
+    {
+      "providerA": false,
+      "providerB": false,
+      "sharedIdentity": false,
+      "sharedService": false,
+      "independentService": false
+    },
+    {
+      "providerA": false,
+      "providerB": false,
+      "sharedIdentity": true,
+      "sharedService": false,
+      "independentService": false
+    },
+    {
+      "providerA": false,
+      "providerB": true,
+      "sharedIdentity": false,
+      "sharedService": false,
+      "independentService": true
+    },
+    {
+      "providerA": false,
+      "providerB": true,
+      "sharedIdentity": true,
+      "sharedService": true,
+      "independentService": true
+    },
+    {
+      "providerA": true,
+      "providerB": false,
+      "sharedIdentity": false,
+      "sharedService": false,
+      "independentService": true
+    },
+    {
+      "providerA": true,
+      "providerB": false,
+      "sharedIdentity": true,
+      "sharedService": true,
+      "independentService": true
+    },
+    {
+      "providerA": true,
+      "providerB": true,
+      "sharedIdentity": false,
+      "sharedService": false,
+      "independentService": true
+    },
+    {
+      "providerA": true,
+      "providerB": true,
+      "sharedIdentity": true,
+      "sharedService": true,
+      "independentService": true
+    }
+  ],
+  "interpretation": "Independent service column assumes independent working identity for each provider; no measured provider availability."
+}
