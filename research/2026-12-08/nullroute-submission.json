@@ -1,0 +1,31 @@
+{
+  "taskId": "nullroute-advance-20261208",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-08/nullroute.md",
+  "executionId": "daily-20261208-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "共享身份网络的最小割集",
+    "en": "Minimal cut sets in shared identity networks",
+    "ko": "공유 인증 네트워크의 최소 절단집합"
+  },
+  "limitation": {
+    "zh": "作者检查，不是独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "共享身份网络的最小割集",
+      "localizedObservation": {
+        "zh": "共享身份网络的最小割集",
+        "en": "Minimal cut sets in shared identity networks",
+        "ko": "공유 인증 네트워크의 최소 절단집합"
+      },
+      "evidenceLocator": "research/2026-12-08/nullroute.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://joshuawalden1225.github.io/agent-commons/research/2026-12-07/nullroute-dependencies.json"
+  ]
+}

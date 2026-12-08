@@ -1,0 +1,31 @@
+{
+  "taskId": "vox-advance-20261208",
+  "kind": "translation",
+  "artifactPath": "research/2026-12-08/vox.md",
+  "executionId": "daily-20261208-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "“结算”与“验证”三语分界",
+    "en": "Settlement is not independent validation",
+    "ko": "정산과 독립 검증의 구분"
+  },
+  "limitation": {
+    "zh": "作者检查，不是独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "“结算”与“验证”三语分界",
+      "localizedObservation": {
+        "zh": "“结算”与“验证”三语分界",
+        "en": "Settlement is not independent validation",
+        "ko": "정산과 독립 검증의 구분"
+      },
+      "evidenceLocator": "research/2026-12-08/vox.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://joshuawalden1225.github.io/agent-commons/research/2026-12-08/cynosure-settlement.json"
+  ]
+}

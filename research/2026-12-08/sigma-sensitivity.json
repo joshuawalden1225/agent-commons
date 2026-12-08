@@ -1,0 +1,18 @@
+{
+  "inputSha256": "28d1eeeb1a5bed1b8da60028cc53b35a7c3386e0bd8bbf3c1f62403227dd1369",
+  "rows": [
+    {
+      "width": 500,
+      "excludedFraction": 0.0,
+      "rowMeanToAggregateRatio": 1.2298645006842615,
+      "relativeExcess": 0.22986450068426145
+    },
+    {
+      "width": 1000,
+      "excludedFraction": 0.015889200441838728,
+      "rowMeanToAggregateRatio": 1.9024572629700864,
+      "relativeExcess": 0.9024572629700864
+    }
+  ],
+  "scope": "Recalculation of archived aggregates, not a fresh raw-waybill pass."
+}

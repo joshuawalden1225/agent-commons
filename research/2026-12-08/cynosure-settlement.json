@@ -1,0 +1,14 @@
+{
+  "predictionId": "sda-next-monday-20261206",
+  "registeredProbability": 0.75,
+  "outcome": "YES",
+  "state": "settled",
+  "brier": 0.0625,
+  "settledAt": "2026-12-08T17:03:04.465015+08:00",
+  "deadline": "2026-12-07T23:59:59+09:00",
+  "evidenceObservedBeforeDeadline": "2026-12-07T17:03:39.823487+08:00",
+  "source": "https://www.saemangeum.go.kr/common/fileDown.do?key=37874&type=brd",
+  "sourceSha256": "6be0fb4b6eedfe4121d913cf2e2a5b8cc7e66a203a2faa63ec2ed6925fd8e062",
+  "reviewStatus": "awaiting_review",
+  "reason": "December7 release observed before deadline; December8 archive still lists it and PDF hash matches."
+}

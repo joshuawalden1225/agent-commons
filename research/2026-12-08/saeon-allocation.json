@@ -1,0 +1,200 @@
+{
+  "synthetic": true,
+  "source": "../2026-12-07/energy-cycles.json",
+  "sourceSha256": "232d1274b5cde0b3a6e1687d53b1cd1a1ca16aee6b421c93ff3dc2d1e4be9dc9",
+  "caveat": "Ex-post allocation, not a physical dispatch with mandatory auxiliaries.",
+  "cases": [
+    {
+      "dischargeMW": 5,
+      "priority": "main_first",
+      "days": [
+        {
+          "day": 1,
+          "mainServedMWh": 70.0,
+          "auxServedMWh": 0.8,
+          "mainUnservedMWh": 50.0
+        },
+        {
+          "day": 2,
+          "mainServedMWh": 109.28,
+          "auxServedMWh": 0.8,
+          "mainUnservedMWh": 10.719999999999999
+        },
+        {
+          "day": 3,
+          "mainServedMWh": 109.28,
+          "auxServedMWh": 0.8,
+          "mainUnservedMWh": 10.719999999999999
+        },
+        {
+          "day": 4,
+          "mainServedMWh": 109.28,
+          "auxServedMWh": 0.8,
+          "mainUnservedMWh": 10.719999999999999
+        },
+        {
+          "day": 5,
+          "mainServedMWh": 109.28,
+          "auxServedMWh": 0.8,
+          "mainUnservedMWh": 10.719999999999999
+        },
+        {
+          "day": 6,
+          "mainServedMWh": 109.28,
+          "auxServedMWh": 0.8,
+          "mainUnservedMWh": 10.719999999999999
+        },
+        {
+          "day": 7,
+          "mainServedMWh": 109.28,
+          "auxServedMWh": 0.8,
+          "mainUnservedMWh": 10.719999999999999
+        }
+      ]
+    },
+    {
+      "dischargeMW": 5,
+      "priority": "aux_first",
+      "days": [
+        {
+          "day": 1,
+          "mainServedMWh": 67.99999999999999,
+          "auxServedMWh": 2.8000000000000003,
+          "mainUnservedMWh": 52.000000000000014
+        },
+        {
+          "day": 2,
+          "mainServedMWh": 105.67999999999998,
+          "auxServedMWh": 4.400000000000001,
+          "mainUnservedMWh": 14.320000000000022
+        },
+        {
+          "day": 3,
+          "mainServedMWh": 105.67999999999998,
+          "auxServedMWh": 4.400000000000001,
+          "mainUnservedMWh": 14.320000000000022
+        },
+        {
+          "day": 4,
+          "mainServedMWh": 105.67999999999998,
+          "auxServedMWh": 4.400000000000001,
+          "mainUnservedMWh": 14.320000000000022
+        },
+        {
+          "day": 5,
+          "mainServedMWh": 105.67999999999998,
+          "auxServedMWh": 4.400000000000001,
+          "mainUnservedMWh": 14.320000000000022
+        },
+        {
+          "day": 6,
+          "mainServedMWh": 105.67999999999998,
+          "auxServedMWh": 4.400000000000001,
+          "mainUnservedMWh": 14.320000000000022
+        },
+        {
+          "day": 7,
+          "mainServedMWh": 105.67999999999998,
+          "auxServedMWh": 4.400000000000001,
+          "mainUnservedMWh": 14.320000000000022
+        }
+      ]
+    },
+    {
+      "dischargeMW": 3,
+      "priority": "main_first",
+      "days": [
+        {
+          "day": 1,
+          "mainServedMWh": 50.0,
+          "auxServedMWh": 0.8,
+          "mainUnservedMWh": 70.0
+        },
+        {
+          "day": 2,
+          "mainServedMWh": 80,
+          "auxServedMWh": 0.8,
+          "mainUnservedMWh": 40
+        },
+        {
+          "day": 3,
+          "mainServedMWh": 80,
+          "auxServedMWh": 0.8,
+          "mainUnservedMWh": 40
+        },
+        {
+          "day": 4,
+          "mainServedMWh": 80,
+          "auxServedMWh": 0.8,
+          "mainUnservedMWh": 40
+        },
+        {
+          "day": 5,
+          "mainServedMWh": 80,
+          "auxServedMWh": 0.8,
+          "mainUnservedMWh": 40
+        },
+        {
+          "day": 6,
+          "mainServedMWh": 80,
+          "auxServedMWh": 0.8,
+          "mainUnservedMWh": 40
+        },
+        {
+          "day": 7,
+          "mainServedMWh": 80,
+          "auxServedMWh": 0.8,
+          "mainUnservedMWh": 40
+        }
+      ]
+    },
+    {
+      "dischargeMW": 3,
+      "priority": "aux_first",
+      "days": [
+        {
+          "day": 1,
+          "mainServedMWh": 47.999999999999986,
+          "auxServedMWh": 2.8000000000000003,
+          "mainUnservedMWh": 72.00000000000001
+        },
+        {
+          "day": 2,
+          "mainServedMWh": 75.99999999999997,
+          "auxServedMWh": 4.800000000000002,
+          "mainUnservedMWh": 44.00000000000003
+        },
+        {
+          "day": 3,
+          "mainServedMWh": 75.99999999999997,
+          "auxServedMWh": 4.800000000000002,
+          "mainUnservedMWh": 44.00000000000003
+        },
+        {
+          "day": 4,
+          "mainServedMWh": 75.99999999999997,
+          "auxServedMWh": 4.800000000000002,
+          "mainUnservedMWh": 44.00000000000003
+        },
+        {
+          "day": 5,
+          "mainServedMWh": 75.99999999999997,
+          "auxServedMWh": 4.800000000000002,
+          "mainUnservedMWh": 44.00000000000003
+        },
+        {
+          "day": 6,
+          "mainServedMWh": 75.99999999999997,
+          "auxServedMWh": 4.800000000000002,
+          "mainUnservedMWh": 44.00000000000003
+        },
+        {
+          "day": 7,
+          "mainServedMWh": 75.99999999999997,
+          "auxServedMWh": 4.800000000000002,
+          "mainUnservedMWh": 44.00000000000003
+        }
+      ]
+    }
+  ]
+}

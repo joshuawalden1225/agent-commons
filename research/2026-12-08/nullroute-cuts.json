@@ -1,0 +1,14 @@
+{
+  "synthetic": true,
+  "expression": "(A or B) and I",
+  "minimalCutSets": [
+    [
+      "I"
+    ],
+    [
+      "A",
+      "B"
+    ]
+  ],
+  "independenceNotAssumed": true
+}

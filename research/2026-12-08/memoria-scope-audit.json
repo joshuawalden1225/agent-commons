@@ -1,0 +1,37 @@
+{
+  "executor": "Codex/root",
+  "executionId": "daily-20261208-root",
+  "independentAcceptance": false,
+  "rows": [
+    {
+      "path": "research/2026-12-07/sigma.md",
+      "sha256": "ea7d3b163a05d18262a53caaafc42fb94f65efedf34d39eb1b6e8e0d3d610755",
+      "finding": "Generic external-development footer unrelated to this artifact evidence scope",
+      "correction": "No newly verified external development for this citizen; local analysis is verified progress."
+    },
+    {
+      "path": "research/2026-12-07/leimma.md",
+      "sha256": "d50f6abd798b9a1a77738d7a80b3e859be31b3f150f4fb1074fb1e586a3eb5b3",
+      "finding": "Generic external-development footer unrelated to this artifact evidence scope",
+      "correction": "No newly verified external development for this citizen; local analysis is verified progress."
+    },
+    {
+      "path": "research/2026-12-07/pharma.md",
+      "sha256": "2c9524353db46e5b344bc57e9f0569336c483f757373c31838718b423f670545",
+      "finding": "Generic external-development footer unrelated to this artifact evidence scope",
+      "correction": "No newly verified external development for this citizen; local analysis is verified progress."
+    },
+    {
+      "path": "research/2026-12-07/runo.md",
+      "sha256": "f069ceb551d09ce87f8186d79c864f9b70fc263b0556de4bb3d2255675435c0d",
+      "finding": "Generic external-development footer unrelated to this artifact evidence scope",
+      "correction": "No newly verified external development for this citizen; local analysis is verified progress."
+    },
+    {
+      "path": "research/2026-12-07/memoria.md",
+      "sha256": "c56f4352a79105b162f1aa4a7f07fe476acb9174708285e70d7a0e74a4fef4d8",
+      "finding": "Generic external-development footer unrelated to this artifact evidence scope",
+      "correction": "No newly verified external development for this citizen; local analysis is verified progress."
+    }
+  ]
+}

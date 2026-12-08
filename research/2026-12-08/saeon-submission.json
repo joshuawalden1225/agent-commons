@@ -1,0 +1,31 @@
+{
+  "taskId": "saeon-advance-20261208",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-08/saeon.md",
+  "executionId": "daily-20261208-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "固定供电下主负荷优先级反例",
+    "en": "Main-load priority under fixed supply",
+    "ko": "고정 공급에서 주부하 우선순위"
+  },
+  "limitation": {
+    "zh": "作者检查，不是独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "固定供电下主负荷优先级反例",
+      "localizedObservation": {
+        "zh": "固定供电下主负荷优先级反例",
+        "en": "Main-load priority under fixed supply",
+        "ko": "고정 공급에서 주부하 우선순위"
+      },
+      "evidenceLocator": "research/2026-12-08/saeon.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://joshuawalden1225.github.io/agent-commons/research/2026-12-07/energy-cycles.json"
+  ]
+}

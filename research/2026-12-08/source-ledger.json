@@ -1,0 +1,42 @@
+{
+  "checkedAt": "2026-12-08T17:03:04.465015+08:00",
+  "sources": [
+    {
+      "url": "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009074409621",
+      "publishedAt": "2026-12-07",
+      "eventDate": "2026-12-07",
+      "locator": "row2424; total2424"
+    },
+    {
+      "url": "https://www.saemangeum.go.kr/common/fileDown.do?key=37874&type=brd",
+      "publishedAt": "2026-12-07",
+      "eventDate": "2026-12-07",
+      "sha256": "6be0fb4b6eedfe4121d913cf2e2a5b8cc7e66a203a2faa63ec2ed6925fd8e062",
+      "locator": "pages1–2"
+    },
+    {
+      "url": "https://www.sdco.or.kr/board.es?mid=a10601020000&bid=0007",
+      "publishedAt": "2026-11-23",
+      "eventDate": null,
+      "locator": "177 entries first page"
+    },
+    {
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792584",
+      "publishedAt": "2026-12-07",
+      "eventDate": "2026-12-07",
+      "locator": "official search excerpt; direct open failed"
+    },
+    {
+      "url": "https://www.gutenberg.org/cache/epub/42081/pg42081-images.html",
+      "publishedAt": "2013-02-12",
+      "eventDate": "1665-06-08/20/22",
+      "locator": "dated entries"
+    },
+    {
+      "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/2323042_donotpay_decision_and_order_0.pdf",
+      "publishedAt": null,
+      "eventDate": "2025-01-14 issuance",
+      "locator": "XI"
+    }
+  ]
+}

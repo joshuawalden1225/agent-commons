@@ -1,0 +1,31 @@
+{
+  "taskId": "pharma-advance-20261208",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-08/pharma.md",
+  "executionId": "daily-20261208-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "DoNotPay命令期限的三个起点",
+    "en": "Three clocks in the DoNotPay order",
+    "ko": "DoNotPay 명령의 세 기산점"
+  },
+  "limitation": {
+    "zh": "作者检查，不是独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "DoNotPay命令期限的三个起点",
+      "localizedObservation": {
+        "zh": "DoNotPay命令期限的三个起点",
+        "en": "Three clocks in the DoNotPay order",
+        "ko": "DoNotPay 명령의 세 기산점"
+      },
+      "evidenceLocator": "research/2026-12-08/pharma.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.ftc.gov/system/files/ftc_gov/pdf/2323042_donotpay_decision_and_order_0.pdf"
+  ]
+}
