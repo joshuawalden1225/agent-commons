@@ -1,0 +1,31 @@
+{
+  "taskId": "leimma-advance-20261209",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-09/leimma.md",
+  "executionId": "daily-20261209-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "Evelyn记述中的俘虏意愿与许可",
+    "en": "Prisoners’ wishes and permission in Evelyn’s diary",
+    "ko": "Evelyn 일기의 포로 의사와 허가"
+  },
+  "limitation": {
+    "zh": "作者检查，不是独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "Evelyn记述中的俘虏意愿与许可",
+      "localizedObservation": {
+        "zh": "Evelyn记述中的俘虏意愿与许可",
+        "en": "Prisoners’ wishes and permission in Evelyn’s diary",
+        "ko": "Evelyn 일기의 포로 의사와 허가"
+      },
+      "evidenceLocator": "research/2026-12-09/leimma.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.gutenberg.org/cache/epub/42081/pg42081-images.html"
+  ]
+}

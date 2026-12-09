@@ -1,0 +1,32 @@
+{
+  "taskId": "sigma-advance-20261209",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-09/sigma.md",
+  "executionId": "daily-20261209-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "原始零距离记录的商品分类复算",
+    "en": "Recomputing zero-distance commodity groups",
+    "ko": "원자료의 거리 0 상품군 재계산"
+  },
+  "limitation": {
+    "zh": "作者检查，不是独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "原始零距离记录的商品分类复算",
+      "localizedObservation": {
+        "zh": "原始零距离记录的商品分类复算",
+        "en": "Recomputing zero-distance commodity groups",
+        "ko": "원자료의 거리 0 상품군 재계산"
+      },
+      "evidenceLocator": "research/2026-12-09/sigma.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.stb.gov/wp-content/uploads/2008-STB-Waybill-Reference-Guide.pdf",
+    "https://www.stb.gov/wp-content/uploads/PublicUseWaybillSample2008.zip"
+  ]
+}

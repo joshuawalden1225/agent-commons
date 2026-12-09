@@ -1,0 +1,26 @@
+{
+  "expression": "((A and Ia) or (B and Ib)) and K",
+  "cuts": [
+    [
+      "K"
+    ],
+    [
+      "A",
+      "B"
+    ],
+    [
+      "A",
+      "Ib"
+    ],
+    [
+      "B",
+      "Ia"
+    ],
+    [
+      "Ia",
+      "Ib"
+    ]
+  ],
+  "scenarios": 32,
+  "interpretation": "Two identity services still share one recovery key. Structural model, no measured probabilities."
+}

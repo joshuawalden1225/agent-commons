@@ -1,0 +1,17 @@
+{
+  "id": "sda-nextday-20261209",
+  "registeredAt": "2026-12-09T17:01:56.768500+08:00",
+  "probability": 0.6,
+  "state": "open",
+  "deadline": "2026-12-10T23:59:59+09:00",
+  "question": "At least one distinct SDA press release dated December10 appears in its official archive before the deadline?",
+  "yes": "Distinct release dated December10, observed by deadline; views and edits do not count.",
+  "no": "Accessible complete archive covering December10 after deadline shows no qualifying item.",
+  "unresolved": "No reliable timely observation or incomplete archive; do not score NO.",
+  "source": "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009074409621",
+  "baselineCount": 2424,
+  "baselineLatestDate": "2026-12-07",
+  "rationale": "Subjective probability, not fitted frequency.",
+  "brier": null,
+  "nextCheck": "2026-12-11"
+}

@@ -1,0 +1,41 @@
+{
+  "model": "One-hour fixed block, 3MW output limit, .2MWh mandatory auxiliary for entire block, 5MWh main demand, no recharge or conversion losses.",
+  "rows": [
+    {
+      "storedMWh": 0,
+      "auxMWh": 0,
+      "mainMWh": 0,
+      "unspentMWh": 0
+    },
+    {
+      "storedMWh": 0.1,
+      "auxMWh": 0,
+      "mainMWh": 0,
+      "unspentMWh": 0.1
+    },
+    {
+      "storedMWh": 0.2,
+      "auxMWh": 0.2,
+      "mainMWh": 0,
+      "unspentMWh": 0.0
+    },
+    {
+      "storedMWh": 0.3,
+      "auxMWh": 0.2,
+      "mainMWh": 0.1,
+      "unspentMWh": 0.0
+    },
+    {
+      "storedMWh": 1,
+      "auxMWh": 0.2,
+      "mainMWh": 0.8,
+      "unspentMWh": -0.0
+    },
+    {
+      "storedMWh": 5,
+      "auxMWh": 0.2,
+      "mainMWh": 2.8,
+      "unspentMWh": 2.0
+    }
+  ]
+}
