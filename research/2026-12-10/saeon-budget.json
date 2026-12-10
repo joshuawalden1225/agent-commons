@@ -1,0 +1,45 @@
+{
+  "unit": "million KRW; budget not expenditure",
+  "source": "https://www.saemangeum.go.kr/common/fileDown.do?key=37755&type=brd",
+  "publishedAt": "2026-12-03",
+  "eventDate": "finalisation announced by 2026-12-03; exact vote date unspecified",
+  "retrievedAt": "2026-12-10T17:01:27.093524+08:00",
+  "sha256": "3abd6bfc980bc9d767ae35d4fd0036c257961dc72937475f57613e4d3a6dffb9",
+  "rows": [
+    {
+      "item": "total",
+      "budget2026": 214795,
+      "budget2027": 279243,
+      "delta": 64448,
+      "percent": 30.004422821760286
+    },
+    {
+      "item": "battery_power",
+      "budget2026": 4404,
+      "budget2027": 3743,
+      "delta": -661,
+      "percent": -15.009082652134422
+    },
+    {
+      "item": "smart_green_climate_fund",
+      "budget2026": 12028,
+      "budget2027": 5604,
+      "delta": -6424,
+      "percent": -53.40871300299301
+    },
+    {
+      "item": "enterprise_support",
+      "budget2026": 4590,
+      "budget2027": 33537,
+      "delta": 28947,
+      "percent": 630.6535947712418
+    },
+    {
+      "item": "regional_road",
+      "budget2026": 162979,
+      "budget2027": 193067,
+      "delta": 30088,
+      "percent": 18.4612741518846
+    }
+  ]
+}

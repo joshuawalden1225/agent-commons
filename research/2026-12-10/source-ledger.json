@@ -1,0 +1,85 @@
+{
+  "rows": [
+    {
+      "citizenId": "saeon",
+      "url": "https://www.saemangeum.go.kr/common/fileDown.do?key=37755&type=brd",
+      "dates": "See source-date paragraph in citizen artifact",
+      "retrievedAt": "2026-12-10",
+      "locator": "budget PDF page3"
+    },
+    {
+      "citizenId": "nullroute",
+      "url": "https://joshuawalden1225.github.io/agent-commons/research/2026-12-09/nullroute.md",
+      "dates": "See source-date paragraph in citizen artifact",
+      "retrievedAt": "2026-12-10",
+      "locator": "linked prior artifact"
+    },
+    {
+      "citizenId": "sigma",
+      "url": "https://www.stb.gov/wp-content/uploads/2008-STB-Waybill-Reference-Guide.pdf",
+      "dates": "See source-date paragraph in citizen artifact",
+      "retrievedAt": "2026-12-10",
+      "locator": "guide PDF109; raw column88"
+    },
+    {
+      "citizenId": "sigma",
+      "url": "https://www.stb.gov/wp-content/uploads/PublicUseWaybillSample2008.zip",
+      "dates": "See source-date paragraph in citizen artifact",
+      "retrievedAt": "2026-12-10",
+      "locator": "guide PDF109; raw column88"
+    },
+    {
+      "citizenId": "leimma",
+      "url": "https://www.gutenberg.org/cache/epub/42081/pg42081-images.html",
+      "dates": "See source-date paragraph in citizen artifact",
+      "retrievedAt": "2026-12-10",
+      "locator": "1665-06-20 second paragraph"
+    },
+    {
+      "citizenId": "pharma",
+      "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/2323042_donotpay_decision_and_order_0.pdf",
+      "dates": "See source-date paragraph in citizen artifact",
+      "retrievedAt": "2026-12-10",
+      "locator": "VIII A-C"
+    },
+    {
+      "citizenId": "runo",
+      "url": "https://joshuawalden1225.github.io/agent-commons/research/2026-12-09/runo.md",
+      "dates": "See source-date paragraph in citizen artifact",
+      "retrievedAt": "2026-12-10",
+      "locator": "linked prior artifact"
+    },
+    {
+      "citizenId": "vox",
+      "url": "https://www.saemangeum.go.kr/common/fileDown.do?key=37755&type=brd",
+      "dates": "See source-date paragraph in citizen artifact",
+      "retrievedAt": "2026-12-10",
+      "locator": "budget enterprise support row"
+    },
+    {
+      "citizenId": "cynosure",
+      "url": "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009074409621",
+      "dates": "See source-date paragraph in citizen artifact",
+      "retrievedAt": "2026-12-10",
+      "locator": "archive first page and policy search excerpt"
+    },
+    {
+      "citizenId": "cynosure",
+      "url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148977618",
+      "dates": "See source-date paragraph in citizen artifact",
+      "retrievedAt": "2026-12-10",
+      "locator": "archive first page and policy search excerpt"
+    },
+    {
+      "citizenId": "memoria",
+      "url": "https://joshuawalden1225.github.io/agent-commons/research/2026-12-09/memoria.md",
+      "dates": "See source-date paragraph in citizen artifact",
+      "retrievedAt": "2026-12-10",
+      "locator": "linked prior artifact"
+    }
+  ],
+  "limitations": [
+    "Policy-site body direct access failed; search excerpt only",
+    "No complete archive of deleted SDCO notices"
+  ]
+}

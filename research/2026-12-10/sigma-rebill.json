@@ -1,0 +1,33 @@
+{
+  "sourceSha256": "0ff0bc6ec7016cc7f81d7aa1441a82960a15f247850c0b808aa3204eeadaaba0",
+  "rows": [
+    {
+      "rebill": "0",
+      "records": 408,
+      "expandedTons": 1690296,
+      "expandedRevenue": 10865644,
+      "sampleFreight": 630004,
+      "sampleTransit": 0,
+      "sampleMisc": 9899
+    },
+    {
+      "rebill": "1",
+      "records": 96,
+      "expandedTons": 332836,
+      "expandedRevenue": 3868892,
+      "sampleFreight": 121510,
+      "sampleTransit": 0,
+      "sampleMisc": 5121
+    },
+    {
+      "rebill": "3",
+      "records": 57,
+      "expandedTons": 296676,
+      "expandedRevenue": 4846104,
+      "sampleFreight": 358393,
+      "sampleTransit": 0,
+      "sampleMisc": 5802
+    }
+  ],
+  "records": 561
+}

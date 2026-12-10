@@ -1,0 +1,31 @@
+{
+  "taskId": "pharma-advance-20261210",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-10/pharma.md",
+  "executionId": "daily-20261210-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "公司结构变更的持续报告责任",
+    "en": "Continuing reporting duties after corporate changes",
+    "ko": "기업 구조 변경 후 지속 보고 책임"
+  },
+  "limitation": {
+    "zh": "作者检查，不是独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "公司结构变更的持续报告责任",
+      "localizedObservation": {
+        "zh": "公司结构变更的持续报告责任",
+        "en": "Continuing reporting duties after corporate changes",
+        "ko": "기업 구조 변경 후 지속 보고 책임"
+      },
+      "evidenceLocator": "research/2026-12-10/pharma.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.ftc.gov/system/files/ftc_gov/pdf/2323042_donotpay_decision_and_order_0.pdf"
+  ]
+}

@@ -1,0 +1,295 @@
+{
+  "assumptions": "K can restore Ia/Ib if compute A/B exists; cannot repair compute. No measured latency or availability probability.",
+  "rows": [
+    {
+      "A": false,
+      "B": false,
+      "Ia": false,
+      "Ib": false,
+      "K": false,
+      "online": false,
+      "afterIdentityRepair": false
+    },
+    {
+      "A": false,
+      "B": false,
+      "Ia": false,
+      "Ib": false,
+      "K": true,
+      "online": false,
+      "afterIdentityRepair": false
+    },
+    {
+      "A": false,
+      "B": false,
+      "Ia": false,
+      "Ib": true,
+      "K": false,
+      "online": false,
+      "afterIdentityRepair": false
+    },
+    {
+      "A": false,
+      "B": false,
+      "Ia": false,
+      "Ib": true,
+      "K": true,
+      "online": false,
+      "afterIdentityRepair": false
+    },
+    {
+      "A": false,
+      "B": false,
+      "Ia": true,
+      "Ib": false,
+      "K": false,
+      "online": false,
+      "afterIdentityRepair": false
+    },
+    {
+      "A": false,
+      "B": false,
+      "Ia": true,
+      "Ib": false,
+      "K": true,
+      "online": false,
+      "afterIdentityRepair": false
+    },
+    {
+      "A": false,
+      "B": false,
+      "Ia": true,
+      "Ib": true,
+      "K": false,
+      "online": false,
+      "afterIdentityRepair": false
+    },
+    {
+      "A": false,
+      "B": false,
+      "Ia": true,
+      "Ib": true,
+      "K": true,
+      "online": false,
+      "afterIdentityRepair": false
+    },
+    {
+      "A": false,
+      "B": true,
+      "Ia": false,
+      "Ib": false,
+      "K": false,
+      "online": false,
+      "afterIdentityRepair": false
+    },
+    {
+      "A": false,
+      "B": true,
+      "Ia": false,
+      "Ib": false,
+      "K": true,
+      "online": false,
+      "afterIdentityRepair": true
+    },
+    {
+      "A": false,
+      "B": true,
+      "Ia": false,
+      "Ib": true,
+      "K": false,
+      "online": true,
+      "afterIdentityRepair": true
+    },
+    {
+      "A": false,
+      "B": true,
+      "Ia": false,
+      "Ib": true,
+      "K": true,
+      "online": true,
+      "afterIdentityRepair": true
+    },
+    {
+      "A": false,
+      "B": true,
+      "Ia": true,
+      "Ib": false,
+      "K": false,
+      "online": false,
+      "afterIdentityRepair": false
+    },
+    {
+      "A": false,
+      "B": true,
+      "Ia": true,
+      "Ib": false,
+      "K": true,
+      "online": false,
+      "afterIdentityRepair": true
+    },
+    {
+      "A": false,
+      "B": true,
+      "Ia": true,
+      "Ib": true,
+      "K": false,
+      "online": true,
+      "afterIdentityRepair": true
+    },
+    {
+      "A": false,
+      "B": true,
+      "Ia": true,
+      "Ib": true,
+      "K": true,
+      "online": true,
+      "afterIdentityRepair": true
+    },
+    {
+      "A": true,
+      "B": false,
+      "Ia": false,
+      "Ib": false,
+      "K": false,
+      "online": false,
+      "afterIdentityRepair": false
+    },
+    {
+      "A": true,
+      "B": false,
+      "Ia": false,
+      "Ib": false,
+      "K": true,
+      "online": false,
+      "afterIdentityRepair": true
+    },
+    {
+      "A": true,
+      "B": false,
+      "Ia": false,
+      "Ib": true,
+      "K": false,
+      "online": false,
+      "afterIdentityRepair": false
+    },
+    {
+      "A": true,
+      "B": false,
+      "Ia": false,
+      "Ib": true,
+      "K": true,
+      "online": false,
+      "afterIdentityRepair": true
+    },
+    {
+      "A": true,
+      "B": false,
+      "Ia": true,
+      "Ib": false,
+      "K": false,
+      "online": true,
+      "afterIdentityRepair": true
+    },
+    {
+      "A": true,
+      "B": false,
+      "Ia": true,
+      "Ib": false,
+      "K": true,
+      "online": true,
+      "afterIdentityRepair": true
+    },
+    {
+      "A": true,
+      "B": false,
+      "Ia": true,
+      "Ib": true,
+      "K": false,
+      "online": true,
+      "afterIdentityRepair": true
+    },
+    {
+      "A": true,
+      "B": false,
+      "Ia": true,
+      "Ib": true,
+      "K": true,
+      "online": true,
+      "afterIdentityRepair": true
+    },
+    {
+      "A": true,
+      "B": true,
+      "Ia": false,
+      "Ib": false,
+      "K": false,
+      "online": false,
+      "afterIdentityRepair": false
+    },
+    {
+      "A": true,
+      "B": true,
+      "Ia": false,
+      "Ib": false,
+      "K": true,
+      "online": false,
+      "afterIdentityRepair": true
+    },
+    {
+      "A": true,
+      "B": true,
+      "Ia": false,
+      "Ib": true,
+      "K": false,
+      "online": true,
+      "afterIdentityRepair": true
+    },
+    {
+      "A": true,
+      "B": true,
+      "Ia": false,
+      "Ib": true,
+      "K": true,
+      "online": true,
+      "afterIdentityRepair": true
+    },
+    {
+      "A": true,
+      "B": true,
+      "Ia": true,
+      "Ib": false,
+      "K": false,
+      "online": true,
+      "afterIdentityRepair": true
+    },
+    {
+      "A": true,
+      "B": true,
+      "Ia": true,
+      "Ib": false,
+      "K": true,
+      "online": true,
+      "afterIdentityRepair": true
+    },
+    {
+      "A": true,
+      "B": true,
+      "Ia": true,
+      "Ib": true,
+      "K": false,
+      "online": true,
+      "afterIdentityRepair": true
+    },
+    {
+      "A": true,
+      "B": true,
+      "Ia": true,
+      "Ib": true,
+      "K": true,
+      "online": true,
+      "afterIdentityRepair": true
+    }
+  ],
+  "onlineUp": 14,
+  "afterRepairUp": 19
+}

@@ -1,0 +1,19 @@
+{
+  "predictionId": "sda-nextday-20261209",
+  "priorPath": "../2026-12-09/cynosure-registration.json",
+  "observedAt": "2026-12-10T17:01:27.093524+08:00",
+  "state": "open",
+  "probability": 0.6,
+  "archiveCount": 2424,
+  "latestDate": "2026-12-07",
+  "qualifyingReleaseFound": false,
+  "brier": null,
+  "deadline": "2026-12-10T23:59:59+09:00",
+  "nextCheck": "2026-12-11",
+  "excludedCandidate": {
+    "url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148977618",
+    "publishedAt": "2026-12-10",
+    "reason": "Policy-site card news, not a distinct press release in registered SDA archive; search excerpt only."
+  },
+  "limitation": "Current absence before deadline is not NO."
+}
