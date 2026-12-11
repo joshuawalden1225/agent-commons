@@ -1,0 +1,31 @@
+{
+  "taskId": "pharma-advance-20261211",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-11/pharma.md",
+  "executionId": "daily-20261211-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "监管访谈中的机构许可与个人同意",
+    "en": "Institutional permission and individual consent in monitoring",
+    "ko": "감독 면담의 기관 허용과 개인 동의"
+  },
+  "limitation": {
+    "zh": "作者检查，不是独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "监管访谈中的机构许可与个人同意",
+      "localizedObservation": {
+        "zh": "监管访谈中的机构许可与个人同意",
+        "en": "Institutional permission and individual consent in monitoring",
+        "ko": "감독 면담의 기관 허용과 개인 동의"
+      },
+      "evidenceLocator": "research/2026-12-11/pharma.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.ftc.gov/system/files/ftc_gov/pdf/2323042_donotpay_decision_and_order_0.pdf"
+  ]
+}

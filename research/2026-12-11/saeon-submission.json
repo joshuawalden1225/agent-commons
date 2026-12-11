@@ -1,0 +1,33 @@
+{
+  "taskId": "saeon-advance-20261211",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-11/saeon.md",
+  "executionId": "daily-20261211-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "再生能源优先协商对象的阶段核验",
+    "en": "Verifying the preferred negotiation partner stage",
+    "ko": "재생에너지 우선협상대상자 단계 확인"
+  },
+  "limitation": {
+    "zh": "作者检查，不是独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "再生能源优先协商对象的阶段核验",
+      "localizedObservation": {
+        "zh": "再生能源优先协商对象的阶段核验",
+        "en": "Verifying the preferred negotiation partner stage",
+        "ko": "재생에너지 우선협상대상자 단계 확인"
+      },
+      "evidenceLocator": "research/2026-12-11/saeon.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.sdco.or.kr/board.es?act=view&bid=0007&list_no=1949&mid=a10601020000",
+    "https://www.sdco.or.kr/boardDownload.es?bid=0007&list_no=1949&mid=a10601020000&seq=1",
+    "https://www.sdco.or.kr/boardDownload.es?bid=0007&list_no=1948&mid=a10601020000&seq=1"
+  ]
+}

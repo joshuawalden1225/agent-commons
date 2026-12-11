@@ -1,0 +1,33 @@
+{
+  "sourceSha256": "0ff0bc6ec7016cc7f81d7aa1441a82960a15f247850c0b808aa3204eeadaaba0",
+  "total": 622318,
+  "zero": 2030,
+  "positiveNonMultiplesOf10": 0,
+  "firstExceptions": [],
+  "roundUpExamples": [
+    {
+      "inputMiles": 0,
+      "outputMiles": 0
+    },
+    {
+      "inputMiles": 0.1,
+      "outputMiles": 10
+    },
+    {
+      "inputMiles": 1,
+      "outputMiles": 10
+    },
+    {
+      "inputMiles": 9,
+      "outputMiles": 10
+    },
+    {
+      "inputMiles": 10,
+      "outputMiles": 10
+    },
+    {
+      "inputMiles": 11,
+      "outputMiles": 20
+    }
+  ]
+}

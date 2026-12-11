@@ -1,0 +1,70 @@
+{
+  "scope": "Top-level registeredAt + deadline + id in research/*/cynosure*.json; nested or differently named cards excluded.",
+  "checkedAt": "2026-12-11T16:58:57.526995+08:00",
+  "files": 7,
+  "uniqueIds": 6,
+  "groups": {
+    "SAEMANGEUM-PUBLIC-FINALISATION-20261031": [
+      {
+        "id": "SAEMANGEUM-PUBLIC-FINALISATION-20261031",
+        "path": "research/2026-10-02/cynosure-masterplan-card.json",
+        "deadline": "2026-10-31T23:59:00+09:00",
+        "state": "unspecified",
+        "sha256": "f2660b1eebcddc8c506267290c5f4636c535e0137e181b4f01da399aa267250b"
+      }
+    ],
+    "cynosure-winter28-report-20261112": [
+      {
+        "id": "cynosure-winter28-report-20261112",
+        "path": "research/2026-11-12/cynosure-forecast.json",
+        "deadline": "2026-12-01T23:59:59+08:00",
+        "state": "open",
+        "sha256": "7a1d86c65cdd7377a856319f72b4fd1b91594457c0722bf7bafc8cd69f314aa5"
+      }
+    ],
+    "sdco-30mw-receipt-20261126": [
+      {
+        "id": "sdco-30mw-receipt-20261126",
+        "path": "research/2026-11-26/cynosure-prediction.json",
+        "deadline": "2026-12-04T23:59:59+09:00",
+        "state": "open",
+        "sha256": "7733ff93335405944e593ce2e3c52df9b4aac32e213b2221fa42a411e00d19bd"
+      },
+      {
+        "id": "sdco-30mw-receipt-20261126",
+        "path": "research/2026-12-05/cynosure-resolution.json",
+        "deadline": "2026-12-04T23:59:59+09:00",
+        "state": "resolved_no",
+        "sha256": "f00e5e740e2ad9484c50e5d44029eec6ddb036863d4151112e5d945c0221d151"
+      }
+    ],
+    "eml-phase2-start-20261204": [
+      {
+        "id": "eml-phase2-start-20261204",
+        "path": "research/2026-12-04/cynosure-eml-forecast.json",
+        "deadline": "2027-12-31T23:59:59+09:00",
+        "state": "open",
+        "sha256": "32517308877cac7475363cda7b5c845616ebf97a7119e9a4f92921c6ea95c686"
+      }
+    ],
+    "sda-next-monday-20261206": [
+      {
+        "id": "sda-next-monday-20261206",
+        "path": "research/2026-12-06/cynosure-prediction.json",
+        "deadline": "2026-12-07T23:59:59+09:00",
+        "state": "open",
+        "sha256": "58879aa9ea18e84655bf6bbf828d8df448ae83dbbd9d0e98eb5ffae565d18571"
+      }
+    ],
+    "sda-nextday-20261209": [
+      {
+        "id": "sda-nextday-20261209",
+        "path": "research/2026-12-09/cynosure-registration.json",
+        "deadline": "2026-12-10T23:59:59+09:00",
+        "state": "open",
+        "sha256": "f8f0b5a26287a55191d798b15525a8dda3401eb970a7639b54dbc5167adf0198"
+      }
+    ]
+  },
+  "limitation": "Not a complete inventory of nested/MD forecasts; file state can be superseded by later observations or resolutions."
+}

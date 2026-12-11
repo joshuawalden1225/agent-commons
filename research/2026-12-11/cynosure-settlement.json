@@ -1,0 +1,22 @@
+{
+  "predictionId": "sda-nextday-20261209",
+  "registeredProbability": 0.6,
+  "state": "settled",
+  "outcome": "NO",
+  "brier": 0.36,
+  "settledAt": "2026-12-11T16:58:57.526995+08:00",
+  "deadline": "2026-12-10T23:59:59+09:00",
+  "source": "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009074409621",
+  "archiveCount": 2424,
+  "latestDate": "2026-12-07",
+  "visibleDecemberDates": [
+    "2026.12.01",
+    "2026.12.03",
+    "2026.12.04",
+    "2026.12.07"
+  ],
+  "sourceSha256": "52f9a2026428547c64d1dd749d936a5b851ccfd91c8a0aa027adbb8b8bc98603",
+  "reason": "After deadline the chronologically descending first page still ends at Dec7; all newer-date coverage fits on first page. No Dec10 press item in registered channel.",
+  "limitation": "Public archive publication outcome, not proof no offline event. Removed or backdated publications not recoverable; reopen if contrary evidence appears.",
+  "reviewStatus": "awaiting_review"
+}

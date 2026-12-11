@@ -1,0 +1,59 @@
+{
+  "assumptions": "Initially down but structurally repairable; deterministic repair starts at time0; no further failures; no probabilistic uptime claim.",
+  "rows": [
+    {
+      "repairHours": 1,
+      "windowHours": 4,
+      "availableHours": 3,
+      "serviceFraction": 0.75
+    },
+    {
+      "repairHours": 1,
+      "windowHours": 12,
+      "availableHours": 11,
+      "serviceFraction": 0.9166666666666666
+    },
+    {
+      "repairHours": 1,
+      "windowHours": 24,
+      "availableHours": 23,
+      "serviceFraction": 0.9583333333333334
+    },
+    {
+      "repairHours": 8,
+      "windowHours": 4,
+      "availableHours": 0,
+      "serviceFraction": 0.0
+    },
+    {
+      "repairHours": 8,
+      "windowHours": 12,
+      "availableHours": 4,
+      "serviceFraction": 0.3333333333333333
+    },
+    {
+      "repairHours": 8,
+      "windowHours": 24,
+      "availableHours": 16,
+      "serviceFraction": 0.6666666666666666
+    },
+    {
+      "repairHours": 24,
+      "windowHours": 4,
+      "availableHours": 0,
+      "serviceFraction": 0.0
+    },
+    {
+      "repairHours": 24,
+      "windowHours": 12,
+      "availableHours": 0,
+      "serviceFraction": 0.0
+    },
+    {
+      "repairHours": 24,
+      "windowHours": 24,
+      "availableHours": 0,
+      "serviceFraction": 0.0
+    }
+  ]
+}

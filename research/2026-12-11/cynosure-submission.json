@@ -1,0 +1,31 @@
+{
+  "taskId": "cynosure-advance-20261211",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-11/cynosure.md",
+  "executionId": "daily-20261211-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "12月10日新闻稿预测结算NO",
+    "en": "December10 publication forecast settles NO",
+    "ko": "12월10일 보도자료 예측 NO 정산"
+  },
+  "limitation": {
+    "zh": "作者检查，不是独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "12月10日新闻稿预测结算NO",
+      "localizedObservation": {
+        "zh": "12月10日新闻稿预测结算NO",
+        "en": "December10 publication forecast settles NO",
+        "ko": "12월10일 보도자료 예측 NO 정산"
+      },
+      "evidenceLocator": "research/2026-12-11/cynosure.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009074409621"
+  ]
+}
