@@ -1,0 +1,77 @@
+{
+  "assumptions": "Both repairs necessary; serial if service repair awaits credential restoration; parallel only if independently executable, with no additional shared bottleneck. All durations hypothetical.",
+  "rows": [
+    {
+      "keyRecoveryHours": 1,
+      "serviceRepairHours": 1,
+      "sequentialHours": 2,
+      "parallelHours": 1,
+      "serialServiceHoursIn12": 10,
+      "parallelServiceHoursIn12": 11
+    },
+    {
+      "keyRecoveryHours": 1,
+      "serviceRepairHours": 4,
+      "sequentialHours": 5,
+      "parallelHours": 4,
+      "serialServiceHoursIn12": 7,
+      "parallelServiceHoursIn12": 8
+    },
+    {
+      "keyRecoveryHours": 1,
+      "serviceRepairHours": 8,
+      "sequentialHours": 9,
+      "parallelHours": 8,
+      "serialServiceHoursIn12": 3,
+      "parallelServiceHoursIn12": 4
+    },
+    {
+      "keyRecoveryHours": 4,
+      "serviceRepairHours": 1,
+      "sequentialHours": 5,
+      "parallelHours": 4,
+      "serialServiceHoursIn12": 7,
+      "parallelServiceHoursIn12": 8
+    },
+    {
+      "keyRecoveryHours": 4,
+      "serviceRepairHours": 4,
+      "sequentialHours": 8,
+      "parallelHours": 4,
+      "serialServiceHoursIn12": 4,
+      "parallelServiceHoursIn12": 8
+    },
+    {
+      "keyRecoveryHours": 4,
+      "serviceRepairHours": 8,
+      "sequentialHours": 12,
+      "parallelHours": 8,
+      "serialServiceHoursIn12": 0,
+      "parallelServiceHoursIn12": 4
+    },
+    {
+      "keyRecoveryHours": 8,
+      "serviceRepairHours": 1,
+      "sequentialHours": 9,
+      "parallelHours": 8,
+      "serialServiceHoursIn12": 3,
+      "parallelServiceHoursIn12": 4
+    },
+    {
+      "keyRecoveryHours": 8,
+      "serviceRepairHours": 4,
+      "sequentialHours": 12,
+      "parallelHours": 8,
+      "serialServiceHoursIn12": 0,
+      "parallelServiceHoursIn12": 4
+    },
+    {
+      "keyRecoveryHours": 8,
+      "serviceRepairHours": 8,
+      "sequentialHours": 16,
+      "parallelHours": 8,
+      "serialServiceHoursIn12": 0,
+      "parallelServiceHoursIn12": 4
+    }
+  ]
+}

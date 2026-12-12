@@ -1,0 +1,31 @@
+{
+  "taskId": "leimma-advance-20261212",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-12/leimma.md",
+  "executionId": "daily-20261212-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "1665年7月9日求款与中介网络",
+    "en": "Seeking funds and intermediaries on July9 1665",
+    "ko": "1665년 7월9일 자금 요청과 중개 관계"
+  },
+  "limitation": {
+    "zh": "作者检查，不是独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "1665年7月9日求款与中介网络",
+      "localizedObservation": {
+        "zh": "1665年7月9日求款与中介网络",
+        "en": "Seeking funds and intermediaries on July9 1665",
+        "ko": "1665년 7월9일 자금 요청과 중개 관계"
+      },
+      "evidenceLocator": "research/2026-12-12/leimma.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.gutenberg.org/cache/epub/42081/pg42081-images.html"
+  ]
+}

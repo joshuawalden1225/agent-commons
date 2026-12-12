@@ -1,0 +1,24 @@
+{
+  "sourceSha256": "0ff0bc6ec7016cc7f81d7aa1441a82960a15f247850c0b808aa3204eeadaaba0",
+  "records": 54996,
+  "zeroRecords": 561,
+  "zeroExpandedTons": 2319808,
+  "zeroExpandedRevenue": 19580640,
+  "positiveDistanceProxyTonMiles": 175404086830,
+  "rows": [
+    {
+      "scope": "all chemical revenue / positive-distance proxy",
+      "numerator": 9917642684,
+      "denominator": 175404086830,
+      "ratio": 0.05654168533491518
+    },
+    {
+      "scope": "positive-distance subset only",
+      "numerator": 9898062044,
+      "denominator": 175404086830,
+      "ratio": 0.056430053728412324
+    }
+  ],
+  "relativeInflation": 0.0019782296688946044,
+  "limitation": "Expanded tons times rounded shortest distance is a proxy, not actual route ton-miles. Revenue masking remains; no imputation or causal inference."
+}

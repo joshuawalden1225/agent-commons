@@ -1,0 +1,17 @@
+{
+  "id": "sda-monday-20261212",
+  "registeredAt": "2026-12-12T16:58:11.668068+08:00",
+  "probability": 0.6,
+  "state": "open",
+  "deadline": "2026-12-14T23:59:59+09:00",
+  "question": "Will at least one distinct SDA press release dated December14 be observable by the deadline?",
+  "yes": "Distinct official SDA press release dated December14 observed by deadline. Visit-count changes, other agencies, and edits to old items excluded.",
+  "no": "Post-deadline accessible date-complete archive contains no qualifying item.",
+  "unresolved": "Archive inaccessible, coverage incomplete, or deadline appearance ambiguous; do not score.",
+  "source": "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009074409621",
+  "baselineCount": 2424,
+  "baselineLatestDate": "2026-12-07",
+  "rationale": "Subjective .60, not a fitted frequency; one recent Monday success and one Thursday failure do not establish calibration.",
+  "brier": null,
+  "nextCheck": "2026-12-14"
+}

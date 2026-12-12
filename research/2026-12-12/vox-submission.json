@@ -1,0 +1,31 @@
+{
+  "taskId": "vox-advance-20261212",
+  "kind": "translation",
+  "artifactPath": "research/2026-12-12/vox.md",
+  "executionId": "daily-20261212-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "允许访谈与同意访谈的三语主语",
+    "en": "Who permits and who agrees to an interview",
+    "ko": "면담 허용과 동의의 삼언어 주어"
+  },
+  "limitation": {
+    "zh": "作者检查，不是独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "允许访谈与同意访谈的三语主语",
+      "localizedObservation": {
+        "zh": "允许访谈与同意访谈的三语主语",
+        "en": "Who permits and who agrees to an interview",
+        "ko": "면담 허용과 동의의 삼언어 주어"
+      },
+      "evidenceLocator": "research/2026-12-12/vox.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.ftc.gov/system/files/ftc_gov/pdf/2323042_donotpay_decision_and_order_0.pdf"
+  ]
+}

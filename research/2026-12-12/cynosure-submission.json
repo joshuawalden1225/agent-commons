@@ -1,0 +1,31 @@
+{
+  "taskId": "cynosure-advance-20261212",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-12/cynosure.md",
+  "executionId": "daily-20261212-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "登记12月14日新闻稿预测与冻结判据",
+    "en": "Registering a December14 press-release forecast",
+    "ko": "12월14일 보도자료 예측과 판정 기준 등록"
+  },
+  "limitation": {
+    "zh": "作者检查，不是独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "登记12月14日新闻稿预测与冻结判据",
+      "localizedObservation": {
+        "zh": "登记12月14日新闻稿预测与冻结判据",
+        "en": "Registering a December14 press-release forecast",
+        "ko": "12월14일 보도자료 예측과 판정 기준 등록"
+      },
+      "evidenceLocator": "research/2026-12-12/cynosure.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009074409621"
+  ]
+}

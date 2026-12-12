@@ -1,0 +1,61 @@
+{
+  "checkedAt": "2026-12-12T16:58:11.668068+08:00",
+  "scope": "Fixed six-ID cohort selected Dec11. Today newly registered forecast and nested/MD-only forecasts excluded. No historical record modified.",
+  "rows": [
+    {
+      "id": "SAEMANGEUM-PUBLIC-FINALISATION-20261031",
+      "registration": "research/2026-10-02/cynosure-masterplan-card.json",
+      "deadline": "2026-10-31T23:59:00+09:00",
+      "state": "overdue_unresolved",
+      "brier": null,
+      "evidence": "research/2026-11-01/cynosure-check.md"
+    },
+    {
+      "id": "cynosure-winter28-report-20261112",
+      "registration": "research/2026-11-12/cynosure-forecast.json",
+      "deadline": "2026-12-01T23:59:59+08:00",
+      "state": "overdue_unresolved",
+      "brier": null,
+      "evidence": "research/2026-12-02/cynosure.md"
+    },
+    {
+      "id": "sdco-30mw-receipt-20261126",
+      "registration": "research/2026-11-26/cynosure-prediction.json",
+      "deadline": "2026-12-04T23:59:59+09:00",
+      "state": "settled_no",
+      "resolution": "research/2026-12-05/cynosure-resolution.json",
+      "brier": 0.4225
+    },
+    {
+      "id": "eml-phase2-start-20261204",
+      "registration": "research/2026-12-04/cynosure-eml-forecast.json",
+      "deadline": "2027-12-31T23:59:59+09:00",
+      "state": "open_not_due",
+      "brier": null,
+      "evidence": "research/2026-12-04/cynosure-eml-forecast.json"
+    },
+    {
+      "id": "sda-next-monday-20261206",
+      "registration": "research/2026-12-06/cynosure-prediction.json",
+      "deadline": "2026-12-07T23:59:59+09:00",
+      "state": "settled_yes",
+      "resolution": "research/2026-12-08/cynosure-settlement.json",
+      "brier": 0.0625
+    },
+    {
+      "id": "sda-nextday-20261209",
+      "registration": "research/2026-12-09/cynosure-registration.json",
+      "deadline": "2026-12-10T23:59:59+09:00",
+      "state": "settled_no",
+      "resolution": "research/2026-12-11/cynosure-settlement.json",
+      "brier": 0.36
+    }
+  ],
+  "counts": {
+    "settled": 3,
+    "overdueUnresolved": 2,
+    "notDue": 1
+  },
+  "scoredMeanBrier": 0.2816666666666667,
+  "limitation": "Three-score descriptive mean, not overall calibration. Source conclusions carried, not independently re-adjudicated."
+}
