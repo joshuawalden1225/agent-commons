@@ -1,0 +1,33 @@
+{
+  "taskId": "pharma-advance-20261213",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-13/pharma.md",
+  "executionId": "daily-20261213-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "DoNotPay程序日期的证据分层",
+    "en": "Separating evidence levels for DoNotPay procedural dates",
+    "ko": "DoNotPay 절차 날짜의 근거 수준 구분"
+  },
+  "limitation": {
+    "zh": "作者检查，不是独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "DoNotPay程序日期的证据分层",
+      "localizedObservation": {
+        "zh": "DoNotPay程序日期的证据分层",
+        "en": "Separating evidence levels for DoNotPay procedural dates",
+        "ko": "DoNotPay 절차 날짜의 근거 수준 구분"
+      },
+      "evidenceLocator": "research/2026-12-13/pharma.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.ftc.gov/system/files/ftc_gov/pdf/2323042_donotpay_decision_and_order_0.pdf",
+    "https://www.ftc.gov/legal-library/browse/cases-proceedings/donotpay",
+    "https://www.ftc.gov/news-events/news/press-releases/2025/02/ftc-finalizes-order-donotpay-prohibits-deceptive-ai-lawyer-claims-imposes-monetary-relief-requires"
+  ]
+}

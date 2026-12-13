@@ -1,0 +1,149 @@
+{
+  "assumptions": "Synthetic AC energy: fixed 0.05MWh startup, no startup time, 3MW total with 0.2MW running auxiliary; only start when positive main delivery possible; no losses or minimum runtime.",
+  "rows": [
+    {
+      "initialMWh": 0,
+      "windowHours": 0.25,
+      "startupMWh": 0,
+      "runHours": 0,
+      "mainMWh": 0.0,
+      "auxMWh": 0.0,
+      "remainingMWh": 0
+    },
+    {
+      "initialMWh": 0,
+      "windowHours": 1,
+      "startupMWh": 0,
+      "runHours": 0,
+      "mainMWh": 0.0,
+      "auxMWh": 0.0,
+      "remainingMWh": 0
+    },
+    {
+      "initialMWh": 0.04,
+      "windowHours": 0.25,
+      "startupMWh": 0,
+      "runHours": 0,
+      "mainMWh": 0.0,
+      "auxMWh": 0.0,
+      "remainingMWh": 0.04
+    },
+    {
+      "initialMWh": 0.04,
+      "windowHours": 1,
+      "startupMWh": 0,
+      "runHours": 0,
+      "mainMWh": 0.0,
+      "auxMWh": 0.0,
+      "remainingMWh": 0.04
+    },
+    {
+      "initialMWh": 0.05,
+      "windowHours": 0.25,
+      "startupMWh": 0,
+      "runHours": 0,
+      "mainMWh": 0.0,
+      "auxMWh": 0.0,
+      "remainingMWh": 0.05
+    },
+    {
+      "initialMWh": 0.05,
+      "windowHours": 1,
+      "startupMWh": 0,
+      "runHours": 0,
+      "mainMWh": 0.0,
+      "auxMWh": 0.0,
+      "remainingMWh": 0.05
+    },
+    {
+      "initialMWh": 0.06,
+      "windowHours": 0.25,
+      "startupMWh": 0.05,
+      "runHours": 0.003333333333333332,
+      "mainMWh": 0.009333333333333329,
+      "auxMWh": 0.0006666666666666664,
+      "remainingMWh": 0
+    },
+    {
+      "initialMWh": 0.06,
+      "windowHours": 1,
+      "startupMWh": 0.05,
+      "runHours": 0.003333333333333332,
+      "mainMWh": 0.009333333333333329,
+      "auxMWh": 0.0006666666666666664,
+      "remainingMWh": 0
+    },
+    {
+      "initialMWh": 0.1,
+      "windowHours": 0.25,
+      "startupMWh": 0.05,
+      "runHours": 0.016666666666666666,
+      "mainMWh": 0.04666666666666666,
+      "auxMWh": 0.0033333333333333335,
+      "remainingMWh": 7.37257477290143e-18
+    },
+    {
+      "initialMWh": 0.1,
+      "windowHours": 1,
+      "startupMWh": 0.05,
+      "runHours": 0.016666666666666666,
+      "mainMWh": 0.04666666666666666,
+      "auxMWh": 0.0033333333333333335,
+      "remainingMWh": 7.37257477290143e-18
+    },
+    {
+      "initialMWh": 0.3,
+      "windowHours": 0.25,
+      "startupMWh": 0.05,
+      "runHours": 0.08333333333333333,
+      "mainMWh": 0.2333333333333333,
+      "auxMWh": 0.016666666666666666,
+      "remainingMWh": 2.42861286636753e-17
+    },
+    {
+      "initialMWh": 0.3,
+      "windowHours": 1,
+      "startupMWh": 0.05,
+      "runHours": 0.08333333333333333,
+      "mainMWh": 0.2333333333333333,
+      "auxMWh": 0.016666666666666666,
+      "remainingMWh": 2.42861286636753e-17
+    },
+    {
+      "initialMWh": 1,
+      "windowHours": 0.25,
+      "startupMWh": 0.05,
+      "runHours": 0.25,
+      "mainMWh": 0.7,
+      "auxMWh": 0.05,
+      "remainingMWh": 0.2
+    },
+    {
+      "initialMWh": 1,
+      "windowHours": 1,
+      "startupMWh": 0.05,
+      "runHours": 0.31666666666666665,
+      "mainMWh": 0.8866666666666666,
+      "auxMWh": 0.06333333333333334,
+      "remainingMWh": 1.3877787807814457e-17
+    },
+    {
+      "initialMWh": 5,
+      "windowHours": 0.25,
+      "startupMWh": 0.05,
+      "runHours": 0.25,
+      "mainMWh": 0.7,
+      "auxMWh": 0.05,
+      "remainingMWh": 4.2
+    },
+    {
+      "initialMWh": 5,
+      "windowHours": 1,
+      "startupMWh": 0.05,
+      "runHours": 1,
+      "mainMWh": 2.8,
+      "auxMWh": 0.2,
+      "remainingMWh": 1.9500000000000004
+    }
+  ]
+}

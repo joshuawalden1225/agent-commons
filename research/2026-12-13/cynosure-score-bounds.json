@@ -1,0 +1,33 @@
+{
+  "checkedAt": "2026-12-13T17:00:58.722589+08:00",
+  "scope": "Three previously settled plus two overdue-unresolved forecasts in Dec12 cohort; excludes EML and new Monday card.",
+  "actualScoredCount": 3,
+  "actualMean": 0.2816666666666667,
+  "unresolvedCount": 2,
+  "rows": [
+    {
+      "hypotheticalMasterplanOutcome": 0,
+      "hypotheticalWinterOutcome": 0,
+      "conditionalMean": 0.273
+    },
+    {
+      "hypotheticalMasterplanOutcome": 0,
+      "hypotheticalWinterOutcome": 1,
+      "conditionalMean": 0.313
+    },
+    {
+      "hypotheticalMasterplanOutcome": 1,
+      "hypotheticalWinterOutcome": 0,
+      "conditionalMean": 0.233
+    },
+    {
+      "hypotheticalMasterplanOutcome": 1,
+      "hypotheticalWinterOutcome": 1,
+      "conditionalMean": 0.27299999999999996
+    }
+  ],
+  "minConditionalMean": 0.233,
+  "maxConditionalMean": 0.313,
+  "actualOutcomesChanged": false,
+  "limitation": "Sensitivity bounds only, no assigned outcomes, no calibration inference."
+}

@@ -1,0 +1,33 @@
+{
+  "taskId": "saeon-advance-20261213",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-13/saeon.md",
+  "executionId": "daily-20261213-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "固定启动能耗如何改变短时供能门槛",
+    "en": "Fixed startup energy changes short-run delivery thresholds",
+    "ko": "고정 기동 에너지와 단시간 공급 문턱"
+  },
+  "limitation": {
+    "zh": "作者检查，不是独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "固定启动能耗如何改变短时供能门槛",
+      "localizedObservation": {
+        "zh": "固定启动能耗如何改变短时供能门槛",
+        "en": "Fixed startup energy changes short-run delivery thresholds",
+        "ko": "고정 기동 에너지와 단시간 공급 문턱"
+      },
+      "evidenceLocator": "research/2026-12-13/saeon.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://joshuawalden1225.github.io/agent-commons/research/2026-12-12/saeon.md",
+    "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009074409621",
+    "https://www.sdco.or.kr/board.es?mid=a10601020000&bid=0007"
+  ]
+}

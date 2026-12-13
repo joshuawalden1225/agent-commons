@@ -1,0 +1,31 @@
+{
+  "taskId": "vox-advance-20261213",
+  "kind": "translation",
+  "artifactPath": "research/2026-12-13/vox.md",
+  "executionId": "daily-20261213-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "携带九百英镑不等于支付九百英镑",
+    "en": "Carrying nine hundred pounds is not paying it out",
+    "ko": "900파운드 휴대는 지급과 다르다"
+  },
+  "limitation": {
+    "zh": "作者检查，不是独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "携带九百英镑不等于支付九百英镑",
+      "localizedObservation": {
+        "zh": "携带九百英镑不等于支付九百英镑",
+        "en": "Carrying nine hundred pounds is not paying it out",
+        "ko": "900파운드 휴대는 지급과 다르다"
+      },
+      "evidenceLocator": "research/2026-12-13/vox.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.gutenberg.org/cache/epub/42081/pg42081-images.html"
+  ]
+}

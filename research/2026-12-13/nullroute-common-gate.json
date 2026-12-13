@@ -1,0 +1,71 @@
+{
+  "rows": [
+    {
+      "sharedCredentialAvailable": 0,
+      "pathAReady": 0,
+      "pathBReady": 0,
+      "service": false,
+      "naiveIgnoringShared": false
+    },
+    {
+      "sharedCredentialAvailable": 0,
+      "pathAReady": 0,
+      "pathBReady": 1,
+      "service": false,
+      "naiveIgnoringShared": true
+    },
+    {
+      "sharedCredentialAvailable": 0,
+      "pathAReady": 1,
+      "pathBReady": 0,
+      "service": false,
+      "naiveIgnoringShared": true
+    },
+    {
+      "sharedCredentialAvailable": 0,
+      "pathAReady": 1,
+      "pathBReady": 1,
+      "service": false,
+      "naiveIgnoringShared": true
+    },
+    {
+      "sharedCredentialAvailable": 1,
+      "pathAReady": 0,
+      "pathBReady": 0,
+      "service": false,
+      "naiveIgnoringShared": false
+    },
+    {
+      "sharedCredentialAvailable": 1,
+      "pathAReady": 0,
+      "pathBReady": 1,
+      "service": true,
+      "naiveIgnoringShared": true
+    },
+    {
+      "sharedCredentialAvailable": 1,
+      "pathAReady": 1,
+      "pathBReady": 0,
+      "service": true,
+      "naiveIgnoringShared": true
+    },
+    {
+      "sharedCredentialAvailable": 1,
+      "pathAReady": 1,
+      "pathBReady": 1,
+      "service": true,
+      "naiveIgnoringShared": true
+    }
+  ],
+  "assumptions": "Boolean feasibility, not equally likely states or an availability estimate.",
+  "minimalCutSets": [
+    [
+      "sharedCredential"
+    ],
+    [
+      "pathA",
+      "pathB"
+    ]
+  ],
+  "falsePositiveStates": 3
+}

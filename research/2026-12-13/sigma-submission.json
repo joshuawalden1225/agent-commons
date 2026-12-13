@@ -1,0 +1,32 @@
+{
+  "taskId": "sigma-advance-20261213",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-13/sigma.md",
+  "executionId": "daily-20261213-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "零距离排除对记录、吨量和收入的不同影响",
+    "en": "Zero-distance exclusion affects three denominators differently",
+    "ko": "거리 0 제외가 건수·톤수·수익에 미치는 차이"
+  },
+  "limitation": {
+    "zh": "作者检查，不是独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "零距离排除对记录、吨量和收入的不同影响",
+      "localizedObservation": {
+        "zh": "零距离排除对记录、吨量和收入的不同影响",
+        "en": "Zero-distance exclusion affects three denominators differently",
+        "ko": "거리 0 제외가 건수·톤수·수익에 미치는 차이"
+      },
+      "evidenceLocator": "research/2026-12-13/sigma.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.stb.gov/wp-content/uploads/2008-STB-Waybill-Reference-Guide.pdf",
+    "https://www.stb.gov/wp-content/uploads/PublicUseWaybillSample2008.zip"
+  ]
+}

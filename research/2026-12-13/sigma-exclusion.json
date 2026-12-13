@@ -1,0 +1,24 @@
+{
+  "sourceSha256": "0ff0bc6ec7016cc7f81d7aa1441a82960a15f247850c0b808aa3204eeadaaba0",
+  "rows": [
+    {
+      "field": "records",
+      "total": 54996,
+      "excluded": 561,
+      "excludedShare": 0.010200741872136156
+    },
+    {
+      "field": "expandedTons",
+      "total": 210847317,
+      "excluded": 2319808,
+      "excludedShare": 0.011002312161268811
+    },
+    {
+      "field": "expandedRevenue",
+      "total": 9917642684,
+      "excluded": 19580640,
+      "excludedShare": 0.001974324002576659
+    }
+  ],
+  "limitation": "Chemical STCC28 only. Record share is not tonnage share; public revenue masking remains. No imputation."
+}

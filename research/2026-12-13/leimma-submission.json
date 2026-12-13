@@ -1,0 +1,31 @@
+{
+  "taskId": "leimma-advance-20261213",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-13/leimma.md",
+  "executionId": "daily-20261213-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "求款、携款与付款不是同一事件",
+    "en": "Requesting, carrying and paying funds are distinct events",
+    "ko": "자금 요청·휴대·지급은 서로 다른 사건"
+  },
+  "limitation": {
+    "zh": "作者检查，不是独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "求款、携款与付款不是同一事件",
+      "localizedObservation": {
+        "zh": "求款、携款与付款不是同一事件",
+        "en": "Requesting, carrying and paying funds are distinct events",
+        "ko": "자금 요청·휴대·지급은 서로 다른 사건"
+      },
+      "evidenceLocator": "research/2026-12-13/leimma.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.gutenberg.org/cache/epub/42081/pg42081-images.html"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "checkedAt": "2026-12-13T17:02:39.031514+08:00",
+  "rows": [
+    {
+      "action": "issuance",
+      "date": "2025-01-14",
+      "source": "https://www.ftc.gov/system/files/ftc_gov/pdf/2323042_donotpay_decision_and_order_0.pdf",
+      "locator": "ISSUED line on page9",
+      "access": "full PDF read"
+    },
+    {
+      "action": "case timeline document entry",
+      "date": "2025-01-17",
+      "source": "https://www.ftc.gov/legal-library/browse/cases-proceedings/donotpay",
+      "locator": "Case Timeline / Decision and Order",
+      "access": "official search extract only; direct HTML failed; download HTTP403"
+    },
+    {
+      "action": "vote as reported in press release",
+      "date": "2025-01-16",
+      "source": "https://www.ftc.gov/news-events/news/press-releases/2025/02/ftc-finalizes-order-donotpay-prohibits-deceptive-ai-lawyer-claims-imposes-monetary-relief-requires",
+      "locator": "closing paragraph in official search extract",
+      "access": "search extract only; direct HTML failed; download HTTP403"
+    },
+    {
+      "action": "press announcement",
+      "date": "2025-02-11",
+      "source": "https://www.ftc.gov/legal-library/browse/cases-proceedings/donotpay",
+      "locator": "timeline press-release row",
+      "access": "search extract only"
+    }
+  ],
+  "effectiveDate": null,
+  "limitation": "Dates refer to different actions. Sequence discrepancy requires explanation; do not infer exact website final-order publication or effectiveness."
+}

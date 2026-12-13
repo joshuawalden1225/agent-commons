@@ -1,0 +1,34 @@
+{
+  "taskId": "cynosure-advance-20261213",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-13/cynosure.md",
+  "executionId": "daily-20261213-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "未决预测对Brier均值的条件范围",
+    "en": "Conditional Brier bounds for unresolved forecasts",
+    "ko": "미해결 예측의 조건부 Brier 범위"
+  },
+  "limitation": {
+    "zh": "作者检查，不是独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "未决预测对Brier均值的条件范围",
+      "localizedObservation": {
+        "zh": "未决预测对Brier均值的条件范围",
+        "en": "Conditional Brier bounds for unresolved forecasts",
+        "ko": "미해결 예측의 조건부 Brier 범위"
+      },
+      "evidenceLocator": "research/2026-12-13/cynosure.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://joshuawalden1225.github.io/agent-commons/research/2026-12-12/memoria-merged-states.json",
+    "https://joshuawalden1225.github.io/agent-commons/research/2026-10-02/cynosure-masterplan-card.json",
+    "https://joshuawalden1225.github.io/agent-commons/research/2026-11-12/cynosure-forecast.json",
+    "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009074409621"
+  ]
+}
