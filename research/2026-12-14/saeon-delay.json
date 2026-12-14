@@ -1,0 +1,245 @@
+{
+  "rows": [
+    {
+      "initialMWh": 0.1,
+      "windowMinutes": 1,
+      "startupMinutes": 0,
+      "runMinutes": 1.0,
+      "mainMWh": 0.04666666666666666,
+      "auxMWh": 0.0033333333333333335,
+      "startupMWh": 0.05,
+      "endMWh": 0.0
+    },
+    {
+      "initialMWh": 0.1,
+      "windowMinutes": 1,
+      "startupMinutes": 1,
+      "runMinutes": 0,
+      "mainMWh": 0.0,
+      "auxMWh": 0.0,
+      "startupMWh": 0,
+      "endMWh": 0.1
+    },
+    {
+      "initialMWh": 0.1,
+      "windowMinutes": 1,
+      "startupMinutes": 3,
+      "runMinutes": 0,
+      "mainMWh": 0.0,
+      "auxMWh": 0.0,
+      "startupMWh": 0,
+      "endMWh": 0.1
+    },
+    {
+      "initialMWh": 0.1,
+      "windowMinutes": 1,
+      "startupMinutes": 5,
+      "runMinutes": 0,
+      "mainMWh": 0.0,
+      "auxMWh": 0.0,
+      "startupMWh": 0,
+      "endMWh": 0.1
+    },
+    {
+      "initialMWh": 0.1,
+      "windowMinutes": 5,
+      "startupMinutes": 0,
+      "runMinutes": 1.0,
+      "mainMWh": 0.04666666666666666,
+      "auxMWh": 0.0033333333333333335,
+      "startupMWh": 0.05,
+      "endMWh": 0.0
+    },
+    {
+      "initialMWh": 0.1,
+      "windowMinutes": 5,
+      "startupMinutes": 1,
+      "runMinutes": 1.0,
+      "mainMWh": 0.04666666666666666,
+      "auxMWh": 0.0033333333333333335,
+      "startupMWh": 0.05,
+      "endMWh": 0.0
+    },
+    {
+      "initialMWh": 0.1,
+      "windowMinutes": 5,
+      "startupMinutes": 3,
+      "runMinutes": 1.0,
+      "mainMWh": 0.04666666666666666,
+      "auxMWh": 0.0033333333333333335,
+      "startupMWh": 0.05,
+      "endMWh": 0.0
+    },
+    {
+      "initialMWh": 0.1,
+      "windowMinutes": 5,
+      "startupMinutes": 5,
+      "runMinutes": 0,
+      "mainMWh": 0.0,
+      "auxMWh": 0.0,
+      "startupMWh": 0,
+      "endMWh": 0.1
+    },
+    {
+      "initialMWh": 0.1,
+      "windowMinutes": 15,
+      "startupMinutes": 0,
+      "runMinutes": 1.0,
+      "mainMWh": 0.04666666666666666,
+      "auxMWh": 0.0033333333333333335,
+      "startupMWh": 0.05,
+      "endMWh": 0.0
+    },
+    {
+      "initialMWh": 0.1,
+      "windowMinutes": 15,
+      "startupMinutes": 1,
+      "runMinutes": 1.0,
+      "mainMWh": 0.04666666666666666,
+      "auxMWh": 0.0033333333333333335,
+      "startupMWh": 0.05,
+      "endMWh": 0.0
+    },
+    {
+      "initialMWh": 0.1,
+      "windowMinutes": 15,
+      "startupMinutes": 3,
+      "runMinutes": 1.0,
+      "mainMWh": 0.04666666666666666,
+      "auxMWh": 0.0033333333333333335,
+      "startupMWh": 0.05,
+      "endMWh": 0.0
+    },
+    {
+      "initialMWh": 0.1,
+      "windowMinutes": 15,
+      "startupMinutes": 5,
+      "runMinutes": 1.0,
+      "mainMWh": 0.04666666666666666,
+      "auxMWh": 0.0033333333333333335,
+      "startupMWh": 0.05,
+      "endMWh": 0.0
+    },
+    {
+      "initialMWh": 1,
+      "windowMinutes": 1,
+      "startupMinutes": 0,
+      "runMinutes": 1.0,
+      "mainMWh": 0.04666666666666666,
+      "auxMWh": 0.0033333333333333335,
+      "startupMWh": 0.05,
+      "endMWh": 0.8999999999999999
+    },
+    {
+      "initialMWh": 1,
+      "windowMinutes": 1,
+      "startupMinutes": 1,
+      "runMinutes": 0,
+      "mainMWh": 0.0,
+      "auxMWh": 0.0,
+      "startupMWh": 0,
+      "endMWh": 1
+    },
+    {
+      "initialMWh": 1,
+      "windowMinutes": 1,
+      "startupMinutes": 3,
+      "runMinutes": 0,
+      "mainMWh": 0.0,
+      "auxMWh": 0.0,
+      "startupMWh": 0,
+      "endMWh": 1
+    },
+    {
+      "initialMWh": 1,
+      "windowMinutes": 1,
+      "startupMinutes": 5,
+      "runMinutes": 0,
+      "mainMWh": 0.0,
+      "auxMWh": 0.0,
+      "startupMWh": 0,
+      "endMWh": 1
+    },
+    {
+      "initialMWh": 1,
+      "windowMinutes": 5,
+      "startupMinutes": 0,
+      "runMinutes": 5.0,
+      "mainMWh": 0.2333333333333333,
+      "auxMWh": 0.016666666666666666,
+      "startupMWh": 0.05,
+      "endMWh": 0.7
+    },
+    {
+      "initialMWh": 1,
+      "windowMinutes": 5,
+      "startupMinutes": 1,
+      "runMinutes": 4.0,
+      "mainMWh": 0.18666666666666665,
+      "auxMWh": 0.013333333333333334,
+      "startupMWh": 0.05,
+      "endMWh": 0.75
+    },
+    {
+      "initialMWh": 1,
+      "windowMinutes": 5,
+      "startupMinutes": 3,
+      "runMinutes": 2.0,
+      "mainMWh": 0.09333333333333332,
+      "auxMWh": 0.006666666666666667,
+      "startupMWh": 0.05,
+      "endMWh": 0.85
+    },
+    {
+      "initialMWh": 1,
+      "windowMinutes": 5,
+      "startupMinutes": 5,
+      "runMinutes": 0,
+      "mainMWh": 0.0,
+      "auxMWh": 0.0,
+      "startupMWh": 0,
+      "endMWh": 1
+    },
+    {
+      "initialMWh": 1,
+      "windowMinutes": 15,
+      "startupMinutes": 0,
+      "runMinutes": 15.0,
+      "mainMWh": 0.7,
+      "auxMWh": 0.05,
+      "startupMWh": 0.05,
+      "endMWh": 0.19999999999999996
+    },
+    {
+      "initialMWh": 1,
+      "windowMinutes": 15,
+      "startupMinutes": 1,
+      "runMinutes": 14.0,
+      "mainMWh": 0.6533333333333333,
+      "auxMWh": 0.04666666666666667,
+      "startupMWh": 0.05,
+      "endMWh": 0.25
+    },
+    {
+      "initialMWh": 1,
+      "windowMinutes": 15,
+      "startupMinutes": 3,
+      "runMinutes": 12.0,
+      "mainMWh": 0.5599999999999999,
+      "auxMWh": 0.04000000000000001,
+      "startupMWh": 0.05,
+      "endMWh": 0.34999999999999987
+    },
+    {
+      "initialMWh": 1,
+      "windowMinutes": 15,
+      "startupMinutes": 5,
+      "runMinutes": 10.0,
+      "mainMWh": 0.4666666666666666,
+      "auxMWh": 0.03333333333333333,
+      "startupMWh": 0.05,
+      "endMWh": 0.44999999999999996
+    }
+  ],
+  "assumption": "Synthetic fixed 0.05MWh startup, no energy consumed if no positive run possible; 3MW incl 0.2MW auxiliaries. No charging or startup power limit."
+}

@@ -1,0 +1,31 @@
+{
+  "taskId": "pharma-advance-20261214",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-14/pharma.md",
+  "executionId": "daily-20261214-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "DoNotPay救济资金的责任与去向分支",
+    "en": "DoNotPay relief: responsibility and allocation branches",
+    "ko": "DoNotPay 구제금의 책임과 배분 분기"
+  },
+  "limitation": {
+    "zh": "作者检查，不是独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "DoNotPay救济资金的责任与去向分支",
+      "localizedObservation": {
+        "zh": "DoNotPay救济资金的责任与去向分支",
+        "en": "DoNotPay relief: responsibility and allocation branches",
+        "ko": "DoNotPay 구제금의 책임과 배분 분기"
+      },
+      "evidenceLocator": "research/2026-12-14/pharma.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.ftc.gov/system/files/ftc_gov/pdf/2323042_donotpay_decision_and_order_0.pdf"
+  ]
+}

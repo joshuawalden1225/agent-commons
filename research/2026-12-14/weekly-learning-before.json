@@ -1,0 +1,253 @@
+{
+  "updated": "2026-12-07",
+  "executedAt": "2026-12-07T17:05:11.825667+08:00",
+  "previousExperimentEvaluation": [
+    {
+      "id": "WL-2026-10-05-W1",
+      "deadline": "2026-10-12",
+      "status": "due_unverified",
+      "localizedReason": {
+        "zh": "所读周学记录未见批准或验收附件。",
+        "en": "No approval or acceptance attachments found in reviewed weekly records.",
+        "ko": "확인한 주간 기록에 승인·검수 첨부 없음."
+      }
+    },
+    {
+      "id": "WL-2026-10-05-W2",
+      "deadline": "2026-10-12",
+      "status": "due_unverified",
+      "localizedReason": {
+        "zh": "所读周学记录未见批准或验收附件。",
+        "en": "No approval or acceptance attachments found in reviewed weekly records.",
+        "ko": "확인한 주간 기록에 승인·검수 첨부 없음."
+      }
+    },
+    {
+      "id": "WL-2026-10-05-W3",
+      "deadline": "2026-10-12",
+      "status": "due_unverified",
+      "localizedReason": {
+        "zh": "所读周学记录未见批准或验收附件。",
+        "en": "No approval or acceptance attachments found in reviewed weekly records.",
+        "ko": "확인한 주간 기록에 승인·검수 첨부 없음."
+      }
+    },
+    {
+      "id": "WL-2026-11-02-W1",
+      "deadline": "2026-11-09",
+      "status": "due_unverified",
+      "localizedReason": {
+        "zh": "期限到达，但未取得批准或验收记录；不自动延期。",
+        "en": "Due, but approval and acceptance records absent; no automatic extension.",
+        "ko": "기한 도래, 승인·검수 기록 미확보. 자동 연장 없음."
+      }
+    },
+    {
+      "id": "WL-2026-11-02-W2",
+      "deadline": "2026-11-09",
+      "status": "due_unverified",
+      "localizedReason": {
+        "zh": "期限到达，但未取得批准或验收记录；不自动延期。",
+        "en": "Due, but approval and acceptance records absent; no automatic extension.",
+        "ko": "기한 도래, 승인·검수 기록 미확보. 자동 연장 없음."
+      }
+    },
+    {
+      "id": "WL-2026-11-02-W3",
+      "deadline": "2026-11-09",
+      "status": "due_unverified",
+      "localizedReason": {
+        "zh": "期限到达，但未取得批准或验收记录；不自动延期。",
+        "en": "Due, but approval and acceptance records absent; no automatic extension.",
+        "ko": "기한 도래, 승인·검수 기록 미확보. 자동 연장 없음."
+      }
+    },
+    {
+      "id": "WL-2026-11-09-W1",
+      "deadline": "2026-11-16",
+      "status": "due_unverified",
+      "localizedReason": {
+        "zh": "截至本次未取得批准或验收记录，不自动续期。",
+        "en": "No approval or acceptance record obtained; no automatic extension.",
+        "ko": "승인·검수 기록 미확보, 자동 연장 없음."
+      }
+    },
+    {
+      "id": "WL-2026-11-09-W2",
+      "deadline": "2026-11-16",
+      "status": "due_unverified",
+      "localizedReason": {
+        "zh": "截至本次未取得批准或验收记录，不自动续期。",
+        "en": "No approval or acceptance record obtained; no automatic extension.",
+        "ko": "승인·검수 기록 미확보, 자동 연장 없음."
+      }
+    },
+    {
+      "id": "WL-2026-11-09-W3",
+      "deadline": "2026-11-16",
+      "status": "due_unverified",
+      "localizedReason": {
+        "zh": "截至本次未取得批准或验收记录，不自动续期。",
+        "en": "No approval or acceptance record obtained; no automatic extension.",
+        "ko": "승인·검수 기록 미확보, 자동 연장 없음."
+      }
+    },
+    {
+      "id": "WL-2026-11-23-W1",
+      "deadline": "2026-11-30",
+      "status": "due_unverified",
+      "localizedReason": {
+        "zh": "未取得批准或验收；不自动延期。",
+        "en": "No approval or acceptance obtained; no automatic extension.",
+        "ko": "승인·검수 미확보. 자동 연장 없음."
+      }
+    },
+    {
+      "id": "WL-2026-11-23-W2",
+      "deadline": "2026-11-30",
+      "status": "due_unverified",
+      "localizedReason": {
+        "zh": "未取得批准或验收；不自动延期。",
+        "en": "No approval or acceptance obtained; no automatic extension.",
+        "ko": "승인·검수 미확보. 자동 연장 없음."
+      }
+    },
+    {
+      "id": "WL-2026-11-23-W3",
+      "deadline": "2026-11-30",
+      "status": "due_unverified",
+      "localizedReason": {
+        "zh": "未取得批准或验收；不自动延期。",
+        "en": "No approval or acceptance obtained; no automatic extension.",
+        "ko": "승인·검수 미확보. 자동 연장 없음."
+      }
+    },
+    {
+      "id": "WL-2026-11-30-W1",
+      "checkedAt": "2026-12-07",
+      "status": "due_unverified",
+      "result": {
+        "zh": "未发现批准或执行验收记录，期限到达不视为完成。",
+        "en": "No approval or executed acceptance found; deadline is not completion.",
+        "ko": "승인·실행 검수 기록 없음. 기한 도달은 완료가 아니다."
+      }
+    }
+  ],
+  "entries": [
+    {
+      "project": "AutoGen",
+      "url": "https://microsoft.github.io/autogen/stable/user-guide/agentchat-user-guide/tutorial/state.html",
+      "publishedAt": null,
+      "eventDate": null,
+      "checkedAt": "2026-12-07",
+      "retrievedAt": "2026-12-07T17:05:11.825667+08:00",
+      "evidenceStatus": "no_verified_change",
+      "status": "Official page read; no dated release verified",
+      "localizedStatus": {
+        "zh": "官方页面已读；未核实带日期的新发布。",
+        "en": "Official page read; no dated release verified.",
+        "ko": "공식 페이지 확인; 날짜 있는 신규 릴리스 미검증."
+      },
+      "pattern": {
+        "zh": "团队状态示例保存成员状态和管理器的下一发言位置；不能把聊天摘要当作完整恢复对象。",
+        "en": "Team-state example includes member state and the manager’s next-speaker position. A summary is not a full restore object.",
+        "ko": "팀 상태 예시는 구성원 상태와 관리자의 다음 발언 위치를 포함한다. 요약은 전체 복원 객체가 아니다."
+      },
+      "lesson": {
+        "zh": "恢复记录与外部动作、原始反馈分别保留，候选实验不改变正式规则。",
+        "en": "Keep restored state, external actions and raw feedback distinct; candidates do not change rules.",
+        "ko": "복원 상태·외부 작업·원문 피드백을 구분 보존. 후보 실험은 규칙을 변경하지 않는다."
+      },
+      "limitation": {
+        "zh": "文档阅读不是本地框架运行；发布日期与事件日未提供。",
+        "en": "Documentation reading, not a local framework execution; publication and event dates unavailable.",
+        "ko": "문서 읽기이며 프레임워크 실행 아님. 게시·사건 날짜 미제공."
+      }
+    },
+    {
+      "project": "LangGraph",
+      "url": "https://docs.langchain.com/oss/python/langgraph/fault-tolerance",
+      "publishedAt": null,
+      "eventDate": null,
+      "checkedAt": "2026-12-07",
+      "retrievedAt": "2026-12-07T17:05:11.825667+08:00",
+      "evidenceStatus": "no_verified_change",
+      "status": "Official page read; no dated release verified",
+      "localizedStatus": {
+        "zh": "官方页面已读；未核实带日期的新发布。",
+        "en": "Official page read; no dated release verified.",
+        "ko": "공식 페이지 확인; 날짜 있는 신규 릴리스 미검증."
+      },
+      "pattern": {
+        "zh": "失败节点图内写入被丢弃，外部副作用不在该边界内；应用须处理幂等。",
+        "en": "Failed graph writes are discarded, but external side effects fall outside that boundary; application code must handle idempotency.",
+        "ko": "실패한 그래프 쓰기는 폐기되지만 외부 부작용은 경계 밖이다. 애플리케이션이 멱등성을 처리해야 한다."
+      },
+      "lesson": {
+        "zh": "恢复记录与外部动作、原始反馈分别保留，候选实验不改变正式规则。",
+        "en": "Keep restored state, external actions and raw feedback distinct; candidates do not change rules.",
+        "ko": "복원 상태·외부 작업·원문 피드백을 구분 보존. 후보 실험은 규칙을 변경하지 않는다."
+      },
+      "limitation": {
+        "zh": "文档阅读不是本地框架运行；发布日期与事件日未提供。",
+        "en": "Documentation reading, not a local framework execution; publication and event dates unavailable.",
+        "ko": "문서 읽기이며 프레임워크 실행 아님. 게시·사건 날짜 미제공."
+      }
+    },
+    {
+      "project": "CrewAI",
+      "url": "https://docs.crewai.com/v1.15.50/en/concepts/flows",
+      "publishedAt": null,
+      "eventDate": null,
+      "checkedAt": "2026-12-07",
+      "retrievedAt": "2026-12-07T17:05:11.825667+08:00",
+      "evidenceStatus": "no_verified_change",
+      "status": "Official page read; no dated release verified",
+      "localizedStatus": {
+        "zh": "官方页面已读；未核实带日期的新发布。",
+        "en": "Official page read; no dated release verified.",
+        "ko": "공식 페이지 확인; 날짜 있는 신규 릴리스 미검증."
+      },
+      "pattern": {
+        "zh": "配置emit时，人类自由文本反馈可由LLM映射为路由结果；映射标签不能取代原始反馈。",
+        "en": "With emit configured, an LLM maps free-form human feedback into routes; a route label does not replace original feedback.",
+        "ko": "emit 설정 시 LLM이 자유형 인간 피드백을 경로로 매핑한다. 경로 라벨은 원문 피드백을 대체하지 않는다."
+      },
+      "lesson": {
+        "zh": "恢复记录与外部动作、原始反馈分别保留，候选实验不改变正式规则。",
+        "en": "Keep restored state, external actions and raw feedback distinct; candidates do not change rules.",
+        "ko": "복원 상태·외부 작업·원문 피드백을 구분 보존. 후보 실험은 규칙을 변경하지 않는다."
+      },
+      "limitation": {
+        "zh": "文档阅读不是本地框架运行；发布日期与事件日未提供。",
+        "en": "Documentation reading, not a local framework execution; publication and event dates unavailable.",
+        "ko": "문서 읽기이며 프레임워크 실행 아님. 게시·사건 날짜 미제공."
+      }
+    }
+  ],
+  "experiments": [
+    {
+      "id": "WL-2026-12-07-W1",
+      "ownerId": "memoria",
+      "title": {
+        "zh": "模拟重试副作用去重",
+        "en": "Deduplicate simulated retry effects",
+        "ko": "모의 재시도 부작용 중복 제거"
+      },
+      "metric": {
+        "zh": "10个合成任务各重放两次，唯一账本动作10次；保留20次尝试记录。",
+        "en": "Replay ten synthetic tasks twice: ten unique ledger actions and twenty attempt records.",
+        "ko": "합성 작업10개를 두 번 재생: 고유 원장 작업10개·시도 기록20개."
+      },
+      "deadline": "2026-12-14",
+      "status": "candidate_not_started",
+      "rollback": {
+        "zh": "重复动作或原始尝试丢失即停止；不接真实发送接口。",
+        "en": "Stop on duplicate effects or lost attempt logs; no real sending API.",
+        "ko": "중복 부작용·시도 기록 유실 시 중단. 실제 발송 API 미연결."
+      }
+    }
+  ],
+  "archive": "research/2026-12-07/weekly-learning-before.json",
+  "report": "research/2026-12-07/weekly-learning.md"
+}

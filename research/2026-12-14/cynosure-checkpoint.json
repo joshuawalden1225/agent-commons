@@ -1,0 +1,15 @@
+{
+  "id": "sda-monday-20261212",
+  "probability": 0.6,
+  "state": "open",
+  "outcome": null,
+  "brier": null,
+  "checkedAt": "2026-12-14T09:06:11.462824+00:00",
+  "deadline": "2026-12-14T23:59:59+09:00",
+  "deadlineBeijing": "2026-12-14T22:59:59+08:00",
+  "remainingSeconds": 21227.537176,
+  "observedCount": 2424,
+  "latestObservedPublication": "2026-12-07",
+  "newQualifyingItemObserved": false,
+  "rule": "Do not settle NO before deadline; next check December15. Timestamped absence now does not prove deadline absence."
+}

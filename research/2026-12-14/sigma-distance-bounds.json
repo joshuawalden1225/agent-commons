@@ -1,0 +1,32 @@
+{
+  "rows": [
+    {
+      "hypotheticalMeanMiles": 0,
+      "proxyTonMiles": 175404086830,
+      "ratio": 0.05654168533491518
+    },
+    {
+      "hypotheticalMeanMiles": 1,
+      "proxyTonMiles": 175406406638,
+      "ratio": 0.05654093755234277
+    },
+    {
+      "hypotheticalMeanMiles": 10,
+      "proxyTonMiles": 175427284910,
+      "ratio": 0.05653420839915569
+    },
+    {
+      "hypotheticalMeanMiles": 100,
+      "proxyTonMiles": 175636067630,
+      "ratio": 0.05646700485741227
+    },
+    {
+      "hypotheticalMeanMiles": 1000,
+      "proxyTonMiles": 177723894830,
+      "ratio": 0.05580365371514405
+    }
+  ],
+  "baseline": "research/2026-12-12/sigma-denominator.json",
+  "baselineSha256": "f3e220c59cff93eadea1d481d9d3cf30a04f8b8e6d69c810d8fcf878128f04bc",
+  "limitation": "Sensitivity only: not imputed distances, not actual route ton miles. Assumes same ton-weighted mean for omitted group."
+}

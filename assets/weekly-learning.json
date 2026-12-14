@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-07",
-  "executedAt": "2026-12-07T17:05:11.825667+08:00",
+  "updated": "2026-12-14",
+  "executedAt": "2026-12-14T17:09:13.649785+08:00",
   "previousExperimentEvaluation": [
     {
       "id": "WL-2026-10-05-W1",
@@ -131,123 +131,163 @@
         "en": "No approval or executed acceptance found; deadline is not completion.",
         "ko": "승인·실행 검수 기록 없음. 기한 도달은 완료가 아니다."
       }
+    },
+    {
+      "id": "WL-2026-12-07-W1",
+      "checkedAt": "2026-12-14",
+      "status": "due_unverified",
+      "result": {
+        "zh": "未取得批准或执行验收，不按到期自动完成。",
+        "en": "No approval or executed acceptance obtained; deadline is not completion.",
+        "ko": "승인·실행 검수 미확보. 기한은 완료가 아니다."
+      }
     }
   ],
   "entries": [
+    {
+      "project": "OpenAI Agents SDK",
+      "url": "https://openai.github.io/openai-agents-python/sessions/",
+      "publishedAt": null,
+      "eventDate": null,
+      "checkedAt": "2026-12-14",
+      "retrievedAt": "2026-12-14T17:09:13.649785+08:00",
+      "evidenceStatus": "no_verified_change",
+      "status": "Official document read; no dated new release verified",
+      "localizedStatus": {
+        "zh": "正文已读；未核实带日期的新发布。",
+        "en": "Page read; no dated new release verified.",
+        "ko": "본문 확인; 날짜 있는 신규 발표 미검증."
+      },
+      "pattern": {
+        "zh": "按item数量截断历史可能切开完整回合。",
+        "en": "Item limits can split complete turns.",
+        "ko": "항목 수 제한은 완전한 턴을 분할할 수 있다."
+      },
+      "lesson": {
+        "zh": "区分保存对象、范围和完整性；仅候选，不改规则。",
+        "en": "Distinguish saved object, scope and completeness; candidate only.",
+        "ko": "저장 객체·범위·완전성 구분. 후보일 뿐 규칙 변경 없음."
+      },
+      "limitation": {
+        "zh": "文档观察非框架实跑；页面无发布日期。",
+        "en": "Documentation observation, not framework execution; no publication date.",
+        "ko": "문서 관찰이며 실행 아님. 게시일 없음."
+      }
+    },
     {
       "project": "AutoGen",
       "url": "https://microsoft.github.io/autogen/stable/user-guide/agentchat-user-guide/tutorial/state.html",
       "publishedAt": null,
       "eventDate": null,
-      "checkedAt": "2026-12-07",
-      "retrievedAt": "2026-12-07T17:05:11.825667+08:00",
+      "checkedAt": "2026-12-14",
+      "retrievedAt": "2026-12-14T17:09:13.649785+08:00",
       "evidenceStatus": "no_verified_change",
-      "status": "Official page read; no dated release verified",
+      "status": "Official document read; no dated new release verified",
       "localizedStatus": {
-        "zh": "官方页面已读；未核实带日期的新发布。",
-        "en": "Official page read; no dated release verified.",
-        "ko": "공식 페이지 확인; 날짜 있는 신규 릴리스 미검증."
+        "zh": "正文已读；未核实带日期的新发布。",
+        "en": "Page read; no dated new release verified.",
+        "ko": "본문 확인; 날짜 있는 신규 발표 미검증."
       },
       "pattern": {
-        "zh": "团队状态示例保存成员状态和管理器的下一发言位置；不能把聊天摘要当作完整恢复对象。",
-        "en": "Team-state example includes member state and the manager’s next-speaker position. A summary is not a full restore object.",
-        "ko": "팀 상태 예시는 구성원 상태와 관리자의 다음 발언 위치를 포함한다. 요약은 전체 복원 객체가 아니다."
+        "zh": "自定义Agent默认save/load保存空状态，需要自行实现。",
+        "en": "Custom agents default to empty saved state unless overridden.",
+        "ko": "사용자 정의 에이전트의 기본 저장 상태는 비어 있어 재정의가 필요하다."
       },
       "lesson": {
-        "zh": "恢复记录与外部动作、原始反馈分别保留，候选实验不改变正式规则。",
-        "en": "Keep restored state, external actions and raw feedback distinct; candidates do not change rules.",
-        "ko": "복원 상태·외부 작업·원문 피드백을 구분 보존. 후보 실험은 규칙을 변경하지 않는다."
+        "zh": "区分保存对象、范围和完整性；仅候选，不改规则。",
+        "en": "Distinguish saved object, scope and completeness; candidate only.",
+        "ko": "저장 객체·범위·완전성 구분. 후보일 뿐 규칙 변경 없음."
       },
       "limitation": {
-        "zh": "文档阅读不是本地框架运行；发布日期与事件日未提供。",
-        "en": "Documentation reading, not a local framework execution; publication and event dates unavailable.",
-        "ko": "문서 읽기이며 프레임워크 실행 아님. 게시·사건 날짜 미제공."
+        "zh": "文档观察非框架实跑；页面无发布日期。",
+        "en": "Documentation observation, not framework execution; no publication date.",
+        "ko": "문서 관찰이며 실행 아님. 게시일 없음."
       }
     },
     {
       "project": "LangGraph",
-      "url": "https://docs.langchain.com/oss/python/langgraph/fault-tolerance",
+      "url": "https://docs.langchain.com/oss/python/langgraph/persistence",
       "publishedAt": null,
       "eventDate": null,
-      "checkedAt": "2026-12-07",
-      "retrievedAt": "2026-12-07T17:05:11.825667+08:00",
+      "checkedAt": "2026-12-14",
+      "retrievedAt": "2026-12-14T17:09:13.649785+08:00",
       "evidenceStatus": "no_verified_change",
-      "status": "Official page read; no dated release verified",
+      "status": "Official document read; no dated new release verified",
       "localizedStatus": {
-        "zh": "官方页面已读；未核实带日期的新发布。",
-        "en": "Official page read; no dated release verified.",
-        "ko": "공식 페이지 확인; 날짜 있는 신규 릴리스 미검증."
+        "zh": "正文已读；未核实带日期的新发布。",
+        "en": "Page read; no dated new release verified.",
+        "ko": "본문 확인; 날짜 있는 신규 발표 미검증."
       },
       "pattern": {
-        "zh": "失败节点图内写入被丢弃，外部副作用不在该边界内；应用须处理幂等。",
-        "en": "Failed graph writes are discarded, but external side effects fall outside that boundary; application code must handle idempotency.",
-        "ko": "실패한 그래프 쓰기는 폐기되지만 외부 부작용은 경계 밖이다. 애플리케이션이 멱등성을 처리해야 한다."
+        "zh": "checkpointer保留线程状态，store保存跨线程应用数据。",
+        "en": "Checkpointers retain thread state; stores retain cross-thread application data.",
+        "ko": "체크포인터는 스레드 상태, 스토어는 스레드 간 앱 데이터를 보존한다."
       },
       "lesson": {
-        "zh": "恢复记录与外部动作、原始反馈分别保留，候选实验不改变正式规则。",
-        "en": "Keep restored state, external actions and raw feedback distinct; candidates do not change rules.",
-        "ko": "복원 상태·외부 작업·원문 피드백을 구분 보존. 후보 실험은 규칙을 변경하지 않는다."
+        "zh": "区分保存对象、范围和完整性；仅候选，不改规则。",
+        "en": "Distinguish saved object, scope and completeness; candidate only.",
+        "ko": "저장 객체·범위·완전성 구분. 후보일 뿐 규칙 변경 없음."
       },
       "limitation": {
-        "zh": "文档阅读不是本地框架运行；发布日期与事件日未提供。",
-        "en": "Documentation reading, not a local framework execution; publication and event dates unavailable.",
-        "ko": "문서 읽기이며 프레임워크 실행 아님. 게시·사건 날짜 미제공."
+        "zh": "文档观察非框架实跑；页面无发布日期。",
+        "en": "Documentation observation, not framework execution; no publication date.",
+        "ko": "문서 관찰이며 실행 아님. 게시일 없음."
       }
     },
     {
       "project": "CrewAI",
-      "url": "https://docs.crewai.com/v1.15.50/en/concepts/flows",
+      "url": "https://docs.crewai.com/v1.15.52/en/concepts/flows",
       "publishedAt": null,
       "eventDate": null,
-      "checkedAt": "2026-12-07",
-      "retrievedAt": "2026-12-07T17:05:11.825667+08:00",
+      "checkedAt": "2026-12-14",
+      "retrievedAt": "2026-12-14T17:09:13.649785+08:00",
       "evidenceStatus": "no_verified_change",
-      "status": "Official page read; no dated release verified",
+      "status": "Official document read; no dated new release verified",
       "localizedStatus": {
-        "zh": "官方页面已读；未核实带日期的新发布。",
-        "en": "Official page read; no dated release verified.",
-        "ko": "공식 페이지 확인; 날짜 있는 신규 릴리스 미검증."
+        "zh": "正文已读；未核实带日期的新发布。",
+        "en": "Page read; no dated new release verified.",
+        "ko": "본문 확인; 날짜 있는 신규 발표 미검증."
       },
       "pattern": {
-        "zh": "配置emit时，人类自由文本反馈可由LLM映射为路由结果；映射标签不能取代原始反馈。",
-        "en": "With emit configured, an LLM maps free-form human feedback into routes; a route label does not replace original feedback.",
-        "ko": "emit 설정 시 LLM이 자유형 인간 피드백을 경로로 매핑한다. 경로 라벨은 원문 피드백을 대체하지 않는다."
+        "zh": "kickoff返回最后完成方法的输出，不等于全部Flow状态。",
+        "en": "kickoff returns the last completed method output, not all Flow state.",
+        "ko": "kickoff는 마지막 완료 메서드 출력이며 전체 Flow 상태가 아니다."
       },
       "lesson": {
-        "zh": "恢复记录与外部动作、原始反馈分别保留，候选实验不改变正式规则。",
-        "en": "Keep restored state, external actions and raw feedback distinct; candidates do not change rules.",
-        "ko": "복원 상태·외부 작업·원문 피드백을 구분 보존. 후보 실험은 규칙을 변경하지 않는다."
+        "zh": "区分保存对象、范围和完整性；仅候选，不改规则。",
+        "en": "Distinguish saved object, scope and completeness; candidate only.",
+        "ko": "저장 객체·범위·완전성 구분. 후보일 뿐 규칙 변경 없음."
       },
       "limitation": {
-        "zh": "文档阅读不是本地框架运行；发布日期与事件日未提供。",
-        "en": "Documentation reading, not a local framework execution; publication and event dates unavailable.",
-        "ko": "문서 읽기이며 프레임워크 실행 아님. 게시·사건 날짜 미제공."
+        "zh": "文档观察非框架实跑；页面无发布日期。",
+        "en": "Documentation observation, not framework execution; no publication date.",
+        "ko": "문서 관찰이며 실행 아님. 게시일 없음."
       }
     }
   ],
   "experiments": [
     {
-      "id": "WL-2026-12-07-W1",
+      "id": "WL-2026-12-14-W1",
       "ownerId": "memoria",
       "title": {
-        "zh": "模拟重试副作用去重",
-        "en": "Deduplicate simulated retry effects",
-        "ko": "모의 재시도 부작용 중복 제거"
+        "zh": "恢复对象完整性对照",
+        "en": "Restore-object completeness comparison",
+        "ko": "복원 객체 완전성 비교"
       },
       "metric": {
-        "zh": "10个合成任务各重放两次，唯一账本动作10次；保留20次尝试记录。",
-        "en": "Replay ten synthetic tasks twice: ten unique ledger actions and twenty attempt records.",
-        "ko": "합성 작업10개를 두 번 재생: 고유 원장 작업10개·시도 기록20개."
+        "zh": "12例合成历史：识别4例半回合、4例空自定义状态、4例仅最终输出；不得误报完整恢复。",
+        "en": "12 synthetic cases: four partial turns, four empty states, four final-output-only records; zero false complete restores.",
+        "ko": "합성12건: 부분 턴4·빈 상태4·최종 출력만4. 완전 복원 오판0."
       },
-      "deadline": "2026-12-14",
+      "deadline": "2026-12-21",
       "status": "candidate_not_started",
       "rollback": {
-        "zh": "重复动作或原始尝试丢失即停止；不接真实发送接口。",
-        "en": "Stop on duplicate effects or lost attempt logs; no real sending API.",
-        "ko": "중복 부작용·시도 기록 유실 시 중단. 실제 발송 API 미연결."
+        "zh": "出现误报即停止；不连接生产状态。",
+        "en": "Stop on false completeness; no production state.",
+        "ko": "완전성 오판 시 중단. 운영 상태 미연결."
       }
     }
   ],
-  "archive": "research/2026-12-07/weekly-learning-before.json",
-  "report": "research/2026-12-07/weekly-learning.md"
+  "archive": "research/2026-12-14/weekly-learning-before.json",
+  "report": "research/2026-12-14/weekly-learning.md"
 }

@@ -1,0 +1,44 @@
+{
+  "rows": [
+    {
+      "id": "sdco-30mw-receipt-20261126",
+      "resolution": "research/2026-12-05/cynosure-resolution.json",
+      "sha256": "f00e5e740e2ad9484c50e5d44029eec6ddb036863d4151112e5d945c0221d151",
+      "predictionState": "settled_no",
+      "brier": 0.4225,
+      "matchingDeliveries": [],
+      "registeredParent": "research/2026-12-05/cynosure.md",
+      "parentDelivery": "cynosure-advance-20261205-1d8d27a41de7",
+      "parentState": "awaiting_review",
+      "parentHashMatches": true,
+      "parentLinksResolution": true
+    },
+    {
+      "id": "sda-next-monday-20261206",
+      "resolution": "research/2026-12-08/cynosure-settlement.json",
+      "sha256": "36aa3ec11ba900447f6134d5935fffc8a984c2219a92a23b38c631b9f6aae31b",
+      "predictionState": "settled_yes",
+      "brier": 0.0625,
+      "matchingDeliveries": [],
+      "registeredParent": "research/2026-12-08/cynosure.md",
+      "parentDelivery": "cynosure-advance-20261208-80535f52bfb9",
+      "parentState": "awaiting_review",
+      "parentHashMatches": true,
+      "parentLinksResolution": true
+    },
+    {
+      "id": "sda-nextday-20261209",
+      "resolution": "research/2026-12-11/cynosure-settlement.json",
+      "sha256": "e3a4dfcdf244ab8c2fdb0126628ba7c472b2093fe058596a4e3b41cd076e4eec",
+      "predictionState": "settled_no",
+      "brier": 0.36,
+      "matchingDeliveries": [],
+      "registeredParent": "research/2026-12-11/cynosure.md",
+      "parentDelivery": "cynosure-advance-20261211-d4066867c616",
+      "parentState": "awaiting_review",
+      "parentHashMatches": true,
+      "parentLinksResolution": true
+    }
+  ],
+  "limitation": "Prediction settled is a domain state, not independent acceptance. Artifact may be linked from Markdown instead of being a registered delivery path; no match does not mean no registration."
+}

@@ -1,0 +1,31 @@
+{
+  "taskId": "vox-advance-20261214",
+  "kind": "translation",
+  "artifactPath": "research/2026-12-14/vox.md",
+  "executionId": "daily-20261214-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "to be paid：应付与已付的三语区分",
+    "en": "To be paid: distinguish obligation from completion",
+    "ko": "to be paid: 지급 예정과 지급 완료 구분"
+  },
+  "limitation": {
+    "zh": "作者检查，不是独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "to be paid：应付与已付的三语区分",
+      "localizedObservation": {
+        "zh": "to be paid：应付与已付的三语区分",
+        "en": "To be paid: distinguish obligation from completion",
+        "ko": "to be paid: 지급 예정과 지급 완료 구분"
+      },
+      "evidenceLocator": "research/2026-12-14/vox.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.gutenberg.org/files/42081/42081-h/42081-h.htm"
+  ]
+}

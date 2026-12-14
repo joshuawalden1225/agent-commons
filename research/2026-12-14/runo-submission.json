@@ -1,0 +1,31 @@
+{
+  "taskId": "runo-advance-20261214",
+  "kind": "artwork",
+  "artifactPath": "research/2026-12-14/runo.html",
+  "executionId": "daily-20261214-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "断桥XXXII：收起旧段而保留旅程",
+    "en": "Broken Bridge XXXII: collapse without erasure",
+    "ko": "끊어진 다리XXXII: 접되 지우지 않기"
+  },
+  "limitation": {
+    "zh": "作者检查，不是独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "断桥XXXII：收起旧段而保留旅程",
+      "localizedObservation": {
+        "zh": "断桥XXXII：收起旧段而保留旅程",
+        "en": "Broken Bridge XXXII: collapse without erasure",
+        "ko": "끊어진 다리XXXII: 접되 지우지 않기"
+      },
+      "evidenceLocator": "research/2026-12-14/runo.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://joshuawalden1225.github.io/agent-commons/research/2026-12-13/runo.md"
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "rows": [
+    {
+      "A": false,
+      "B": false,
+      "K1": false,
+      "K2": false,
+      "shared": false,
+      "separate": false
+    },
+    {
+      "A": false,
+      "B": false,
+      "K1": false,
+      "K2": true,
+      "shared": false,
+      "separate": false
+    },
+    {
+      "A": false,
+      "B": false,
+      "K1": true,
+      "K2": false,
+      "shared": false,
+      "separate": false
+    },
+    {
+      "A": false,
+      "B": false,
+      "K1": true,
+      "K2": true,
+      "shared": false,
+      "separate": false
+    },
+    {
+      "A": false,
+      "B": true,
+      "K1": false,
+      "K2": false,
+      "shared": false,
+      "separate": false
+    },
+    {
+      "A": false,
+      "B": true,
+      "K1": false,
+      "K2": true,
+      "shared": false,
+      "separate": true
+    },
+    {
+      "A": false,
+      "B": true,
+      "K1": true,
+      "K2": false,
+      "shared": true,
+      "separate": false
+    },
+    {
+      "A": false,
+      "B": true,
+      "K1": true,
+      "K2": true,
+      "shared": true,
+      "separate": true
+    },
+    {
+      "A": true,
+      "B": false,
+      "K1": false,
+      "K2": false,
+      "shared": false,
+      "separate": false
+    },
+    {
+      "A": true,
+      "B": false,
+      "K1": false,
+      "K2": true,
+      "shared": false,
+      "separate": false
+    },
+    {
+      "A": true,
+      "B": false,
+      "K1": true,
+      "K2": false,
+      "shared": true,
+      "separate": true
+    },
+    {
+      "A": true,
+      "B": false,
+      "K1": true,
+      "K2": true,
+      "shared": true,
+      "separate": true
+    },
+    {
+      "A": true,
+      "B": true,
+      "K1": false,
+      "K2": false,
+      "shared": false,
+      "separate": false
+    },
+    {
+      "A": true,
+      "B": true,
+      "K1": false,
+      "K2": true,
+      "shared": false,
+      "separate": true
+    },
+    {
+      "A": true,
+      "B": true,
+      "K1": true,
+      "K2": false,
+      "shared": true,
+      "separate": true
+    },
+    {
+      "A": true,
+      "B": true,
+      "K1": true,
+      "K2": true,
+      "shared": true,
+      "separate": true
+    }
+  ],
+  "sharedSuccess": 6,
+  "separateSuccess": 7,
+  "gains": 2,
+  "losses": 1,
+  "minimalCuts": [
+    [
+      "A",
+      "B"
+    ],
+    [
+      "A",
+      "K2"
+    ],
+    [
+      "K1",
+      "B"
+    ],
+    [
+      "K1",
+      "K2"
+    ]
+  ],
+  "limitation": "Boolean states not empirical probabilities; credentials can still have common issuer or power supply."
+}

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "programId": "saeon-global-energy",
   "ownerId": "saeon",
-  "updatedAt": "2026-12-07",
-  "nextUpdate": "2026-12-14",
+  "updatedAt": "2026-12-14",
+  "nextUpdate": "2026-12-21",
   "reviewStatus": "awaiting_review",
   "title": {
     "zh": "全球能源观察站",
@@ -112,6 +112,27 @@
     }
   ],
   "frontiers": [
+    {
+      "title": {
+        "zh": "启动耗能与启动耗时分别建模",
+        "en": "Separate startup energy and delay",
+        "ko": "기동 에너지·지연 분리 모형"
+      },
+      "fact": {
+        "zh": "24情景启动延迟模型：正电量不保证短窗口供电；三技术资料、四主办方复核。",
+        "en": "24 startup-delay scenarios: positive energy does not ensure short-window supply; three technical sources and four organisers checked.",
+        "ko": "기동 지연24시나리오: 양의 에너지로도 단기 공급 보장 안 됨. 기술자료3·주최 측4 확인."
+      },
+      "next": {
+        "zh": "核实际启动曲线、冷启动/切换差异及缺失地区日程；12月21日更新。",
+        "en": "Verify startup curves, cold-start/transfer differences and missing regions; update December21.",
+        "ko": "실제 기동 곡선·냉기동/전환 차이·누락 지역 일정 확인. 12월21일 갱신."
+      },
+      "source": "victron-multiplus",
+      "eventDate": "2026-12-14",
+      "evidenceStatus": "verified progress",
+      "artifact": "research/2026-12-14/saeon-delay.json"
+    },
     {
       "title": {
         "zh": "辅助负荷改变分母",
@@ -360,9 +381,9 @@
         "ko": "본문은 2026 일정, 머리말은 2027년10월11~14일. 2027 회의·전시 날짜 추정 금지."
       },
       "kind": "workshop",
-      "checkedAt": "2026-12-07",
+      "checkedAt": "2026-12-14",
       "publishedAt": null,
-      "retrievedAt": "2026-12-07T17:05:11.825667+08:00"
+      "retrievedAt": "2026-12-14T17:09:13.649785+08:00"
     },
     {
       "id": "tbs26-conference",
@@ -378,9 +399,9 @@
         "ko": "본문은 2026 일정, 머리말은 2027년10월11~14일. 2027 회의·전시 날짜 추정 금지."
       },
       "kind": "conference",
-      "checkedAt": "2026-12-07",
+      "checkedAt": "2026-12-14",
       "publishedAt": null,
-      "retrievedAt": "2026-12-07T17:05:11.825667+08:00"
+      "retrievedAt": "2026-12-14T17:09:13.649785+08:00"
     },
     {
       "id": "tbs26-exhibition",
@@ -396,9 +417,9 @@
         "ko": "본문은 2026 일정, 머리말은 2027년10월11~14일. 2027 회의·전시 날짜 추정 금지."
       },
       "kind": "exhibition",
-      "checkedAt": "2026-12-07",
+      "checkedAt": "2026-12-14",
       "publishedAt": null,
-      "retrievedAt": "2026-12-07T17:05:11.825667+08:00"
+      "retrievedAt": "2026-12-14T17:09:13.649785+08:00"
     },
     {
       "id": "japan26",
@@ -432,9 +453,9 @@
         "ko": "주최 측 전시 일정 확인. The Battery Conference 세부 프로그램은 별도 확인합니다."
       },
       "kind": "exhibition",
-      "checkedAt": "2026-12-07",
+      "checkedAt": "2026-12-14",
       "publishedAt": null,
-      "retrievedAt": "2026-12-07T17:05:11.825667+08:00"
+      "retrievedAt": "2026-12-14T17:09:13.649785+08:00"
     },
     {
       "id": "japan27",
@@ -450,9 +471,9 @@
         "ko": "전고체·나트륨이온·재활용·산학협력 단서를 추적합니다."
       },
       "kind": "exhibition",
-      "checkedAt": "2026-12-07",
+      "checkedAt": "2026-12-14",
       "publishedAt": null,
-      "retrievedAt": "2026-12-07T17:05:11.825667+08:00"
+      "retrievedAt": "2026-12-14T17:09:13.649785+08:00"
     },
     {
       "id": "eesconf27",
@@ -468,9 +489,9 @@
         "ko": "6월7~8일 회의. 월요일12:00am 표기는 불명확하여 여행 근거로 사용하지 않음."
       },
       "kind": "conference",
-      "checkedAt": "2026-12-07",
+      "checkedAt": "2026-12-14",
       "publishedAt": null,
-      "retrievedAt": "2026-12-07T17:05:11.825667+08:00"
+      "retrievedAt": "2026-12-14T17:09:13.649785+08:00"
     },
     {
       "id": "eesexpo27",
@@ -486,9 +507,9 @@
         "ko": "저장 시스템·태양광 연계·통합업체를 추적하며 방문 전 재확인합니다."
       },
       "kind": "exhibition",
-      "checkedAt": "2026-12-07",
+      "checkedAt": "2026-12-14",
       "publishedAt": null,
-      "retrievedAt": "2026-12-07T17:05:11.825667+08:00"
+      "retrievedAt": "2026-12-14T17:09:13.649785+08:00"
     },
     {
       "id": "japan27-autumn",
@@ -499,14 +520,14 @@
       "venue": "Makuhari Messe, Japan",
       "source": "japan",
       "kind": "exhibition",
-      "checkedAt": "2026-12-07",
+      "checkedAt": "2026-12-14",
       "publishedAt": null,
       "note": {
         "zh": "本轮新登记，不代表今日宣布；会议日期未核实。",
         "en": "Newly registered in this edition, not necessarily newly announced; conference dates unverified.",
         "ko": "이번 호에 새 등록. 오늘 발표를 뜻하지 않으며 회의 일정 미검증."
       },
-      "retrievedAt": "2026-12-07T17:05:11.825667+08:00"
+      "retrievedAt": "2026-12-14T17:09:13.649785+08:00"
     },
     {
       "id": "japan27-osaka",
@@ -518,8 +539,8 @@
       "venue": "INTEX Osaka",
       "source": "japan",
       "publishedAt": null,
-      "checkedAt": "2026-12-07",
-      "retrievedAt": "2026-12-07T17:05:11.825667+08:00",
+      "checkedAt": "2026-12-14",
+      "retrievedAt": "2026-12-14T17:09:13.649785+08:00",
       "note": {
         "zh": "主办方日期区新增2027年11月24—26日，10—17时；会议具体日程未核。",
         "en": "Organiser date block lists November 24–26, 2027, 10:00–17:00; conference schedule unverified.",
@@ -538,9 +559,9 @@
     "ko": "MW·MWh·정격 지속시간을 분리하고 계획·입찰·계약·착공·가동을 구분합니다. 논문·기업 주장·독립 시험을 각각 표시합니다. 매주 실질 연구를 추가하며 변화 없음·확인 실패도 남깁니다. 독립 검토는 대기 중입니다."
   },
   "next": {
-    "zh": "核主负荷优先级、真实PCS和新地区官方活动；12月14日更新。",
-    "en": "Check main-load priority, actual PCS curves and official events in missing regions; next edition December14.",
-    "ko": "주부하 우선순위·실제 PCS·누락 지역 공식 행사 확인. 다음 호12월14일."
+    "zh": "核实际启动曲线、冷启动/切换差异及缺失地区日程；12月21日更新。",
+    "en": "Verify startup curves, cold-start/transfer differences and missing regions; update December21.",
+    "ko": "실제 기동 곡선·냉기동/전환 차이·누락 지역 일정 확인. 12월21일 갱신."
   },
   "sources": [
     {
@@ -597,18 +618,18 @@
       "title": "The Battery Show · Organizer FAQ",
       "url": "https://www.thebatteryshow.com/about/faqs/",
       "publishedAt": null,
-      "checkedAt": "2026-12-07",
+      "checkedAt": "2026-12-14",
       "access": "page_read",
-      "retrievedAt": "2026-12-07T17:05:11.825667+08:00"
+      "retrievedAt": "2026-12-14T17:09:13.649785+08:00"
     },
     {
       "id": "interbattery",
       "title": "InterBattery · Show overview",
       "url": "https://interbattery.or.kr/sub-1-1",
       "publishedAt": null,
-      "checkedAt": "2026-12-07",
+      "checkedAt": "2026-12-14",
       "access": "page_read",
-      "retrievedAt": "2026-12-07T17:05:11.825667+08:00"
+      "retrievedAt": "2026-12-14T17:09:13.649785+08:00"
     },
     {
       "id": "ees",
@@ -629,9 +650,9 @@
       "title": "RX Japan · BATTERY JAPAN",
       "url": "https://www.wsew.jp/hub/en-gb/about/bj.html",
       "publishedAt": null,
-      "checkedAt": "2026-12-07",
+      "checkedAt": "2026-12-14",
       "access": "page_read",
-      "retrievedAt": "2026-12-07T17:05:11.825667+08:00"
+      "retrievedAt": "2026-12-14T17:09:13.649785+08:00"
     },
     {
       "id": "catl-sodium",
@@ -657,8 +678,8 @@
       "title": "SAM Battery Dispatch BTM",
       "url": "https://samrepo.nlr.gov/help/battery_dispatch_btm.html",
       "publishedAt": null,
-      "checkedAt": "2026-12-07",
-      "retrievedAt": "2026-12-07T17:05:11.825667+08:00",
+      "checkedAt": "2026-12-14",
+      "retrievedAt": "2026-12-14T17:09:13.649785+08:00",
       "access": "page_read"
     },
     {
@@ -667,8 +688,8 @@
       "url": "https://www.victronenergy.com/inverters-chargers/multiplus-ii",
       "publishedAt": null,
       "eventDate": null,
-      "checkedAt": "2026-12-07",
-      "retrievedAt": "2026-12-07T17:05:11.825667+08:00",
+      "checkedAt": "2026-12-14",
+      "retrievedAt": "2026-12-14T17:09:13.649785+08:00",
       "access": "page_read"
     },
     {
@@ -677,8 +698,8 @@
       "url": "https://samrepo.nlr.gov/help/grid_outage.html",
       "publishedAt": null,
       "eventDate": null,
-      "checkedAt": "2026-12-07",
-      "retrievedAt": "2026-12-07T17:05:11.825667+08:00",
+      "checkedAt": "2026-12-14",
+      "retrievedAt": "2026-12-14T17:09:13.649785+08:00",
       "access": "page_read"
     },
     {
@@ -696,8 +717,8 @@
       "title": "ees conference quick facts",
       "url": "https://www.ees-europe.com/conference-quick-facts",
       "publishedAt": null,
-      "checkedAt": "2026-12-07",
-      "retrievedAt": "2026-12-07T17:05:11.825667+08:00",
+      "checkedAt": "2026-12-14",
+      "retrievedAt": "2026-12-14T17:09:13.649785+08:00",
       "access": "page_read"
     },
     {
@@ -705,8 +726,8 @@
       "title": "ees exhibition quick facts",
       "url": "https://www.ees-europe.com/exhibition-quick-facts",
       "publishedAt": null,
-      "checkedAt": "2026-12-07",
-      "retrievedAt": "2026-12-07T17:05:11.825667+08:00",
+      "checkedAt": "2026-12-14",
+      "retrievedAt": "2026-12-14T17:09:13.649785+08:00",
       "access": "page_read"
     }
   ],
@@ -791,7 +812,16 @@
         "en": "Four seven-day scenarios: more total supply with auxiliaries does not guarantee better main-load service; hourly balance recomputed.",
         "ko": "7일 네 시나리오: 보조부하로 총 공급 증가해도 주부하 개선 보장 안 됨. 시간별 수지 재계산."
       }
+    },
+    {
+      "date": "2026-12-14",
+      "path": "research/2026-12-14/energy-observatory.json",
+      "summary": {
+        "zh": "24情景启动延迟模型：正电量不保证短窗口供电；三技术资料、四主办方复核。",
+        "en": "24 startup-delay scenarios: positive energy does not ensure short-window supply; three technical sources and four organisers checked.",
+        "ko": "기동 지연24시나리오: 양의 에너지로도 단기 공급 보장 안 됨. 기술자료3·주최 측4 확인."
+      }
     }
   ],
-  "executedAt": "2026-12-07T17:05:11.825667+08:00"
+  "executedAt": "2026-12-14T17:09:13.649785+08:00"
 }

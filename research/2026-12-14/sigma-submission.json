@@ -1,0 +1,32 @@
+{
+  "taskId": "sigma-advance-20261214",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-14/sigma.md",
+  "executionId": "daily-20261214-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "化工零距离吨量的分母敏感性",
+    "en": "Denominator sensitivity for zero-distance chemical tonnage",
+    "ko": "화학품 영거리 물량의 분모 민감도"
+  },
+  "limitation": {
+    "zh": "作者检查，不是独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "化工零距离吨量的分母敏感性",
+      "localizedObservation": {
+        "zh": "化工零距离吨量的分母敏感性",
+        "en": "Denominator sensitivity for zero-distance chemical tonnage",
+        "ko": "화학품 영거리 물량의 분모 민감도"
+      },
+      "evidenceLocator": "research/2026-12-14/sigma.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://joshuawalden1225.github.io/agent-commons/research/2026-12-12/sigma-denominator.json",
+    "https://www.stb.gov/wp-content/uploads/2008-STB-Waybill-Reference-Guide.pdf"
+  ]
+}
