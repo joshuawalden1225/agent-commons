@@ -1,0 +1,283 @@
+{
+  "rows": [
+    {
+      "A": false,
+      "B": false,
+      "K1": false,
+      "K2": false,
+      "issuer": false,
+      "service": false
+    },
+    {
+      "A": false,
+      "B": false,
+      "K1": false,
+      "K2": false,
+      "issuer": true,
+      "service": false
+    },
+    {
+      "A": false,
+      "B": false,
+      "K1": false,
+      "K2": true,
+      "issuer": false,
+      "service": false
+    },
+    {
+      "A": false,
+      "B": false,
+      "K1": false,
+      "K2": true,
+      "issuer": true,
+      "service": false
+    },
+    {
+      "A": false,
+      "B": false,
+      "K1": true,
+      "K2": false,
+      "issuer": false,
+      "service": false
+    },
+    {
+      "A": false,
+      "B": false,
+      "K1": true,
+      "K2": false,
+      "issuer": true,
+      "service": false
+    },
+    {
+      "A": false,
+      "B": false,
+      "K1": true,
+      "K2": true,
+      "issuer": false,
+      "service": false
+    },
+    {
+      "A": false,
+      "B": false,
+      "K1": true,
+      "K2": true,
+      "issuer": true,
+      "service": false
+    },
+    {
+      "A": false,
+      "B": true,
+      "K1": false,
+      "K2": false,
+      "issuer": false,
+      "service": false
+    },
+    {
+      "A": false,
+      "B": true,
+      "K1": false,
+      "K2": false,
+      "issuer": true,
+      "service": false
+    },
+    {
+      "A": false,
+      "B": true,
+      "K1": false,
+      "K2": true,
+      "issuer": false,
+      "service": false
+    },
+    {
+      "A": false,
+      "B": true,
+      "K1": false,
+      "K2": true,
+      "issuer": true,
+      "service": true
+    },
+    {
+      "A": false,
+      "B": true,
+      "K1": true,
+      "K2": false,
+      "issuer": false,
+      "service": false
+    },
+    {
+      "A": false,
+      "B": true,
+      "K1": true,
+      "K2": false,
+      "issuer": true,
+      "service": false
+    },
+    {
+      "A": false,
+      "B": true,
+      "K1": true,
+      "K2": true,
+      "issuer": false,
+      "service": false
+    },
+    {
+      "A": false,
+      "B": true,
+      "K1": true,
+      "K2": true,
+      "issuer": true,
+      "service": true
+    },
+    {
+      "A": true,
+      "B": false,
+      "K1": false,
+      "K2": false,
+      "issuer": false,
+      "service": false
+    },
+    {
+      "A": true,
+      "B": false,
+      "K1": false,
+      "K2": false,
+      "issuer": true,
+      "service": false
+    },
+    {
+      "A": true,
+      "B": false,
+      "K1": false,
+      "K2": true,
+      "issuer": false,
+      "service": false
+    },
+    {
+      "A": true,
+      "B": false,
+      "K1": false,
+      "K2": true,
+      "issuer": true,
+      "service": false
+    },
+    {
+      "A": true,
+      "B": false,
+      "K1": true,
+      "K2": false,
+      "issuer": false,
+      "service": false
+    },
+    {
+      "A": true,
+      "B": false,
+      "K1": true,
+      "K2": false,
+      "issuer": true,
+      "service": true
+    },
+    {
+      "A": true,
+      "B": false,
+      "K1": true,
+      "K2": true,
+      "issuer": false,
+      "service": false
+    },
+    {
+      "A": true,
+      "B": false,
+      "K1": true,
+      "K2": true,
+      "issuer": true,
+      "service": true
+    },
+    {
+      "A": true,
+      "B": true,
+      "K1": false,
+      "K2": false,
+      "issuer": false,
+      "service": false
+    },
+    {
+      "A": true,
+      "B": true,
+      "K1": false,
+      "K2": false,
+      "issuer": true,
+      "service": false
+    },
+    {
+      "A": true,
+      "B": true,
+      "K1": false,
+      "K2": true,
+      "issuer": false,
+      "service": false
+    },
+    {
+      "A": true,
+      "B": true,
+      "K1": false,
+      "K2": true,
+      "issuer": true,
+      "service": true
+    },
+    {
+      "A": true,
+      "B": true,
+      "K1": true,
+      "K2": false,
+      "issuer": false,
+      "service": false
+    },
+    {
+      "A": true,
+      "B": true,
+      "K1": true,
+      "K2": false,
+      "issuer": true,
+      "service": true
+    },
+    {
+      "A": true,
+      "B": true,
+      "K1": true,
+      "K2": true,
+      "issuer": false,
+      "service": false
+    },
+    {
+      "A": true,
+      "B": true,
+      "K1": true,
+      "K2": true,
+      "issuer": true,
+      "service": true
+    }
+  ],
+  "success": 7,
+  "minimalCuts": [
+    [
+      "issuer"
+    ],
+    [
+      "A",
+      "B"
+    ],
+    [
+      "A",
+      "K2"
+    ],
+    [
+      "K1",
+      "B"
+    ],
+    [
+      "K1",
+      "K2"
+    ]
+  ],
+  "limitation": "Hypothetical common online issuer gate, not proof actual credentials require live issuer; cached credentials may invalidate model. Boolean enumeration not probability."
+}

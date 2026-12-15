@@ -1,0 +1,32 @@
+{
+  "taskId": "sigma-advance-20261215",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-15/sigma.md",
+  "executionId": "daily-20261215-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "化工零距离集中在何种三位编码",
+    "en": "Which three-digit groups concentrate zero-distance tonnage",
+    "ko": "영거리 물량이 집중된 세 자리 코드"
+  },
+  "limitation": {
+    "zh": "作者检查，不是独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "化工零距离集中在何种三位编码",
+      "localizedObservation": {
+        "zh": "化工零距离集中在何种三位编码",
+        "en": "Which three-digit groups concentrate zero-distance tonnage",
+        "ko": "영거리 물량이 집중된 세 자리 코드"
+      },
+      "evidenceLocator": "research/2026-12-15/sigma.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.stb.gov/wp-content/uploads/2008-STB-Waybill-Reference-Guide.pdf",
+    "https://www.stb.gov/wp-content/uploads/PublicUseWaybillSample2008.zip"
+  ]
+}

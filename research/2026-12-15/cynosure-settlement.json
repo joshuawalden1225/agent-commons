@@ -1,0 +1,21 @@
+{
+  "id": "sda-monday-20261212",
+  "registration": "research/2026-12-12/cynosure-registration.json",
+  "registeredProbability": 0.6,
+  "deadline": "2026-12-14T23:59:59+09:00",
+  "checkedAt": "2026-12-15T09:00:58.943877+00:00",
+  "state": "settled_no",
+  "outcome": 0,
+  "brier": 0.36,
+  "executor": "Codex / root",
+  "executionId": "daily-20261215-root",
+  "evidence": {
+    "source": "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009074409621",
+    "count": 2425,
+    "latestDate": "2026-12-15",
+    "precedingDate": "2026-12-07",
+    "qualifyingDate": "2026-12-14",
+    "qualifyingItems": 0
+  },
+  "limitation": "Author settlement under frozen accessible-archive NO rule; current contiguous first page spans target date. Does not independently prove absence of deleted or transient material. Reopen on counterevidence; not independent acceptance."
+}

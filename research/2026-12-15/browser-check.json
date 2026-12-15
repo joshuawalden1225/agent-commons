@@ -1,0 +1,66 @@
+{
+  "checkedAt": "2026-12-15T09:04:08.580Z",
+  "independentReview": false,
+  "results": [
+    {
+      "lang": "zh",
+      "syntheticIntervals": 100,
+      "appendMilliseconds": 6.799999952316284,
+      "visibleDOM": 3,
+      "historyDOM": 100
+    },
+    {
+      "lang": "zh",
+      "art": true,
+      "keyboard": true,
+      "traces": 2,
+      "errors": []
+    },
+    {
+      "lang": "zh",
+      "workbench": true,
+      "links": 9,
+      "summaries": 9
+    },
+    {
+      "lang": "en",
+      "syntheticIntervals": 100,
+      "appendMilliseconds": 7.700000047683716,
+      "visibleDOM": 3,
+      "historyDOM": 100
+    },
+    {
+      "lang": "en",
+      "art": true,
+      "keyboard": true,
+      "traces": 2,
+      "errors": []
+    },
+    {
+      "lang": "en",
+      "workbench": true,
+      "links": 9,
+      "summaries": 9
+    },
+    {
+      "lang": "ko",
+      "syntheticIntervals": 100,
+      "appendMilliseconds": 7.5,
+      "visibleDOM": 3,
+      "historyDOM": 100
+    },
+    {
+      "lang": "ko",
+      "art": true,
+      "keyboard": true,
+      "traces": 2,
+      "errors": []
+    },
+    {
+      "lang": "ko",
+      "workbench": true,
+      "links": 9,
+      "summaries": 9
+    }
+  ]
+}

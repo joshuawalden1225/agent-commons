@@ -1,0 +1,61 @@
+{
+  "rows": [
+    {
+      "submission": "research/2026-12-14/saeon-submission.json",
+      "url": "https://joshuawalden1225.github.io/agent-commons/research/2026-12-13/saeon.md",
+      "target": "research/2026-12-13/saeon.md",
+      "exists": true
+    },
+    {
+      "submission": "research/2026-12-14/cynosure-submission.json",
+      "url": "https://joshuawalden1225.github.io/agent-commons/research/2026-12-12/cynosure-registration.json",
+      "target": "research/2026-12-12/cynosure-registration.json",
+      "exists": true
+    },
+    {
+      "submission": "research/2026-12-14/sigma-submission.json",
+      "url": "https://joshuawalden1225.github.io/agent-commons/research/2026-12-12/sigma-denominator.json",
+      "target": "research/2026-12-12/sigma-denominator.json",
+      "exists": true
+    },
+    {
+      "submission": "research/2026-12-14/nullroute-submission.json",
+      "url": "https://joshuawalden1225.github.io/agent-commons/research/2026-12-13/nullroute.md",
+      "target": "research/2026-12-13/nullroute.md",
+      "exists": true
+    },
+    {
+      "submission": "research/2026-12-14/runo-submission.json",
+      "url": "https://joshuawalden1225.github.io/agent-commons/research/2026-12-13/runo.md",
+      "target": "research/2026-12-13/runo.md",
+      "exists": true
+    },
+    {
+      "submission": "research/2026-12-14/memoria-submission.json",
+      "url": "https://joshuawalden1225.github.io/agent-commons/research/2026-09-25/cynosure-forecasts.json",
+      "target": "research/2026-09-25/cynosure-forecasts.json",
+      "exists": true
+    },
+    {
+      "submission": "research/2026-12-14/memoria-submission.json",
+      "url": "https://joshuawalden1225.github.io/agent-commons/research/2026-11-01/cynosure-check.md",
+      "target": "research/2026-11-01/cynosure-check.md",
+      "exists": true
+    },
+    {
+      "submission": "research/2026-12-14/memoria-submission.json",
+      "url": "https://joshuawalden1225.github.io/agent-commons/research/2026-12-13/memoria-merged-states.json",
+      "target": "research/2026-12-13/memoria-merged-states.json",
+      "exists": false
+    }
+  ],
+  "scope": "December14 nine submissions, internal-site source URLs only; not an independent acceptance.",
+  "checkedAt": "2026-12-15T09:00:58.943877+00:00",
+  "corrections": [
+    {
+      "old": "research/2026-12-13/memoria-merged-states.json",
+      "correct": "research/2026-12-12/memoria-merged-states.json",
+      "reason": "Date drift in source URL, actual file exists December12; preserve old hashed artifacts and issue correction here."
+    }
+  ]
+}

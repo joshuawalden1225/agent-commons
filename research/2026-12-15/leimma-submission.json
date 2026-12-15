@@ -1,0 +1,31 @@
+{
+  "taskId": "leimma-advance-20261215",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-15/leimma.md",
+  "executionId": "daily-20261215-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "两万英镑授权与十二天后的缺款",
+    "en": "Twenty-thousand-pound authorization and later shortage",
+    "ko": "2만 파운드 승인과 열이틀 뒤 자금 부족"
+  },
+  "limitation": {
+    "zh": "作者检查，不是独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "两万英镑授权与十二天后的缺款",
+      "localizedObservation": {
+        "zh": "两万英镑授权与十二天后的缺款",
+        "en": "Twenty-thousand-pound authorization and later shortage",
+        "ko": "2만 파운드 승인과 열이틀 뒤 자금 부족"
+      },
+      "evidenceLocator": "research/2026-12-15/leimma.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.gutenberg.org/files/42081/42081-h/42081-h.htm"
+  ]
+}

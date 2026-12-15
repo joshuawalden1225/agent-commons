@@ -1,0 +1,95 @@
+{
+  "rawSha256": "0ff0bc6ec7016cc7f81d7aa1441a82960a15f247850c0b808aa3204eeadaaba0",
+  "rows": [
+    {
+      "stcc3": "282",
+      "n": 14084,
+      "zero": 373,
+      "tons": 51914104,
+      "zeroTons": 1373248,
+      "revenue": 2239241908,
+      "zeroRevenue": 9711188,
+      "zeroRecordShare": 0.026483953422323205,
+      "zeroTonShare": 0.02645231053202806
+    },
+    {
+      "stcc3": "281",
+      "n": 30031,
+      "zero": 106,
+      "tons": 126769918,
+      "zeroTons": 514748,
+      "revenue": 6156993721,
+      "zeroRevenue": 7048772,
+      "zeroRecordShare": 0.003529685991142486,
+      "zeroTonShare": 0.004060490123532303
+    },
+    {
+      "stcc3": "287",
+      "n": 3967,
+      "zero": 66,
+      "tons": 18903925,
+      "zeroTons": 378044,
+      "revenue": 727858383,
+      "zeroRevenue": 1418068,
+      "zeroRecordShare": 0.016637257373329974,
+      "zeroTonShare": 0.019998174982179626
+    },
+    {
+      "stcc3": "289",
+      "n": 4147,
+      "zero": 8,
+      "tons": 10255314,
+      "zeroTons": 46968,
+      "revenue": 585774844,
+      "zeroRevenue": 1134372,
+      "zeroRecordShare": 0.0019291053773812395,
+      "zeroTonShare": 0.004579869519353576
+    },
+    {
+      "stcc3": "286",
+      "n": 264,
+      "zero": 1,
+      "tons": 788004,
+      "zeroTons": 4000,
+      "revenue": 45136860,
+      "zeroRevenue": 38320,
+      "zeroRecordShare": 0.003787878787878788,
+      "zeroTonShare": 0.005076116364891549
+    },
+    {
+      "stcc3": "284",
+      "n": 2049,
+      "zero": 7,
+      "tons": 1803252,
+      "zeroTons": 2800,
+      "revenue": 126539848,
+      "zeroRevenue": 229920,
+      "zeroRecordShare": 0.003416300634455832,
+      "zeroTonShare": 0.0015527502534310234
+    },
+    {
+      "stcc3": "285",
+      "n": 239,
+      "zero": 0,
+      "tons": 249920,
+      "zeroTons": 0,
+      "revenue": 23360400,
+      "zeroRevenue": 0,
+      "zeroRecordShare": 0.0,
+      "zeroTonShare": 0.0
+    },
+    {
+      "stcc3": "283",
+      "n": 215,
+      "zero": 0,
+      "tons": 162880,
+      "zeroTons": 0,
+      "revenue": 12736720,
+      "zeroRevenue": 0,
+      "zeroRecordShare": 0.0,
+      "zeroTonShare": 0.0
+    }
+  ],
+  "limitations": "First three STCC digits grouped, no commodity-name mapping inferred; expanded public-use tons and masked revenue; rounded shortest-distance zero does not prove no transport.",
+  "topGroupZeroTonShare": 0.5919662316881397
+}

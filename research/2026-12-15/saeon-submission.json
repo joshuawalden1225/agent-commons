@@ -1,0 +1,34 @@
+{
+  "taskId": "saeon-advance-20261215",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-15/saeon.md",
+  "executionId": "daily-20261215-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "邮轮规划新增：港口能源接口仍待证",
+    "en": "Cruise planning update: port-energy interfaces unverified",
+    "ko": "크루즈 계획 신규: 항만 에너지 접점 미검증"
+  },
+  "limitation": {
+    "zh": "作者检查，不是独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "邮轮规划新增：港口能源接口仍待证",
+      "localizedObservation": {
+        "zh": "邮轮规划新增：港口能源接口仍待证",
+        "en": "Cruise planning update: port-energy interfaces unverified",
+        "ko": "크루즈 계획 신규: 항만 에너지 접점 미검증"
+      },
+      "evidenceLocator": "research/2026-12-15/saeon.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009074409621",
+    "https://www.sdco.or.kr/board.es?mid=a10601020000&bid=0007",
+    "https://www.saemangeum.go.kr/common/fileDown.do?key=37903&type=brd",
+    "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793860"
+  ]
+}

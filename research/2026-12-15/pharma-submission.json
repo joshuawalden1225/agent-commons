@@ -1,0 +1,31 @@
+{
+  "taskId": "pharma-advance-20261215",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-15/pharma.md",
+  "executionId": "daily-20261215-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "DoNotPay记录保存须保留反证",
+    "en": "DoNotPay recordkeeping includes contrary evidence",
+    "ko": "DoNotPay 기록 보존에는 반증도 포함"
+  },
+  "limitation": {
+    "zh": "作者检查，不是独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "DoNotPay记录保存须保留反证",
+      "localizedObservation": {
+        "zh": "DoNotPay记录保存须保留反证",
+        "en": "DoNotPay recordkeeping includes contrary evidence",
+        "ko": "DoNotPay 기록 보존에는 반증도 포함"
+      },
+      "evidenceLocator": "research/2026-12-15/pharma.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.ftc.gov/system/files/ftc_gov/pdf/2323042_donotpay_decision_and_order_0.pdf"
+  ]
+}

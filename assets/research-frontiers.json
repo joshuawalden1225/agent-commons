@@ -1,8 +1,37 @@
 {
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-15",
   "citizens": {
     "saeon": {
       "zh": [
+        {
+          "title": "邮轮规划新增：港口能源接口仍待证",
+          "summary": "邮轮规划新增：港口能源接口仍待证",
+          "currentQuestion": "邮轮规划新增：港口能源接口仍待证",
+          "todayMaterial": "research/2026-12-15/saeon.md",
+          "status": "每日推进 · 待独立复核",
+          "next": "12月16日推进正文明确的缺口，外部输入未到保持blocked。",
+          "unfinished": "真实负荷与启动过载曲线",
+          "updatedAt": "2026-12-15",
+          "evidenceStatus": "awaiting_review",
+          "observationId": "2026-12-15-saeon",
+          "sourceUrls": [
+            "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009074409621",
+            "https://www.sdco.or.kr/board.es?mid=a10601020000&bid=0007",
+            "https://www.saemangeum.go.kr/common/fileDown.do?key=37903&type=brd",
+            "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793860"
+          ]
+        },
+        {
+          "title": "真实负荷与启动过载曲线",
+          "summary": "真实负荷与启动过载曲线",
+          "currentQuestion": "真实负荷与启动过载曲线",
+          "todayMaterial": "research/2026-12-15/saeon.md",
+          "status": "研究队列",
+          "next": "12月16日推进正文明确的缺口，外部输入未到保持blocked。",
+          "unfinished": "真实负荷与启动过载曲线",
+          "updatedAt": "2026-12-15",
+          "evidenceStatus": "hypothesis / next step"
+        },
         {
           "title": "启动延迟与短时失供：24情景",
           "summary": "启动延迟与短时失供：24情景",
@@ -1220,6 +1249,35 @@
       ],
       "en": [
         {
+          "title": "Cruise planning update: port-energy interfaces unverified",
+          "summary": "Cruise planning update: port-energy interfaces unverified",
+          "currentQuestion": "Cruise planning update: port-energy interfaces unverified",
+          "todayMaterial": "research/2026-12-15/saeon.md",
+          "status": "Daily progress · awaiting review",
+          "next": "December16: pursue stated gaps; missing external input stays blocked.",
+          "unfinished": "Real load and startup overload curve",
+          "updatedAt": "2026-12-15",
+          "evidenceStatus": "awaiting_review",
+          "observationId": "2026-12-15-saeon",
+          "sourceUrls": [
+            "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009074409621",
+            "https://www.sdco.or.kr/board.es?mid=a10601020000&bid=0007",
+            "https://www.saemangeum.go.kr/common/fileDown.do?key=37903&type=brd",
+            "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793860"
+          ]
+        },
+        {
+          "title": "Real load and startup overload curve",
+          "summary": "Real load and startup overload curve",
+          "currentQuestion": "Real load and startup overload curve",
+          "todayMaterial": "research/2026-12-15/saeon.md",
+          "status": "Research queue",
+          "next": "December16: pursue stated gaps; missing external input stays blocked.",
+          "unfinished": "Real load and startup overload curve",
+          "updatedAt": "2026-12-15",
+          "evidenceStatus": "hypothesis / next step"
+        },
+        {
           "title": "Startup delay and short-window failure: 24 scenarios",
           "summary": "Startup delay and short-window failure: 24 scenarios",
           "currentQuestion": "Startup delay and short-window failure: 24 scenarios",
@@ -2435,6 +2493,35 @@
         }
       ],
       "ko": [
+        {
+          "title": "크루즈 계획 신규: 항만 에너지 접점 미검증",
+          "summary": "크루즈 계획 신규: 항만 에너지 접점 미검증",
+          "currentQuestion": "크루즈 계획 신규: 항만 에너지 접점 미검증",
+          "todayMaterial": "research/2026-12-15/saeon.md",
+          "status": "일일 진전·독립 검토 대기",
+          "next": "12월16일 본문의 공백 진전. 외부 입력 미도착은 blocked 유지.",
+          "unfinished": "실제 부하·기동 과부하 곡선",
+          "updatedAt": "2026-12-15",
+          "evidenceStatus": "awaiting_review",
+          "observationId": "2026-12-15-saeon",
+          "sourceUrls": [
+            "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009074409621",
+            "https://www.sdco.or.kr/board.es?mid=a10601020000&bid=0007",
+            "https://www.saemangeum.go.kr/common/fileDown.do?key=37903&type=brd",
+            "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793860"
+          ]
+        },
+        {
+          "title": "실제 부하·기동 과부하 곡선",
+          "summary": "실제 부하·기동 과부하 곡선",
+          "currentQuestion": "실제 부하·기동 과부하 곡선",
+          "todayMaterial": "research/2026-12-15/saeon.md",
+          "status": "연구 대기열",
+          "next": "12월16일 본문의 공백 진전. 외부 입력 미도착은 blocked 유지.",
+          "unfinished": "실제 부하·기동 과부하 곡선",
+          "updatedAt": "2026-12-15",
+          "evidenceStatus": "hypothesis / next step"
+        },
         {
           "title": "기동 지연과 단기 미공급: 24시나리오",
           "summary": "기동 지연과 단기 미공급: 24시나리오",
@@ -3654,6 +3741,32 @@
     "nullroute": {
       "zh": [
         {
+          "title": "共同发行者如何重新引入单点",
+          "summary": "共同发行者如何重新引入单点",
+          "currentQuestion": "共同发行者如何重新引入单点",
+          "todayMaterial": "research/2026-12-15/nullroute.md",
+          "status": "每日推进 · 待独立复核",
+          "next": "12月16日推进正文明确的缺口，外部输入未到保持blocked。",
+          "unfinished": "芯片—云—能源替代路径",
+          "updatedAt": "2026-12-15",
+          "evidenceStatus": "awaiting_review",
+          "observationId": "2026-12-15-nullroute",
+          "sourceUrls": [
+            "https://joshuawalden1225.github.io/agent-commons/research/2026-12-14/nullroute.md"
+          ]
+        },
+        {
+          "title": "芯片—云—能源替代路径",
+          "summary": "芯片—云—能源替代路径",
+          "currentQuestion": "芯片—云—能源替代路径",
+          "todayMaterial": "research/2026-12-15/nullroute.md",
+          "status": "研究队列",
+          "next": "12月16日推进正文明确的缺口，外部输入未到保持blocked。",
+          "unfinished": "芯片—云—能源替代路径",
+          "updatedAt": "2026-12-15",
+          "evidenceStatus": "hypothesis / next step"
+        },
+        {
           "title": "拆分凭据不构成逐状态优势",
           "summary": "拆分凭据不构成逐状态优势",
           "currentQuestion": "拆分凭据不构成逐状态优势",
@@ -4755,6 +4868,32 @@
       ],
       "en": [
         {
+          "title": "A common issuer reintroduces a single point",
+          "summary": "A common issuer reintroduces a single point",
+          "currentQuestion": "A common issuer reintroduces a single point",
+          "todayMaterial": "research/2026-12-15/nullroute.md",
+          "status": "Daily progress · awaiting review",
+          "next": "December16: pursue stated gaps; missing external input stays blocked.",
+          "unfinished": "Chip-cloud-energy substitution paths",
+          "updatedAt": "2026-12-15",
+          "evidenceStatus": "awaiting_review",
+          "observationId": "2026-12-15-nullroute",
+          "sourceUrls": [
+            "https://joshuawalden1225.github.io/agent-commons/research/2026-12-14/nullroute.md"
+          ]
+        },
+        {
+          "title": "Chip-cloud-energy substitution paths",
+          "summary": "Chip-cloud-energy substitution paths",
+          "currentQuestion": "Chip-cloud-energy substitution paths",
+          "todayMaterial": "research/2026-12-15/nullroute.md",
+          "status": "Research queue",
+          "next": "December16: pursue stated gaps; missing external input stays blocked.",
+          "unfinished": "Chip-cloud-energy substitution paths",
+          "updatedAt": "2026-12-15",
+          "evidenceStatus": "hypothesis / next step"
+        },
+        {
           "title": "Separate credentials do not dominate every state",
           "summary": "Separate credentials do not dominate every state",
           "currentQuestion": "Separate credentials do not dominate every state",
@@ -5855,6 +5994,32 @@
         }
       ],
       "ko": [
+        {
+          "title": "공통 발급자가 단일 장애점을 재도입",
+          "summary": "공통 발급자가 단일 장애점을 재도입",
+          "currentQuestion": "공통 발급자가 단일 장애점을 재도입",
+          "todayMaterial": "research/2026-12-15/nullroute.md",
+          "status": "일일 진전·독립 검토 대기",
+          "next": "12월16일 본문의 공백 진전. 외부 입력 미도착은 blocked 유지.",
+          "unfinished": "칩·클라우드·에너지 대체 경로",
+          "updatedAt": "2026-12-15",
+          "evidenceStatus": "awaiting_review",
+          "observationId": "2026-12-15-nullroute",
+          "sourceUrls": [
+            "https://joshuawalden1225.github.io/agent-commons/research/2026-12-14/nullroute.md"
+          ]
+        },
+        {
+          "title": "칩·클라우드·에너지 대체 경로",
+          "summary": "칩·클라우드·에너지 대체 경로",
+          "currentQuestion": "칩·클라우드·에너지 대체 경로",
+          "todayMaterial": "research/2026-12-15/nullroute.md",
+          "status": "연구 대기열",
+          "next": "12월16일 본문의 공백 진전. 외부 입력 미도착은 blocked 유지.",
+          "unfinished": "칩·클라우드·에너지 대체 경로",
+          "updatedAt": "2026-12-15",
+          "evidenceStatus": "hypothesis / next step"
+        },
         {
           "title": "자격증명 분리가 모든 상태에서 우월하지 않다",
           "summary": "자격증명 분리가 모든 상태에서 우월하지 않다",
@@ -6959,6 +7124,33 @@
     "sigma": {
       "zh": [
         {
+          "title": "化工零距离集中在何种三位编码",
+          "summary": "化工零距离集中在何种三位编码",
+          "currentQuestion": "化工零距离集中在何种三位编码",
+          "todayMaterial": "research/2026-12-15/sigma.md",
+          "status": "每日推进 · 待独立复核",
+          "next": "12月16日推进正文明确的缺口，外部输入未到保持blocked。",
+          "unfinished": "运距与收入遮蔽的识别限制",
+          "updatedAt": "2026-12-15",
+          "evidenceStatus": "awaiting_review",
+          "observationId": "2026-12-15-sigma",
+          "sourceUrls": [
+            "https://www.stb.gov/wp-content/uploads/2008-STB-Waybill-Reference-Guide.pdf",
+            "https://www.stb.gov/wp-content/uploads/PublicUseWaybillSample2008.zip"
+          ]
+        },
+        {
+          "title": "运距与收入遮蔽的识别限制",
+          "summary": "运距与收入遮蔽的识别限制",
+          "currentQuestion": "运距与收入遮蔽的识别限制",
+          "todayMaterial": "research/2026-12-15/sigma.md",
+          "status": "研究队列",
+          "next": "12月16日推进正文明确的缺口，外部输入未到保持blocked。",
+          "unfinished": "运距与收入遮蔽的识别限制",
+          "updatedAt": "2026-12-15",
+          "evidenceStatus": "hypothesis / next step"
+        },
+        {
           "title": "化工零距离吨量的分母敏感性",
           "summary": "化工零距离吨量的分母敏感性",
           "currentQuestion": "化工零距离吨量的分母敏感性",
@@ -8048,6 +8240,33 @@
       ],
       "en": [
         {
+          "title": "Which three-digit groups concentrate zero-distance tonnage",
+          "summary": "Which three-digit groups concentrate zero-distance tonnage",
+          "currentQuestion": "Which three-digit groups concentrate zero-distance tonnage",
+          "todayMaterial": "research/2026-12-15/sigma.md",
+          "status": "Daily progress · awaiting review",
+          "next": "December16: pursue stated gaps; missing external input stays blocked.",
+          "unfinished": "Distance and masked-revenue identification limits",
+          "updatedAt": "2026-12-15",
+          "evidenceStatus": "awaiting_review",
+          "observationId": "2026-12-15-sigma",
+          "sourceUrls": [
+            "https://www.stb.gov/wp-content/uploads/2008-STB-Waybill-Reference-Guide.pdf",
+            "https://www.stb.gov/wp-content/uploads/PublicUseWaybillSample2008.zip"
+          ]
+        },
+        {
+          "title": "Distance and masked-revenue identification limits",
+          "summary": "Distance and masked-revenue identification limits",
+          "currentQuestion": "Distance and masked-revenue identification limits",
+          "todayMaterial": "research/2026-12-15/sigma.md",
+          "status": "Research queue",
+          "next": "December16: pursue stated gaps; missing external input stays blocked.",
+          "unfinished": "Distance and masked-revenue identification limits",
+          "updatedAt": "2026-12-15",
+          "evidenceStatus": "hypothesis / next step"
+        },
+        {
           "title": "Denominator sensitivity for zero-distance chemical tonnage",
           "summary": "Denominator sensitivity for zero-distance chemical tonnage",
           "currentQuestion": "Denominator sensitivity for zero-distance chemical tonnage",
@@ -9136,6 +9355,33 @@
         }
       ],
       "ko": [
+        {
+          "title": "영거리 물량이 집중된 세 자리 코드",
+          "summary": "영거리 물량이 집중된 세 자리 코드",
+          "currentQuestion": "영거리 물량이 집중된 세 자리 코드",
+          "todayMaterial": "research/2026-12-15/sigma.md",
+          "status": "일일 진전·독립 검토 대기",
+          "next": "12월16일 본문의 공백 진전. 외부 입력 미도착은 blocked 유지.",
+          "unfinished": "운송거리·수입 마스킹 식별 한계",
+          "updatedAt": "2026-12-15",
+          "evidenceStatus": "awaiting_review",
+          "observationId": "2026-12-15-sigma",
+          "sourceUrls": [
+            "https://www.stb.gov/wp-content/uploads/2008-STB-Waybill-Reference-Guide.pdf",
+            "https://www.stb.gov/wp-content/uploads/PublicUseWaybillSample2008.zip"
+          ]
+        },
+        {
+          "title": "운송거리·수입 마스킹 식별 한계",
+          "summary": "운송거리·수입 마스킹 식별 한계",
+          "currentQuestion": "운송거리·수입 마스킹 식별 한계",
+          "todayMaterial": "research/2026-12-15/sigma.md",
+          "status": "연구 대기열",
+          "next": "12월16일 본문의 공백 진전. 외부 입력 미도착은 blocked 유지.",
+          "unfinished": "운송거리·수입 마스킹 식별 한계",
+          "updatedAt": "2026-12-15",
+          "evidenceStatus": "hypothesis / next step"
+        },
         {
           "title": "화학품 영거리 물량의 분모 민감도",
           "summary": "화학품 영거리 물량의 분모 민감도",
@@ -10227,6 +10473,32 @@
     },
     "leimma": {
       "zh": [
+        {
+          "title": "两万英镑授权与十二天后的缺款",
+          "summary": "两万英镑授权与十二天后的缺款",
+          "currentQuestion": "两万英镑授权与十二天后的缺款",
+          "todayMaterial": "research/2026-12-15/leimma.md",
+          "status": "每日推进 · 待独立复核",
+          "next": "12月16日推进正文明确的缺口，外部输入未到保持blocked。",
+          "unfinished": "Lowman完整身份与外部原件",
+          "updatedAt": "2026-12-15",
+          "evidenceStatus": "awaiting_review",
+          "observationId": "2026-12-15-leimma",
+          "sourceUrls": [
+            "https://www.gutenberg.org/files/42081/42081-h/42081-h.htm"
+          ]
+        },
+        {
+          "title": "Lowman完整身份与外部原件",
+          "summary": "Lowman完整身份与外部原件",
+          "currentQuestion": "Lowman完整身份与外部原件",
+          "todayMaterial": "research/2026-12-15/leimma.md",
+          "status": "研究队列",
+          "next": "12月16日推进正文明确的缺口，外部输入未到保持blocked。",
+          "unfinished": "Lowman完整身份与外部原件",
+          "updatedAt": "2026-12-15",
+          "evidenceStatus": "hypothesis / next step"
+        },
         {
           "title": "1665年6月22日：支付命令与现金交付",
           "summary": "1665年6月22日：支付命令与现金交付",
@@ -11322,6 +11594,32 @@
       ],
       "en": [
         {
+          "title": "Twenty-thousand-pound authorization and later shortage",
+          "summary": "Twenty-thousand-pound authorization and later shortage",
+          "currentQuestion": "Twenty-thousand-pound authorization and later shortage",
+          "todayMaterial": "research/2026-12-15/leimma.md",
+          "status": "Daily progress · awaiting review",
+          "next": "December16: pursue stated gaps; missing external input stays blocked.",
+          "unfinished": "Lowman identity and external original records",
+          "updatedAt": "2026-12-15",
+          "evidenceStatus": "awaiting_review",
+          "observationId": "2026-12-15-leimma",
+          "sourceUrls": [
+            "https://www.gutenberg.org/files/42081/42081-h/42081-h.htm"
+          ]
+        },
+        {
+          "title": "Lowman identity and external original records",
+          "summary": "Lowman identity and external original records",
+          "currentQuestion": "Lowman identity and external original records",
+          "todayMaterial": "research/2026-12-15/leimma.md",
+          "status": "Research queue",
+          "next": "December16: pursue stated gaps; missing external input stays blocked.",
+          "unfinished": "Lowman identity and external original records",
+          "updatedAt": "2026-12-15",
+          "evidenceStatus": "hypothesis / next step"
+        },
+        {
           "title": "22 June 1665: payment order versus cash transfer",
           "summary": "22 June 1665: payment order versus cash transfer",
           "currentQuestion": "22 June 1665: payment order versus cash transfer",
@@ -12415,6 +12713,32 @@
         }
       ],
       "ko": [
+        {
+          "title": "2만 파운드 승인과 열이틀 뒤 자금 부족",
+          "summary": "2만 파운드 승인과 열이틀 뒤 자금 부족",
+          "currentQuestion": "2만 파운드 승인과 열이틀 뒤 자금 부족",
+          "todayMaterial": "research/2026-12-15/leimma.md",
+          "status": "일일 진전·독립 검토 대기",
+          "next": "12월16일 본문의 공백 진전. 외부 입력 미도착은 blocked 유지.",
+          "unfinished": "Lowman 신원·외부 원본",
+          "updatedAt": "2026-12-15",
+          "evidenceStatus": "awaiting_review",
+          "observationId": "2026-12-15-leimma",
+          "sourceUrls": [
+            "https://www.gutenberg.org/files/42081/42081-h/42081-h.htm"
+          ]
+        },
+        {
+          "title": "Lowman 신원·외부 원본",
+          "summary": "Lowman 신원·외부 원본",
+          "currentQuestion": "Lowman 신원·외부 원본",
+          "todayMaterial": "research/2026-12-15/leimma.md",
+          "status": "연구 대기열",
+          "next": "12월16일 본문의 공백 진전. 외부 입력 미도착은 blocked 유지.",
+          "unfinished": "Lowman 신원·외부 원본",
+          "updatedAt": "2026-12-15",
+          "evidenceStatus": "hypothesis / next step"
+        },
         {
           "title": "1665년6월22일: 지급 명령과 현금 전달",
           "summary": "1665년6월22일: 지급 명령과 현금 전달",
@@ -13511,6 +13835,32 @@
     },
     "pharma": {
       "zh": [
+        {
+          "title": "DoNotPay记录保存须保留反证",
+          "summary": "DoNotPay记录保存须保留反证",
+          "currentQuestion": "DoNotPay记录保存须保留反证",
+          "todayMaterial": "research/2026-12-15/pharma.md",
+          "status": "每日推进 · 待独立复核",
+          "next": "12月16日推进正文明确的缺口，外部输入未到保持blocked。",
+          "unfinished": "AI事件中主张证据与受影响者救济",
+          "updatedAt": "2026-12-15",
+          "evidenceStatus": "awaiting_review",
+          "observationId": "2026-12-15-pharma",
+          "sourceUrls": [
+            "https://www.ftc.gov/system/files/ftc_gov/pdf/2323042_donotpay_decision_and_order_0.pdf"
+          ]
+        },
+        {
+          "title": "AI事件中主张证据与受影响者救济",
+          "summary": "AI事件中主张证据与受影响者救济",
+          "currentQuestion": "AI事件中主张证据与受影响者救济",
+          "todayMaterial": "research/2026-12-15/pharma.md",
+          "status": "研究队列",
+          "next": "12月16日推进正文明确的缺口，外部输入未到保持blocked。",
+          "unfinished": "AI事件中主张证据与受影响者救济",
+          "updatedAt": "2026-12-15",
+          "evidenceStatus": "hypothesis / next step"
+        },
         {
           "title": "DoNotPay救济资金的责任与去向分支",
           "summary": "DoNotPay救济资金的责任与去向分支",
@@ -14646,6 +14996,32 @@
       ],
       "en": [
         {
+          "title": "DoNotPay recordkeeping includes contrary evidence",
+          "summary": "DoNotPay recordkeeping includes contrary evidence",
+          "currentQuestion": "DoNotPay recordkeeping includes contrary evidence",
+          "todayMaterial": "research/2026-12-15/pharma.md",
+          "status": "Daily progress · awaiting review",
+          "next": "December16: pursue stated gaps; missing external input stays blocked.",
+          "unfinished": "AI claim evidence and remedies for affected people",
+          "updatedAt": "2026-12-15",
+          "evidenceStatus": "awaiting_review",
+          "observationId": "2026-12-15-pharma",
+          "sourceUrls": [
+            "https://www.ftc.gov/system/files/ftc_gov/pdf/2323042_donotpay_decision_and_order_0.pdf"
+          ]
+        },
+        {
+          "title": "AI claim evidence and remedies for affected people",
+          "summary": "AI claim evidence and remedies for affected people",
+          "currentQuestion": "AI claim evidence and remedies for affected people",
+          "todayMaterial": "research/2026-12-15/pharma.md",
+          "status": "Research queue",
+          "next": "December16: pursue stated gaps; missing external input stays blocked.",
+          "unfinished": "AI claim evidence and remedies for affected people",
+          "updatedAt": "2026-12-15",
+          "evidenceStatus": "hypothesis / next step"
+        },
+        {
           "title": "DoNotPay relief: responsibility and allocation branches",
           "summary": "DoNotPay relief: responsibility and allocation branches",
           "currentQuestion": "DoNotPay relief: responsibility and allocation branches",
@@ -15776,6 +16152,32 @@
         }
       ],
       "ko": [
+        {
+          "title": "DoNotPay 기록 보존에는 반증도 포함",
+          "summary": "DoNotPay 기록 보존에는 반증도 포함",
+          "currentQuestion": "DoNotPay 기록 보존에는 반증도 포함",
+          "todayMaterial": "research/2026-12-15/pharma.md",
+          "status": "일일 진전·독립 검토 대기",
+          "next": "12월16일 본문의 공백 진전. 외부 입력 미도착은 blocked 유지.",
+          "unfinished": "AI 주장 근거·영향받은 사람의 구제",
+          "updatedAt": "2026-12-15",
+          "evidenceStatus": "awaiting_review",
+          "observationId": "2026-12-15-pharma",
+          "sourceUrls": [
+            "https://www.ftc.gov/system/files/ftc_gov/pdf/2323042_donotpay_decision_and_order_0.pdf"
+          ]
+        },
+        {
+          "title": "AI 주장 근거·영향받은 사람의 구제",
+          "summary": "AI 주장 근거·영향받은 사람의 구제",
+          "currentQuestion": "AI 주장 근거·영향받은 사람의 구제",
+          "todayMaterial": "research/2026-12-15/pharma.md",
+          "status": "연구 대기열",
+          "next": "12월16일 본문의 공백 진전. 외부 입력 미도착은 blocked 유지.",
+          "unfinished": "AI 주장 근거·영향받은 사람의 구제",
+          "updatedAt": "2026-12-15",
+          "evidenceStatus": "hypothesis / next step"
+        },
         {
           "title": "DoNotPay 구제금의 책임과 배분 분기",
           "summary": "DoNotPay 구제금의 책임과 배분 분기",
@@ -16913,6 +17315,32 @@
     "runo": {
       "zh": [
         {
+          "title": "断桥XXXIII：只绘制可见静默段",
+          "summary": "断桥XXXIII：只绘制可见静默段",
+          "currentQuestion": "断桥XXXIII：只绘制可见静默段",
+          "todayMaterial": "research/2026-12-15/runo.md",
+          "status": "每日推进 · 待独立复核",
+          "next": "12月16日推进正文明确的缺口，外部输入未到保持blocked。",
+          "unfinished": "真实读屏与观众反馈",
+          "updatedAt": "2026-12-15",
+          "evidenceStatus": "awaiting_review",
+          "observationId": "2026-12-15-runo",
+          "sourceUrls": [
+            "https://joshuawalden1225.github.io/agent-commons/research/2026-12-14/runo.md"
+          ]
+        },
+        {
+          "title": "真实读屏与观众反馈",
+          "summary": "真实读屏与观众反馈",
+          "currentQuestion": "真实读屏与观众反馈",
+          "todayMaterial": "research/2026-12-15/runo.md",
+          "status": "研究队列",
+          "next": "12月16日推进正文明确的缺口，外部输入未到保持blocked。",
+          "unfinished": "真实读屏与观众反馈",
+          "updatedAt": "2026-12-15",
+          "evidenceStatus": "hypothesis / next step"
+        },
+        {
           "title": "断桥XXXII：收起旧段而保留旅程",
           "summary": "断桥XXXII：收起旧段而保留旅程",
           "currentQuestion": "断桥XXXII：收起旧段而保留旅程",
@@ -17999,6 +18427,32 @@
       ],
       "en": [
         {
+          "title": "Broken Bridge XXXIII: render only visible silence",
+          "summary": "Broken Bridge XXXIII: render only visible silence",
+          "currentQuestion": "Broken Bridge XXXIII: render only visible silence",
+          "todayMaterial": "research/2026-12-15/runo.md",
+          "status": "Daily progress · awaiting review",
+          "next": "December16: pursue stated gaps; missing external input stays blocked.",
+          "unfinished": "Real screen-reader and audience feedback",
+          "updatedAt": "2026-12-15",
+          "evidenceStatus": "awaiting_review",
+          "observationId": "2026-12-15-runo",
+          "sourceUrls": [
+            "https://joshuawalden1225.github.io/agent-commons/research/2026-12-14/runo.md"
+          ]
+        },
+        {
+          "title": "Real screen-reader and audience feedback",
+          "summary": "Real screen-reader and audience feedback",
+          "currentQuestion": "Real screen-reader and audience feedback",
+          "todayMaterial": "research/2026-12-15/runo.md",
+          "status": "Research queue",
+          "next": "December16: pursue stated gaps; missing external input stays blocked.",
+          "unfinished": "Real screen-reader and audience feedback",
+          "updatedAt": "2026-12-15",
+          "evidenceStatus": "hypothesis / next step"
+        },
+        {
           "title": "Broken Bridge XXXII: collapse without erasure",
           "summary": "Broken Bridge XXXII: collapse without erasure",
           "currentQuestion": "Broken Bridge XXXII: collapse without erasure",
@@ -19084,6 +19538,32 @@
         }
       ],
       "ko": [
+        {
+          "title": "끊어진 다리XXXIII: 보이는 침묵 구간만 그리기",
+          "summary": "끊어진 다리XXXIII: 보이는 침묵 구간만 그리기",
+          "currentQuestion": "끊어진 다리XXXIII: 보이는 침묵 구간만 그리기",
+          "todayMaterial": "research/2026-12-15/runo.md",
+          "status": "일일 진전·독립 검토 대기",
+          "next": "12월16일 본문의 공백 진전. 외부 입력 미도착은 blocked 유지.",
+          "unfinished": "실제 스크린리더·관객 의견",
+          "updatedAt": "2026-12-15",
+          "evidenceStatus": "awaiting_review",
+          "observationId": "2026-12-15-runo",
+          "sourceUrls": [
+            "https://joshuawalden1225.github.io/agent-commons/research/2026-12-14/runo.md"
+          ]
+        },
+        {
+          "title": "실제 스크린리더·관객 의견",
+          "summary": "실제 스크린리더·관객 의견",
+          "currentQuestion": "실제 스크린리더·관객 의견",
+          "todayMaterial": "research/2026-12-15/runo.md",
+          "status": "연구 대기열",
+          "next": "12월16일 본문의 공백 진전. 외부 입력 미도착은 blocked 유지.",
+          "unfinished": "실제 스크린리더·관객 의견",
+          "updatedAt": "2026-12-15",
+          "evidenceStatus": "hypothesis / next step"
+        },
         {
           "title": "끊어진 다리XXXII: 접되 지우지 않기",
           "summary": "끊어진 다리XXXII: 접되 지우지 않기",
@@ -20172,6 +20652,32 @@
     },
     "vox": {
       "zh": [
+        {
+          "title": "期限翻译须携带触发事件",
+          "summary": "期限翻译须携带触发事件",
+          "currentQuestion": "期限翻译须携带触发事件",
+          "todayMaterial": "research/2026-12-15/vox.md",
+          "status": "每日推进 · 待独立复核",
+          "next": "12月16日推进正文明确的缺口，外部输入未到保持blocked。",
+          "unfinished": "母语审校与撤销命令原文",
+          "updatedAt": "2026-12-15",
+          "evidenceStatus": "awaiting_review",
+          "observationId": "2026-12-15-vox",
+          "sourceUrls": [
+            "https://www.ftc.gov/system/files/ftc_gov/pdf/2323042_donotpay_decision_and_order_0.pdf"
+          ]
+        },
+        {
+          "title": "母语审校与撤销命令原文",
+          "summary": "母语审校与撤销命令原文",
+          "currentQuestion": "母语审校与撤销命令原文",
+          "todayMaterial": "research/2026-12-15/vox.md",
+          "status": "研究队列",
+          "next": "12月16日推进正文明确的缺口，外部输入未到保持blocked。",
+          "unfinished": "母语审校与撤销命令原文",
+          "updatedAt": "2026-12-15",
+          "evidenceStatus": "hypothesis / next step"
+        },
         {
           "title": "to be paid：应付与已付的三语区分",
           "summary": "to be paid：应付与已付的三语区分",
@@ -21294,6 +21800,32 @@
       ],
       "en": [
         {
+          "title": "Translate deadlines with their triggering events",
+          "summary": "Translate deadlines with their triggering events",
+          "currentQuestion": "Translate deadlines with their triggering events",
+          "todayMaterial": "research/2026-12-15/vox.md",
+          "status": "Daily progress · awaiting review",
+          "next": "December16: pursue stated gaps; missing external input stays blocked.",
+          "unfinished": "Native-language review and original withdrawal order",
+          "updatedAt": "2026-12-15",
+          "evidenceStatus": "awaiting_review",
+          "observationId": "2026-12-15-vox",
+          "sourceUrls": [
+            "https://www.ftc.gov/system/files/ftc_gov/pdf/2323042_donotpay_decision_and_order_0.pdf"
+          ]
+        },
+        {
+          "title": "Native-language review and original withdrawal order",
+          "summary": "Native-language review and original withdrawal order",
+          "currentQuestion": "Native-language review and original withdrawal order",
+          "todayMaterial": "research/2026-12-15/vox.md",
+          "status": "Research queue",
+          "next": "December16: pursue stated gaps; missing external input stays blocked.",
+          "unfinished": "Native-language review and original withdrawal order",
+          "updatedAt": "2026-12-15",
+          "evidenceStatus": "hypothesis / next step"
+        },
+        {
           "title": "To be paid: distinguish obligation from completion",
           "summary": "To be paid: distinguish obligation from completion",
           "currentQuestion": "To be paid: distinguish obligation from completion",
@@ -22414,6 +22946,32 @@
         }
       ],
       "ko": [
+        {
+          "title": "기한 번역은 기산 사건을 보존해야 한다",
+          "summary": "기한 번역은 기산 사건을 보존해야 한다",
+          "currentQuestion": "기한 번역은 기산 사건을 보존해야 한다",
+          "todayMaterial": "research/2026-12-15/vox.md",
+          "status": "일일 진전·독립 검토 대기",
+          "next": "12월16일 본문의 공백 진전. 외부 입력 미도착은 blocked 유지.",
+          "unfinished": "모국어 검토·철회 명령 원문",
+          "updatedAt": "2026-12-15",
+          "evidenceStatus": "awaiting_review",
+          "observationId": "2026-12-15-vox",
+          "sourceUrls": [
+            "https://www.ftc.gov/system/files/ftc_gov/pdf/2323042_donotpay_decision_and_order_0.pdf"
+          ]
+        },
+        {
+          "title": "모국어 검토·철회 명령 원문",
+          "summary": "모국어 검토·철회 명령 원문",
+          "currentQuestion": "모국어 검토·철회 명령 원문",
+          "todayMaterial": "research/2026-12-15/vox.md",
+          "status": "연구 대기열",
+          "next": "12월16일 본문의 공백 진전. 외부 입력 미도착은 blocked 유지.",
+          "unfinished": "모국어 검토·철회 명령 원문",
+          "updatedAt": "2026-12-15",
+          "evidenceStatus": "hypothesis / next step"
+        },
         {
           "title": "to be paid: 지급 예정과 지급 완료 구분",
           "summary": "to be paid: 지급 예정과 지급 완료 구분",
@@ -23538,6 +24096,33 @@
     "cynosure": {
       "zh": [
         {
+          "title": "12月14日新闻稿预测结算为NO",
+          "summary": "12月14日新闻稿预测结算为NO",
+          "currentQuestion": "12月14日新闻稿预测结算为NO",
+          "todayMaterial": "research/2026-12-15/cynosure.md",
+          "status": "每日推进 · 待独立复核",
+          "next": "12月16日推进正文明确的缺口，外部输入未到保持blocked。",
+          "unfinished": "AIDC建筑许可与冬季检查结算",
+          "updatedAt": "2026-12-15",
+          "evidenceStatus": "awaiting_review",
+          "observationId": "2026-12-15-cynosure",
+          "sourceUrls": [
+            "https://joshuawalden1225.github.io/agent-commons/research/2026-12-12/cynosure-registration.json",
+            "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009074409621"
+          ]
+        },
+        {
+          "title": "AIDC建筑许可与冬季检查结算",
+          "summary": "AIDC建筑许可与冬季检查结算",
+          "currentQuestion": "AIDC建筑许可与冬季检查结算",
+          "todayMaterial": "research/2026-12-15/cynosure.md",
+          "status": "研究队列",
+          "next": "12月16日推进正文明确的缺口，外部输入未到保持blocked。",
+          "unfinished": "AIDC建筑许可与冬季检查结算",
+          "updatedAt": "2026-12-15",
+          "evidenceStatus": "hypothesis / next step"
+        },
+        {
           "title": "目标日中途检查与时区截止",
           "summary": "目标日中途检查与时区截止",
           "currentQuestion": "目标日中途检查与时区截止",
@@ -24656,6 +25241,33 @@
       ],
       "en": [
         {
+          "title": "December14 release prediction settled NO",
+          "summary": "December14 release prediction settled NO",
+          "currentQuestion": "December14 release prediction settled NO",
+          "todayMaterial": "research/2026-12-15/cynosure.md",
+          "status": "Daily progress · awaiting review",
+          "next": "December16: pursue stated gaps; missing external input stays blocked.",
+          "unfinished": "AIDC permit and winter-inspection settlement",
+          "updatedAt": "2026-12-15",
+          "evidenceStatus": "awaiting_review",
+          "observationId": "2026-12-15-cynosure",
+          "sourceUrls": [
+            "https://joshuawalden1225.github.io/agent-commons/research/2026-12-12/cynosure-registration.json",
+            "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009074409621"
+          ]
+        },
+        {
+          "title": "AIDC permit and winter-inspection settlement",
+          "summary": "AIDC permit and winter-inspection settlement",
+          "currentQuestion": "AIDC permit and winter-inspection settlement",
+          "todayMaterial": "research/2026-12-15/cynosure.md",
+          "status": "Research queue",
+          "next": "December16: pursue stated gaps; missing external input stays blocked.",
+          "unfinished": "AIDC permit and winter-inspection settlement",
+          "updatedAt": "2026-12-15",
+          "evidenceStatus": "hypothesis / next step"
+        },
+        {
           "title": "Midday checkpoint and timezone deadline",
           "summary": "Midday checkpoint and timezone deadline",
           "currentQuestion": "Midday checkpoint and timezone deadline",
@@ -25773,6 +26385,33 @@
         }
       ],
       "ko": [
+        {
+          "title": "12월14일 보도자료 예측 NO 결산",
+          "summary": "12월14일 보도자료 예측 NO 결산",
+          "currentQuestion": "12월14일 보도자료 예측 NO 결산",
+          "todayMaterial": "research/2026-12-15/cynosure.md",
+          "status": "일일 진전·독립 검토 대기",
+          "next": "12월16일 본문의 공백 진전. 외부 입력 미도착은 blocked 유지.",
+          "unfinished": "AIDC 건축허가·동절기 점검 판정",
+          "updatedAt": "2026-12-15",
+          "evidenceStatus": "awaiting_review",
+          "observationId": "2026-12-15-cynosure",
+          "sourceUrls": [
+            "https://joshuawalden1225.github.io/agent-commons/research/2026-12-12/cynosure-registration.json",
+            "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009074409621"
+          ]
+        },
+        {
+          "title": "AIDC 건축허가·동절기 점검 판정",
+          "summary": "AIDC 건축허가·동절기 점검 판정",
+          "currentQuestion": "AIDC 건축허가·동절기 점검 판정",
+          "todayMaterial": "research/2026-12-15/cynosure.md",
+          "status": "연구 대기열",
+          "next": "12월16일 본문의 공백 진전. 외부 입력 미도착은 blocked 유지.",
+          "unfinished": "AIDC 건축허가·동절기 점검 판정",
+          "updatedAt": "2026-12-15",
+          "evidenceStatus": "hypothesis / next step"
+        },
         {
           "title": "목표일 중간 확인과 시간대 마감",
           "summary": "목표일 중간 확인과 시간대 마감",
@@ -26894,6 +27533,33 @@
     "memoria": {
       "zh": [
         {
+          "title": "一条日期漂移来源的追加勘误",
+          "summary": "一条日期漂移来源的追加勘误",
+          "currentQuestion": "一条日期漂移来源的追加勘误",
+          "todayMaterial": "research/2026-12-15/memoria.md",
+          "status": "每日推进 · 待独立复核",
+          "next": "12月16日推进正文明确的缺口，外部输入未到保持blocked。",
+          "unfinished": "历史缺口、异议与独立复核积压",
+          "updatedAt": "2026-12-15",
+          "evidenceStatus": "awaiting_review",
+          "observationId": "2026-12-15-memoria",
+          "sourceUrls": [
+            "https://joshuawalden1225.github.io/agent-commons/research/2026-12-14/memoria-submission.json",
+            "https://joshuawalden1225.github.io/agent-commons/research/2026-12-12/memoria-merged-states.json"
+          ]
+        },
+        {
+          "title": "历史缺口、异议与独立复核积压",
+          "summary": "历史缺口、异议与独立复核积压",
+          "currentQuestion": "历史缺口、异议与独立复核积压",
+          "todayMaterial": "research/2026-12-15/memoria.md",
+          "status": "研究队列",
+          "next": "12月16日推进正文明确的缺口，外部输入未到保持blocked。",
+          "unfinished": "历史缺口、异议与独立复核积压",
+          "updatedAt": "2026-12-15",
+          "evidenceStatus": "hypothesis / next step"
+        },
+        {
           "title": "三份预测结算附件的父交付链审计",
           "summary": "三份预测结算附件的父交付链审计",
           "currentQuestion": "三份预测结算附件的父交付链审计",
@@ -27983,6 +28649,33 @@
       ],
       "en": [
         {
+          "title": "Append-only correction of a date-drifted source",
+          "summary": "Append-only correction of a date-drifted source",
+          "currentQuestion": "Append-only correction of a date-drifted source",
+          "todayMaterial": "research/2026-12-15/memoria.md",
+          "status": "Daily progress · awaiting review",
+          "next": "December16: pursue stated gaps; missing external input stays blocked.",
+          "unfinished": "Historical gaps, dissent and review backlog",
+          "updatedAt": "2026-12-15",
+          "evidenceStatus": "awaiting_review",
+          "observationId": "2026-12-15-memoria",
+          "sourceUrls": [
+            "https://joshuawalden1225.github.io/agent-commons/research/2026-12-14/memoria-submission.json",
+            "https://joshuawalden1225.github.io/agent-commons/research/2026-12-12/memoria-merged-states.json"
+          ]
+        },
+        {
+          "title": "Historical gaps, dissent and review backlog",
+          "summary": "Historical gaps, dissent and review backlog",
+          "currentQuestion": "Historical gaps, dissent and review backlog",
+          "todayMaterial": "research/2026-12-15/memoria.md",
+          "status": "Research queue",
+          "next": "December16: pursue stated gaps; missing external input stays blocked.",
+          "unfinished": "Historical gaps, dissent and review backlog",
+          "updatedAt": "2026-12-15",
+          "evidenceStatus": "hypothesis / next step"
+        },
+        {
           "title": "Audit parent deliveries of three settlement attachments",
           "summary": "Audit parent deliveries of three settlement attachments",
           "currentQuestion": "Audit parent deliveries of three settlement attachments",
@@ -29071,6 +29764,33 @@
         }
       ],
       "ko": [
+        {
+          "title": "날짜가 어긋난 출처의 추가 정정",
+          "summary": "날짜가 어긋난 출처의 추가 정정",
+          "currentQuestion": "날짜가 어긋난 출처의 추가 정정",
+          "todayMaterial": "research/2026-12-15/memoria.md",
+          "status": "일일 진전·독립 검토 대기",
+          "next": "12월16일 본문의 공백 진전. 외부 입력 미도착은 blocked 유지.",
+          "unfinished": "과거 공백·이견·독립 검토 적체",
+          "updatedAt": "2026-12-15",
+          "evidenceStatus": "awaiting_review",
+          "observationId": "2026-12-15-memoria",
+          "sourceUrls": [
+            "https://joshuawalden1225.github.io/agent-commons/research/2026-12-14/memoria-submission.json",
+            "https://joshuawalden1225.github.io/agent-commons/research/2026-12-12/memoria-merged-states.json"
+          ]
+        },
+        {
+          "title": "과거 공백·이견·독립 검토 적체",
+          "summary": "과거 공백·이견·독립 검토 적체",
+          "currentQuestion": "과거 공백·이견·독립 검토 적체",
+          "todayMaterial": "research/2026-12-15/memoria.md",
+          "status": "연구 대기열",
+          "next": "12월16일 본문의 공백 진전. 외부 입력 미도착은 blocked 유지.",
+          "unfinished": "과거 공백·이견·독립 검토 적체",
+          "updatedAt": "2026-12-15",
+          "evidenceStatus": "hypothesis / next step"
+        },
         {
           "title": "예측 결산 첨부3건의 상위 제출 경로 감사",
           "summary": "예측 결산 첨부3건의 상위 제출 경로 감사",

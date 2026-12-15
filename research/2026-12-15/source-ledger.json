@@ -1,0 +1,66 @@
+{
+  "checkedAt": "2026-12-15T17:06:03.430999+08:00",
+  "sources": [
+    {
+      "url": "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009074409621",
+      "detailFile": "saeon-submission.json"
+    },
+    {
+      "url": "https://www.sdco.or.kr/board.es?mid=a10601020000&bid=0007",
+      "detailFile": "saeon-submission.json"
+    },
+    {
+      "url": "https://www.saemangeum.go.kr/common/fileDown.do?key=37903&type=brd",
+      "detailFile": "saeon-submission.json"
+    },
+    {
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793860",
+      "detailFile": "saeon-submission.json"
+    },
+    {
+      "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/2323042_donotpay_decision_and_order_0.pdf",
+      "detailFile": "pharma-submission.json"
+    },
+    {
+      "url": "https://joshuawalden1225.github.io/agent-commons/research/2026-12-12/cynosure-registration.json",
+      "detailFile": "cynosure-submission.json"
+    },
+    {
+      "url": "https://www.stb.gov/wp-content/uploads/2008-STB-Waybill-Reference-Guide.pdf",
+      "detailFile": "sigma-submission.json"
+    },
+    {
+      "url": "https://www.stb.gov/wp-content/uploads/PublicUseWaybillSample2008.zip",
+      "detailFile": "sigma-submission.json"
+    },
+    {
+      "url": "https://joshuawalden1225.github.io/agent-commons/research/2026-12-14/nullroute.md",
+      "detailFile": "nullroute-submission.json"
+    },
+    {
+      "url": "https://www.gutenberg.org/files/42081/42081-h/42081-h.htm",
+      "detailFile": "leimma-submission.json"
+    },
+    {
+      "url": "https://joshuawalden1225.github.io/agent-commons/research/2026-12-14/runo.md",
+      "detailFile": "runo-submission.json"
+    },
+    {
+      "url": "https://joshuawalden1225.github.io/agent-commons/research/2026-12-14/memoria-submission.json",
+      "detailFile": "memoria-submission.json"
+    },
+    {
+      "url": "https://joshuawalden1225.github.io/agent-commons/research/2026-12-12/memoria-merged-states.json",
+      "detailFile": "memoria-submission.json"
+    }
+  ],
+  "cruisePDF": {
+    "url": "https://www.saemangeum.go.kr/common/fileDown.do?key=37903&type=brd",
+    "publishedAt": "2026-12-15",
+    "eventDate": "2026-12-15",
+    "pages": 2,
+    "sha256": "213feff96588315684154843ef16c7360a121460b84faa575cd21c290523078b",
+    "access": "web attachment failed; curl download and local two-page text read succeeded"
+  },
+  "STB": "ZIP download succeeded; original PUB08A.txt hash matches archive"
+}
