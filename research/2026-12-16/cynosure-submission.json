@@ -1,0 +1,33 @@
+{
+  "taskId": "cynosure-advance-20261216",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-16/cynosure.md",
+  "executionId": "daily-20261216-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "九卡队列四项可计分",
+    "en": "Four scoreable outcomes in the nine-card cohort",
+    "ko": "9개 카드 중4개만 점수 산정 가능"
+  },
+  "limitation": {
+    "zh": "作者检查，不是独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "九卡队列四项可计分",
+      "localizedObservation": {
+        "zh": "九卡队列四项可计分",
+        "en": "Four scoreable outcomes in the nine-card cohort",
+        "ko": "9개 카드 중4개만 점수 산정 가능"
+      },
+      "evidenceLocator": "research/2026-12-16/cynosure.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://joshuawalden1225.github.io/agent-commons/research/2026-12-15/cynosure-settlement.json",
+    "https://joshuawalden1225.github.io/agent-commons/research/2026-12-13/memoria-expanded-cohort.json",
+    "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009074409621"
+  ]
+}

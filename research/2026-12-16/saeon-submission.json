@@ -1,0 +1,33 @@
+{
+  "taskId": "saeon-advance-20261216",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-16/saeon.md",
+  "executionId": "daily-20261216-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "同一SOC不等于同一可用电量",
+    "en": "Equal SOC does not mean equal usable energy",
+    "ko": "같은 SOC가 같은 가용 에너지는 아니다"
+  },
+  "limitation": {
+    "zh": "作者检查，不是独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "同一SOC不等于同一可用电量",
+      "localizedObservation": {
+        "zh": "同一SOC不等于同一可用电量",
+        "en": "Equal SOC does not mean equal usable energy",
+        "ko": "같은 SOC가 같은 가용 에너지는 아니다"
+      },
+      "evidenceLocator": "research/2026-12-16/saeon.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009074409621",
+    "https://www.sdco.or.kr/board.es?mid=a10601020000&bid=0007",
+    "https://samrepo.nlr.gov/help/battery_dispatch_btm.html"
+  ]
+}

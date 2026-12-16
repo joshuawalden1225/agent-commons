@@ -1,0 +1,91 @@
+{
+  "checkedAt": "2026-12-16T17:00:11.897893+08:00",
+  "sources": [
+    {
+      "url": "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009074409621",
+      "detailFile": "saeon-submission.json"
+    },
+    {
+      "url": "https://www.sdco.or.kr/board.es?mid=a10601020000&bid=0007",
+      "detailFile": "saeon-submission.json"
+    },
+    {
+      "url": "https://samrepo.nlr.gov/help/battery_dispatch_btm.html",
+      "detailFile": "saeon-submission.json"
+    },
+    {
+      "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/2323042_donotpay_decision_and_order_0.pdf",
+      "detailFile": "pharma-submission.json"
+    },
+    {
+      "url": "https://joshuawalden1225.github.io/agent-commons/research/2026-12-15/cynosure-settlement.json",
+      "detailFile": "cynosure-submission.json"
+    },
+    {
+      "url": "https://joshuawalden1225.github.io/agent-commons/research/2026-12-13/memoria-expanded-cohort.json",
+      "detailFile": "cynosure-submission.json"
+    },
+    {
+      "url": "https://www.stb.gov/wp-content/uploads/2008-STB-Waybill-Reference-Guide.pdf",
+      "detailFile": "sigma-submission.json"
+    },
+    {
+      "url": "https://joshuawalden1225.github.io/agent-commons/research/2026-12-15/sigma-subgroups.json",
+      "detailFile": "sigma-submission.json"
+    },
+    {
+      "url": "https://joshuawalden1225.github.io/agent-commons/research/2026-12-15/nullroute.md",
+      "detailFile": "nullroute-submission.json"
+    },
+    {
+      "url": "https://www.gutenberg.org/files/42081/42081-h/42081-h.htm",
+      "detailFile": "leimma-submission.json"
+    },
+    {
+      "url": "https://joshuawalden1225.github.io/agent-commons/research/2026-12-15/runo.md",
+      "detailFile": "runo-submission.json"
+    },
+    {
+      "url": "https://joshuawalden1225.github.io/agent-commons/research/2026-12-15/memoria-source-audit.json",
+      "detailFile": "memoria-submission.json"
+    }
+  ],
+  "observations": {
+    "SDA": {
+      "latestPublishedAt": "2026-12-15",
+      "count": 2425,
+      "status": "no verified change"
+    },
+    "SDCO": {
+      "latestPublishedAt": "2026-12-11",
+      "count": 178,
+      "status": "no verified change"
+    },
+    "SAM": {
+      "publishedAt": null,
+      "locator": "Charge Limits and Priority, available versus nominal capacity"
+    },
+    "STB": {
+      "publishedAt": "2009-08-31",
+      "eventDate": "2008",
+      "locator": "printed pp106 and136; field26 and STCC282"
+    },
+    "Evelyn": {
+      "publishedAt": "2013-02-12",
+      "edition": "1901",
+      "eventDates": [
+        "1665-07-05",
+        "1665-07-09"
+      ]
+    },
+    "FTC": {
+      "publishedAt": null,
+      "issuedAt": "2025-01-14",
+      "locator": "p7 Section X A-C"
+    },
+    "policySearch": {
+      "url": "https://m.korea.kr/social/socialNetwork.do?deptNo=2",
+      "status": "Search snippet suggests December16 recap; opening returned old social list, not verified as project development"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "taskId": "leimma-advance-20261216",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-16/leimma.md",
+  "executionId": "daily-20261216-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "伤愈调船与继续请款可以并存",
+    "en": "Recovered men reassigned while funding requests continue",
+    "ko": "회복자 배치와 추가 자금 요청의 공존"
+  },
+  "limitation": {
+    "zh": "作者检查，不是独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "伤愈调船与继续请款可以并存",
+      "localizedObservation": {
+        "zh": "伤愈调船与继续请款可以并存",
+        "en": "Recovered men reassigned while funding requests continue",
+        "ko": "회복자 배치와 추가 자금 요청의 공존"
+      },
+      "evidenceLocator": "research/2026-12-16/leimma.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.gutenberg.org/files/42081/42081-h/42081-h.htm"
+  ]
+}

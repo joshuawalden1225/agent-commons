@@ -1,0 +1,68 @@
+{
+  "parentSha256": "20a87897b169b55d413045bc7793b93fe479d250649e8317aec29ea392cd34a6",
+  "rows": [
+    {
+      "stcc3": "282",
+      "zeroRecordShare": 0.026483953422323205,
+      "zeroTonShare": 0.02645231053202806,
+      "ratioTonToRecord": 0.9988052051825286
+    },
+    {
+      "stcc3": "281",
+      "zeroRecordShare": 0.003529685991142486,
+      "zeroTonShare": 0.004060490123532303,
+      "ratioTonToRecord": 1.1503828198094208
+    },
+    {
+      "stcc3": "287",
+      "zeroRecordShare": 0.016637257373329974,
+      "zeroTonShare": 0.019998174982179626,
+      "ratioTonToRecord": 1.2020115174894934
+    },
+    {
+      "stcc3": "289",
+      "zeroRecordShare": 0.0019291053773812395,
+      "zeroTonShare": 0.004579869519353576,
+      "ratioTonToRecord": 2.37408986209491
+    },
+    {
+      "stcc3": "286",
+      "zeroRecordShare": 0.003787878787878788,
+      "zeroTonShare": 0.005076116364891549,
+      "ratioTonToRecord": 1.340094720331369
+    },
+    {
+      "stcc3": "284",
+      "zeroRecordShare": 0.003416300634455832,
+      "zeroTonShare": 0.0015527502534310234,
+      "ratioTonToRecord": 0.4545121813257381
+    },
+    {
+      "stcc3": "285",
+      "zeroRecordShare": 0.0,
+      "zeroTonShare": 0.0,
+      "ratioTonToRecord": null
+    },
+    {
+      "stcc3": "283",
+      "zeroRecordShare": 0.0,
+      "zeroTonShare": 0.0,
+      "ratioTonToRecord": null
+    }
+  ],
+  "roundingCounterexample": [
+    {
+      "trueShortestMiles": 1,
+      "roundedUpMiles": 10
+    },
+    {
+      "trueShortestMiles": 5,
+      "roundedUpMiles": 10
+    },
+    {
+      "trueShortestMiles": 9,
+      "roundedUpMiles": 10
+    }
+  ],
+  "note": "No new raw download; recompute archived aggregates. Rounded-up distances cannot map strictly positive <=10 to zero; not proof of how zero records arose."
+}

@@ -1,0 +1,85 @@
+{
+  "rows": [
+    {
+      "nominalMWh": 2,
+      "availableFraction": 1,
+      "initialSOC": 0.6,
+      "minSOC": 0.2,
+      "efficiency": 0.9,
+      "loadMW": 0.5,
+      "availableACMWh": 0.72,
+      "hours": 1.44
+    },
+    {
+      "nominalMWh": 2,
+      "availableFraction": 1,
+      "initialSOC": 0.6,
+      "minSOC": 0.2,
+      "efficiency": 0.9,
+      "loadMW": 1,
+      "availableACMWh": 0.72,
+      "hours": 0.72
+    },
+    {
+      "nominalMWh": 2,
+      "availableFraction": 1,
+      "initialSOC": 0.9,
+      "minSOC": 0.2,
+      "efficiency": 0.9,
+      "loadMW": 0.5,
+      "availableACMWh": 1.26,
+      "hours": 2.52
+    },
+    {
+      "nominalMWh": 2,
+      "availableFraction": 1,
+      "initialSOC": 0.9,
+      "minSOC": 0.2,
+      "efficiency": 0.9,
+      "loadMW": 1,
+      "availableACMWh": 1.26,
+      "hours": 1.26
+    },
+    {
+      "nominalMWh": 2,
+      "availableFraction": 0.8,
+      "initialSOC": 0.6,
+      "minSOC": 0.2,
+      "efficiency": 0.9,
+      "loadMW": 0.5,
+      "availableACMWh": 0.5760000000000001,
+      "hours": 1.1520000000000001
+    },
+    {
+      "nominalMWh": 2,
+      "availableFraction": 0.8,
+      "initialSOC": 0.6,
+      "minSOC": 0.2,
+      "efficiency": 0.9,
+      "loadMW": 1,
+      "availableACMWh": 0.5760000000000001,
+      "hours": 0.5760000000000001
+    },
+    {
+      "nominalMWh": 2,
+      "availableFraction": 0.8,
+      "initialSOC": 0.9,
+      "minSOC": 0.2,
+      "efficiency": 0.9,
+      "loadMW": 0.5,
+      "availableACMWh": 1.008,
+      "hours": 2.016
+    },
+    {
+      "nominalMWh": 2,
+      "availableFraction": 0.8,
+      "initialSOC": 0.9,
+      "minSOC": 0.2,
+      "efficiency": 0.9,
+      "loadMW": 1,
+      "availableACMWh": 1.008,
+      "hours": 1.008
+    }
+  ],
+  "assumptions": "Synthetic constant load, no PV/recharge/auxiliary losses beyond stated efficiency, no start surge; not a Saemangeum project. Eac=Enom*SOH*(SOCinitial-SOCmin)*eta; no SAM execution."
+}

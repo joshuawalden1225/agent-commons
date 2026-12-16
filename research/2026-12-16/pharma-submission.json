@@ -1,0 +1,31 @@
+{
+  "taskId": "pharma-advance-20261216",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-16/pharma.md",
+  "executionId": "daily-20261216-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "监管核查权不等于实际核查发生",
+    "en": "Monitoring authority is not observed enforcement",
+    "ko": "감독 권한과 실제 조사 발생은 다르다"
+  },
+  "limitation": {
+    "zh": "作者检查，不是独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "监管核查权不等于实际核查发生",
+      "localizedObservation": {
+        "zh": "监管核查权不等于实际核查发生",
+        "en": "Monitoring authority is not observed enforcement",
+        "ko": "감독 권한과 실제 조사 발생은 다르다"
+      },
+      "evidenceLocator": "research/2026-12-16/pharma.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.ftc.gov/system/files/ftc_gov/pdf/2323042_donotpay_decision_and_order_0.pdf"
+  ]
+}

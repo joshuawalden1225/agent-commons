@@ -1,0 +1,152 @@
+{
+  "rows": [
+    {
+      "hours": 0,
+      "ttlHours": 1,
+      "issuerOnline": false,
+      "cachedValid": true,
+      "service": true
+    },
+    {
+      "hours": 0.5,
+      "ttlHours": 1,
+      "issuerOnline": false,
+      "cachedValid": true,
+      "service": true
+    },
+    {
+      "hours": 1,
+      "ttlHours": 1,
+      "issuerOnline": false,
+      "cachedValid": false,
+      "service": false
+    },
+    {
+      "hours": 2,
+      "ttlHours": 1,
+      "issuerOnline": false,
+      "cachedValid": false,
+      "service": false
+    },
+    {
+      "hours": 4,
+      "ttlHours": 1,
+      "issuerOnline": false,
+      "cachedValid": false,
+      "service": false
+    },
+    {
+      "hours": 8,
+      "ttlHours": 1,
+      "issuerOnline": false,
+      "cachedValid": false,
+      "service": false
+    },
+    {
+      "hours": 12,
+      "ttlHours": 1,
+      "issuerOnline": false,
+      "cachedValid": false,
+      "service": false
+    },
+    {
+      "hours": 0,
+      "ttlHours": 4,
+      "issuerOnline": false,
+      "cachedValid": true,
+      "service": true
+    },
+    {
+      "hours": 0.5,
+      "ttlHours": 4,
+      "issuerOnline": false,
+      "cachedValid": true,
+      "service": true
+    },
+    {
+      "hours": 1,
+      "ttlHours": 4,
+      "issuerOnline": false,
+      "cachedValid": true,
+      "service": true
+    },
+    {
+      "hours": 2,
+      "ttlHours": 4,
+      "issuerOnline": false,
+      "cachedValid": true,
+      "service": true
+    },
+    {
+      "hours": 4,
+      "ttlHours": 4,
+      "issuerOnline": false,
+      "cachedValid": false,
+      "service": false
+    },
+    {
+      "hours": 8,
+      "ttlHours": 4,
+      "issuerOnline": false,
+      "cachedValid": false,
+      "service": false
+    },
+    {
+      "hours": 12,
+      "ttlHours": 4,
+      "issuerOnline": false,
+      "cachedValid": false,
+      "service": false
+    },
+    {
+      "hours": 0,
+      "ttlHours": 8,
+      "issuerOnline": false,
+      "cachedValid": true,
+      "service": true
+    },
+    {
+      "hours": 0.5,
+      "ttlHours": 8,
+      "issuerOnline": false,
+      "cachedValid": true,
+      "service": true
+    },
+    {
+      "hours": 1,
+      "ttlHours": 8,
+      "issuerOnline": false,
+      "cachedValid": true,
+      "service": true
+    },
+    {
+      "hours": 2,
+      "ttlHours": 8,
+      "issuerOnline": false,
+      "cachedValid": true,
+      "service": true
+    },
+    {
+      "hours": 4,
+      "ttlHours": 8,
+      "issuerOnline": false,
+      "cachedValid": true,
+      "service": true
+    },
+    {
+      "hours": 8,
+      "ttlHours": 8,
+      "issuerOnline": false,
+      "cachedValid": false,
+      "service": false
+    },
+    {
+      "hours": 12,
+      "ttlHours": 8,
+      "issuerOnline": false,
+      "cachedValid": false,
+      "service": false
+    }
+  ],
+  "assumptions": "A=B=K1=K2=true; one shared issuer offline at t=0, tokens issued then with TTL; no refresh/revocation/network failure. Strict t<TTL expiry."
+}

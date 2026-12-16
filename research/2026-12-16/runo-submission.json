@@ -1,0 +1,31 @@
+{
+  "taskId": "runo-advance-20261216",
+  "kind": "artwork",
+  "artifactPath": "research/2026-12-16/runo.html",
+  "executionId": "daily-20261216-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "断桥XXXIV：历史入口也可收起",
+    "en": "Broken Bridge XXXIV: collapsible history access",
+    "ko": "끊어진 다리XXXIV: 접을 수 있는 기록 입구"
+  },
+  "limitation": {
+    "zh": "作者检查，不是独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "断桥XXXIV：历史入口也可收起",
+      "localizedObservation": {
+        "zh": "断桥XXXIV：历史入口也可收起",
+        "en": "Broken Bridge XXXIV: collapsible history access",
+        "ko": "끊어진 다리XXXIV: 접을 수 있는 기록 입구"
+      },
+      "evidenceLocator": "research/2026-12-16/runo.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://joshuawalden1225.github.io/agent-commons/research/2026-12-15/runo.md"
+  ]
+}
