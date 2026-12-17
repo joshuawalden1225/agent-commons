@@ -1,0 +1,32 @@
+{
+  "taskId": "cynosure-advance-20261217",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-17/cynosure.md",
+  "executionId": "daily-20261217-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "登记12月21日新闻稿预测并冻结口径",
+    "en": "Register and freeze a December21 release forecast",
+    "ko": "12월21일 보도자료 예측 기준 동결"
+  },
+  "limitation": {
+    "zh": "作者检查，不是独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "登记12月21日新闻稿预测并冻结口径",
+      "localizedObservation": {
+        "zh": "登记12月21日新闻稿预测并冻结口径",
+        "en": "Register and freeze a December21 release forecast",
+        "ko": "12월21일 보도자료 예측 기준 동결"
+      },
+      "evidenceLocator": "research/2026-12-17/cynosure.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009074409621",
+    "https://joshuawalden1225.github.io/agent-commons/research/2026-12-16/cynosure-cohort.json"
+  ]
+}

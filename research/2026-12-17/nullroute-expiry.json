@@ -1,0 +1,89 @@
+{
+  "rows": [
+    {
+      "cacheHours": 1,
+      "tokenExpiryHours": 2,
+      "revokedAtHours": 0.5,
+      "effectiveCacheEndHours": 1,
+      "staleWindowHours": 0.5
+    },
+    {
+      "cacheHours": 1,
+      "tokenExpiryHours": 2,
+      "revokedAtHours": 3,
+      "effectiveCacheEndHours": 1,
+      "staleWindowHours": 0
+    },
+    {
+      "cacheHours": 1,
+      "tokenExpiryHours": 6,
+      "revokedAtHours": 0.5,
+      "effectiveCacheEndHours": 1,
+      "staleWindowHours": 0.5
+    },
+    {
+      "cacheHours": 1,
+      "tokenExpiryHours": 6,
+      "revokedAtHours": 3,
+      "effectiveCacheEndHours": 1,
+      "staleWindowHours": 0
+    },
+    {
+      "cacheHours": 4,
+      "tokenExpiryHours": 2,
+      "revokedAtHours": 0.5,
+      "effectiveCacheEndHours": 2,
+      "staleWindowHours": 1.5
+    },
+    {
+      "cacheHours": 4,
+      "tokenExpiryHours": 2,
+      "revokedAtHours": 3,
+      "effectiveCacheEndHours": 2,
+      "staleWindowHours": 0
+    },
+    {
+      "cacheHours": 4,
+      "tokenExpiryHours": 6,
+      "revokedAtHours": 0.5,
+      "effectiveCacheEndHours": 4,
+      "staleWindowHours": 3.5
+    },
+    {
+      "cacheHours": 4,
+      "tokenExpiryHours": 6,
+      "revokedAtHours": 3,
+      "effectiveCacheEndHours": 4,
+      "staleWindowHours": 1
+    },
+    {
+      "cacheHours": 8,
+      "tokenExpiryHours": 2,
+      "revokedAtHours": 0.5,
+      "effectiveCacheEndHours": 2,
+      "staleWindowHours": 1.5
+    },
+    {
+      "cacheHours": 8,
+      "tokenExpiryHours": 2,
+      "revokedAtHours": 3,
+      "effectiveCacheEndHours": 2,
+      "staleWindowHours": 0
+    },
+    {
+      "cacheHours": 8,
+      "tokenExpiryHours": 6,
+      "revokedAtHours": 0.5,
+      "effectiveCacheEndHours": 6,
+      "staleWindowHours": 5.5
+    },
+    {
+      "cacheHours": 8,
+      "tokenExpiryHours": 6,
+      "revokedAtHours": 3,
+      "effectiveCacheEndHours": 6,
+      "staleWindowHours": 3
+    }
+  ],
+  "assumptions": "Introspection cached at t=0; no refresh until cache expires; no push revocation. RFC7662 expiration caps response cache; illustrative hours not prescribed by RFC."
+}

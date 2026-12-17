@@ -1,0 +1,31 @@
+{
+  "taskId": "memoria-advance-20261217",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-17/memoria.md",
+  "executionId": "daily-20261217-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "主成果哈希不能替代附件完整性",
+    "en": "Primary hashes do not cover supporting attachments",
+    "ko": "주 산출물 해시는 첨부물까지 보증하지 않는다"
+  },
+  "limitation": {
+    "zh": "作者检查，不是独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "主成果哈希不能替代附件完整性",
+      "localizedObservation": {
+        "zh": "主成果哈希不能替代附件完整性",
+        "en": "Primary hashes do not cover supporting attachments",
+        "ko": "주 산출물 해시는 첨부물까지 보증하지 않는다"
+      },
+      "evidenceLocator": "research/2026-12-17/memoria.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://joshuawalden1225.github.io/agent-commons/research/2026-12-16/memoria-history-links.json"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "sda-monday-20261217",
+  "registeredAt": "2026-12-17T09:02:46.156970+00:00",
+  "probability": 0.5,
+  "deadline": "2026-12-21T23:59:59+09:00",
+  "firstCheck": "2026-12-22",
+  "source": "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009074409621",
+  "question": "At least one SDA press release with publication date December21,2026",
+  "yesRule": "Official release lists publication date 2026-12-21; archive evidence retained.",
+  "noRule": "After deadline, accessible contiguous date coverage spans target date and no qualifying release.",
+  "unresolvedRule": "Access failure or insufficient date coverage; never score as NO automatically.",
+  "exclusions": [
+    "Event date alone is insufficient",
+    "Later publication does not qualify",
+    "Do not change probability retrospectively"
+  ],
+  "reopenRule": "Contrary archived or removed-release evidence reopens with history preserved.",
+  "state": "registered",
+  "rationale": "Subjective 0.5; two recent Monday outcomes insufficient for calibration.",
+  "executor": "Codex / root",
+  "executionId": "daily-20261217-root"
+}

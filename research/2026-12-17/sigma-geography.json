@@ -1,0 +1,79 @@
+{
+  "rawSha256": "0ff0bc6ec7016cc7f81d7aa1441a82960a15f247850c0b808aa3204eeadaaba0",
+  "rows": [
+    {
+      "zeroDistance": false,
+      "equalBEACode": true,
+      "records": 12160,
+      "expandedTons": 42672914
+    },
+    {
+      "zeroDistance": false,
+      "equalBEACode": false,
+      "records": 42275,
+      "expandedTons": 165854595
+    },
+    {
+      "zeroDistance": true,
+      "equalBEACode": false,
+      "records": 62,
+      "expandedTons": 255920
+    },
+    {
+      "zeroDistance": true,
+      "equalBEACode": true,
+      "records": 499,
+      "expandedTons": 2063888
+    }
+  ],
+  "zeroCodePairs": {
+    "  0-104": 4,
+    "083-083": 25,
+    "060-060": 2,
+    "084-084": 3,
+    "  0-  0": 82,
+    "064-064": 22,
+    "  0-167": 13,
+    "  0-070": 1,
+    "048-048": 40,
+    "029-029": 58,
+    "067-067": 5,
+    "049-049": 2,
+    "  0-029": 8,
+    "  0-042": 5,
+    "040-  0": 3,
+    "040-040": 1,
+    "012-012": 19,
+    "044-044": 4,
+    "056-056": 1,
+    "  0-016": 1,
+    "  0-013": 1,
+    "  0-056": 7,
+    "055-055": 11,
+    "073-073": 3,
+    "178-178": 2,
+    "  0-045": 1,
+    "034-034": 4,
+    "  0-025": 4,
+    "  0-078": 6,
+    "  0-005": 1,
+    "  0-012": 1,
+    "131-131": 181,
+    "160-160": 6,
+    "087-087": 22,
+    "  0-158": 1,
+    "  0-096": 1,
+    "  0-090": 1,
+    "  0-141": 1,
+    "143-  0": 1,
+    "  0-117": 1,
+    "072-072": 6
+  },
+  "fields": {
+    "distance": "89-92",
+    "originBEA": "104-106",
+    "destinationBEA": "126-128",
+    "expandedTons": "222-230"
+  },
+  "limitations": "Same BEA code is not same station; equal unknown/suppressed codes are not established geographic identity. No causal explanation of zero. Reuses December15 downloaded raw ZIP."
+}

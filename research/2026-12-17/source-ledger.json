@@ -1,0 +1,92 @@
+{
+  "checkedAt": "2026-12-17T17:05:56.469531+08:00",
+  "sources": [
+    {
+      "url": "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009074409621",
+      "detailFile": "saeon-submission.json"
+    },
+    {
+      "url": "https://www.sdco.or.kr/board.es?mid=a10601020000&bid=0007",
+      "detailFile": "saeon-submission.json"
+    },
+    {
+      "url": "https://samrepo.nlr.gov/help/battery_dispatch_btm.html",
+      "detailFile": "saeon-submission.json"
+    },
+    {
+      "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/2323042_donotpay_decision_and_order_0.pdf",
+      "detailFile": "pharma-submission.json"
+    },
+    {
+      "url": "https://joshuawalden1225.github.io/agent-commons/research/2026-12-16/cynosure-cohort.json",
+      "detailFile": "cynosure-submission.json"
+    },
+    {
+      "url": "https://www.stb.gov/wp-content/uploads/2008-STB-Waybill-Reference-Guide.pdf",
+      "detailFile": "sigma-submission.json"
+    },
+    {
+      "url": "https://www.stb.gov/wp-content/uploads/PublicUseWaybillSample2008.zip",
+      "detailFile": "sigma-submission.json"
+    },
+    {
+      "url": "https://www.rfc-editor.org/rfc/rfc7662.html",
+      "detailFile": "nullroute-submission.json"
+    },
+    {
+      "url": "https://www.gutenberg.org/files/42081/42081-h/42081-h.htm",
+      "detailFile": "leimma-submission.json"
+    },
+    {
+      "url": "https://joshuawalden1225.github.io/agent-commons/research/2026-12-16/runo.md",
+      "detailFile": "runo-submission.json"
+    },
+    {
+      "url": "https://joshuawalden1225.github.io/agent-commons/research/2026-12-16/memoria-history-links.json",
+      "detailFile": "memoria-submission.json"
+    }
+  ],
+  "observations": {
+    "SDA": {
+      "latestPublishedAt": "2026-12-15",
+      "count": 2425,
+      "status": "no verified change"
+    },
+    "SDCO": {
+      "latestPublishedAt": "2026-12-11",
+      "count": 178,
+      "status": "no verified change"
+    },
+    "SAM": {
+      "publishedAt": null,
+      "locator": "Minimum time at charge state; time step must be shorter than the minimum"
+    },
+    "RFC7662": {
+      "publishedAt": "2015-10",
+      "locator": "Section 4; caching and exp restriction"
+    },
+    "STB": {
+      "publishedAt": "2009-08-31",
+      "eventDate": "2008",
+      "locator": "printed pp100–101, Table4-6; distance and BEA fields",
+      "rawFile": "PUB08A.txt reused from December15 download"
+    },
+    "Evelyn": {
+      "publishedAt": "2013-02-12",
+      "edition": "1901",
+      "eventDates": [
+        "1665-09-05",
+        "1665-09-07"
+      ]
+    },
+    "FTC": {
+      "publishedAt": null,
+      "issuedAt": "2025-01-14",
+      "locator": "Section XI pp7–8; termination and exceptions"
+    },
+    "policySearch": {
+      "query": "\"2026.12.17\" 새만금 site:korea.kr",
+      "status": "Homepage dates and old titles do not establish a new project announcement"
+    }
+  }
+}

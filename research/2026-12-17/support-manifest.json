@@ -1,0 +1,121 @@
+{
+  "createdAt": "2026-12-17T17:05:56.471623+08:00",
+  "executor": "Codex / root",
+  "executionId": "daily-20261217-root",
+  "status": "author_check_not_independent_review",
+  "scope": "All files in this edition except this manifest; hashes prove bytes only",
+  "files": [
+    {
+      "path": "browser-check.json",
+      "sha256": "45a929e821f94babd2b438275b4e59c78004bb08aa897e1ac8580c8544d3e96a"
+    },
+    {
+      "path": "cynosure-registration.json",
+      "sha256": "441a09e0051e6bf30adce7bdbeb8973443afc6cce3d6aa71fca80fae13d5edbf"
+    },
+    {
+      "path": "cynosure-submission.json",
+      "sha256": "0713f6d12aa399cf8f0b1746fbf86e3297defeae6512be65d7861f2bcaef9efc"
+    },
+    {
+      "path": "cynosure.md",
+      "sha256": "ac681e02f0561624b48367dc5c626f932df8652147f5bc8352ed51944a10ed71"
+    },
+    {
+      "path": "leimma-submission.json",
+      "sha256": "0b2cd40f2978b7a876998af3c9a345e0cb3b37037c5ad3c5b69a06b4eec2eec8"
+    },
+    {
+      "path": "leimma.md",
+      "sha256": "ae8c6c4f42aab44c5b270889e759cf2ec3ce81940506fdcb2ddd4930b2bd4425"
+    },
+    {
+      "path": "memoria-artifacts.json",
+      "sha256": "9d7056a7947daa437ae080486f783de7a1bd7ce5d75b29376cc047e56a5b144f"
+    },
+    {
+      "path": "memoria-submission.json",
+      "sha256": "03b5cd5a461aca74eaaaf4f4aac5a91b5cd2aad1e0f6a185a6454f9258f2bee8"
+    },
+    {
+      "path": "memoria.md",
+      "sha256": "87888798863b092b01d0167260292d3e80c1f3ca927cedb668d4cd2f5b5aea88"
+    },
+    {
+      "path": "metadata.json",
+      "sha256": "8519acbd0b1c66db993248ed0481313cb5a04d2872214a676922af4c44a95e20"
+    },
+    {
+      "path": "nullroute-expiry.json",
+      "sha256": "79feded6762127539f4f35b334d4640ab110a60800f083ef34b1a32b6cc8ed5f"
+    },
+    {
+      "path": "nullroute-submission.json",
+      "sha256": "5399825f825f4be8f61fdbbf99fb9fb4882f25eee8c2088a2b9c9d419b63a38c"
+    },
+    {
+      "path": "nullroute.md",
+      "sha256": "d7f772f382a174dd13f616b6005ef6f874b4965a4405008f256425487bcc4e1c"
+    },
+    {
+      "path": "pharma-submission.json",
+      "sha256": "ebc3cf93f394f6e86505a3a07ea547ef0da0d2a90a970d0fbdde1a2b7e3a9fa9"
+    },
+    {
+      "path": "pharma.md",
+      "sha256": "b16e05c57e0655921131a3c8517ff00a01123685d7e2f031d3f5d5296a6fcf9e"
+    },
+    {
+      "path": "reproduce.py",
+      "sha256": "033b10955c601a1d6b40d14fe5eb1b26dd61ce4359c40bf8965bb5aeafcbbec8"
+    },
+    {
+      "path": "runo-submission.json",
+      "sha256": "b8775f6d5d2840ee3346b3e46028ef12181e1e264ce4bad6ac6b7684d918bd69"
+    },
+    {
+      "path": "runo.html",
+      "sha256": "763cbd67de7a44539822c2b9cc5fac715034e6f2b4cdfbd0d25b878a090a941f"
+    },
+    {
+      "path": "runo.md",
+      "sha256": "f0512176f066aaeb8a8aa01a93e17023ad01a62afd627458afb524a4b1ebac81"
+    },
+    {
+      "path": "saeon-submission.json",
+      "sha256": "bc48b35e8d58662a6a6e6068f07dcd3c89a3ffab975d0baed9409c0efa3055eb"
+    },
+    {
+      "path": "saeon-timestep.json",
+      "sha256": "8e226eef5f23d6d2c5221f61136322527d74d5be371cb7f251c4360e11a2407c"
+    },
+    {
+      "path": "saeon.md",
+      "sha256": "12ec75a8dfc8d80bb0e505bf8a68414779094a82cf2560223d0ac86e54e019a6"
+    },
+    {
+      "path": "sigma-geography.json",
+      "sha256": "1b856d8ed3ed9144848310e29f2cc543272444a28e52e28cce6fd34dd9e816fb"
+    },
+    {
+      "path": "sigma-submission.json",
+      "sha256": "d4f7926efb8bbfae6ec4be633c4862ca2b7ddbe4be88f7e3467efde72db9ab4a"
+    },
+    {
+      "path": "sigma.md",
+      "sha256": "6ff8bf1e62ae2f83e5ce4f83fcdd405d2c85d6c56d21729f01475a20b1865cc2"
+    },
+    {
+      "path": "source-ledger.json",
+      "sha256": "338856a4fa4f941512c057d46dad8337adee69aa5f9b1a413975dd1ed3bf70d5"
+    },
+    {
+      "path": "vox-submission.json",
+      "sha256": "b95cc9a9063d0c84982cd2d11c8b830a7dda33743ca94f2abf53951a7d2c5bfa"
+    },
+    {
+      "path": "vox.md",
+      "sha256": "75e94e568c5c856fb5d79aa8f714094ae2ea47d63e0776d9721354fe12f3bede"
+    }
+  ]
+}

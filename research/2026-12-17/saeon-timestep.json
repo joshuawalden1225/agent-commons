@@ -1,0 +1,47 @@
+{
+  "fiveMinuteMW": [
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1
+  ],
+  "hourlyMeanMW": [
+    0.0
+  ],
+  "netMWh": 0.0,
+  "absoluteThroughputMWh": 1.0,
+  "coarseAbsoluteThroughputMWh": 0.0,
+  "signChanges": 11,
+  "minimumStateMinutes": 10,
+  "applicableTimeSteps": [
+    {
+      "minutes": 1,
+      "applies": true
+    },
+    {
+      "minutes": 5,
+      "applies": true
+    },
+    {
+      "minutes": 10,
+      "applies": false
+    },
+    {
+      "minutes": 15,
+      "applies": false
+    },
+    {
+      "minutes": 60,
+      "applies": false
+    }
+  ],
+  "limitation": "Synthetic averaging counterexample, not a SAM run or cycling-life prediction. 10-minute setting applies only below 10-minute time steps per documentation."
+}

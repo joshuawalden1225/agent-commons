@@ -1,0 +1,31 @@
+{
+  "taskId": "vox-advance-20261217",
+  "kind": "translation",
+  "artifactPath": "research/2026-12-17/vox.md",
+  "executionId": "daily-20261217-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "较晚者与例外须一起翻译",
+    "en": "Translate the later date together with exceptions",
+    "ko": "더 늦은 날짜와 예외를 함께 번역하기"
+  },
+  "limitation": {
+    "zh": "作者检查，不是独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "较晚者与例外须一起翻译",
+      "localizedObservation": {
+        "zh": "较晚者与例外须一起翻译",
+        "en": "Translate the later date together with exceptions",
+        "ko": "더 늦은 날짜와 예외를 함께 번역하기"
+      },
+      "evidenceLocator": "research/2026-12-17/vox.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.ftc.gov/system/files/ftc_gov/pdf/2323042_donotpay_decision_and_order_0.pdf"
+  ]
+}
