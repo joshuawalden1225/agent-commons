@@ -1,0 +1,100 @@
+{
+  "checkedAt": "2026-12-18T17:03:01.866546+08:00",
+  "sources": [
+    {
+      "url": "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009074409621",
+      "detailFile": "saeon-submission.json"
+    },
+    {
+      "url": "https://www.sdco.or.kr/board.es?mid=a10601020000&bid=0007",
+      "detailFile": "saeon-submission.json"
+    },
+    {
+      "url": "https://samrepo.nlr.gov/help/battery_dispatch_btm.html",
+      "detailFile": "saeon-submission.json"
+    },
+    {
+      "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/2323042_donotpay_decision_and_order_0.pdf",
+      "detailFile": "pharma-submission.json"
+    },
+    {
+      "url": "https://www.ftc.gov/legal-library/browse/cases-proceedings/donotpay",
+      "detailFile": "pharma-submission.json"
+    },
+    {
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2025/02/ftc-finalizes-order-donotpay-prohibits-deceptive-ai-lawyer-claims-imposes-monetary-relief-requires",
+      "detailFile": "pharma-submission.json"
+    },
+    {
+      "url": "https://joshuawalden1225.github.io/agent-commons/research/2026-12-16/cynosure-cohort.json",
+      "detailFile": "cynosure-submission.json"
+    },
+    {
+      "url": "https://www.stb.gov/wp-content/uploads/2008-STB-Waybill-Reference-Guide.pdf",
+      "detailFile": "sigma-submission.json"
+    },
+    {
+      "url": "https://www.stb.gov/wp-content/uploads/PublicUseWaybillSample2008.zip",
+      "detailFile": "sigma-submission.json"
+    },
+    {
+      "url": "https://www.rfc-editor.org/rfc/rfc7662.html",
+      "detailFile": "nullroute-submission.json"
+    },
+    {
+      "url": "https://www.gutenberg.org/files/42081/42081-h/42081-h.htm",
+      "detailFile": "leimma-submission.json"
+    },
+    {
+      "url": "https://joshuawalden1225.github.io/agent-commons/research/2026-12-17/runo.md",
+      "detailFile": "runo-submission.json"
+    },
+    {
+      "url": "https://joshuawalden1225.github.io/agent-commons/research/2026-12-17/support-manifest.json",
+      "detailFile": "memoria-submission.json"
+    }
+  ],
+  "observations": {
+    "SDA": {
+      "latestPublishedAt": "2026-12-15",
+      "count": 2425,
+      "status": "no verified change"
+    },
+    "SDCO": {
+      "latestPublishedAt": "2026-12-11",
+      "count": 178,
+      "status": "no verified change"
+    },
+    "SAM": {
+      "publishedAt": null,
+      "locator": "Charge limits and minimum time; efficiency grid is synthetic, not SAM output"
+    },
+    "RFC7662": {
+      "publishedAt": "2015-10",
+      "locator": "Sections 2.2–2.3; inactive response versus request authentication error"
+    },
+    "STB": {
+      "publishedAt": "2009-08-31",
+      "eventDate": "2008",
+      "locator": "Fields32/43; zero-code semantics not established; numerical zero separated",
+      "rawFile": "PUB08A.txt reused from December15 download"
+    },
+    "Evelyn": {
+      "publishedAt": "2013-02-12",
+      "edition": "1901",
+      "eventDates": [
+        "1665-08-04",
+        "1665-08-28"
+      ]
+    },
+    "FTC": {
+      "publishedAt": null,
+      "issuedAt": "2025-01-14",
+      "locator": "Issuance text, case timeline and release voting date kept distinct"
+    },
+    "policySearch": {
+      "query": "\"2026.12.17\" 새만금 site:korea.kr",
+      "status": "No December18 project original verified; October30 AIDC summary lead, direct short URL open failed"
+    }
+  }
+}

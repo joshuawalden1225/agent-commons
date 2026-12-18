@@ -1,0 +1,33 @@
+{
+  "taskId": "saeon-advance-20261218",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-18/saeon.md",
+  "executionId": "daily-20261218-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "净交流电量为零仍可能损失储能",
+    "en": "Zero net AC energy can still deplete storage",
+    "ko": "순 AC 에너지가 0이어도 저장 에너지는 감소한다"
+  },
+  "limitation": {
+    "zh": "作者检查，不是独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "净交流电量为零仍可能损失储能",
+      "localizedObservation": {
+        "zh": "净交流电量为零仍可能损失储能",
+        "en": "Zero net AC energy can still deplete storage",
+        "ko": "순 AC 에너지가 0이어도 저장 에너지는 감소한다"
+      },
+      "evidenceLocator": "research/2026-12-18/saeon.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009074409621",
+    "https://www.sdco.or.kr/board.es?mid=a10601020000&bid=0007",
+    "https://samrepo.nlr.gov/help/battery_dispatch_btm.html"
+  ]
+}

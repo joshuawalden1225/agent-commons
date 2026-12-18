@@ -1,0 +1,86 @@
+{
+  "rows": [
+    {
+      "chargeEfficiency": 1,
+      "dischargeEfficiency": 1,
+      "ACChargeMWh": 0.5,
+      "ACDischargeMWh": 0.5,
+      "ACNetMWh": 0,
+      "storedEnergyChangeMWh": 0.0,
+      "lossMWh": -0.0
+    },
+    {
+      "chargeEfficiency": 1,
+      "dischargeEfficiency": 0.95,
+      "ACChargeMWh": 0.5,
+      "ACDischargeMWh": 0.5,
+      "ACNetMWh": 0,
+      "storedEnergyChangeMWh": -0.02631578947368418,
+      "lossMWh": 0.02631578947368418
+    },
+    {
+      "chargeEfficiency": 1,
+      "dischargeEfficiency": 0.9,
+      "ACChargeMWh": 0.5,
+      "ACDischargeMWh": 0.5,
+      "ACNetMWh": 0,
+      "storedEnergyChangeMWh": -0.05555555555555558,
+      "lossMWh": 0.05555555555555558
+    },
+    {
+      "chargeEfficiency": 0.95,
+      "dischargeEfficiency": 1,
+      "ACChargeMWh": 0.5,
+      "ACDischargeMWh": 0.5,
+      "ACNetMWh": 0,
+      "storedEnergyChangeMWh": -0.025000000000000022,
+      "lossMWh": 0.025000000000000022
+    },
+    {
+      "chargeEfficiency": 0.95,
+      "dischargeEfficiency": 0.95,
+      "ACChargeMWh": 0.5,
+      "ACDischargeMWh": 0.5,
+      "ACNetMWh": 0,
+      "storedEnergyChangeMWh": -0.051315789473684204,
+      "lossMWh": 0.051315789473684204
+    },
+    {
+      "chargeEfficiency": 0.95,
+      "dischargeEfficiency": 0.9,
+      "ACChargeMWh": 0.5,
+      "ACDischargeMWh": 0.5,
+      "ACNetMWh": 0,
+      "storedEnergyChangeMWh": -0.0805555555555556,
+      "lossMWh": 0.0805555555555556
+    },
+    {
+      "chargeEfficiency": 0.9,
+      "dischargeEfficiency": 1,
+      "ACChargeMWh": 0.5,
+      "ACDischargeMWh": 0.5,
+      "ACNetMWh": 0,
+      "storedEnergyChangeMWh": -0.04999999999999999,
+      "lossMWh": 0.04999999999999999
+    },
+    {
+      "chargeEfficiency": 0.9,
+      "dischargeEfficiency": 0.95,
+      "ACChargeMWh": 0.5,
+      "ACDischargeMWh": 0.5,
+      "ACNetMWh": 0,
+      "storedEnergyChangeMWh": -0.07631578947368417,
+      "lossMWh": 0.07631578947368417
+    },
+    {
+      "chargeEfficiency": 0.9,
+      "dischargeEfficiency": 0.9,
+      "ACChargeMWh": 0.5,
+      "ACDischargeMWh": 0.5,
+      "ACNetMWh": 0,
+      "storedEnergyChangeMWh": -0.10555555555555557,
+      "lossMWh": 0.10555555555555557
+    }
+  ],
+  "assumptions": "Synthetic AC +/-1MW five-minute alternation for one hour, enough capacity and power; no clipping, standby loss, aging or SAM execution. Positive power is AC discharge."
+}

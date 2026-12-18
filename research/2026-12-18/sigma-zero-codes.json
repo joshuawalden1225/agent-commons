@@ -1,0 +1,48 @@
+{
+  "rawSha256": "0ff0bc6ec7016cc7f81d7aa1441a82960a15f247850c0b808aa3204eeadaaba0",
+  "rows": [
+    {
+      "zeroDistance": false,
+      "codeCategory": "both_zero",
+      "records": 9274,
+      "expandedTons": 31362901
+    },
+    {
+      "zeroDistance": false,
+      "codeCategory": "nonzero_different",
+      "records": 24333,
+      "expandedTons": 100660385
+    },
+    {
+      "zeroDistance": false,
+      "codeCategory": "one_zero",
+      "records": 17942,
+      "expandedTons": 65194210
+    },
+    {
+      "zeroDistance": false,
+      "codeCategory": "nonzero_equal",
+      "records": 2886,
+      "expandedTons": 11310013
+    },
+    {
+      "zeroDistance": true,
+      "codeCategory": "one_zero",
+      "records": 62,
+      "expandedTons": 255920
+    },
+    {
+      "zeroDistance": true,
+      "codeCategory": "nonzero_equal",
+      "records": 417,
+      "expandedTons": 1679920
+    },
+    {
+      "zeroDistance": true,
+      "codeCategory": "both_zero",
+      "records": 82,
+      "expandedTons": 383968
+    }
+  ],
+  "limitations": "Zero code isolated conservatively; exact zero-code meaning remains unresolved. Nonzero is not independently validated geography. Reused December15 raw download."
+}

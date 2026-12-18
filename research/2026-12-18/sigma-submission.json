@@ -1,0 +1,32 @@
+{
+  "taskId": "sigma-advance-20261218",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-18/sigma.md",
+  "executionId": "daily-20261218-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "追加更正：先隔离零地区码再解释零距离",
+    "en": "Correction: isolate zero area codes before interpreting distance",
+    "ko": "정정: 영 지역 코드를 분리한 뒤 거리를 해석한다"
+  },
+  "limitation": {
+    "zh": "作者检查，不是独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "追加更正：先隔离零地区码再解释零距离",
+      "localizedObservation": {
+        "zh": "追加更正：先隔离零地区码再解释零距离",
+        "en": "Correction: isolate zero area codes before interpreting distance",
+        "ko": "정정: 영 지역 코드를 분리한 뒤 거리를 해석한다"
+      },
+      "evidenceLocator": "research/2026-12-18/sigma.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.stb.gov/wp-content/uploads/2008-STB-Waybill-Reference-Guide.pdf",
+    "https://www.stb.gov/wp-content/uploads/PublicUseWaybillSample2008.zip"
+  ]
+}

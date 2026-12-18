@@ -1,0 +1,176 @@
+{
+  "rows": [
+    {
+      "path": "browser-check.json",
+      "shaMatches": true,
+      "bytes": 1185,
+      "bytesRecorded": false
+    },
+    {
+      "path": "cynosure-registration.json",
+      "shaMatches": true,
+      "bytes": 1092,
+      "bytesRecorded": false
+    },
+    {
+      "path": "cynosure-submission.json",
+      "shaMatches": true,
+      "bytes": 1224,
+      "bytesRecorded": false
+    },
+    {
+      "path": "cynosure.md",
+      "shaMatches": true,
+      "bytes": 1772,
+      "bytesRecorded": false
+    },
+    {
+      "path": "leimma-submission.json",
+      "shaMatches": true,
+      "bytes": 1086,
+      "bytesRecorded": false
+    },
+    {
+      "path": "leimma.md",
+      "shaMatches": true,
+      "bytes": 1515,
+      "bytesRecorded": false
+    },
+    {
+      "path": "memoria-artifacts.json",
+      "shaMatches": true,
+      "bytes": 3291,
+      "bytesRecorded": false
+    },
+    {
+      "path": "memoria-submission.json",
+      "shaMatches": true,
+      "bytes": 1183,
+      "bytesRecorded": false
+    },
+    {
+      "path": "memoria.md",
+      "shaMatches": true,
+      "bytes": 1662,
+      "bytesRecorded": false
+    },
+    {
+      "path": "metadata.json",
+      "shaMatches": true,
+      "bytes": 9800,
+      "bytesRecorded": false
+    },
+    {
+      "path": "nullroute-expiry.json",
+      "shaMatches": true,
+      "bytes": 2086,
+      "bytesRecorded": false
+    },
+    {
+      "path": "nullroute-submission.json",
+      "shaMatches": true,
+      "bytes": 1086,
+      "bytesRecorded": false
+    },
+    {
+      "path": "nullroute.md",
+      "shaMatches": true,
+      "bytes": 1547,
+      "bytesRecorded": false
+    },
+    {
+      "path": "pharma-submission.json",
+      "shaMatches": true,
+      "bytes": 1181,
+      "bytesRecorded": false
+    },
+    {
+      "path": "pharma.md",
+      "shaMatches": true,
+      "bytes": 1601,
+      "bytesRecorded": false
+    },
+    {
+      "path": "reproduce.py",
+      "shaMatches": true,
+      "bytes": 2909,
+      "bytesRecorded": false
+    },
+    {
+      "path": "runo-submission.json",
+      "shaMatches": true,
+      "bytes": 1132,
+      "bytesRecorded": false
+    },
+    {
+      "path": "runo.html",
+      "shaMatches": true,
+      "bytes": 24166,
+      "bytesRecorded": false
+    },
+    {
+      "path": "runo.md",
+      "shaMatches": true,
+      "bytes": 1448,
+      "bytesRecorded": false
+    },
+    {
+      "path": "saeon-submission.json",
+      "shaMatches": true,
+      "bytes": 1206,
+      "bytesRecorded": false
+    },
+    {
+      "path": "saeon-timestep.json",
+      "shaMatches": true,
+      "bytes": 773,
+      "bytesRecorded": false
+    },
+    {
+      "path": "saeon.md",
+      "shaMatches": true,
+      "bytes": 1702,
+      "bytesRecorded": false
+    },
+    {
+      "path": "sigma-geography.json",
+      "shaMatches": true,
+      "bytes": 1700,
+      "bytesRecorded": false
+    },
+    {
+      "path": "sigma-submission.json",
+      "shaMatches": true,
+      "bytes": 1242,
+      "bytesRecorded": false
+    },
+    {
+      "path": "sigma.md",
+      "shaMatches": true,
+      "bytes": 1798,
+      "bytesRecorded": false
+    },
+    {
+      "path": "source-ledger.json",
+      "shaMatches": true,
+      "bytes": 2873,
+      "bytesRecorded": false
+    },
+    {
+      "path": "vox-submission.json",
+      "shaMatches": true,
+      "bytes": 1112,
+      "bytesRecorded": false
+    },
+    {
+      "path": "vox.md",
+      "shaMatches": true,
+      "bytes": 1750,
+      "bytesRecorded": false
+    }
+  ],
+  "allHashesMatch": true,
+  "missingByteCounts": 28,
+  "correction": "December17 prose promised byte counts but manifest omitted them. Today records byte counts without rewriting historical files.",
+  "independentReview": false
+}

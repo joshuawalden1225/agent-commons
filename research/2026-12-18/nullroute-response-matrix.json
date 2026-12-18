@@ -1,0 +1,36 @@
+{
+  "rows": [
+    {
+      "scenario": "inactive token",
+      "http": 200,
+      "active": false,
+      "inference": "Cannot identify reason from active=false alone"
+    },
+    {
+      "scenario": "token absent on server",
+      "http": 200,
+      "active": false,
+      "inference": "Same visible body"
+    },
+    {
+      "scenario": "resource not permitted to introspect token",
+      "http": 200,
+      "active": false,
+      "inference": "Same visible body"
+    },
+    {
+      "scenario": "invalid caller credentials",
+      "http": 401,
+      "active": null,
+      "inference": "Introspection request authentication failed, not token-state verdict"
+    },
+    {
+      "scenario": "transport timeout",
+      "http": null,
+      "active": null,
+      "inference": "No protocol response; do not fabricate active=false"
+    }
+  ],
+  "source": "RFC7662 sections2.2–2.3",
+  "limitation": "Normative cases and one transport counterexample, not live vendor tests."
+}

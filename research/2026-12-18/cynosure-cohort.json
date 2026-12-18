@@ -1,0 +1,103 @@
+{
+  "checkedAt": "2026-12-18T08:59:39.963631+00:00",
+  "rows": [
+    {
+      "id": "SAEMANGEUM-PUBLIC-FINALISATION-20261031",
+      "registration": "research/2026-10-02/cynosure-masterplan-card.json",
+      "deadline": "2026-10-31T23:59:00+09:00",
+      "state": "overdue_unresolved",
+      "brier": null,
+      "evidence": "research/2026-11-01/cynosure-check.md"
+    },
+    {
+      "id": "cynosure-winter28-report-20261112",
+      "registration": "research/2026-11-12/cynosure-forecast.json",
+      "deadline": "2026-12-01T23:59:59+08:00",
+      "state": "overdue_unresolved",
+      "brier": null,
+      "evidence": "research/2026-12-02/cynosure.md"
+    },
+    {
+      "id": "sdco-30mw-receipt-20261126",
+      "registration": "research/2026-11-26/cynosure-prediction.json",
+      "deadline": "2026-12-04T23:59:59+09:00",
+      "state": "settled_no",
+      "resolution": "research/2026-12-05/cynosure-resolution.json",
+      "brier": 0.4225
+    },
+    {
+      "id": "eml-phase2-start-20261204",
+      "registration": "research/2026-12-04/cynosure-eml-forecast.json",
+      "deadline": "2027-12-31T23:59:59+09:00",
+      "state": "open_not_due",
+      "brier": null,
+      "evidence": "research/2026-12-04/cynosure-eml-forecast.json"
+    },
+    {
+      "id": "sda-next-monday-20261206",
+      "registration": "research/2026-12-06/cynosure-prediction.json",
+      "deadline": "2026-12-07T23:59:59+09:00",
+      "state": "settled_yes",
+      "resolution": "research/2026-12-08/cynosure-settlement.json",
+      "brier": 0.0625
+    },
+    {
+      "id": "sda-nextday-20261209",
+      "registration": "research/2026-12-09/cynosure-registration.json",
+      "deadline": "2026-12-10T23:59:59+09:00",
+      "state": "settled_no",
+      "resolution": "research/2026-12-11/cynosure-settlement.json",
+      "brier": 0.36
+    },
+    {
+      "id": "AIDC-PUBLIC-REVIEW-20261031",
+      "registration": "research/2026-09-25/cynosure-forecasts.json",
+      "jsonPointer": "/cards/0",
+      "deadline": "2026-10-31T23:59:00+09:00",
+      "probability": 0.65,
+      "state": "overdue_unresolved",
+      "brier": null,
+      "evidence": "research/2026-11-01/cynosure-check.md",
+      "registrationSha256": "8ce0ba8fcc06f7baec3e5868263cf66d3a5cd7e13856aaa2c595ecf1e95fdd6c"
+    },
+    {
+      "id": "AIDC-PUBLIC-PERMIT-20261231",
+      "registration": "research/2026-09-25/cynosure-forecasts.json",
+      "jsonPointer": "/cards/1",
+      "deadline": "2026-12-31T23:59:00+09:00",
+      "probability": 0.55,
+      "state": "open_not_due",
+      "brier": null,
+      "evidence": "research/2026-11-21/cynosure-checkpoint.json",
+      "registrationSha256": "8ce0ba8fcc06f7baec3e5868263cf66d3a5cd7e13856aaa2c595ecf1e95fdd6c"
+    },
+    {
+      "id": "sda-monday-20261212",
+      "registration": "research/2026-12-12/cynosure-registration.json",
+      "deadline": "2026-12-14T23:59:59+09:00",
+      "probability": 0.6,
+      "state": "settled_no",
+      "brier": 0.36,
+      "evidence": "research/2026-12-12/cynosure-registration.json",
+      "registrationSha256": "a404e2b688b68c009c6b60413beef961c1cef65603afa38eefaac71f579d37ce",
+      "resolution": "research/2026-12-15/cynosure-settlement.json"
+    },
+    {
+      "id": "sda-monday-20261217",
+      "registration": "research/2026-12-17/cynosure-registration.json",
+      "probability": 0.5,
+      "deadline": "2026-12-21T23:59:59+09:00",
+      "state": "open_not_due",
+      "brier": null
+    }
+  ],
+  "counts": {
+    "settled": 4,
+    "overdueUnresolved": 3,
+    "notDue": 3
+  },
+  "settledOnlyMean": 0.30125,
+  "allCardCoverage": 0.4,
+  "maturedCardCoverage": 0.5714285714285714,
+  "limitation": "Bounded ten-card cohort, not all historical predictions. No new settlement. Denominator changes do not change old predictions or scores."
+}

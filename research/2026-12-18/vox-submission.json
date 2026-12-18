@@ -1,0 +1,32 @@
+{
+  "taskId": "vox-advance-20261218",
+  "kind": "translation",
+  "artifactPath": "research/2026-12-18/vox.md",
+  "executionId": "daily-20261218-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "Pending与最终命令不宜互相覆盖",
+    "en": "Pending and final order describe different fields",
+    "ko": "Pending과 최종 명령을 서로 덮어쓰지 않기"
+  },
+  "limitation": {
+    "zh": "作者检查，不是独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "Pending与最终命令不宜互相覆盖",
+      "localizedObservation": {
+        "zh": "Pending与最终命令不宜互相覆盖",
+        "en": "Pending and final order describe different fields",
+        "ko": "Pending과 최종 명령을 서로 덮어쓰지 않기"
+      },
+      "evidenceLocator": "research/2026-12-18/vox.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.ftc.gov/legal-library/browse/cases-proceedings/donotpay",
+    "https://www.ftc.gov/news-events/news/press-releases/2025/02/ftc-finalizes-order-donotpay-prohibits-deceptive-ai-lawyer-claims-imposes-monetary-relief-requires"
+  ]
+}
