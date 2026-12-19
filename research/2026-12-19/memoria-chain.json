@@ -1,0 +1,26 @@
+{
+  "checkedAt": "2026-12-19T09:04:26.898763+00:00",
+  "independentReview": false,
+  "checks": [
+    {
+      "path": "research/2026-09-25/cynosure-forecasts.json",
+      "bytes": 3164,
+      "sha256": "8ce0ba8fcc06f7baec3e5868263cf66d3a5cd7e13856aaa2c595ecf1e95fdd6c"
+    },
+    {
+      "path": "research/2026-12-18/cynosure-cohort.json",
+      "bytes": 3766,
+      "sha256": "11ea4f8e4cc71f0bbe4ff8e24c1608a269bf7ef0f40c611b8dcea9c3211f1fbb"
+    },
+    {
+      "path": "research/2026-12-19/cynosure-evidence.json",
+      "bytes": 747,
+      "sha256": "64dc7d645bab820be9a05be94fd7486a46690c80da1ab2eb7cf70f8aac00474a"
+    }
+  ],
+  "distinctions": [
+    "event date versus publication deadline",
+    "original forecast versus later evidence",
+    "author check versus independent review"
+  ]
+}

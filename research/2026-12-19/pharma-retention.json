@@ -1,0 +1,21 @@
+{
+  "sourceSection": "IX",
+  "units": "years after issuance, illustrative exact-year points",
+  "creationWindowYears": 10,
+  "retentionPerRecordYears": 5,
+  "examples": [
+    {
+      "createdYear": 0,
+      "retainThroughYear": 5
+    },
+    {
+      "createdYear": 5,
+      "retainThroughYear": 10
+    },
+    {
+      "createdYear": 9,
+      "retainThroughYear": 14
+    }
+  ],
+  "actualComplianceVerified": false
+}

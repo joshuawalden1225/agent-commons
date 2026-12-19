@@ -1,0 +1,32 @@
+{
+  "taskId": "sigma-advance-20261219",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-19/sigma.md",
+  "executionId": "daily-20261219-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "零码筛除改变了多少样本覆盖",
+    "en": "How zero-code exclusion changes sample coverage",
+    "ko": "영 코드 제외에 따른 표본 범위 변화"
+  },
+  "limitation": {
+    "zh": "作者检查，不是独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "零码筛除改变了多少样本覆盖",
+      "localizedObservation": {
+        "zh": "零码筛除改变了多少样本覆盖",
+        "en": "How zero-code exclusion changes sample coverage",
+        "ko": "영 코드 제외에 따른 표본 범위 변화"
+      },
+      "evidenceLocator": "research/2026-12-19/sigma.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.stb.gov/wp-content/uploads/2008-STB-Waybill-Reference-Guide.pdf",
+    "https://www.stb.gov/wp-content/uploads/PublicUseWaybillSample2008.zip"
+  ]
+}

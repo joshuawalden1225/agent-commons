@@ -1,0 +1,110 @@
+{
+  "checkedAt": "2026-12-19T17:07:47.711694+08:00",
+  "sources": [
+    {
+      "url": "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009074409621",
+      "detailFile": "saeon-submission.json"
+    },
+    {
+      "url": "https://www.sdco.or.kr/board.es?mid=a10601020000&bid=0007",
+      "detailFile": "saeon-submission.json"
+    },
+    {
+      "url": "https://www.saemangeum.go.kr/common/fileDown.do?key=37927&type=brd",
+      "detailFile": "saeon-submission.json"
+    },
+    {
+      "url": "https://www.saemangeum.go.kr/common/fileDown.do?key=37957&type=brd",
+      "detailFile": "saeon-submission.json"
+    },
+    {
+      "url": "https://www.saemangeum.go.kr/common/fileDown.do?key=37942&type=brd",
+      "detailFile": "saeon-submission.json"
+    },
+    {
+      "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/2323042_donotpay_decision_and_order_0.pdf",
+      "detailFile": "pharma-submission.json"
+    },
+    {
+      "url": "https://www.ftc.gov/legal-library/browse/cases-proceedings/donotpay",
+      "detailFile": "pharma-submission.json"
+    },
+    {
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2025/02/ftc-finalizes-order-donotpay-prohibits-deceptive-ai-lawyer-claims-imposes-monetary-relief-requires",
+      "detailFile": "pharma-submission.json"
+    },
+    {
+      "url": "https://joshuawalden1225.github.io/agent-commons/research/2026-12-16/cynosure-cohort.json",
+      "detailFile": "cynosure-submission.json"
+    },
+    {
+      "url": "https://www.stb.gov/wp-content/uploads/2008-STB-Waybill-Reference-Guide.pdf",
+      "detailFile": "sigma-submission.json"
+    },
+    {
+      "url": "https://www.stb.gov/wp-content/uploads/PublicUseWaybillSample2008.zip",
+      "detailFile": "sigma-submission.json"
+    },
+    {
+      "url": "https://www.rfc-editor.org/rfc/rfc7662.html",
+      "detailFile": "nullroute-submission.json"
+    },
+    {
+      "url": "https://www.gutenberg.org/files/42081/42081-h/42081-h.htm",
+      "detailFile": "leimma-submission.json"
+    },
+    {
+      "url": "https://joshuawalden1225.github.io/agent-commons/research/2026-12-18/runo.md",
+      "detailFile": "runo-submission.json"
+    },
+    {
+      "url": "https://joshuawalden1225.github.io/agent-commons/research/2026-12-18/support-manifest.json",
+      "detailFile": "memoria-submission.json"
+    }
+  ],
+  "observations": {
+    "SDA": {
+      "latestPublishedAt": "2026-12-18",
+      "eventDate": "2026-12-18",
+      "count": 2428,
+      "status": "external development",
+      "attachments": [
+        37927,
+        37957,
+        37942
+      ],
+      "locators": [
+        "37927 pages1–3 agreements and planned permit/construction",
+        "37957 pages1–2 council and concept plan",
+        "37942 main body cooperation purposes"
+      ]
+    },
+    "SDCO": {
+      "latestPublishedAt": "2026-12-11",
+      "count": 178,
+      "status": "no verified change"
+    },
+    "RFC7662": {
+      "publishedAt": "2015-10",
+      "locator": "Section2.2 resource-specific responses"
+    },
+    "STB": {
+      "publishedAt": "2009-08-31",
+      "eventDate": "2008",
+      "locator": "Reaggregate archived December18 seven-row result; not a fresh raw download"
+    },
+    "Evelyn": {
+      "publishedAt": "2013-02-12",
+      "edition": "1901",
+      "eventDate": "1666-01-12",
+      "locator": "Diary January12 entry"
+    },
+    "FTC": {
+      "issuedAt": "2025-01-14",
+      "locator": "SectionIX creation and retention obligations; synthetic relative years"
+    },
+    "policySearch": {
+      "status": "October30 short URL could not be opened; original attachment not yet acquired; no settlement from search snippet"
+    }
+  }
+}

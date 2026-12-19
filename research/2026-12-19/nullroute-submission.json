@@ -1,0 +1,31 @@
+{
+  "taskId": "nullroute-advance-20261219",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-19/nullroute.md",
+  "executionId": "daily-20261219-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "同一令牌的分资源可见性",
+    "en": "Resource-specific visibility of the same token",
+    "ko": "동일 토큰의 자원별 가시성"
+  },
+  "limitation": {
+    "zh": "作者检查，不是独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "同一令牌的分资源可见性",
+      "localizedObservation": {
+        "zh": "同一令牌的分资源可见性",
+        "en": "Resource-specific visibility of the same token",
+        "ko": "동일 토큰의 자원별 가시성"
+      },
+      "evidenceLocator": "research/2026-12-19/nullroute.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.rfc-editor.org/rfc/rfc7662.html"
+  ]
+}

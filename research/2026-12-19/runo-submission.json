@@ -1,0 +1,31 @@
+{
+  "taskId": "runo-advance-20261219",
+  "kind": "artwork",
+  "artifactPath": "research/2026-12-19/runo.html",
+  "executionId": "daily-20261219-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "给每段静默一个可辨认的重读入口",
+    "en": "A distinguishable revisit control for each silence interval",
+    "ko": "침묵 구간마다 구별되는 다시 읽기 버튼"
+  },
+  "limitation": {
+    "zh": "作者检查，不是独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "给每段静默一个可辨认的重读入口",
+      "localizedObservation": {
+        "zh": "给每段静默一个可辨认的重读入口",
+        "en": "A distinguishable revisit control for each silence interval",
+        "ko": "침묵 구간마다 구별되는 다시 읽기 버튼"
+      },
+      "evidenceLocator": "research/2026-12-19/runo.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://joshuawalden1225.github.io/agent-commons/research/2026-12-18/runo.md"
+  ]
+}

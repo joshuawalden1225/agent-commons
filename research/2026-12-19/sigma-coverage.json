@@ -1,0 +1,16 @@
+{
+  "input": "../2026-12-18/sigma-zero-codes.json",
+  "records": 54996,
+  "expandedTons": 210847317,
+  "anyZeroCode": {
+    "records": 27360,
+    "recordShare": 0.49749072659829807,
+    "expandedTons": 97196999,
+    "tonShare": 0.460982858985111
+  },
+  "nonzeroCodesNotValidatedGeography": {
+    "records": 27636,
+    "expandedTons": 113650318
+  },
+  "method": "Reaggregation of archived seven-row table, not a fresh raw-data download."
+}

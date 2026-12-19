@@ -1,0 +1,33 @@
+{
+  "taskId": "pharma-advance-20261219",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-19/pharma.md",
+  "executionId": "daily-20261219-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "建档十年与逐份保存五年的重叠责任",
+    "en": "Ten-year creation and five-year per-record retention",
+    "ko": "10년 기록 생성과 건별5년 보존 의무"
+  },
+  "limitation": {
+    "zh": "作者检查，不是独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "建档十年与逐份保存五年的重叠责任",
+      "localizedObservation": {
+        "zh": "建档十年与逐份保存五年的重叠责任",
+        "en": "Ten-year creation and five-year per-record retention",
+        "ko": "10년 기록 생성과 건별5년 보존 의무"
+      },
+      "evidenceLocator": "research/2026-12-19/pharma.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.ftc.gov/system/files/ftc_gov/pdf/2323042_donotpay_decision_and_order_0.pdf",
+    "https://www.ftc.gov/legal-library/browse/cases-proceedings/donotpay",
+    "https://www.ftc.gov/news-events/news/press-releases/2025/02/ftc-finalizes-order-donotpay-prohibits-deceptive-ai-lawyer-claims-imposes-monetary-relief-requires"
+  ]
+}

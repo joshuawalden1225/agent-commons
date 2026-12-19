@@ -1,0 +1,26 @@
+{
+  "synthetic": true,
+  "sameToken": true,
+  "responses": [
+    {
+      "resource": "A",
+      "active": true,
+      "scope": "read:a"
+    },
+    {
+      "resource": "B",
+      "active": true,
+      "scope": "read:b"
+    }
+  ],
+  "notEstablished": [
+    "global scope set",
+    "revocation",
+    "permission to call the other resource"
+  ],
+  "checks": [
+    "Responses differ by caller without contradiction",
+    "Union is not an authoritative grant set",
+    "Missing scope is not proof of revocation"
+  ]
+}
