@@ -1,0 +1,2321 @@
+Official HTML snapshot; whitespace normalized. Original bytes: sda-page4-original.html.gz
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="keywords" content="새만금개발청,saemangeum">
+    <meta name="description" content="새만금개발청">
+    <meta name="author" content="새만금개발청">
+
+
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="언론보도 > 새만금개발청">
+    <meta property="og:description" content="언론보도 > 새만금개발청">
+
+
+
+
+
+        <title>언론보도 &gt; 새만금 소개&middot;소식 &gt; 새만금 소개&middot;소식 &gt; 새만금개발청</title>
+
+
+
+    <!-- Favicon -->
+    <link rel="SHORTCUT ICON" href="/resources/images/common/favicon.ico">
+    <link rel="apple-touch-icon" href="/resources/images/common/bookmark.png"><!-- 애플 아이콘 -->
+    <link rel="apple-touch-icon-precomposed" href="/resources/images/common/bookmark.png"><!-- 안드로이드,아이폰 바탕화면 아이콘 -->
+<!--     <link rel="stylesheet" type="text/css" href="/resources/css/styles.min.css"> -->
+     <script type="text/javascript" src="/resources/js/lib/jquery-3.5.1.min.js"></script>
+<!--     <script type="text/javascript" src="/resources/js/lib/waypoints.min.js"></script> -->
+<!--     <link rel="stylesheet" type="text/css" href="/resources/plugins/mCustomScrollbar/mCustomScrollbar.min.css"> -->
+<!--     <script type="text/javascript" src="/resources/plugins/mCustomScrollbar/mCustomScrollbar.concat.min.js"></script> -->
+<!--     <link rel="stylesheet" type="text/css" href="/resources/plugins/bxslider/jquery.bxslider.css"> -->
+<!--     <script type="text/javascript" src="/resources/plugins/bxslider/jquery.bxslider.min.js"></script> -->
+     <script type="text/javascript" src="/resources/js/utils.js"></script>
+<!--     <link rel="stylesheet" type="text/css" href="/resources/plugins/slick/slick.css"> -->
+<!--     <script type="text/javascript" src="/resources/plugins/slick/slick.min.js"></script> -->
+
+    <!-- 리뉴얼 추가(s) -->
+    <!-- <link rel="stylesheet" href="/resources/css/common.css">
+    <link rel="stylesheet" href="/resources/css/owl.carousel.css">
+    <link rel="stylesheet" href="/resources/css/layout.css">
+    <link rel="stylesheet" href="/resources/css/main.re.css"> -->
+
+    <script type="text/javascript" src="/resources/js/jquery-3.6.0.js"></script>
+<!-- <script type="text/javascript" src="/resources/js/owl.carousel.min.js"></script> -->
+<!-- <script type="text/javascript" src="/resources/js/custom.js"></script> -->
+     <script type="text/javascript" src="/resources/js/gnb.js"></script>
+     <script type="text/javascript" src="/resources/js/main.js"></script>
+    <!-- 리뉴얼 추가(e) -->
+
+    <!-- 메인샘플
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <meta name="Keywords" content="새만금개발청, 새만금정책, 입주투자안내, 원스톱지원센터, 국민참여, 정보공개, 기관소개" />
+    <meta name="Description" content="새만금개발청 공식 누리집" />
+    <meta name="Robots" content="noIndex" />
+    <meta name="Date" content="2023-05-22+09:00" />
+    <meta http-equiv="Subject" content="새만금개발청" />
+    <meta http-equiv="Title" content="새만금개발청" />
+    <meta http-equiv="Author" content="JOY" />
+    <meta http-equiv="Expires" content="-1" />
+    <meta http-equiv="Cache-Control" content="no-cache" />
+    <meta http-equiv="Pragma" content="no-cache" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="새만금개발청" />
+    <meta property="og:description" content="새만금개발청 공식 누리집" />
+    <meta property="og:image" content="" />
+    <meta property="og:url" content="" /> -->
+
+    <!--CSS-->
+    <link rel="stylesheet" href="/resources/resources_new/slick/slick.css" type="text/css">
+    <link rel="stylesheet" href="/resources/resources_new/css/fonts.css" type="text/css" />
+    <link rel="stylesheet" href="/resources/resources_new/css/all.css" type="text/css" />
+    <link rel="stylesheet" href="/resources/resources_new/css/header.css" type="text/css" />
+<!--     <link rel="stylesheet" href="/resources/resources_new/css/main.css" type="text/css" /> -->
+    <link rel="stylesheet" href="/resources/resources_new/css/footer.css" type="text/css" />
+    <link rel="stylesheet" href="/resources/resources_new/css/sub.css" type="text/css" />
+    <link rel="stylesheet" href="/resources/resources_new/css/board.css" type="text/css" />
+    <link rel="stylesheet" href="/resources/resources_new/css/setting.css" type="text/css" />
+<!--     <link rel="stylesheet" href="/resources/resources_new/css/information.css" type="text/css" /> -->
+     <!-- <link rel="stylesheet" href="/resources/resources_new/css/Policy.css" type="text/css" /> -->
+<!--      <link rel="stylesheet" href="/resources/resources_new/css/one.css" type="text/css" /> -->
+    <link rel="stylesheet" href="/resources/resources_new/css/sub_as.css" type="text/css" />
+    <link rel="stylesheet" href="/resources/resources_new/css/investment.css" type="text/css" />
+    <!--JS-->
+
+        <!-- <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script> -->
+
+    <!-- <script src="https://cdnjs.cloudflare.com/ajax/libs/jqueryui/1.13.2/jquery-ui.min.js"></script> -->
+    <!--SWIPER-->
+    <link rel="stylesheet" type="text/css" href="/resources/resources_new/swiper/swiper-bundle.min.css" />
+    <script src="/resources/resources_new/swiper/swiper-bundle.min.js"></script>
+    <!--GSAP-->
+    <script src="/resources/resources_new/slick/slick.min.js"></script>
+    <script src="/resources/resources_new/gsap/gsap.min.js"></script>
+    <script src="/resources/resources_new/gsap/ScrollTrigger.min.js"></script>
+    <script src="/resources/resources_new/js/anime.js"></script>
+    <script src="/resources/resources_new/js/common.js"></script>
+    <script src="/resources/resources_new/js/common2.js"></script>
+    <script src="/resources/resources_new/js/infor.js"></script>
+
+    <!-- 메인샘플 -->
+    <script type="text/javascript" src="/resources/js/lib/popupoverlay.js"></script>
+
+
+</head>
+<body>
+    <!-- 스킵 네비게이션(s) -->
+    <div id="skipNavigation">
+        <ul>
+            <li>
+                <a href="#contents">본문 바로가기</a>
+                <a href="#new_ft">푸터 바로가기</a>
+            </li>
+        </ul>
+    </div>
+    <!--// 스킵 네비게이션(e) -->
+    <div id="wrapper" class="customer_wrap">
+        <!-- header Area(s) -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script type="text/javascript">
+function goTotalSearch() {
+    var f = document.forms['searchForm'];
+    f.submit();
+}
+
+function zooms(scale){
+    $("#mBtn, #pBtn").attr("title", scale+"%");
+    document.body.style.zoom = scale + '%';
+}
+
+$(document).ready(function(){
+    var scale = (window.outerWidth / window.innerWidth)*100;
+    $(".fs_minus button").on('click',function(e){
+        scale = Math.round(scale) - 5;
+        if(scale <= 75){
+            alert("현재 창의 크기는 기존 크기의 80%입니다. 더이상 축소 되지 않습니다.");
+        }
+        if(scale <= 80){
+            scale = 80;
+        }
+        zooms(scale);
+        $("#sizeDisplay").html(scale+"%");
+    });
+
+    $(".fs_plus button").on('click',function(e){
+        scale = Math.round(scale) + 5;
+        if(scale >= 125){
+            alert("현재 창의 크기는 기존 크기의 120%입니다. 더이상 확대 되지 않습니다.");
+        }
+        if(scale >= 120){
+            scale = 120;
+        }
+        zooms(scale);
+        $("#sizeDisplay").html(scale+"%");
+    });
+
+});
+
+function goSearch() {
+    var f = document.forms['search'];
+    f.submit();
+}
+
+function incClick() {
+    localStorage.setItem('page', 'incentive');
+}
+
+</script>
+    <header id="new_hd" class="hd_wrap">
+        <div class="hd_area">
+            <div class="hd_con">
+                <!--HD TOP-->
+                <div class="hd_top">
+                    <div class="top_size">
+                        <div class="logo_eg"><span></span> 이 누리집은 대한민국 공식 전자정부 누리집입니다..</div>
+                        <div class="top_nav">
+                            <ul class="sns_list">
+                                <li class="blog_icon">
+                                    <a href="https://blog.naver.com/smgcstory" target="_blank">
+                                        <span class="hiddentag">블로그</span>
+                                    </a>
+                                </li>
+                                <li class="youtube_icon">
+                                    <a href="https://www.youtube.com/user/kasdi0912" target="_blank">
+                                        <span class="hiddentag">유튜브</span>
+                                    </a>
+                                </li>
+                                <li class="insta_icon">
+                                    <a href="https://www.instagram.com/smgcstory/" target="_blank">
+                                        <span class="hiddentag">인스타그램</span>
+                                    </a>
+                                </li>
+                                <li class="facebook_icon">
+                                    <a href="https://www.facebook.com/SDIA2013" target="_blank">
+                                        <span class="hiddentag">페이스북</span>
+                                    </a>
+                                </li>
+                                <li class="twitter_icon">
+                                    <a href="https://twitter.com/kasdi0912" target="_blank">
+                                        <span class="hiddentag">트위터</span>
+                                    </a>
+                                </li>
+                                <li class="news_icon">
+                                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSfgeKTuUAmLU7jlgw-uaV0XnEz5A7rFzWHtkKIFgWKE3LE_Ng/viewform?usp=send_form" target="_blank">
+                                        <span class="hiddentag">뉴스레터 구독</span>
+                                    </a>
+                                </li>
+                            </ul>
+                            <ul class="lang_nav">
+                                <li class="lang_item">
+                                    <a href="javascript:void(0);" title="메뉴펼치기" id="langOnKo">한국어 <span></span></a>
+                                    <ul class="deps_lang">
+<!--                                         <li><a href="/sda/main.do" id="langOnAKo" title="한국어">한국어</a></li> -->
+                                        <li><a href="/sda/en/main.do" id="langOnAEn" title="영어">ENG</a></li>
+                                        <li><a href="/sda/cn/main.do" id="langOnACn" title="중국어">中文</a></li>
+                                        <!-- <li><a href="/sda/jp/main.do" id="langOnAJp" title="일본어">日本語</a></li> -->
+                                    </ul>
+                                </li>
+                            </ul>
+                            <script>
+                                $(".select_box").click(function() {
+                                    $(this).toggleClass("active");
+                                    $(".selectoption").stop().slideToggle();
+                                    return false;
+                                });
+                                $(".lang").find('a').on('click', function(e) {
+                                    $('#langOnAKo').attr('title','한국어');
+                                    $('#langOnAEn').attr('title','영어');
+                                    $('#langOnACn').attr('title','중국어');
+                                    $('#langOnAJp').attr('title','일본어');
+
+                                    var title = $(this).attr('title');
+
+                                    $(this).attr('title',title+'선택됨');
+                                });
+                            </script>
+                            <div class="font_size_ctrl">
+                                <div class="fs_minus">
+                                    <button type="button" id="mBtn" title="글자크기 축소"></button>
+                                </div>
+                                <ul>
+                                    <li>가</li>
+                                    <li>가</li>
+                                </ul>
+                                <div class="fs_plus">
+                                    <button type="button" id="pBtn" title="글자크기 확대"></button>
+                                </div>
+                                &nbsp;&nbsp;<span style="margin-right: 0.75rem; font-size: 0.9rem; color: #333;" id="sizeDisplay" aria-live="polite">100%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!--HD TOP END-->
+                <div class="hd_fixed">
+                    <!--HD CONT-->
+                    <div class="hd_cont">
+                        <div class="hd_size">
+                            <ul class="logo_box">
+                                <li class="hd_logo"><a href="/sda/main.do" title="새만금개발청"><h1>새만금개발청</h1></a></li>
+                                <!--  <li class="hd_logo2"></li> -->
+                            </ul>
+                            <div class="hd_search">
+                                <form name="searchForm" action="/sda/newSearch/list.do" method="post">
+                                <input type="hidden" name="key" value="2009074822845">
+                                    <div class="all_search_input">
+                                        <input type="text" id="input_search" name="sw" placeholder="검색어를 입력해주세요." />
+                                        <label for="input_search" class="hiddentag" >검색내용</label>
+                                    </div>
+                                    <div class="all_submit">
+                                        <button type="button" id="btnTotalSearch"  title="검색"></button>
+                                    </div>
+                                </form>
+                            </div>
+                            <div class="menu_bar">
+                                <a href="javascript:void(0);" class="menu_button" title="전체메뉴">
+                                     전체메뉴
+                                    <div class="bars">
+                                        <p></p>
+                                        <p></p>
+                                        <p></p>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <!--HD CONT END-->
+                    <!--MO SEARCH-->
+                    <div class="mo_srarch">
+                        <div class="hd_search">
+                            <form name="searchForm" action="/sda/newSearch/list.do" method="post">
+                            <input type="hidden" name="key" value="2009074822845">
+                                <div class="all_search_input">
+                                    <input type="text" id="mo_input_search" name="sw"
+                                        placeholder="찾으시는 내용을 입력해 주세요." />
+                                    <label for="mo_input_search" class="hiddentag" >검색내용</label>
+                                </div>
+                                <div class="all_submit">
+                                    <button type="submit" id="btnTotalSearchM" title="검색"></button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                    <!--MO SEARCH END-->
+
+                    <!--SITEMAP-->
+                    <div class="sitemap_wrap">
+                        <div class="sitemap_con">
+                            <nav class="sitemap_size">
+                                <div class="mo_sitemap_hd">
+                                    <div class="mo_hd_logo"><a href="/sda/main.do" title="새만금개발청"><div style="display:none">&nbsp;</div></a></div>
+                                    <div class="mo_hd_nav">
+                                        <ul class="sns_list">
+                                            <li class="blog_icon">
+                                                <a href="https://blog.naver.com/smgcstory" title="블로그" target="_blank">
+                                                    <span class="hiddentag">블로그</span>
+                                                </a>
+                                            </li>
+                                            <li class="youtube_icon">
+                                                <a href="https://www.youtube.com/user/kasdi0912" title="유튜브" target="_blank">
+                                                    <span class="hiddentag">유튜브</span>
+                                                </a>
+                                            </li>
+                                            <li class="facebook_icon">
+                                                <a href="https://www.facebook.com/SDIA2013" title="페이스북" target="_blank">
+                                                    <span class="hiddentag">페이스북</span>
+                                                </a>
+                                            </li>
+                                            <li class="insta_icon">
+                                                <a href="https://www.instagram.com/smgcstory/" title="인스타그램" target="_blank">
+                                                    <span class="hiddentag">인스타그램</span>
+                                                </a>
+                                            </li>
+                                            <li class="twitter_icon">
+                                                <a href="https://twitter.com/kasdi0912" title="트위터" target="_blank">
+                                                    <span class="hiddentag">트위터</span>
+                                                </a>
+                                            </li>
+                                            <li class="news_icon">
+                                                <a href="https://docs.google.com/forms/d/e/1FAIpQLSfgeKTuUAmLU7jlgw-uaV0XnEz5A7rFzWHtkKIFgWKE3LE_Ng/viewform?usp=send_form"
+                                                    title="뉴스레터" target="_blank">
+                                                    <span class="hiddentag">뉴스레터</span>
+                                                </a>
+                                            </li>
+                                        </ul>
+                                        <div class="sitemap_close">
+                                            <button type="button" title="닫기"></button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- 전체메뉴 시작 -->
+                                <ul class="sitemap_box sitemap_box_pc">
+                                    <li class="sitemap_item">
+                                        <div class="sitemap_main">
+                                            <a href="/sda/sub.do?key=2009074386157" title="새만금소개&middot;소식">새만금소개&middot;소식<span class="arrows"></span></a>
+                                        </div>
+                                        <ul class="sitemap_deps sitemap_deps_de">
+                                            <li class="deps_nav deps_nav_de">
+                                                <a href="/sda/sub.do?key=2009074386157" title="새만금소개">새만금소개 <span></span></a>
+                                                <ul class="sitemap_deps2 sitemap_deps2_de">
+                                                    <li><a href="/sda/content.do?key=2009074386157" title="사업개요"><p>사업개요</p></a></li>
+                                                    <li><a href="/sda/content.do?key=2009074387385" title="역사"><p>역사</p></a></li>
+                                                    <li><a href="/sda/content.do?key=2010083568318" title="사업연혁"><p>사업연혁</p></a></li>
+                                                </ul>
+                                            </li>
+                                            <li class="deps_nav deps_nav_de">
+                                                <a href="/sda/sub.do?key=2009074388792" title="새만금 공간정보">새만금 공간정보 <span></span></a>
+                                                <ul class="sitemap_deps2 sitemap_deps2_de">
+                                                    <li><a href="/sda/content.do?key=2009075628871" title="위치정보"><p>위치정보</p></a></li>
+                                                    <li><a href="/sda/content.do?key=2009075629484" title="용지현황&middot;지형변화"><p>용지현황&middot;지형변화</p></a></li>
+                                                    <!--<li><a href="/sda/sub.do?key=2010267621259" title="현장보기"><p>현장보기</p></a></li>-->
+                                                </ul>
+                                            </li>
+                                            <li class="deps_nav deps_nav_de">
+                                                <a href="/sda/sub.do?key=2009074419299" title="새만금 여행정보">새만금 여행정보 <span></span></a>
+                                                <ul class="sitemap_deps2 sitemap_deps2_de">
+                                                    <li><a href="/sda/sub.do?key=2009074420362" title="볼거리"><p>볼거리</p></a></li>
+                                                    <li><a href="/sda/sub.do?key=2009074422105" title="먹거리"><p>먹거리</p></a></li>
+                                                    <li><a href="/sda/sub.do?key=2009074422859" title="인근 관광코스"><p>인근 관광코스</p></a></li>
+                                                    <li><a href="/sda/content.do?key=2009074423753" title="새만금 오시는 길"><p>새만금 오시는 길</p></a></li>
+                                                    <li><a href="/sda/content.do?key=2009074424619" title="포토존 안내"><p>포토존 안내</p></a></li>
+                                                </ul>
+                                            </li>
+                                            <li class="deps_nav deps_nav_de"><a href="/sda/sub.do?key=2009074408572" title="공지사항">공지사항<span></span></a></li>
+                                            <li class="deps_nav deps_nav_de"><a href="/sda/brd/list.do?key=2009074409621" title="언론보도">언론보도 <span></span></a></li>
+                                            <li class="deps_nav deps_nav_de"><a href="/sda/brd/list.do?key=2009074410558" title="소식지&누리잡지">소식지&누리잡지 <span></span></a></li>
+                                            <li class="deps_nav deps_nav_de"><a href="/sda/brd/list.do?key=2301094732765" title="카드뉴스">카드뉴스 <span></span></a></li>
+                                            <li class="deps_nav deps_nav_de"><a href="/sda/sub.do?key=2010152191146" title="홍보영상">홍보영상 <span></span></a></li>
+                                        </ul>
+                                    </li>
+                                    <li class="sitemap_item">
+                                        <div class="sitemap_main">
+                                            <a href="/sda/sub.do?key=2009074372197" title="새만금개발계획">새만금개발계획<span class="arrows"></span></a>
+                                        </div>
+                                        <ul class="sitemap_deps sitemap_deps_de">
+                                            <li class="deps_nav deps_nav_de">
+                                                <a href="/sda/sub.do?key=2009074372197" title="기본계획">기본계획<span></span></a>
+                                                <ul class="sitemap_deps2 sitemap_deps2_de">
+                                                    <li><a href="/sda/content.do?key=2009074427682" title="새만금비전과 발전전략"><p>새만금비전과 발전전략</p></a></li>
+                                                    <li><a href="/sda/sub.do?key=2009074430132" title="공간구조계획"><p>공간구조계획</p></a></li>
+                                                    <li><a href="/sda/sub.do?key=2108029076737" title="단계별개발계획"><p>단계별개발계획</p></a></li>
+                                                    <li><a href="/sda/sub.do?key=2108029086769" title="2단계핵심사업"><p>2단계핵심사업</p></a></li>
+                                                    <li><a href="/sda/sub.do?key=2009074434562" title="권역별조성방향"><p>권역별조성방향</p></a></li>
+                                                    <li><a href="/sda/sub.do?key=2009074435652" title="기반시설계획"><p>기반시설계획</p></a></li>
+                                                    <li><a href="/sda/sub.do?key=2108028911963" title="에너지공급계획"><p>에너지공급계획</p></a></li>
+                                                    <li><a href="/sda/content.do?key=2009074437068" title="수질관리계획"><p>수질관리계획</p></a></li>
+                                                </ul>
+                                            </li>
+                                            <li class="deps_nav deps_nav_de">
+                                                <a href="/sda/sub.do?key=2009074373199" title="산업및도시">산업및도시<span></span></a>
+                                                <ul class="sitemap_deps2 sitemap_deps2_de">
+                                                    <li><a href="/sda/sub.do?key=2009074441006" title="산업단지"><p>산업단지</p></a></li>
+                                                    <li><a href="/sda/content.do?key=2009074442384" title="스마트수변도시조성"><p>스마트수변도시조성</p></a></li>
+                                                    <li><a href="/sda/sub.do?key=2009074444764" title="재생에너지 클러스터"><p>재생에너지 클러스터</p></a></li>
+                                                    <li><a href="/sda/content.do?key=2109308567814" title="무인자율차 테스트베드"><p>무인자율차 테스트베드</p></a></li>
+                                                    <li><a href="/sda/content.do?key=2009074447314" title="강소연구 개발특구"><p>강소연구 개발특구</p></a></li>
+                                                </ul>
+                                            </li>
+                                            <li class="deps_nav deps_nav_de">
+                                                <a href="/sda/sub.do?key=2009074375167" title="기반시설및투자여건">기반시설및투자여건 <span></span></a>
+                                                <ul class="sitemap_deps2 sitemap_deps2_de">
+                                                    <li><a href="/sda/content.do?key=2009074449199" title="방조제"><p>방조제</p></a></li>
+                                                    <li><a href="/sda/sub.do?key=2009074455136" title="도로"><p>도로</p></a></li>
+                                                    <li><a href="/sda/content.do?key=2009074456112" title="철도&amp;공항"><p>철도&amp;공항</p></a></li>
+                                                    <li><a href="/sda/content.do?key=2009074457668" title="새만금 신항만"><p>새만금 신항만</p></a></li>
+                                                    <li><a href="/sda/content.do?key=2009074458528" title="공급시설(용수)"><p>공급시설(용수)</p></a></li>
+                                                </ul>
+                                            </li>
+                                            <li class="deps_nav deps_nav_de">
+                                                <a href="/sda/sub.do?key=2009074376206" title="문화&middot;관광">문화&middot;관광 <span></span></a>
+                                                <ul class="sitemap_deps2 sitemap_deps2_de">
+                                                    <li><a href="/sda/sub.do?key=2009074461217" title="국립새만금간척박물관"><p>국립새만금간척박물관</p></a></li>
+                                                    <li><a href="/sda/sub.do?key=2009074462419" title="관광거점화"><p>관광거점화</p></a></li>
+                                                    <!-- <li><a href="/sda/sub.do?key=2009163981703" title="새만금 케이팝 페스티벌"><p>새만금 케이팝 페스티벌</p></a></li> -->
+                                                    <li><a href="/sda/brd/list.do?key=2009163982440" title="어린이 그림그리기 공모전"><p>어린이 그림그리기 공모전</p></a></li>
+                                                    <li><a href="/sda/sub.do?key=2009074463705" title="새만금 드론 영상제"><p>새만금 드론 영상제</p></a></li>
+                                                </ul>
+                                            </li>
+                                            <li class="deps_nav deps_nav_de"><a href="/sda/brd/list.do?key=2009234930675" title="사업 자료실">사업 자료실 <span></span></a></li>
+                                        </ul>
+                                    </li>
+                                    <li class="sitemap_item">
+                                        <div class="sitemap_main">
+                                            <a href="/sda/sub.do?key=2308228215587" title="입주&middot;투자정보"> 입주&middot;투자정보<span class="arrows"></span></a>
+                                        </div>
+                                        <ul class="sitemap_deps sitemap_deps_de">
+                                            <li class="deps_nav deps_nav_de"><a href="/sda/sub.do?key=2308228215587" title="입주&middot;투자 안내">입주&middot;투자 안내<span></span></a>
+                                                <ul class="sitemap_deps2 sitemap_deps2_de">
+                                                    <li><a href="/sda/sub.do?key=2009074580196" title="입주&middot;투자상담"><p>입주&middot;투자상담</p></a></li>
+                                                    <li><a href="/sda/content.do?key=2009074475853" title="투자법령"><p>투자법령</p></a></li>
+                                                    <!-- <li><a href="/sda/brd/list.do?key=2009074581436" title="FAQ"><p>FAQ</p></a></li>-->
+                                                </ul>
+                                            </li>
+                                            <li class="deps_nav deps_nav_de"><a href="/sda/content.do?key=2308220006348" title="산업단지입주관리단">산업단지입주관리단<span></span></a></li>
+                                            <li class="deps_nav deps_nav_de">
+                                                <a href="/sda/sub.do?key=2009074378176" title="경쟁력">경쟁력 <span></span></a>
+                                                <ul class="sitemap_deps2 sitemap_deps2_de">
+                                                    <li><a href="/sda/sub.do?key=2009074467812" title="공간적 환경"><p>공간적 환경</p></a></li>
+                                                    <li><a href="/sda/content.do?key=2009074469270" title="인프라 설치"><p>인프라 설치</p></a></li>
+                                                    <li><a href="/sda/sub.do?key=2009074470349" title="비즈니스 환경"><p>비즈니스 환경</p></a></li>
+                                                </ul>
+                                            </li>
+                                            <li class="deps_nav deps_nav_de">
+                                                <a href="/sda/sub.do?key=2009074379227" title="인센티브">인센티브 <span></span></a>
+                                                <ul class="sitemap_deps2 sitemap_deps2_de">
+                                                    <li><a href="/sda/content.do?key=2404269517383" title="투자진흥지구"><p>투자진흥지구</p></a></li>
+                                                    <li><a href="/sda/content.do?key=2010084247636" title="새만금 투자 인센티브"><p>새만금 투자 인센티브</p></a></li>
+                                                    <!-- <li><a href="/sda/sub.do?key=2010084248244" title="투자자 유형별 인센티브"><p>투자자 유형별 인센티브</p></a></li> -->
+                                                </ul>
+                                            </li>
+                                            <li class="deps_nav deps_nav_de"><a href="/sda/content.do?key=2506270788806" title="새만금 웰컴스페이스">새만금 웰컴스페이스<span></span></a></li>
+                                            <li class="deps_nav deps_nav_de"><a href="/sda/content.do?key=2009074380840" title="새만금 투자전시관">새만금 투자전시관 <span></span></a></li>
+                                        </ul>
+                                    </li>
+                                    <li class="sitemap_item">
+                                        <div class="sitemap_main">
+                                            <a href="/sda/sub.do?key=2009074382193" title="정보공개">정보공개<span class="arrows"></span></a>
+                                        </div>
+                                        <ul class="sitemap_deps sitemap_deps_de">
+                                            <li class="deps_nav deps_nav_de"><a href="/sda/sub.do?key=2009074382193" title="비공개세부기준">비공개세부기준 <span></span></a></li>
+                                            <li class="deps_nav deps_nav_de"><a href="/sda/content.do?key=2009074587721" title="정보공개청구">정보공개청구 <span></span></a></li>
+                                            <li class="deps_nav deps_nav_de"><a href="/sda/pia/info.do?key=2009074588833" title="사전정보공표">사전정보공표 <span></span></a></li>
+                                            <li class="deps_nav deps_nav_de"><a href="/sda/content.do?key=2009074589981" title="정책실명제">정책실명제<span></span></a></li>
+                                            <li class="deps_nav deps_nav_de"><a href="/sda/content.do?key=2602230795978" title="국정성과 홍보">국정성과 홍보<span></span></a></li>
+                                            <li class="deps_nav deps_nav_de"><a href="/sda/sub.do?key=2009074591199" title="공공데이터 개방">공공데이터 개방 <span></span></a></li>
+                                            <li class="deps_nav deps_nav_de"><a href="/sda/sub.do?key=2009074592876" title="재정정보공개">재정정보공개 <span></span></a></li>
+                                        </ul>
+                                    </li>
+                                    <li class="sitemap_item">
+                                        <div class="sitemap_main">
+                                            <a href="/sda/sub.do?key=2009074365365" title="국민참여">국민참여<span class="arrows"></span></a>
+                                        </div>
+                                        <ul class="sitemap_deps sitemap_deps_de">
+                                            <li class="deps_nav deps_nav_de"><a href="/sda/content.do?key=2009074594967" title="국민신문고 민원">국민신문고 민원<span></span></a></li>
+                                            <li class="deps_nav deps_nav_de"><a href="/sda/brd/list.do?key=2009074596506" title="민원사무편람">민원사무편람<span></span></a></li>
+                                            <li class="deps_nav deps_nav_de"><a href="/sda/sub.do?key=2009074598209" title="방문(야간)상담예약">방문(야간)상담예약 <span></span></a></li>
+                                            <li class="deps_nav deps_nav_de"><a href="/sda/sub.do?key=2011169305627" title="민원상담">민원상담 <span></span></a></li>
+                                            <li class="deps_nav deps_nav_de"><a href="/sda/sub.do?key=2009074601664" title="정책참여">정책참여 <span></span></a></li>
+                                            <li class="deps_nav deps_nav_de"><a href="/sda/sub.do?key=2009074602798" title="적극행정">적극행정 <span></span></a></li>
+                                            <li class="deps_nav deps_nav_de"><a href="/sda/sub.do?key=2009074604450" title="부패&middot;공익&middot;갑질신고">부패&middot;공익&middot;갑질신고 <span></span></a></li>
+                                            <li class="deps_nav deps_nav_de"><a href="/sda/sub.do?key=2009074605830" title="예산낭비 신고">예산낭비 신고 <span></span></a></li>
+                                            <li class="deps_nav deps_nav_de"><a href="/sda/sub.do?key=2009074607163" title="청렴자료실">청렴자료실 <span></span></a></li>
+                                            <li class="deps_nav deps_nav_de"><a href="/sda/content.do?key=2604109591384" title="국민제안 창구">국민제안 창구<span></span></a></li>
+                                        </ul>
+                                    </li>
+                                    <li class="sitemap_item">
+                                        <div class="sitemap_main">
+                                            <a href="/sda/content.do?key=2309092526065" title="기관소개">기관소개<span class="arrows"></span></a>
+                                        </div>
+                                        <ul class="sitemap_deps sitemap_deps_de">
+                                            <li class="deps_nav deps_nav_de">
+                                                <a href="/sda/content.do?key=2309092526065" title="기관 안내">기관 안내<span></span></a>
+                                                <ul class="sitemap_deps2 sitemap_deps2_de">
+                                                    <li><a href="/sda/content.do?key=2309092526065" title="기관 연혁"><p>기관 연혁</p></a></li>
+                                                    <li><a href="/sda/content.do?key=2009074392763" title="연간정책추진 방향"><p>연간정책추진 방향</p></a></li>
+                                                </ul>
+                                            </li>
+                                            <li class="deps_nav deps_nav_de"><a href="/sda/sub.do?key=2010083584878" title="기관장 인사말">기관장 인사말<span></span></a></li>
+                                            <li class="deps_nav deps_nav_de"><a href="/sda/content.do?key=2010083635260" title="청차장소개">청차장소개 <span></span></a></li>
+                                            <li class="deps_nav deps_nav_de"><a href="/sda/content.do?key=2009074395237" title="조직및업무">조직및업무 <span></span></a></li>
+                                            <li class="deps_nav deps_nav_de"><a href="/sda/content.do?key=2009074405239" title="기관문양(MI)">기관문양(MI) <span></span></a></li>
+                                            <li class="deps_nav deps_nav_de"><a href="/sda/content.do?key=2009074406087" title="찾아오시는 길">찾아오시는 길 <span></span></a></li>
+                                            <li class="deps_nav deps_nav_de"><a href="/sda/content.do?key=2009074407231" class="site_last_focus" title="관련사이트">관련사이트 <span></span></a></li>
+                                        </ul>
+                                    </li>
+                                </ul>
+                                <!-- 모바일 전체메뉴 -->
+                                <ul class="sitemap_box sitemap_box_mo">
+                                    <li class="sitemap_item">
+                                        <div class="sitemap_main sitemap_main_mo">
+                                            <a href="#" title="새만금소개&middot;소식">새만금소개&middot;소식<span class="arrows"></span></a>
+                                        </div>
+                                        <ul class="sitemap_deps sitemap_deps_mo">
+                                            <li class="deps_nav deps_nav_mo">
+                                                <a href="#" title="새만금소개">새만금소개 <span></span></a>
+                                                <ul class="sitemap_deps2 sitemap_deps2_mo">
+                                                    <li><a href="/sda/content.do?key=2009074386157" title="사업개요"><p>사업개요</p></a></li>
+                                                    <li><a href="/sda/content.do?key=2009074387385" title="역사"><p>역사</p></a></li>
+                                                    <li><a href="/sda/content.do?key=2010083568318" title="사업연혁"><p>사업연혁</p></a></li>
+                                                </ul>
+                                            </li>
+                                            <li class="deps_nav deps_nav_mo">
+                                                <a href="#" title="새만금공간정보">새만금공간정보 <span></span></a>
+                                                <ul class="sitemap_deps2 sitemap_deps2_mo">
+                                                    <li><a href="/sda/content.do?key=2009075628871" title="위치정보"><p>위치정보</p></a></li>
+                                                    <li><a href="/sda/content.do?key=2009075629484" title="용지현황&middot;지형변화"><p>용지현황&middot;지형변화</p></a></li>
+                                                    <!--<li><a href="/sda/sub.do?key=2010267621259" title="현장보기"><p>현장보기</p></a></li>-->
+                                                </ul>
+                                            </li>
+                                            <li class="deps_nav deps_nav_mo">
+                                                <a href="#" title="새만금 여행정보">새만금 여행정보 <span></span></a>
+                                                <ul class="sitemap_deps2 sitemap_deps2_mo">
+                                                    <li><a href="/sda/sub.do?key=2009074420362" title="볼거리"><p>볼거리</p></a></li>
+                                                    <li><a href="/sda/sub.do?key=2009074422105" title="먹거리"><p>먹거리</p></a></li>
+                                                    <li><a href="/sda/sub.do?key=2009074422859" title="인근 관광코스"><p>인근 관광코스</p></a></li>
+                                                    <li><a href="/sda/content.do?key=2009074423753" title="새만금 오시는 길"><p>새만금 오시는 길</p></a></li>
+                                                    <li><a href="/sda/content.do?key=2009074424619" title="포토존 안내"><p>포토존 안내</p></a></li>
+                                                </ul>
+                                            </li>
+                                            <li class="deps_nav deps_nav_mo"><a href="/sda/sub.do?key=2009074408572" title="공지사항">공지사항</a></li>
+                                            <li class="deps_nav deps_nav_mo"><a href="/sda/brd/list.do?key=2009074409621" title="언론보도">언론보도</a></li>
+                                            <li class="deps_nav deps_nav_mo"><a href="/sda/brd/list.do?key=2009074410558" title="소식지&누리잡지">소식지&누리잡지</a></li>
+                                            <li class="deps_nav deps_nav_mo"><a href="/sda/brd/list.do?key=2301094732765" title="카드뉴스">카드뉴스</a></li>
+                                            <li class="deps_nav deps_nav_mo"><a href="/sda/sub.do?key=2010152191146" title="홍보영상">홍보영상</a></li>
+                                        </ul>
+                                    </li>
+                                    <li class="sitemap_item">
+                                        <div class="sitemap_main sitemap_main_mo">
+                                            <a href="#" title="새만금개발계획">새만금개발계획<span class="arrows"></span></a>
+                                        </div>
+                                        <ul class="sitemap_deps sitemap_deps_mo">
+                                            <li class="deps_nav deps_nav_mo">
+                                                <a href="#" title="기본계획">기본계획<span></span></a>
+                                                <ul class="sitemap_deps2 sitemap_deps2_mo">
+                                                    <li><a href="/sda/content.do?key=2009074427682" title="새만금비전과발전전략"><p>새만금비전과발전전략</p></a></li>
+                                                    <li><a href="/sda/sub.do?key=2009074430132" title="공간구조계획"><p>공간구조계획</p></a></li>
+                                                    <li><a href="/sda/sub.do?key=2108029076737" title="단계별개발계획"><p>단계별 개발계획</p></a></li>
+                                                    <li><a href="/sda/sub.do?key=2108029086769" title="2단계핵심사업"><p>2단계핵심사업</p></a></li>
+                                                    <li><a href="/sda/sub.do?key=2009074434562" title="권역별조성방향"><p>권역별조성방향</p></a></li>
+                                                    <li><a href="/sda/sub.do?key=2009074435652" title="기반시설계획"><p>기반시설계획</p></a></li>
+                                                    <li><a href="/sda/sub.do?key=2108028911963" title="에너지공급계획"><p>에너지공급계획</p></a></li>
+                                                    <li><a href="/sda/content.do?key=2009074437068" title="수질관리계획"><p>수질관리계획</p></a></li>
+                                                </ul>
+                                            </li>
+                                            <li class="deps_nav deps_nav_mo">
+                                                <a href="#" title="산업및도시">산업및도시<span></span></a>
+                                                <ul class="sitemap_deps2 sitemap_deps2_mo">
+                                                    <li><a href="/sda/sub.do?key=2009074441006" title="산업단지"><p>산업단지</p></a></li>
+                                                    <li><a href="/sda/content.do?key=2009074442384" title="스마트수변도시조성"><p>스마트수변도시조성</p></a></li>
+                                                    <li><a href="/sda/sub.do?key=2009074444764" title="재생에너지 클러스터"><p>재생에너지 클러스터</p></a></li>
+                                                    <li><a href="/sda/content.do?key=2109308567814" title="무인자율차 테스트베드"><p>무인자율차 테스트베드</p></a></li>
+                                                    <li><a href="/sda/content.do?key=2009074447314" title="강소연구 개발특구"><p>강소연구 개발특구</p></a></li>
+                                                </ul>
+                                            </li>
+                                            <li class="deps_nav deps_nav_mo">
+                                                <a href="#" title="기반시설및투자여건">기반시설및투자여건 <span></span></a>
+                                                <ul class="sitemap_deps2 sitemap_deps2_mo">
+                                                    <li><a href="/sda/content.do?key=2009074449199" title="방조제"><p>방조제</p></a></li>
+                                                    <li><a href="/sda/sub.do?key=2009074455136" title="도로"><p>도로</p></a></li>
+                                                    <li><a href="/sda/content.do?key=2009074456112" title="철도&amp;공항"><p>철도&amp;공항</p></a></li>
+                                                    <li><a href="/sda/content.do?key=2009074457668" title="새만금 신항만"><p>새만금 신항만</p></a></li>
+                                                    <li><a href="/sda/content.do?key=2009074458528" title="공급시설(용수)"><p>공급시설(용수)</p></a></li>
+                                                </ul>
+                                            </li>
+                                            <li class="deps_nav deps_nav_mo">
+                                                <a href="#" title="문화&middot;관광">문화&middot;관광 <span></span></a>
+                                                <ul class="sitemap_deps2 sitemap_deps2_mo">
+                                                    <li><a href="/sda/sub.do?key=2009074461217" title="국립새만금간척박물관"><p>국립새만금간척박물관</p></a></li>
+                                                    <li><a href="/sda/sub.do?key=2009074462419" title="관광거점화"><p>관광거점화</p></a></li>
+                                                   <!--  <li><a href="/sda/sub.do?key=2009163981703" title="새만금 케이팝 페스티벌"><p>새만금 케이팝 페스티벌</p></a></li> -->
+                                                    <li><a href="/sda/brd/list.do?key=2009163982440" title="어린이 그림그리기 공모전"><p>어린이 그림그리기 공모전</p></a></li>
+                                                    <li><a href="/sda/sub.do?key=2009074463705" title="새만금 드론 영상제"><p>새만금 드론 영상제</p></a></li>
+                                                </ul>
+                                            </li>
+                                            <li class="deps_nav deps_nav_mo">
+                                                <a href="/sda/brd/list.do?key=2009234930675" title="사업자료실">사업자료실</a>
+                                            </li>
+                                        </ul>
+                                    </li>
+                                    <li class="sitemap_item">
+                                        <div class="sitemap_main sitemap_main_mo">
+                                            <a href="#" title="입주 &middot;투자정보"> 입주&middot;투자정보<span class="arrows"></span></a>
+                                        </div>
+                                        <ul class="sitemap_deps sitemap_deps_mo">
+                                            <li class="deps_nav deps_nav_mo">
+                                                <a href="#" title="입주&middot;투자 안내">입주&middot;투자 안내<span></span></a>
+                                                <ul class="sitemap_deps2 sitemap_deps2_mo">
+                                                    <li><a href="/sda/sub.do?key=2009074379971" title="입주&middot;투자 상담"><p>입주&middot;투자 상담</p></a></li>
+                                                    <li><a href="/sda/content.do?key=2009074475853" title="투자법령"><p>투자법령</p></a></li>
+                                                    <!--  <li><a href="/sda/brd/list.do?key=2009074581436" title="FAQ"><p>FAQ</p></a></li>-->
+                                                </ul>
+                                            </li>
+                                            <li class="deps_nav deps_nav_mo">
+                                                <a href="/sda/content.do?key=2308220006348" class="2308220006348" title="산업단지입주관리단">산업단지입주관리단</a>
+                                            </li>
+                                            <li class="deps_nav deps_nav_mo">
+                                                <a href="#" title="경쟁력">경쟁력 <span></span></a>
+                                                <ul class="sitemap_deps2 sitemap_deps2_mo">
+                                                    <li><a href="/sda/sub.do?key=2009074467812" title="공간적환경"><p>공간적환경</p></a></li>
+                                                    <li><a href="/sda/content.do?key=2009074469270" title="인프라설치"><p>인프라설치</p></a></li>
+                                                    <li><a href="/sda/sub.do?key=2009074470349" title="비즈니스환경"><p>비즈니스환경</p></a></li>
+                                                </ul>
+                                            </li>
+                                            <li class="deps_nav deps_nav_mo"><a href="#" title="인센티브">인센티브 <span></span></a>
+                                                <ul class="sitemap_deps2 sitemap_deps2_mo">
+                                                    <li><a href="/sda/content.do?key=2404269517383" title="투자진흥지구">투자진흥지구</a></li>
+                                                    <li><a href="/sda/content.do?key=2010084247636" title="새만금 투자 인센티브"><p>새만금 투자 인센티브</p></a></li>
+<!--                                                    <li><a href="/sda/sub.do?key=2010084248244" title="투자자유형별인센티브"><p>투자자유형별인센티브</p></a></li>                                         -->
+                                                </ul>
+                                            </li>
+                                            <li class="deps_nav deps_nav_mo">
+                                                <a href="/sda/content.do?key=2506270788806" title="새만금 웰컴스페이스">새만금 웰컴스페이스</a>
+                                            </li>
+                                            <li class="deps_nav deps_nav_mo">
+                                                <a href="/sda/content.do?key=2009074380840" title="새만금 투자전시관">새만금 투자전시관</a>
+                                            </li>
+
+                                        </ul>
+                                    </li>
+                                    <li class="sitemap_item">
+                                        <div class="sitemap_main sitemap_main_mo">
+                                            <a href="#" title="정보공개">정보공개<span class="arrows"></span></a>
+                                        </div>
+                                        <ul class="sitemap_deps sitemap_deps_mo">
+                                            <li class="deps_nav deps_nav_mo"><a href="/sda/sub.do?key=2009074382193" title="비공개 세부기준">비공개 세부기준 </a></li>
+                                            <li class="deps_nav deps_nav_mo"><a href="/sda/content.do?key=2009074587721" title="정보공개청구">정보공개청구 </a></li>
+                                            <li class="deps_nav deps_nav_mo"><a href="/sda/pia/info.do?key=2009074588833" title="사전정보공표">사전정보공표 </a></li>
+                                            <li class="deps_nav deps_nav_mo"><a href="/sda/content.do?key=2009074589981" title="정책실명제">정책실명제</a></li>
+                                            <li class="deps_nav deps_nav_mo"><a href="/sda/content.do?key=2602230795978" title="국정성과 홍보">국정성과 홍보</a></li>
+                                            <li class="deps_nav deps_nav_mo"><a href="/sda/sub.do?key=2009074591199" title="공공데이터개방">공공데이터개방 </a></li>
+                                            <li class="deps_nav deps_nav_mo"><a href="/sda/sub.do?key=2009074592876" title="재정정보공개">재정정보공개 </a></li>
+                                        </ul>
+                                    </li>
+
+
+                                    <li class="sitemap_item">
+                                        <div class="sitemap_main sitemap_main_mo">
+                                            <a href="#" title="국민참여">국민참여<span class="arrows"></span></a>
+                                        </div>
+                                        <ul class="sitemap_deps sitemap_deps_mo">
+                                            <li class="deps_nav deps_nav_mo"><a href="/sda/content.do?key=2009074594967" title="국민신문고민원">국민신문고민원</a></li>
+                                            <li class="deps_nav deps_nav_mo"><a href="/sda/brd/list.do?key=2009074596506" title="민원사무편람">민원사무편람</a></li>
+                                            <li class="deps_nav deps_nav_mo"><a href="/sda/sub.do?key=2009074598209" title="방문(야간)상담예약">방문(야간)상담예약 </a></li>
+                                            <li class="deps_nav deps_nav_mo"><a href="/sda/sub.do?key=2011169305627" title="민원상담">민원상담 </a></li>
+                                            <li class="deps_nav deps_nav_mo"><a href="/sda/sub.do?key=2009074601664" title="정책참여">정책참여 </a></li>
+                                            <li class="deps_nav deps_nav_mo"><a href="/sda/sub.do?key=2009074602798" title="적극행정">적극행정 </a></li>
+                                            <li class="deps_nav deps_nav_mo"><a href="/sda/sub.do?key=2009074604450" title="부패&middot;공익&middot;갑질신고">부패&middot;공익&middot;갑질신고 </a></li>
+                                            <li class="deps_nav deps_nav_mo"><a href="/sda/sub.do?key=2009074605830" title="예산낭비 신고">예산낭비 신고 </a></li>
+                                            <li class="deps_nav deps_nav_mo"><a href="/sda/sub.do?key=2009074607163" title="청렴자료실">청렴자료실 </a></li>
+                                            <li class="deps_nav deps_nav_mo"><a href="/sda/content.do?key=2604109591384" title="국민제안 창구">국민제안 창구<span></span></a></li>
+                                        </ul>
+                                    </li>
+                                    <li class="sitemap_item">
+                                        <div class="sitemap_main sitemap_main_mo">
+                                            <a href="#" title="기관소개">기관소개<span class="arrows"></span></a>
+                                        </div>
+                                        <ul class="sitemap_deps sitemap_deps_mo">
+                                            <li class="deps_nav deps_nav_mo">
+                                                <a href="#" title="기관안내">기관안내<span></span></a>
+                                                <ul class="sitemap_deps2 sitemap_deps2_mo">
+                                                    <li><a href="/sda/content.do?key=2309092526065" title="기관연혁"><p>기관연혁</p></a></li>
+                                                    <li><a href="/sda/content.do?key=2009074392763" title="연간정책추진 방향"><p>연간정책추진 방향</p></a></li>
+                                                </ul>
+                                            </li>
+                                            <li class="deps_nav deps_nav_mo"><a href="/sda/sub.do?key=2010083584878" title="기관장 인사말">기관장 인사말</a></li>
+                                            <li class="deps_nav deps_nav_mo"><a href="/sda/content.do?key=2010083635260" title="청차장소개">청차장소개 </a></li>
+                                            <li class="deps_nav deps_nav_mo"><a href="/sda/content.do?key=2009074395237" title="조직및업무">조직및업무</a></li>
+                                            <li class="deps_nav deps_nav_mo"><a href="/sda/content.do?key=2009074405239" title="기관문양(MI)">기관문양(MI) </a></li>
+                                            <li class="deps_nav deps_nav_mo"><a href="/sda/content.do?key=2009074406087" title="찾아오시는 길">찾아오시는 길 </a></li>
+                                            <li class="deps_nav deps_nav_mo"><a href="/sda/content.do?key=2009074407231" title="관련사이트">관련사이트 </a></li>
+                                        </ul>
+                                    </li>
+                                </ul>
+                                <!-- 전체메뉴 끝 -->
+                            </nav>
+                        </div>
+                    </div>
+                    <!--SITEMAP END-->
+
+                    <!--HD NAV-->
+                    <nav class="main_nav_drop">
+                        <ul class="nav_drop_box">
+                            <li class="nav_main_item">
+                                <a href="/sda/sub.do?key=2009074386157" class="2009074386157" title="새만금소개">새만금소개&middot;소식</a>
+                                <div class="drop_fix">
+                                    <div class="nav_drop_menu">
+                                        <ul class="nav_2depth_drop_box">
+                                            <li class="nav_2depth_item">
+                                                <a href="/sda/sub.do?key=2009074386157" class="2009074386157" title="새만금소개">새만금소개</a>
+                                                <ul class="nav_3depth_item">
+                                                    <li><a href="/sda/content.do?key=2009074386157" class="2009074386157" title="사업개요">사업개요</a></li>
+                                                    <li><a href="/sda/content.do?key=2009074387385" class="2009074387385" title="역사">역사</a></li>
+                                                    <li><a href="/sda/content.do?key=2010083568318" class="2010083568318" title="사업연혁">사업연혁</a></li>
+                                                </ul>
+                                            </li>
+                                            <li class="nav_2depth_item">
+                                                <a href="/sda/sub.do?key=2009074388792" class="2009075628871" title="새만금 공간정보">새만금 공간정보</a>
+                                                <ul class="nav_3depth_item">
+                                                    <li><a href="/sda/content.do?key=2009075628871" class="2009075628871" title="위치정보">위치정보</a></li>
+                                                    <li><a href="/sda/content.do?key=2009075629484" class="2009075629484" title="용지현황">용지현황&#183;지형변화</a></li>
+                                                    <!--<li><a href="/sda/sub.do?key=2010267621259" class="2009075630556" title="현장보기">현장보기</a></li>-->
+                                                </ul>
+                                            </li>
+                                            <li class="nav_2depth_item">
+                                                <a href="/sda/sub.do?key=2009074419299" class="2010083671336" title="새만금 여행정보">새만금 여행정보</a>
+                                                <ul class="nav_3depth_item">
+                                                    <li><a href="/sda/sub.do?key=2009074420362" class="2010083671336 2009163854184 2009163855072 2009163855699 2010083672101" title="볼거리">볼거리</a></li>
+                                                    <li><a href="/sda/sub.do?key=2009074422105" class="2009163860163 2009163860707 2009163861082" title="먹거리">먹거리</a></li>
+                                                    <li><a href="/sda/sub.do?key=2009074422859" class="2009163865008 2009163865482 2009163866047" title="인근 관광코스">인근 관광코스</a></li>
+                                                    <li><a href="/sda/content.do?key=2009074423753" class="2009074423753" title="새만금 오시는 길">새만금 오시는 길</a></li>
+                                                    <li><a href="/sda/content.do?key=2009074424619" class="2009074424619" title="포토존 안내">포토존 안내</a></li>
+                                                </ul>
+                                            </li>
+                                            <li class="nav_2depth_item">
+                                                <a href="/sda/sub.do?key=2009074408572" class="2009075579016 2009075579778 2009075580577 2009075581116" title="공지사항">공지사항</a>
+                                            </li>
+                                            <li class="nav_2depth_item">
+                                                <a href="/sda/brd/list.do?key=2009074409621" class="2009074409621" title="언론보도">언론보도</a>
+                                            </li>
+                                            <li class="nav_2depth_item">
+                                                <a href="/sda/brd/list.do?key=2009074410558" class="2009074410558" title="소식지&누리잡지">소식지&#38;누리잡지</a>
+                                            </li>
+                                            <li class="nav_2depth_item">
+                                                <a href="/sda/brd/list.do?key=2301094732765" class="2301094732765" title="카드뉴스">카드뉴스</a>
+                                            </li>
+                                            <li class="nav_2depth_item">
+                                                <a href="/sda/sub.do?key=2010152191146" class="2010084319493 2010084320962" title="홍보영상">홍보영상</a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="nav_main_item">
+                                <a href="/sda/sub.do?key=2009074372197" class="2009074427682" title="새만금개발계획">새만금개발계획</a>
+                                <div class="drop_fix">
+                                    <div class="nav_drop_menu">
+                                        <ul class="nav_2depth_drop_box">
+                                            <li class="nav_2depth_item">
+                                                <a href="/sda/sub.do?key=2009074372197" class="2009074427682" title="기본계획">기본계획</a>
+                                                <ul class="nav_3depth_item">
+                                                    <li><a href="/sda/content.do?key=2009074427682" class="2009074427682" title="새만금 비전과 발전전략">새만금 비전과 발전전략</a></li>
+                                                    <li><a href="/sda/sub.do?key=2009074430132" class="2009163883412 2107125259438 2009163886100 2009163884167 2009163884785 2009163885413" title="공간구조계획">공간구조계획</a></li>
+                                                    <li><a href="/sda/sub.do?key=2108029076737" class="2108029121381 2108029127399 2108029139608 2108029146101 2108029151873" title="단계별 개발계획">단계별 개발계획</a></li>
+                                                    <li><a href="/sda/sub.do?key=2108029086769" class="2108029086769" title="2단계 핵심사업">2단계 핵심사업</a></li>
+                                                    <li><a href="/sda/sub.do?key=2009074434562" class="2010084052776 2009163898114 2009163899929 2009163900699 2009163902106 2009163901407 2009163902737" title="권역별 조성방향">권역별 조성방향</a></li>
+                                                    <li><a href="/sda/sub.do?key=2009074435652" class="2009163910358 2009163912640 2009163911623 2009163910973 2108028895993" title="기반시설계획">기반시설계획</a></li>
+                                                    <li><a href="/sda/sub.do?key=2108028911963" class="2108028938764 2108029004451" title="에너지 공급계획">에너지 공급계획</a></li>
+                                                    <li><a href="/sda/content.do?key=2009074437068" class="2009074437068" title="수질관리계획">수질관리계획</a></li>
+                                                </ul>
+                                            </li>
+                                            <li class="nav_2depth_item">
+                                                <a href="/sda/sub.do?key=2009074373199" class="2009163918132" title="산업 및 도시">산업 및 도시</a>
+                                                <ul class="nav_3depth_item">
+                                                    <li><a href="/sda/sub.do?key=2009074441006" class="2009163918132 2009163920347" title="산업단지">산업단지</a></li>
+                                                    <li><a href="/sda/content.do?key=2009074442384" class="2009074442384" title="스마트 수변도시 조성">스마트 수변도시 조성</a></li>
+                                                    <li><a href="/sda/sub.do?key=2009074444764" class="2009163923245 2009163924024" title="재생에너지 클러스터">재생에너지 클러스터</a></li>
+                                                    <li><a href="/sda/content.do?key=2109308567814" class="2109308567814" title="무인자율차 테스트베드">무인자율차 테스트베드</a></li>
+                                                    <li><a href="/sda/content.do?key=2009074447314" class="2009074447314" title="강소연구 개발특구">강소연구 개발특구</a></li>
+                                                </ul>
+                                            </li>
+                                            <li class="nav_2depth_item">
+                                                <a href="/sda/sub.do?key=2009074375167" class="2009074449199" title="기반시설 및 투자여건">기반시설 및 투자여건</a>
+                                                <ul class="nav_3depth_item">
+                                                    <li><a href="/sda/content.do?key=2009074449199" class="2009074449199" title="방조제">방조제</a></li>
+                                                    <li><a href="/sda/sub.do?key=2009074455136" class="2009163940532 2009163941087 2009163941914" title="도로">도로</a></li>
+                                                    <li><a href="/sda/content.do?key=2009074456112" class="2009074456112" title="철도&공항">철도&공항</a></li>
+                                                    <li><a href="/sda/content.do?key=2009074457668" class="2009074457668" title="새만금 신항만">새만금 신항만</a></li>
+                                                    <li><a href="/sda/content.do?key=2009074458528" class="2009074458528" title="공급시설(용수)">공급시설(용수)</a></li>
+                                                </ul>
+                                            </li>
+                                            <li class="nav_2depth_item">
+                                                <a href="/sda/sub.do?key=2009074376206" class="2009163949342" title="문화&middot;관광">문화&middot;관광</a>
+                                                <ul class="nav_3depth_item">
+                                                    <li><a href="/sda/sub.do?key=2009074461217" class="2009163949342 2009163950260 2009163950907 2011011468766 2011189633862" title="국립새만금간척박물관">국립새만금간척박물관</a></li>
+                                                    <li><a href="/sda/sub.do?key=2009074462419" class="2009163962099 2009163973117 2009163974672 2009163975431" title="관광거점화">관광거점화</a></li>
+                                                   <!--  <li><a href="/sda/sub.do?key=2009163981703" class="2010214577285 2204053213916 2010214578545 2011029479273" title="새만금 케이팝 페스티벌">새만금 케이팝 페스티벌</a></li> -->
+                                                    <li><a href="/sda/brd/list.do?key=2009163982440" class="2009163982440" title="어린이 그림그리기 공모전">어린이 그림그리기 공모전</a></li>
+                                                    <li><a href="/sda/sub.do?key=2009074463705" class="2010155484159 2009163983304" title="새만금 드론 영상제">새만금 드론 영상제</a></li>
+                                            </ul>
+                                            </li>
+                                            <li class="nav_2depth_item">
+                                                <a href="/sda/brd/list.do?key=2009234930675" class="2009234930675" title="사업 자료실">사업 자료실</a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="nav_main_item">
+                                <a href="/sda/sub.do?key=2308228215587" class="2308228215587" title="입주·투자정보">입주&#183;투자정보</a>
+                                <div class="drop_fix">
+                                    <div class="nav_drop_menu">
+                                        <ul class="nav_2depth_drop_box">
+                                            <li class="nav_2depth_item">
+                                                <a href="/sda/sub.do?key=2308228215587" class="2009074474834" title="입 주&#183;투자안내">입주&#183;투자안내</a>
+                                                <ul class="nav_3depth_item">
+                                                    <li><a href="/sda/sub.do?key=2009074580196" class="2009147406518 2009147402808" title="입주&#183;투자 상담">입주&#183;투자 상담</a></li>
+                                                    <li><a href="/sda/content.do?key=2009074475853" class="2009074475853" title="투자법령">투자법령</a></li>
+                                                    <!--  <li><a href="/sda/brd/list.do?key=2009074581436" class="2009074581436" title="FAQ">FAQ</a></li>-->
+                                                </ul>
+                                            </li>
+                                            <li class="nav_2depth_item">
+                                                <a href="/sda/content.do?key=2308220006348" class="2308220006348" title="산업단지입주관리단">산업단지입주관리단</a>
+                                            </li>
+                                            <li class="nav_2depth_item">
+                                                <a href="/sda/sub.do?key=2009074378176" class="2009163998883" title="경쟁력">경쟁력</a>
+                                                <ul class="nav_3depth_item">
+                                                    <li><a href="/sda/sub.do?key=2009074467812" class="2009163998883 2009163999661" title="공간적 환경">공간적 환경</a></li>
+                                                    <li><a href="/sda/content.do?key=2009074469270" class="2009074469270" title="인프라 설치">인프라 설치</a></li>
+                                                    <li><a href="/sda/sub.do?key=2009074470349" class="2009164003334 2009164004198" title="비즈니스 환경">비즈니스 환경</a></li>
+                                                </ul>
+                                            </li>
+                                            <li class="nav_2depth_item">
+                                                <a href="/sda/sub.do?key=2009074379227" class="2010084247636" title="인센티브">인센티브</a>
+                                                <ul class="nav_3depth_item">
+                                                    <li><a href="/sda/content.do?key=2404269517383" target="_self">투자진흥지구</a></li>
+                                                    <!--  <li><a href="/sda/sub.do?key=2308228215587" onclick="incClick();" class="2308228215587" title="투자진흥지구">투자진흥지구</a></li>-->
+                                                    <li><a href="/sda/content.do?key=2010084247636" class="2010084247636" title="새만금 투자 인센티브">새만금 투자 인센티브</a></li>
+                                                    <!-- <li><a href="/sda/sub.do?key=2010084248244" class="2009074472441 2009146422356" title="투자자 유형별 인센티브">투자자 유형별 인센티브</a></li> -->
+                                                </ul>
+                                            </li>
+                                             <li class="nav_2depth_item">
+                                                <a href="/sda/content.do?key=2506270788806" class="2506270788806" title="새만금 웰컴스페이스">새만금 웰컴스페이스</a>
+                                            </li>
+                                            <li class="nav_2depth_item">
+                                                <a href="/sda/content.do?key=2009074380840" class="2009074380840" title="새만금 투자전시관">새만금 투자전시관</a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="nav_main_item">
+                                <a href="/sda/sub.do?key=2009074382193" class="2009074584794" title="정보공개">정보공개</a>
+                                <div class="drop_fix">
+                                    <div class="nav_drop_menu">
+                                        <ul class="nav_2depth_drop_box">
+                                            <li class="nav_2depth_item">
+                                                <a href="/sda/sub.do?key=2009074382193" class="2009074584794" title="비공개 세부기준">비공개 세부기준</a>
+                                            </li>
+                                            <li class="nav_2depth_item">
+                                                <a href="/sda/content.do?key=2009074587721" class="2009074587721" title="정보공개청구">정보공개청구</a>
+                                            </li>
+                                            <li class="nav_2depth_item">
+                                                <a href="/sda/pia/info.do?key=2009074588833" class="2009074588833" title="사전정보공표">사전정보공표</a>
+                                            </li>
+                                            <li class="nav_2depth_item">
+                                                <a href="/sda/content.do?key=2009074589981" class="2009074589981" title="정책실명제">정책실명제</a>
+                                            </li>
+                                            <li class="nav_2depth_item">
+                                                <a href="/sda/content.do?key=2602230795978" title="국정성과 홍보">국정성과 홍보</a>
+                                            </li>
+                                            <li class="nav_2depth_item">
+                                                <a href="/sda/sub.do?key=2009074591199" class="2009296683089 2009296713346 2011189624289" title="공공데이터 개방">공공데이터 개방</a>
+                                            </li>
+                                            <li class="nav_2depth_item">
+                                                <a href="/sda/sub.do?key=2009074592876" class="2009111833084 2009111834829" title="재정정보공개">재정정보공개</a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="nav_main_item">
+                                <a href="/sda/sub.do?key=2009074365365" class="2009074594967" title="국민참여">국민참여</a>
+                                <div class="drop_fix">
+                                    <div class="nav_drop_menu">
+                                        <ul class="nav_2depth_drop_box">
+                                            <li class="nav_2depth_item">
+                                                <a href="/sda/content.do?key=2009074594967" class="2009074594967" title="국민신문고민원">국민신문고민원</a>
+                                            </li>
+                                            <li class="nav_2depth_item">
+                                                <a href="/sda/brd/list.do?key=2009074596506" class="2009074596506" title="민원사무편람">민원사무편람</a>
+                                            </li>
+                                            <li class="nav_2depth_item">
+                                                <a href="/sda/sub.do?key=2009074598209" class="2009147601089 2009147622983 2009147615454" title="방문(야간)상담예약">방문(야간)상담예약</a>
+                                            </li>
+                                            <li class="nav_2depth_item">
+                                                <a href="/sda/sub.do?key=2011169305627" class="2011189813222 2011189814872" title="민원상담">민원상담</a>
+                                            </li>
+                                            <li class="nav_2depth_item">
+                                                <a href="/sda/sub.do?key=2009074601664" class="2009153192308 2009153193224 2009153194022 2009153194857" title="정책참여">정책참여</a>
+                                            </li>
+                                            <li class="nav_2depth_item">
+                                                <a href="/sda/sub.do?key=2009074602798" class="2009137012975 2009137014653" title="적극행정">적극행정</a>
+                                            </li>
+                                            <li class="nav_2depth_item">
+                                                <a href="/sda/sub.do?key=2009074604450" class="2009164023004 2009164023880 2009164024615 2009164025297 2009164025969 2009164026762" title="부패&middot;공익&middot;갑질 신고">부패&middot;공익&middot;갑질
+                                                    신고</a>
+                                            </li>
+                                            <li class="nav_2depth_item">
+                                                <a href="/sda/sub.do?key=2009074605830" class="2009164029148 2009164029773 2009164030373" title="예산낭비 신고">예산낭비 신고</a>
+                                            </li>
+                                            <li class="nav_2depth_item">
+                                                <a href="/sda/sub.do?key=2009074607163" class="2009075611602 2009075612500 2009075613506 2009075614351 2009075615238" title="청렴자료실">청렴자료실</a>
+                                            </li>
+                                            <li class="nav_2depth_item">
+                                                <a href="/sda/content.do?key=2604109591384" class="2604109591384" title="국민제안 창구">국민제안 창구</a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="nav_main_item">
+                                <a href="/sda/sub.do?key=2309092526065" class="2009074391683" title="기관소개">기관소개</a>
+                                <div class="drop_fix">
+                                    <div class="nav_drop_menu">
+                                        <ul class="nav_2depth_drop_box">
+                                            <li class="nav_2depth_item">
+                                                <a href="/sda/content.do?key=2309092526065" class="2309092526065" title="기관 안내">기관 안내</a>
+                                                <ul class="nav_3depth_item">
+                                                    <li><a href="/sda/content.do?key=2309092526065" class="2309092526065" title="기관 연혁">기관 연혁</a></li>
+                                                    <li><a href="/sda/content.do?key=2009074392763" class="2009074392763" title="연간정책추진 방향">연간정책추진 방향</a></li>
+                                                </ul>
+                                            </li>
+                                            <li class="nav_2depth_item">
+                                                <a href="/sda/sub.do?key=2010083584878" class="2009074391683 2010083597751" title="기관장 인사말">기관장 인사말</a>
+                                            </li>
+                                            <li class="nav_2depth_item">
+                                                <a href="/sda/content.do?key=2010083635260" class="2010083645879 2010083641501 2010083635260 " title="청차장 소개">청차장 소개</a>
+                                            </li>
+                                            <li class="nav_2depth_item">
+                                                <a href="/sda/content.do?key=2009074395237" class="2009074395237 2009074399796 2009074397186" title="조직 및 업무">조직 및 업무</a>
+                                            </li>
+                                            <li class="nav_2depth_item">
+                                                <a href="/sda/content.do?key=2009074405239" class="2009074405239" title="기관문양(MI)">기관문양(MI)</a>
+                                            </li>
+                                            <li class="nav_2depth_item">
+                                                <a href="/sda/content.do?key=2009074406087" class="2009074406087" title="찾아오시는 길">찾아오시는 길</a>
+                                            </li>
+                                            <li class="nav_2depth_item">
+                                                <a href="/sda/content.do?key=2009074407231" class="2009074407231 last_focus" title="관련사이트" >관련사이트</a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </li>
+                        </ul>
+                    </nav>
+                    <!--HD NAV END-->
+                </div>
+            </div>
+        </div>
+    </header>
+    <!--HEADER END-->
+<!--     <div id="container"> -->
+
+<!--    </div> -->
+
+        <!--// header Area(e) -->
+
+        <!-- allMenu(s) -->
+
+        <!--// allMenu(e) -->
+
+        <!-- total SearchBox(s) -->
+
+        <!--// total SearchBox(e) -->
+
+        <!-- contents Area(s) -->
+        <main>
+            <div class="container"  id="contents">
+
+
+
+
+                <!-- Location(s) -->
+                <div class="navi_box">
+                    <ul class="navi_conts">
+                        <li>
+                            <a href="/sda/main.do" title="홈"><span class="home_icon"></span><div style="display:none">&nbsp;</div></a>
+                        </li>
+                        <li>
+                            <span class="arrow_icon"></span>
+                        </li>
+                        <li>
+                            <a href="#" title="메뉴 펼치기" id="nav1">새만금 소개&middot;소식 <span class="deps_arrow"></span></a>
+                            <ul class="deps_nav deps_01">
+
+
+                                        <li >
+                                            <a href="/sda/sub.do?key=2009074297562"  title = "선택됨">
+                                                새만금 소개&middot;소식
+                                            </a>
+                                        </li>
+
+                                        <li >
+                                            <a href="/sda/sub.do?key=2009074362282" >
+                                                새만금개발계획
+                                            </a>
+                                        </li>
+
+                                        <li >
+                                            <a href="/sda/sub.do?key=2009074364393" >
+                                                입주&middot;투자정보
+                                            </a>
+                                        </li>
+
+                                        <li >
+                                            <a href="/sda/sub.do?key=2009074382193" >
+                                                정보공개
+                                            </a>
+                                        </li>
+
+                                        <li >
+                                            <a href="/sda/sub.do?key=2009074365365" >
+                                                국민참여
+                                            </a>
+                                        </li>
+
+                                        <li >
+                                            <a href="/sda/sub.do?key=2009074368359" >
+                                                기관소개
+                                            </a>
+                                        </li>
+
+
+                            </ul>
+
+                        </li>
+                        <li>
+                            <span class="arrow_icon"></span>
+                        </li>
+                        <li>
+                            <a href="#" title="메뉴 펼치기" id="nav3">언론보도 <span class="deps_arrow"></span></a>
+                            <ul class="deps_nav deps_03">
+
+
+                                        <li >
+                                            <a href="/sda/sub.do?key=2009074367269">
+                                                새만금 소개
+                                            </a>
+                                        </li>
+
+                                        <li >
+                                            <a href="/sda/sub.do?key=2009074388792">
+                                                새만금 공간정보
+                                            </a>
+                                        </li>
+
+                                        <li >
+                                            <a href="/sda/sub.do?key=2009074419299">
+                                                새만금 여행정보
+                                            </a>
+                                        </li>
+
+                                        <li >
+                                            <a href="/sda/sub.do?key=2009074408572">
+                                                공지사항
+                                            </a>
+                                        </li>
+
+                                        <li >
+                                            <a href="/sda/brd/list.do?key=2009074409621" title = "선택됨">
+                                                언론보도
+                                            </a>
+                                        </li>
+
+                                        <li >
+                                            <a href="/sda/brd/list.do?key=2009074410558">
+                                                소식지&amp;누리잡지
+                                            </a>
+                                        </li>
+
+                                        <li >
+                                            <a href="/sda/brd/list.do?key=2301094732765">
+                                                카드뉴스
+                                            </a>
+                                        </li>
+
+                                        <li >
+                                            <a href="/sda/sub.do?key=2010152191146">
+                                                홍보영상
+                                            </a>
+                                        </li>
+
+
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+                <!--// Location(e) -->
+                <!-- 인쇄 및 공유 버튼(s) -->
+                    <div class="etc_btn">
+
+
+                            <button type="button" class="btn_rss" onclick="copyURL('https://www.saemangeum.go.kr:443/sda/brd/rssFeed.do?bbsSn=6');" ><span>RSS</span></button>
+
+
+
+
+
+
+                    </div>
+                <!--// 인쇄 및 공유 버튼(e) -->
+
+
+
+                <div class="titlewrap">
+                    <div class="subtit">
+                        <h2>
+
+
+
+                                    언론보도
+
+
+                        </h2>
+                    </div>
+
+                        <p class="subcopy">
+                            새만금개발청과 관련된 언론 보도 자료 입니다.
+                        </p>
+
+                </div>
+
+                <!--
+                    <div class="info_explanation">
+                        <h3>
+                            새만금개발청과 관련된 언론 보도 자료 입니다.
+                        </h3>
+                    </div>
+                 -->
+
+
+            </div>
+            <div class="ties">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <div class="inner">
+
+
+                        <div class="bbs_search">
+                            <form id="frm" name="frm" class="form-horizontal" action="/sda/brd/list.do;jsessionid=gHelJV-9j1WC-ZnNgFoODquv6qhubbVySMaoB9T2.sdia10?key=2009074409621&amp;pageIndex=4" method="get">
+                                <input type="hidden" name="nttSn" />
+                                <input type="hidden" name="key" value="2009074409621" />
+
+                                <input id="pageIndex" name="pageIndex" type="hidden" value="4"/>
+
+                                <fieldset>
+                                    <legend>게시판 검색</legend>
+                                    <div class="total">총 <strong>2,428</strong>건</div>
+                                    <div class="bbsinput_wrap">
+
+
+                                        <div class="selectbox">
+                                            <label for="sc" class="blind">검색 분류선택</label>
+                                            <select id="sc" name="sc" title="검색구분 선택">
+                                                <option value="" selected="selected">전체</option>
+                                                <option value="sj">제목</option>
+                                                <option value="sj_cont">내용</option>
+                                            </select>
+                                        </div>
+                                        <div class="bbsinp">
+                                            <label for="sw" class="blind">검색어입력</label>
+                                            <input id="sw" name="sw" onkeypress="if(event.keyCode == 13){ fn_search(); return false; }" placeholder="검색어를 입력해주세요" type="text" value=""/>
+                                        </div>
+                                        <div class="bbsbtn">
+                                            <button type="button" onclick="fn_search();" class="btn_srch">검색</button>
+                                        </div>
+                                    </div>
+                                </fieldset>
+                            </form>
+                        </div>
+
+                        <section class="tblwrap">
+                            <table class="tbl1">
+                                <caption>언론보도 목록(번호, 제목, 첨부파일, 담당부서, 작성일, 조회수로 구분)</caption>
+                                <colgroup>
+                                    <col class="colt95">
+
+                                    <col class="colt710">
+                                    <col class="colt180">
+                                    <col class="colt150">
+                                    <col class="colt145">
+                                    <col class="colt130">
+                                </colgroup>
+                                <thead>
+                                    <tr>
+                                        <th scope="col">번호</th>
+
+                                        <th scope="col">제목</th>
+                                        <th scope="col">첨부파일</th>
+                                        <th scope="col">담당부서</th>
+                                        <th scope="col">작성일</th>
+                                        <th scope="col">조회수</th>
+                                    </tr>
+                                </thead>
+                                <!-- (!개발알림) 첨부파일 class로 구분됩니다. isi_dw1:한글, isi_dw2: 엑셀, isi_dw3: MS워드, isi_dw4:PDF, isi_dw5:PPT, isi_dw6: 이미지 -->
+                                <tbody>
+
+
+
+
+
+
+
+
+
+                                    <tr class="notice">
+                                        <th class="mbnone" scope="row">
+                                            2398
+                                        </th>
+
+                                        <td title="현대차그룹 새만금 현지 사무소 30일 개소,  새만금 9조원 투자 실행 본격화">
+                                            <a href="javascript:void(0);" class="tit" onclick="goView('11677', ''); return false;">
+                                                현대차그룹 새만금 현지 사무소 30일 개소,  새만금 9조원 투자 실행 본격화 <span style="padding:0 0 0 10px; "></span>
+                                            </a>
+                                        </td>
+                                        <td class="mbnone">
+
+
+
+
+                                                        <a href="/common/fileDown.do?key=37371&type=brd" class="download">
+
+
+
+                                                                    <i class='isico isi_dw1'>한글 파일</i>
+
+
+                                                        </a>
+
+                                                        <a href="/common/fileDown.do?key=37376&type=brd" class="download">
+
+
+
+                                                                    <i class='isico isi_dw1'>한글 파일</i>
+
+
+                                                        </a>
+
+                                                        <a href="/common/fileDown.do?key=37381&type=brd" class="download">
+
+
+
+                                                                    <i class='isico isi_dw4'>PDF 파일</i>
+
+
+                                                        </a>
+
+
+
+
+
+
+                                        </td>
+                                        <td>
+
+
+
+
+
+
+
+                                                                    계획총괄과
+
+
+
+
+
+
+
+
+                                        </td>
+                                        <td class="mbinline">2026.10.30</td>
+                                        <td class="mbnone">704</td>
+                                    </tr>
+
+
+                                    <tr class="notice">
+                                        <th class="mbnone" scope="row">
+                                            2397
+                                        </th>
+
+                                        <td title="새만금개발청, 관계기관과 손잡고 새만금항 신항 크루즈 활성화 추진">
+                                            <a href="javascript:void(0);" class="tit" onclick="goView('11668', ''); return false;">
+                                                새만금개발청, 관계기관과 손잡고 새만금항 신항 크루즈 활성화 추진 <span style="padding:0 0 0 10px; "></span>
+                                            </a>
+                                        </td>
+                                        <td class="mbnone">
+
+
+
+
+                                                        <a href="/common/fileDown.do?key=37343&type=brd" class="download">
+
+
+
+                                                                    <i class='isico isi_dw1'>한글 파일</i>
+
+
+                                                        </a>
+
+                                                        <a href="/common/fileDown.do?key=37348&type=brd" class="download">
+
+
+
+                                                                    <i class='isico isi_dw1'>한글 파일</i>
+
+
+                                                        </a>
+
+                                                        <a href="/common/fileDown.do?key=37353&type=brd" class="download">
+
+
+
+                                                                    <i class='isico isi_dw4'>PDF 파일</i>
+
+
+                                                        </a>
+
+
+
+
+
+
+                                        </td>
+                                        <td>
+
+
+
+
+
+
+
+                                                                    관광진흥과
+
+
+
+
+
+
+
+
+                                        </td>
+                                        <td class="mbinline">2026.10.27</td>
+                                        <td class="mbnone">379</td>
+                                    </tr>
+
+
+                                    <tr class="notice">
+                                        <th class="mbnone" scope="row">
+                                            2396
+                                        </th>
+
+                                        <td title="용역비 집행 관련 경찰 수사의뢰‧결과에 따라 엄정조치 계획">
+                                            <a href="javascript:void(0);" class="tit" onclick="goView('11664', ''); return false;">
+                                                용역비 집행 관련 경찰 수사의뢰‧결과에 따라 엄정조치 계획 <span style="padding:0 0 0 10px; "></span>
+                                            </a>
+                                        </td>
+                                        <td class="mbnone">
+
+
+
+
+                                                        <a href="/common/fileDown.do?key=37328&type=brd" class="download">
+
+
+
+                                                                    <i class='isico isi_dw1'>한글 파일</i>
+
+
+                                                        </a>
+
+                                                        <a href="/common/fileDown.do?key=37333&type=brd" class="download">
+
+
+
+                                                                    <i class='isico isi_dw1'>한글 파일</i>
+
+
+                                                        </a>
+
+                                                        <a href="/common/fileDown.do?key=37338&type=brd" class="download">
+
+
+
+                                                                    <i class='isico isi_dw4'>PDF 파일</i>
+
+
+                                                        </a>
+
+
+
+
+
+
+                                        </td>
+                                        <td>
+
+
+
+
+
+
+
+                                                                    혁신행정담당관
+
+
+
+
+
+
+
+
+                                        </td>
+                                        <td class="mbinline">2026.10.27</td>
+                                        <td class="mbnone">438</td>
+                                    </tr>
+
+
+                                    <tr class="notice">
+                                        <th class="mbnone" scope="row">
+                                            2395
+                                        </th>
+
+                                        <td title="새만금청, 「제2회 글로벌도시관광서밋」 참가">
+                                            <a href="javascript:void(0);" class="tit" onclick="goView('11660', ''); return false;">
+                                                새만금청, 「제2회 글로벌도시관광서밋」 참가 <span style="padding:0 0 0 10px; "></span>
+                                            </a>
+                                        </td>
+                                        <td class="mbnone">
+
+
+
+
+                                                        <a href="/common/fileDown.do?key=37313&type=brd" class="download">
+
+
+
+                                                                    <i class='isico isi_dw1'>한글 파일</i>
+
+
+                                                        </a>
+
+                                                        <a href="/common/fileDown.do?key=37318&type=brd" class="download">
+
+
+
+                                                                    <i class='isico isi_dw1'>한글 파일</i>
+
+
+                                                        </a>
+
+                                                        <a href="/common/fileDown.do?key=37323&type=brd" class="download">
+
+
+
+                                                                    <i class='isico isi_dw4'>PDF 파일</i>
+
+
+                                                        </a>
+
+
+
+
+
+
+                                        </td>
+                                        <td>
+
+
+
+
+
+
+
+                                                                    관광진흥과
+
+
+
+
+
+
+
+
+                                        </td>
+                                        <td class="mbinline">2026.10.27</td>
+                                        <td class="mbnone">345</td>
+                                    </tr>
+
+
+                                    <tr class="notice">
+                                        <th class="mbnone" scope="row">
+                                            2394
+                                        </th>
+
+                                        <td title="국민과 함께 성장하는 새만금청, SNS 대상 최우수상 수상">
+                                            <a href="javascript:void(0);" class="tit" onclick="goView('11656', ''); return false;">
+                                                국민과 함께 성장하는 새만금청, SNS 대상 최우수상 수상 <span style="padding:0 0 0 10px; "></span>
+                                            </a>
+                                        </td>
+                                        <td class="mbnone">
+
+
+
+
+                                                        <a href="/common/fileDown.do?key=37296&type=brd" class="download">
+
+
+
+                                                                    <i class='isico isi_dw1'>한글 파일</i>
+
+
+                                                        </a>
+
+                                                        <a href="/common/fileDown.do?key=37301&type=brd" class="download">
+
+
+
+                                                                    <i class='isico isi_dw1'>한글 파일</i>
+
+
+                                                        </a>
+
+                                                        <a href="/common/fileDown.do?key=37306&type=brd" class="download">
+
+
+
+                                                                    <i class='isico isi_dw4'>PDF 파일</i>
+
+
+                                                        </a>
+
+
+
+
+
+
+                                        </td>
+                                        <td>
+
+
+
+
+
+
+
+                                                                    대변인실
+
+
+
+
+
+
+
+
+                                        </td>
+                                        <td class="mbinline">2026.10.26</td>
+                                        <td class="mbnone">350</td>
+                                    </tr>
+
+
+                                    <tr class="notice">
+                                        <th class="mbnone" scope="row">
+                                            2393
+                                        </th>
+
+                                        <td title="새만금개발청, 마이스(MICE) 전문가 초청 현장 팸투어 추진">
+                                            <a href="javascript:void(0);" class="tit" onclick="goView('11649', ''); return false;">
+                                                새만금개발청, 마이스(MICE) 전문가 초청 현장 팸투어 추진 <span style="padding:0 0 0 10px; "></span>
+                                            </a>
+                                        </td>
+                                        <td class="mbnone">
+
+
+
+
+                                                        <a href="/common/fileDown.do?key=37274&type=brd" class="download">
+
+
+
+                                                                    <i class='isico isi_dw1'>한글 파일</i>
+
+
+                                                        </a>
+
+                                                        <a href="/common/fileDown.do?key=37279&type=brd" class="download">
+
+
+
+                                                                    <i class='isico isi_dw1'>한글 파일</i>
+
+
+                                                        </a>
+
+                                                        <a href="/common/fileDown.do?key=37284&type=brd" class="download">
+
+
+
+                                                                    <i class='isico isi_dw4'>PDF 파일</i>
+
+
+                                                        </a>
+
+
+
+
+
+
+                                        </td>
+                                        <td>
+
+
+
+
+
+
+
+                                                                    관광진흥과
+
+
+
+
+
+
+
+
+                                        </td>
+                                        <td class="mbinline">2026.10.23</td>
+                                        <td class="mbnone">316</td>
+                                    </tr>
+
+
+                                    <tr class="notice">
+                                        <th class="mbnone" scope="row">
+                                            2392
+                                        </th>
+
+                                        <td title="새만금개발청, 지역 상생과 화합의 장 마련">
+                                            <a href="javascript:void(0);" class="tit" onclick="goView('11645', ''); return false;">
+                                                새만금개발청, 지역 상생과 화합의 장 마련 <span style="padding:0 0 0 10px; "></span>
+                                            </a>
+                                        </td>
+                                        <td class="mbnone">
+
+
+
+
+                                                        <a href="/common/fileDown.do?key=37259&type=brd" class="download">
+
+
+
+                                                                    <i class='isico isi_dw1'>한글 파일</i>
+
+
+                                                        </a>
+
+                                                        <a href="/common/fileDown.do?key=37264&type=brd" class="download">
+
+
+
+                                                                    <i class='isico isi_dw1'>한글 파일</i>
+
+
+                                                        </a>
+
+                                                        <a href="/common/fileDown.do?key=37269&type=brd" class="download">
+
+
+
+                                                                    <i class='isico isi_dw4'>PDF 파일</i>
+
+
+                                                        </a>
+
+
+
+
+
+
+                                        </td>
+                                        <td>
+
+
+
+
+
+
+
+                                                                    운영지원과
+
+
+
+
+
+
+
+
+                                        </td>
+                                        <td class="mbinline">2026.10.23</td>
+                                        <td class="mbnone">322</td>
+                                    </tr>
+
+
+                                    <tr class="notice">
+                                        <th class="mbnone" scope="row">
+                                            2391
+                                        </th>
+
+                                        <td title="새만금개발청, 태양광 발전설비 개발행위허가 승인">
+                                            <a href="javascript:void(0);" class="tit" onclick="goView('11639', ''); return false;">
+                                                새만금개발청, 태양광 발전설비 개발행위허가 승인 <span style="padding:0 0 0 10px; "></span>
+                                            </a>
+                                        </td>
+                                        <td class="mbnone">
+
+
+
+
+                                                        <a href="/common/fileDown.do?key=37238&type=brd" class="download">
+
+
+
+                                                                    <i class='isico isi_dw1'>한글 파일</i>
+
+
+                                                        </a>
+
+                                                        <a href="/common/fileDown.do?key=37243&type=brd" class="download">
+
+
+
+                                                                    <i class='isico isi_dw1'>한글 파일</i>
+
+
+                                                        </a>
+
+                                                        <a href="/common/fileDown.do?key=37248&type=brd" class="download">
+
+
+
+                                                                    <i class='isico isi_dw4'>PDF 파일</i>
+
+
+                                                        </a>
+
+
+
+
+
+
+                                        </td>
+                                        <td>
+
+
+
+
+
+
+
+                                                                    산업진흥과
+
+
+
+
+
+
+
+
+                                        </td>
+                                        <td class="mbinline">2026.10.22</td>
+                                        <td class="mbnone">295</td>
+                                    </tr>
+
+
+                                    <tr class="notice">
+                                        <th class="mbnone" scope="row">
+                                            2390
+                                        </th>
+
+                                        <td title="새만금, 수소 저장·운송 장비 생산거점 확보 “액화수소 탱크 제조공장 준공”">
+                                            <a href="javascript:void(0);" class="tit" onclick="goView('11635', ''); return false;">
+                                                새만금, 수소 저장·운송 장비 생산거점 확보 “액화수소 탱크 제조공장 준공” <span style="padding:0 0 0 10px; "></span>
+                                            </a>
+                                        </td>
+                                        <td class="mbnone">
+
+
+
+
+                                                        <a href="/common/fileDown.do?key=37223&type=brd" class="download">
+
+
+
+                                                                    <i class='isico isi_dw1'>한글 파일</i>
+
+
+                                                        </a>
+
+                                                        <a href="/common/fileDown.do?key=37228&type=brd" class="download">
+
+
+
+                                                                    <i class='isico isi_dw1'>한글 파일</i>
+
+
+                                                        </a>
+
+                                                        <a href="/common/fileDown.do?key=37233&type=brd" class="download">
+
+
+
+                                                                    <i class='isico isi_dw4'>PDF 파일</i>
+
+
+                                                        </a>
+
+
+
+
+
+
+                                        </td>
+                                        <td>
+
+
+
+
+
+
+
+                                                                    대변인실
+
+
+
+
+
+
+
+
+                                        </td>
+                                        <td class="mbinline">2026.10.22</td>
+                                        <td class="mbnone">247</td>
+                                    </tr>
+
+
+                                    <tr class="notice">
+                                        <th class="mbnone" scope="row">
+                                            2389
+                                        </th>
+
+                                        <td title="새만금개발청, ‘SEDEX 2026 반도체대전’ 참가">
+                                            <a href="javascript:void(0);" class="tit" onclick="goView('11629', ''); return false;">
+                                                새만금개발청, ‘SEDEX 2026 반도체대전’ 참가 <span style="padding:0 0 0 10px; "></span>
+                                            </a>
+                                        </td>
+                                        <td class="mbnone">
+
+
+
+
+                                                        <a href="/common/fileDown.do?key=37203&type=brd" class="download">
+
+
+
+                                                                    <i class='isico isi_dw1'>한글 파일</i>
+
+
+                                                        </a>
+
+                                                        <a href="/common/fileDown.do?key=37208&type=brd" class="download">
+
+
+
+                                                                    <i class='isico isi_dw1'>한글 파일</i>
+
+
+                                                        </a>
+
+                                                        <a href="/common/fileDown.do?key=37213&type=brd" class="download">
+
+
+
+                                                                    <i class='isico isi_dw4'>PDF 파일</i>
+
+
+                                                        </a>
+
+
+
+
+
+
+                                        </td>
+                                        <td>
+
+
+
+
+
+
+
+                                                                    투자유치과
+
+
+
+
+
+
+
+
+                                        </td>
+                                        <td class="mbinline">2026.10.14</td>
+                                        <td class="mbnone">290</td>
+                                    </tr>
+
+
+
+
+
+
+
+
+
+                                </tbody>
+                            </table>
+
+                            <!-- paging(s) -->
+                            <div class="page_wrap">
+                                <a href="#none" class="pagecontrol" title="처음 페이지" onclick="fn_egov_link_page(1); return false;"><span class="isico isi_bbsfirst">처음 페이지로 이동</span></a><a href="#none" class="pagecontrol left" title="이전 페이지" onclick="fn_egov_link_page(1); return false;"><span class="isico isi_bbsprev">이전 페이지로 이동</span></a><a href="#none" onclick="fn_egov_link_page(1); return false;" title="1 페이지로 이동"><span>1</span></a><a href="#none" onclick="fn_egov_link_page(2); return false;" title="2 페이지로 이동"><span>2</span></a><a href="#none" onclick="fn_egov_link_page(3); return false;" title="3 페이지로 이동"><span>3</span></a><a href="#none" class="current" title="현재 페이지"><span>4</span></a><a href="#none" onclick="fn_egov_link_page(5); return false;" title="5 페이지로 이동"><span>5</span></a><a href="#none" class="pagecontrol right" title="다음 페이지" onclick="fn_egov_link_page(6); return false;"><span class="isico isi_bbsnext">다음 페이지로 이동</span></a><a href="#none" class="pagecontrol" title="마지막 페이지" onclick="fn_egov_link_page(243); return false;"><span class="isico isi_bbslast">마지막 페이지로 이동</span></a>
+
+                            </div>
+                            <!--// paging(e) -->
+                        </section>
+                    </div>
+        <!-- 공공누리 알림(s) -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <!-- 공공누리 알림(e) -->
+
+<script type="text/javascript">
+var f = document.forms['frm'];
+
+
+//보기 페이지 이동
+function goView(key) {
+    f.nttSn.value = key;
+    f.action = "/sda/brd/view.do";
+    f.method = 'get';
+    f.submit();
+}
+
+
+function fn_search() {
+    var f = document.forms['frm'];
+    if (isEmpty(f.sw) && !isEmpty(f.sc)) {
+        alert('검색어를 입력해주세요');
+        f.sw.focus();
+        return false;
+    }
+    f.pageIndex.value = 1;
+    f.action = "/sda/brd/list.do?key=2009074409621";
+    f.method = 'get';
+    f.submit();
+}
+
+/*
+ * pagination 페이지 링크 function
+ */
+function fn_egov_link_page(pageNo){
+
+    var f = document.forms['frm'];
+        f.pageIndex.value = pageNo;
+        f.nttSn.value = "";
+        f.sw.value = "";
+        f.action = "/sda/brd/list.do?key=2009074409621";
+        f.method = 'get';
+        f.submit();
+
+}
+
+$(document).ready(function() {
+
+});
+</script>
+
+            </div>
+        </main>
+        <!--// contents Area(e) -->
+
+
+
+        <!-- footer Area(s) -->
+
+        <div class="link_site" id="footer_new">
+        <div class="link_size">
+            <div class="swiper link_swiperbox">
+                <ul class="swiper-wrapper link_swiper">
+                    <li class="swiper-slide link_item">
+                            <a href="https://www.foodpolis.kr" target="_blank" title="푸드폴리스 새 창 열림">
+                                <img src="/resources/resources_new/img/link_img_01.jpg" alt="푸드폴리스" />
+                            </a>
+                        </li>
+                        <li class="swiper-slide link_item">
+                            <a href="http://www.gimje.go.kr" target="_blank" title="김제시 새 창 열림">
+                                <img src="/resources/resources_new/img/link_img_02.jpg" alt="김제시" />
+                            </a>
+                        </li>
+                        <li class="swiper-slide link_item">
+                            <a href="http://www.buan.go.kr" target="_blank" title="부안군 새 창 열림">
+                                <img src="/resources/resources_new/img/link_img_03.jpg" alt="부안군" />
+                            </a>
+                        </li>
+                        <li class="swiper-slide link_item">
+                            <a href="http://www.gunsan.go.kr" target="_blank" title="군산 새 창 열림">
+                                <img src="/resources/resources_new/img/link_img_04.jpg" alt="군산" />
+                            </a>
+                        </li>
+                        <li class="swiper-slide link_item">
+                            <a href="http://www.jeonbuk.go.kr" target="_blank" title="전북특별자치도 새 창 열림">
+                                <img src="/resources/resources_new/img/link_img_05.jpg" alt="전북특별자치도" />
+                            </a>
+                        </li>
+                        <li class="swiper-slide link_item">
+                            <a href="https://www.gov.kr" target="_blank" title="정부24 새 창 열림">
+                                <img src="/resources/resources_new/img/link_img_06.jpg" alt="정부24" />
+                            </a>
+                        </li>
+                        <li class="swiper-slide link_item">
+                            <a href="http://www.molit.go.kr" target="_blank" title="국토교통부 새 창 열림">
+                                <img src="/resources/resources_new/img/link_img_07.jpg" alt="국토교통부" />
+                            </a>
+                        </li>
+                        <li class="swiper-slide link_item">
+                            <a href="http://www.mafra.go.kr" target="_blank" title="농림축산식품부 새 창 열림">
+                                <img src="/resources/resources_new/img/link_img_08.jpg" alt="농림축산식품부" />
+                            </a>
+                        </li>
+                        <li class="swiper-slide link_item">
+                            <a href="https://www.foresttrip.go.kr/indvz/main.do?hmpgId=0301" target="_blank" title="국립신시도자연휴양림 새 창 열림">
+                                <img src="/resources/resources_new/img/link_img_09.jpg" alt="국립신시도자연휴양림" />
+                            </a>
+                        </li>
+                        <li class="swiper-slide link_item">
+                            <a href="https://sdco.or.kr/portal/kor/main/main.do" target="_blank" title="새만금개발공사 새 창 열림">
+                                <img src="/resources/resources_new/img/link_img_10.jpg" alt="새만금개발공사" />
+                            </a>
+                        </li>
+                        <li class="swiper-slide link_item">
+                            <a href="https://www.ekr.or.kr/homepage/main.krc" target="_blank" title="한국농어촌공사 새 창 열림">
+                                <img src="/resources/resources_new/img/link_img_11.jpg" alt="한국농어촌공사" />
+                            </a>
+                        </li>
+                        <li class="swiper-slide link_item">
+                            <a href="https://ep.clean.go.kr" target="_blank" title="공공기관청렴포털 새 창 열림">
+                                <img src="/resources/resources_new/img/link_img_12.jpg" alt="공공기관청렴포털" />
+                            </a>
+                        </li>
+                        <li class="swiper-slide link_item">
+                            <a href="https://www.eariul.go.kr/smgeco" target="_blank" title="새만금환경생태단지 새 창 열림">
+                                <img src="/resources/resources_new/img/link_img_13.png" alt="새만금환경생태단지" />
+                            </a>
+                        </li>
+                        <li class="swiper-slide link_item">
+                            <a href="/sda/content.do?key=2308220006348" target="_blank" title="원스톱지원센터">
+                                <img src="/resources/resources_new/img/link_img_14.png" alt="원스톱지원센터" />
+                            </a>
+                        </li>
+                         <li class="swiper-slide link_item">
+                            <a href="https://virtualsmg.go.kr/main" target="_blank" title="Virtual 새만금 새 창 열림">
+                                <img src="/resources/resources_new/img/link_img_15.png" alt="Virtual 새만금" />
+                            </a>
+                        </li>
+                         <li class="swiper-slide link_item">
+                            <a href="https://www.nsrm.or.kr" target="_blank" title="국립새만금간척박물관 새 창 열림">
+                                <img src="/resources/resources_new/img/link_img_16.png" alt="국립새만금간척박물관" />
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                <ul class="link_arrowsbox">
+                    <li id="link_prev" class="link_prev">
+<!--                        <button type="button" title="뒤로 버튼" tabindex="-1"></button> -->
+                    </li>
+                    <li>
+                        <button class="link_pause" type="button" title="일시정지 버튼"></button>
+                    </li>
+                    <li id="link_next" class="link_next">
+<!--                        <button type="button" title="다음 버튼" tabindex="-1"></button> -->
+                    </li>
+                </ul>
+            </div>
+        </div>
+  <!-- FOOTER-->
+   <footer id="new_ft" class="ft_wrap">
+        <div class="ft_area">
+            <div class="ft_con">
+                <div class="ft_size">
+                    <div class="lt_txt">
+                        <div class="ft_logo"><a href="/sda/main.do" title="새만금개발청 로고 클릭">새만금개발청</a></div>
+                        <div class="ft_cont">
+                            <ul class="ft_stat menu_bar">
+                                <li><a href="/sda/content.do?key=2309103109763" title="누리집 이용안내">누리집 이용안내</a></li>
+                                <li class="color_o"><a href="/sda/stplat/privacy/info.do?key=2009074837318" title="개인정보처리방침">개인정보처리방침</a></li>
+                                <li><a href="/sda/stplat/copy/info.do?key=2009074838083" title="저작권보호정책">저작권보호정책</a></li>
+                                <li><a href="/sda/content.do?key=2009074406087" title="찾아오시는 길">찾아오시는 길</a></li>
+                                <li><a href="/sda/content.do?key=2309103115528" title="문서보기프로그램">문서보기프로그램</a></li>
+                                <!--  <li class="menu_button"><a href="#" title="누리집 지도">누리집 지도</a></li> -->
+                                <li><a href="/sda/content.do?key=2309103123065" title="누리집 개선의견">누리집 개선의견</a></li>
+                                <li><a href="https://www.gov.kr/portal/orgInfo?Mcode=11180" target="_blank" title="정부ㆍ지자체 조직도 새창 열림">정부ㆍ지자체 조직도</a></li>
+                            </ul>
+                            <p style="color: #666666">
+                                대표전화 : 063)733-1000 (유료 / 월∼금 09:00~18:00, 공휴일 제외) / 당직실 : 063)733-1299, 안내실 : 063)733-1007(휴일 및 야간)<br/>
+                                (54004) 전북특별자치도 군산시 새만금북로 466 새만금개발청
+                            </p>
+                            <br/>
+                            <p style="color: #666666">COPYRIGHT © 새만금개발청. ALL RIGHTS RESERVED.</p>
+                        </div>
+                    </div>
+                    <div class="gt_txt">
+                        <ul class="ft_sns">
+                            <li class="blog_icon">
+                                <a href="https://blog.naver.com/smgcstory" target="_blank" title="블로그 새 창 열림">
+                                    <span class="hiddentag">블로그</span>
+                                </a>
+                            </li>
+                            <li class="youtube_icon">
+                                <a href="https://www.youtube.com/user/kasdi0912" target="_blank" title="유튜브 새 창 열림">
+                                    <span class="hiddentag">유튜브</span>
+                                </a>
+                            </li>
+                            <li class="facebook_icon">
+                                <a href="https://www.facebook.com/SDIA2013" target="_blank" title="페이스북 새 창 열림">
+                                    <span class="hiddentag">페이스북</span>
+                                </a>
+                            </li>
+                            <li class="insta_icon">
+                                <a href="https://www.instagram.com/smgcstory/" target="_blank" title="인스타 새 창 열림">
+                                    <span class="hiddentag">인스타</span>
+                                </a>
+                            </li>
+                            <li class="twitter_icon">
+                                <a href="https://twitter.com/kasdi0912" target="_blank" title="트위터 새 창 열림">
+                                    <span class="hiddentag">트위터</span>
+                                </a>
+                            </li>
+                            <li class="news_icon">
+                                <a href="https://docs.google.com/forms/d/e/1FAIpQLSfgeKTuUAmLU7jlgw-uaV0XnEz5A7rFzWHtkKIFgWKE3LE_Ng/viewform?usp=send_form" target="_blank" title="뉴스레터 구독 새 창 열림">
+                                    <span class="hiddentag">뉴스레터 구독</span>
+                                </a>
+                            </li>
+                        </ul>
+                        <div class="flag_box">
+                            <div class="flag_ob flag_01">
+                                <a href="https://www.mois.go.kr/frt/sub/popup/p_taegugki_banner/screen.do" target="_blank" title="국가상징알아보기 새 창 열림">
+                                    <span></span>국가상징<br/>알아보기
+                                </a>
+                            </div>
+                            <div class="flag_ob flag_02">
+                                <a href="https://www.wa.or.kr/board/list.asp?search=total&SearchString=%BB%F5%B8%B8%B1%DD%B0%B3%B9%DF%C3%BB&BoardID=0006" target="_blank" title="한국웹접근성평가센터 인증현황 바로가기 새 창 열림">
+                                     <img class="wa" src="/resources/resources_new/img/flag_02.png" alt="(사)한국장애인단체총연합회 한국정보접근성인증평가원 웹 접근성 우수사이트 인증마크(WA인증마크)" width="80" height="57"/>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!--FOOTER END-->
+        <!--// footer Area(e) -->
+
+        <!-- 퀵메뉴, 상단바로가기 버튼 영역(s)
+        <div class="quickmenu" id="quickMenu">
+            <a href="/sda/brd/list.do?key=2009075579016">공지<br>사항</a>
+            <a href="/sda/sub/invest/invest_apply.do?key=2009147406518">투자<br>상담</a>
+            <a href="/sda/org/membr.do?key=2009074399796&deptCode=sdadept9999">직원<br>검색</a>
+            <a href="/sda/content.do?key=2009074587721">정보<br>공개</a>
+            <button type="button" id="btnTop" title="상단으로">
+                <span class="isico isi_arrow"></span>
+                TOP
+            </button>
+        </div>-->
+<!--        // 퀵메뉴, 상단바로가기 버튼 영역(e) -->
+
+<!--        popup 공유(s) -->
+        <section class="popwrap poptype1 poposition1" id="popShare">
+            <h3 class="blind">공유하기</h3>
+            <div class="popcontents">
+                <ul class="snshare">
+                    <li>
+                        <div id="btnFbook" title="페이스북 새창열림" tabindex="0">
+                            <span class="isico isi_sns1"></span>
+                            <p>페이스북</p>
+                        </div>
+                    </li>
+                    <li>
+                        <div id="btnTwitr" title="트위터 새창열림" tabindex="0">
+                            <span class="isico isi_sns2"></span>
+                            <p>트위터</p>
+                        </div>
+                    </li>
+                    <li>
+                        <div id="btnNaver" title="네이버 새창열림" tabindex="0">
+                            <span class="isico isi_sns3"></span>
+                            <p>네이버</p>
+                        </div>
+                    </li>
+                    <li>
+                        <div id="btnKakao" title="카카오 새창열림" tabindex="0">
+                            <span class="isico isi_sns4"></span>
+                            <p>카카오</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+            <button type="button" class="popclose popShare_close"><span>팝업 닫기</span></button>
+        </section>
+        <!--// popup 공유(e) -->
+    </div>
+
+    <!-- script -->
+    <script type="text/javascript">
+        setCurrentGnbMenu(
+            "2009074409621", "2009074297562",
+            "2009074297562", "2"
+        );
+    </script>
+    <!--<script>
+        const tabList = document.querySelectorAll('.info_conts_wrap .info_menu li');
+        for(var i = 0; i < tabList.length; i++){
+          tabList[i].querySelector('.btn').addEventListener('click', function(e){
+            e.preventDefault();
+            for(var j = 0; j < tabList.length; j++){
+              tabList[j].classList.remove('info_menu_active');
+            }
+            this.parentNode.classList.add('info_menu_active');
+          });
+        }
+    </script>-->
+
+</body>
+</html>

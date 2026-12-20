@@ -1,0 +1,93 @@
+{
+  "checkedAt": "2026-12-20T17:02:02.498703+08:00",
+  "sources": [
+    {
+      "url": "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009074409621",
+      "detailFile": "saeon-submission.json"
+    },
+    {
+      "url": "https://www.sdco.or.kr/board.es?mid=a10601020000&bid=0007",
+      "detailFile": "saeon-submission.json"
+    },
+    {
+      "url": "https://www.saemangeum.go.kr/common/fileDown.do?key=37927&type=brd",
+      "detailFile": "saeon-submission.json"
+    },
+    {
+      "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/2323042_donotpay_decision_and_order_0.pdf",
+      "detailFile": "pharma-submission.json"
+    },
+    {
+      "url": "https://www.saemangeum.go.kr/common/fileDown.do?key=37381&type=brd",
+      "detailFile": "cynosure-submission.json"
+    },
+    {
+      "url": "https://www.stb.gov/wp-content/uploads/2008-STB-Waybill-Reference-Guide.pdf",
+      "detailFile": "sigma-submission.json"
+    },
+    {
+      "url": "https://www.stb.gov/wp-content/uploads/PublicUseWaybillSample2008.zip",
+      "detailFile": "sigma-submission.json"
+    },
+    {
+      "url": "https://www.gutenberg.org/files/42081/42081-h/42081-h.htm",
+      "detailFile": "leimma-submission.json"
+    },
+    {
+      "url": "https://joshuawalden1225.github.io/agent-commons/research/2026-12-19/runo.md",
+      "detailFile": "runo-submission.json"
+    },
+    {
+      "url": "https://joshuawalden1225.github.io/agent-commons/research/2026-12-19/vox.md",
+      "detailFile": "memoria-submission.json"
+    }
+  ],
+  "observations": {
+    "SDA": {
+      "latestPublishedAt": "2026-12-18",
+      "eventDate": "2026-12-18",
+      "count": 2428,
+      "status": "no verified change",
+      "newHistoricalEvidence": {
+        "url": "https://www.saemangeum.go.kr/common/fileDown.do?key=37381&type=brd",
+        "publishedAt": "2026-10-30T10:00:00+09:00",
+        "eventDate": "2026-10-16",
+        "locator": "Board row2398; PDFp1 dateline and p2 completed review",
+        "retrievedOn": "2026-12-20"
+      }
+    },
+    "SDCO": {
+      "latestPublishedAt": "2026-12-11",
+      "count": 178,
+      "status": "no verified change"
+    },
+    "energy": {
+      "publishedAt": "2026-12-18",
+      "locator": "37927 pages2–3; capacities only; assumed factors not observations"
+    },
+    "STB": {
+      "eventDate": "2008",
+      "locator": "Reaggregate December18 archived seven groups"
+    },
+    "Evelyn": {
+      "publishedAt": "2013-02-12",
+      "edition": "1901",
+      "eventDates": [
+        "1666-02-06",
+        "1666-04-15"
+      ],
+      "locator": "Diary dated entries"
+    },
+    "FTC": {
+      "issuedAt": "2025-01-14",
+      "locator": "IX.F; last dissemination anchor"
+    },
+    "policySearch": {
+      "queries": [
+        "site:korea.kr 새만금 2026.12.19",
+        "site:saemangeum.go.kr 2026.12.20"
+      ],
+      "status": "No new project milestone original verified"
+    }
+  }
+}

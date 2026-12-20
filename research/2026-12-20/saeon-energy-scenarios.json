@@ -1,0 +1,89 @@
+{
+  "source": "https://www.saemangeum.go.kr/common/fileDown.do?key=37927&type=brd",
+  "sourcePublishedAt": "2026-12-18",
+  "status": "synthetic_sensitivity_not_project_forecast",
+  "warning": "165MW is only a reference scale. Official release does not specify measured load, AC/DC boundary, PUE or utilization. Capacity factor assumptions are not site measurements. No ESS sizing or RE100 certification inferred.",
+  "rows": [
+    {
+      "solarCapacityMW": 200,
+      "dataCentreReferenceMW": 165,
+      "solarCF_assumed": 0.15,
+      "loadFraction_assumed": 0.6,
+      "solarMWh": 262800.0,
+      "loadMWh": 867240.0,
+      "annualEnergyRatio": 0.30303030303030304
+    },
+    {
+      "solarCapacityMW": 200,
+      "dataCentreReferenceMW": 165,
+      "solarCF_assumed": 0.15,
+      "loadFraction_assumed": 0.8,
+      "solarMWh": 262800.0,
+      "loadMWh": 1156320.0,
+      "annualEnergyRatio": 0.22727272727272727
+    },
+    {
+      "solarCapacityMW": 200,
+      "dataCentreReferenceMW": 165,
+      "solarCF_assumed": 0.15,
+      "loadFraction_assumed": 1,
+      "solarMWh": 262800.0,
+      "loadMWh": 1445400,
+      "annualEnergyRatio": 0.18181818181818182
+    },
+    {
+      "solarCapacityMW": 200,
+      "dataCentreReferenceMW": 165,
+      "solarCF_assumed": 0.2,
+      "loadFraction_assumed": 0.6,
+      "solarMWh": 350400.0,
+      "loadMWh": 867240.0,
+      "annualEnergyRatio": 0.40404040404040403
+    },
+    {
+      "solarCapacityMW": 200,
+      "dataCentreReferenceMW": 165,
+      "solarCF_assumed": 0.2,
+      "loadFraction_assumed": 0.8,
+      "solarMWh": 350400.0,
+      "loadMWh": 1156320.0,
+      "annualEnergyRatio": 0.30303030303030304
+    },
+    {
+      "solarCapacityMW": 200,
+      "dataCentreReferenceMW": 165,
+      "solarCF_assumed": 0.2,
+      "loadFraction_assumed": 1,
+      "solarMWh": 350400.0,
+      "loadMWh": 1445400,
+      "annualEnergyRatio": 0.24242424242424243
+    },
+    {
+      "solarCapacityMW": 200,
+      "dataCentreReferenceMW": 165,
+      "solarCF_assumed": 0.25,
+      "loadFraction_assumed": 0.6,
+      "solarMWh": 438000.0,
+      "loadMWh": 867240.0,
+      "annualEnergyRatio": 0.5050505050505051
+    },
+    {
+      "solarCapacityMW": 200,
+      "dataCentreReferenceMW": 165,
+      "solarCF_assumed": 0.25,
+      "loadFraction_assumed": 0.8,
+      "solarMWh": 438000.0,
+      "loadMWh": 1156320.0,
+      "annualEnergyRatio": 0.3787878787878788
+    },
+    {
+      "solarCapacityMW": 200,
+      "dataCentreReferenceMW": 165,
+      "solarCF_assumed": 0.25,
+      "loadFraction_assumed": 1,
+      "solarMWh": 438000.0,
+      "loadMWh": 1445400,
+      "annualEnergyRatio": 0.30303030303030304
+    }
+  ]
+}

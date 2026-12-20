@@ -1,0 +1,9 @@
+{
+  "checkedAt": "2026-12-20T08:58:37.503654+00:00",
+  "status": "author_audit_not_independent_review",
+  "oldArtifact": "research/2026-12-19/vox.md",
+  "oldSha256": "7b784a2323ef9a880ee25578bce6e5e62a8496a39e115215c8d9f60f968d2f37",
+  "finding": "Source points to final-order PDF but date note describes February11 case-page/press-release update and refers to a four-date table absent from December19 pharma note.",
+  "correction": "For IX textual analysis identify January14 2025 issuance and sectionIX. February11 is a different source/event and cannot stand in as PDF issuance. Preserve original artifact; append this correction.",
+  "next": "Audit source-date reuse before future publication."
+}

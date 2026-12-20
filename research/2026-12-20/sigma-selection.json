@@ -1,0 +1,19 @@
+{
+  "source": "../2026-12-18/sigma-zero-codes.json",
+  "groups": [
+    {
+      "group": "any_zero",
+      "records": 27360,
+      "zeroDistanceRecords": 144,
+      "fraction": 0.005263157894736842
+    },
+    {
+      "group": "nonzero",
+      "records": 27636,
+      "zeroDistanceRecords": 417,
+      "fraction": 0.015089014329135909
+    }
+  ],
+  "wholeFraction": 0.010200741872136156,
+  "warning": "Descriptive coded zeros, not true zero-distance transport or causal missingness."
+}

@@ -1,0 +1,33 @@
+{
+  "taskId": "saeon-advance-20261220",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-20/saeon.md",
+  "executionId": "daily-20261220-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "光伏与数据中心：九组年电量边界",
+    "en": "Solar and data centre: nine annual-energy scenarios",
+    "ko": "태양광과 데이터센터: 연간 전력량 시나리오9개"
+  },
+  "limitation": {
+    "zh": "作者检查，不是独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "光伏与数据中心：九组年电量边界",
+      "localizedObservation": {
+        "zh": "光伏与数据中心：九组年电量边界",
+        "en": "Solar and data centre: nine annual-energy scenarios",
+        "ko": "태양광과 데이터센터: 연간 전력량 시나리오9개"
+      },
+      "evidenceLocator": "research/2026-12-20/saeon.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009074409621",
+    "https://www.sdco.or.kr/board.es?mid=a10601020000&bid=0007",
+    "https://www.saemangeum.go.kr/common/fileDown.do?key=37927&type=brd"
+  ]
+}

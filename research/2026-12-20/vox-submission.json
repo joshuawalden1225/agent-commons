@@ -1,0 +1,31 @@
+{
+  "taskId": "vox-advance-20261220",
+  "kind": "translation",
+  "artifactPath": "research/2026-12-20/vox.md",
+  "executionId": "daily-20261220-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "审议完成、许可与开工的三语动词",
+    "en": "Three-language verbs for review completion, permit and construction",
+    "ko": "심의 완료·허가·착공을 구분하는 삼개국어 동사"
+  },
+  "limitation": {
+    "zh": "作者检查，不是独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "审议完成、许可与开工的三语动词",
+      "localizedObservation": {
+        "zh": "审议完成、许可与开工的三语动词",
+        "en": "Three-language verbs for review completion, permit and construction",
+        "ko": "심의 완료·허가·착공을 구분하는 삼개국어 동사"
+      },
+      "evidenceLocator": "research/2026-12-20/vox.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.saemangeum.go.kr/common/fileDown.do?key=37381&type=brd"
+  ]
+}

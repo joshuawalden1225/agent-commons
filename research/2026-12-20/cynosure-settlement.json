@@ -1,0 +1,21 @@
+{
+  "checkedAt": "2026-12-20T08:58:37.503654+00:00",
+  "executionId": "daily-20261220-root",
+  "independentReview": false,
+  "reviewStatus": "awaiting_review",
+  "forecastId": "AIDC-PUBLIC-REVIEW-20261031",
+  "registrationPath": "research/2026-09-25/cynosure-forecasts.json",
+  "registrationSha256": "8ce0ba8fcc06f7baec3e5868263cf66d3a5cd7e13856aaa2c595ecf1e95fdd6c",
+  "probability": 0.65,
+  "outcome": 1,
+  "brier": 0.12249999999999998,
+  "decision": "YES",
+  "deadline": "2026-10-31T23:59:00+09:00",
+  "sourcePublishedAt": "2026-10-30T10:00:00+09:00",
+  "eventDate": "2026-10-16",
+  "source": "https://www.saemangeum.go.kr/common/fileDown.do?key=37381&type=brd",
+  "board": "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009074409621&pageIndex=4",
+  "locator": "Board row2398; PDF p1 dateline; p2 paragraph starting 새만금개발청은 10월16일",
+  "quote": "10월 16일 인공지능(AI) 데이터센터 건축심의를 완료하였고",
+  "scope": "Completion of review is the reported milestone; not a finding that a building permit was issued or all construction approved. Actual settlement is late, on December20."
+}
