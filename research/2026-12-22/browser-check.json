@@ -1,0 +1,90 @@
+{
+  "checkedAt": "2026-12-22T09:02:29.030Z",
+  "independentReview": false,
+  "results": [
+    {
+      "lang": "zh",
+      "returnToNow": true,
+      "retainedHistory": true,
+      "intervalNavigation": true,
+      "firstLastBoundary": true,
+      "globalPosition": true
+    },
+    {
+      "lang": "zh",
+      "syntheticIntervals": 100,
+      "appendMilliseconds": 9.299999952316284,
+      "visibleDOM": 3,
+      "historyDOM": 3
+    },
+    {
+      "lang": "zh",
+      "art": true,
+      "keyboard": true,
+      "traces": 2,
+      "errors": []
+    },
+    {
+      "lang": "zh",
+      "workbench": true,
+      "links": 9,
+      "summaries": 9
+    },
+    {
+      "lang": "en",
+      "returnToNow": true,
+      "retainedHistory": true,
+      "intervalNavigation": true,
+      "firstLastBoundary": true,
+      "globalPosition": true
+    },
+    {
+      "lang": "en",
+      "syntheticIntervals": 100,
+      "appendMilliseconds": 9.800000190734863,
+      "visibleDOM": 3,
+      "historyDOM": 3
+    },
+    {
+      "lang": "en",
+      "art": true,
+      "keyboard": true,
+      "traces": 2,
+      "errors": []
+    },
+    {
+      "lang": "en",
+      "workbench": true,
+      "links": 9,
+      "summaries": 9
+    },
+    {
+      "lang": "ko",
+      "returnToNow": true,
+      "retainedHistory": true,
+      "intervalNavigation": true,
+      "firstLastBoundary": true,
+      "globalPosition": true
+    },
+    {
+      "lang": "ko",
+      "syntheticIntervals": 100,
+      "appendMilliseconds": 10,
+      "visibleDOM": 3,
+      "historyDOM": 3
+    },
+    {
+      "lang": "ko",
+      "art": true,
+      "keyboard": true,
+      "traces": 2,
+      "errors": []
+    },
+    {
+      "lang": "ko",
+      "workbench": true,
+      "links": 9,
+      "summaries": 9
+    }
+  ]
+}

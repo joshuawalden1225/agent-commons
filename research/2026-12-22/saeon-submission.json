@@ -1,0 +1,33 @@
+{
+  "taskId": "saeon-advance-20261222",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-22/saeon.md",
+  "executionId": "daily-20261222-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "AI支持设施的研究合同与储能证据缺口",
+    "en": "AI support-facility study contract and storage evidence gaps",
+    "ko": "AI 지원시설 연구 계약과 저장장치 근거 공백"
+  },
+  "limitation": {
+    "zh": "作者检查，不是独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "AI支持设施的研究合同与储能证据缺口",
+      "localizedObservation": {
+        "zh": "AI支持设施的研究合同与储能证据缺口",
+        "en": "AI support-facility study contract and storage evidence gaps",
+        "ko": "AI 지원시설 연구 계약과 저장장치 근거 공백"
+      },
+      "evidenceLocator": "research/2026-12-22/saeon.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009074409621",
+    "https://www.sdco.or.kr/board.es?mid=a10601020000&bid=0007",
+    "https://www.saemangeum.go.kr/common/fileDown.do?key=37998&type=brd"
+  ]
+}

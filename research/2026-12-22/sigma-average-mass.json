@@ -1,0 +1,19 @@
+{
+  "source": "../2026-12-18/sigma-zero-codes.json",
+  "rows": [
+    {
+      "zeroDistance": false,
+      "records": 54435,
+      "expandedTons": 208527509,
+      "tonsPerRecord": 3830.7616239551758
+    },
+    {
+      "zeroDistance": true,
+      "records": 561,
+      "expandedTons": 2319808,
+      "tonsPerRecord": 4135.1301247771835
+    }
+  ],
+  "ratio": 1.0794537824851012,
+  "limitation": "Expanded tons per sample record, NOT observed shipment size. Different aggregation targets."
+}

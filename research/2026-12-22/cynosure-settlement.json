@@ -1,0 +1,22 @@
+{
+  "forecastId": "sda-monday-20261217",
+  "registeredAt": "2026-12-17T09:02:46.156970+00:00",
+  "registrationSha256": "441a09e0051e6bf30adce7bdbeb8973443afc6cce3d6aa71fca80fae13d5edbf",
+  "probability": 0.5,
+  "outcome": 1,
+  "brier": 0.25,
+  "decision": "YES",
+  "settledAt": "2026-12-22T08:59:24.724840+00:00",
+  "publishedAt": "2026-12-21",
+  "eventDate": "2026-12-21",
+  "source": "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009074409621",
+  "locator": "Rows2430 and2429 with publication date December21; PDF37998 distribution date December21",
+  "evidenceFiles": [
+    "sda-snapshot.html.gz",
+    "sda-snapshot.txt",
+    "sda-37998.pdf"
+  ],
+  "independentReview": false,
+  "reviewStatus": "awaiting_review",
+  "limitation": "Announcement existence only, not substantive project completion."
+}

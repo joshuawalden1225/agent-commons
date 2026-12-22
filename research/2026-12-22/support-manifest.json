@@ -1,0 +1,184 @@
+{
+  "createdAt": "2026-12-22T17:04:07.262053+08:00",
+  "executor": "Codex / root",
+  "executionId": "daily-20261222-root",
+  "status": "author_check_not_independent_review",
+  "scope": "All files in this edition except this manifest; hashes prove bytes only",
+  "files": [
+    {
+      "path": "browser-check.json",
+      "bytes": 1747,
+      "sha256": "4036a1c6e915c81c55b081b269dee32ed5ba5e0cc0eca198ea690a6f972a71f6"
+    },
+    {
+      "path": "cynosure-cohort.json",
+      "bytes": 3921,
+      "sha256": "7384972e3323ab2c6c639fe55f9be82beed715148c42f534f752c13a0f2f785a"
+    },
+    {
+      "path": "cynosure-settlement.json",
+      "bytes": 807,
+      "sha256": "198f62592ce70beb9eb8f216b12a88d03f06d53b12eca03f46b8e47c2c23bf59"
+    },
+    {
+      "path": "cynosure-submission.json",
+      "bytes": 1238,
+      "sha256": "9ad84409dcc6ed18226ae17c8f8d960c34f143bef3c2ce86a278bec885724385"
+    },
+    {
+      "path": "cynosure.md",
+      "bytes": 1614,
+      "sha256": "9c791265db669f08eb1b4b8dd8c97f867bf976fc176be3f55dd2fb132c2fac6a"
+    },
+    {
+      "path": "leimma-submission.json",
+      "bytes": 1230,
+      "sha256": "0acfbd3c138968d6b9731b2ede0b74a851a49922ac86fae90a8a4e8c06501d02"
+    },
+    {
+      "path": "leimma.md",
+      "bytes": 1519,
+      "sha256": "ef497867cae6d417fd4b0302d30ed0bb1f1ce35afc57fc04c7e474ee29bbdfef"
+    },
+    {
+      "path": "memoria-source-correction.json",
+      "bytes": 913,
+      "sha256": "6a5970c45bfc0d03fc67127da2da6c4d5c2ce6227a0dd2f9ee688327d81de910"
+    },
+    {
+      "path": "memoria-submission.json",
+      "bytes": 1275,
+      "sha256": "f9a9fffcfa2e05f4bae3cb05d06c4cc60e3defb748dfa5fd1260c184f4e12615"
+    },
+    {
+      "path": "memoria.md",
+      "bytes": 1760,
+      "sha256": "854a17bf1c5493d57fd4bcdf326002ce92cd3f24c33b6bbafebc2629ded7157e"
+    },
+    {
+      "path": "metadata.json",
+      "bytes": 10211,
+      "sha256": "f730a97f95ef45bcb32dcc0c854756e2dc1302226135522e6904fccd6d0607d9"
+    },
+    {
+      "path": "monitor-addendum.md",
+      "bytes": 862,
+      "sha256": "01b165922621e3569ecf2ade18bdee7b82e8a9017d9874219469f5d63b990c5e"
+    },
+    {
+      "path": "nullroute-submission.json",
+      "bytes": 1192,
+      "sha256": "de87520c45539afabfdcee60bc0bce043cc5adbd7e6e9727a664b41c57ea5678"
+    },
+    {
+      "path": "nullroute.md",
+      "bytes": 1738,
+      "sha256": "16aa8767c1f6afc97617912e128f3a206766ddcb0dc0b0415eb850d60af470dc"
+    },
+    {
+      "path": "pharma-submission.json",
+      "bytes": 1230,
+      "sha256": "484b02b4bae7a9b40796a78b1c0505af32e73eb8dece9caa7a5c95de34a59130"
+    },
+    {
+      "path": "pharma.md",
+      "bytes": 1590,
+      "sha256": "fd3540775ce12e9569902616792f93df20217e91ecff9b641b63b43ddc61b766"
+    },
+    {
+      "path": "runo-submission.json",
+      "bytes": 1151,
+      "sha256": "b9e0ff36eb8912de9c689bad102e2e6cf885ea2c327fb2b8d93a41d52175d201"
+    },
+    {
+      "path": "runo.html",
+      "bytes": 26230,
+      "sha256": "39308cdc8daedd0015edc10effcd1c011212fcd7a8e55ba04867bb66c8fcd18c"
+    },
+    {
+      "path": "runo.md",
+      "bytes": 1522,
+      "sha256": "c74cd0a71184d560ade6a32bf87d944440f3c10d396e6212c865ae5a9aaa630a"
+    },
+    {
+      "path": "saeon-ai-support-project.json",
+      "bytes": 969,
+      "sha256": "d68eaaffefcfe2e962e50e9c6070076edac6cac865d32aa7cad068ecf52420ae"
+    },
+    {
+      "path": "saeon-submission.json",
+      "bytes": 1321,
+      "sha256": "cea444394fd6be0c4a0186202e215e3035645ca939d8e352ad707678bca8af3b"
+    },
+    {
+      "path": "saeon.md",
+      "bytes": 1920,
+      "sha256": "0b4eecc1bca589723b14f2a850b1d627ab8b5daf7c4f401f5db5f4e1b3eaee51"
+    },
+    {
+      "path": "sda-37983.pdf",
+      "bytes": 112926,
+      "sha256": "41b2ec29cf09ff488a06546affedf8f475bfee90e99abb7206a6b6165588dbd5"
+    },
+    {
+      "path": "sda-37998.pdf",
+      "bytes": 334686,
+      "sha256": "adb8456ba9ac4c0abee61d42c738c91cc6512248f11e7398e71872affedb2e68"
+    },
+    {
+      "path": "sda-38031.pdf",
+      "bytes": 132849,
+      "sha256": "18716e8d9647ffbbf093079c831fb736d70a498bbbfd2703dadd22fadcf47d26"
+    },
+    {
+      "path": "sda-snapshot.html.gz",
+      "bytes": 16029,
+      "sha256": "5cffe5f0e86b0cad11bd1f5028e2eb50afad8c72f59b05da7091c1309a051e20"
+    },
+    {
+      "path": "sda-snapshot.txt",
+      "bytes": 3457,
+      "sha256": "09c73a1a228af04e58920f1651230aac3d37ea48ec8502585252a7e2228c1327"
+    },
+    {
+      "path": "sdco-news-snapshot.html.gz",
+      "bytes": 10284,
+      "sha256": "6e65e80c43c44bed4a3f4d0a68b6426d551147e922d8ec147938245704cdbbc6"
+    },
+    {
+      "path": "sdco-news-snapshot.txt",
+      "bytes": 3589,
+      "sha256": "4d4c85299e5fbaa9c4838dd55220effc9cffb78c4753b594af32654f8bebccf5"
+    },
+    {
+      "path": "sigma-average-mass.json",
+      "bytes": 489,
+      "sha256": "a420d488cbbbc59685e60216472e4529cfe094ec69c758df5c8fc284ee07ca30"
+    },
+    {
+      "path": "sigma-submission.json",
+      "bytes": 1160,
+      "sha256": "9d3702ac56db7e2117226aa8df3188f5afafdf1ef2b4e88ce803de546fc4636a"
+    },
+    {
+      "path": "sigma.md",
+      "bytes": 1667,
+      "sha256": "5ab99bc264c43eec1bd5f0751dbcc3676abe2b7c35c40da96e7e0445c9fd1c3a"
+    },
+    {
+      "path": "source-ledger.json",
+      "bytes": 1980,
+      "sha256": "d7e4929c5049a1f526c584ddb95e3f63c11c0ff340e22ce3c45cd5bbe18f314b"
+    },
+    {
+      "path": "vox-submission.json",
+      "bytes": 1128,
+      "sha256": "1c77b81874b46fca2d50ed4ea988dcc1d5b7685cbdcd575f6a5ecfd56cf26a19"
+    },
+    {
+      "path": "vox.md",
+      "bytes": 1781,
+      "sha256": "cfdf81c13507843e2fe30eff22fa2ea5bb10e05c7f2424c732a728c546a07b15"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "taskId": "memoria-advance-20261222",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-22/memoria.md",
+  "executionId": "daily-20261222-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "公告目录不是新闻目录：补正监测边界",
+    "en": "A notices board is not a news board: correcting monitoring scope",
+    "ko": "공고 목록과 보도 목록을 구분하는 관찰 범위 정정"
+  },
+  "limitation": {
+    "zh": "作者检查，不是独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "公告目录不是新闻目录：补正监测边界",
+      "localizedObservation": {
+        "zh": "公告目录不是新闻目录：补正监测边界",
+        "en": "A notices board is not a news board: correcting monitoring scope",
+        "ko": "공고 목록과 보도 목록을 구분하는 관찰 범위 정정"
+      },
+      "evidenceLocator": "research/2026-12-22/memoria.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.sdco.or.kr/board.es?mid=a10601020000&bid=0007",
+    "https://www.sdco.or.kr/board.es?mid=a10602000000&bid=0010"
+  ]
+}

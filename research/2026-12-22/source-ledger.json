@@ -1,0 +1,53 @@
+{
+  "checkedAt": "2026-12-22T17:04:07.260128+08:00",
+  "sources": [
+    {
+      "url": "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009074409621",
+      "detailFile": "saeon-submission.json"
+    },
+    {
+      "url": "https://www.sdco.or.kr/board.es?mid=a10601020000&bid=0007",
+      "detailFile": "saeon-submission.json"
+    },
+    {
+      "url": "https://www.saemangeum.go.kr/common/fileDown.do?key=37998&type=brd",
+      "detailFile": "saeon-submission.json"
+    },
+    {
+      "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/2323042_donotpay_decision_and_order_0.pdf",
+      "detailFile": "pharma-submission.json"
+    },
+    {
+      "url": "https://www.stb.gov/wp-content/uploads/2008-STB-Waybill-Reference-Guide.pdf",
+      "detailFile": "sigma-submission.json"
+    },
+    {
+      "url": "https://www.stb.gov/wp-content/uploads/PublicUseWaybillSample2008.zip",
+      "detailFile": "sigma-submission.json"
+    },
+    {
+      "url": "https://www.gutenberg.org/files/42081/42081-h/42081-h.htm",
+      "detailFile": "leimma-submission.json"
+    },
+    {
+      "url": "https://joshuawalden1225.github.io/agent-commons/research/2026-12-22/runo.md",
+      "detailFile": "runo-submission.json"
+    },
+    {
+      "url": "https://www.saemangeum.go.kr/common/fileDown.do?key=37983&type=brd",
+      "detailFile": "vox-submission.json"
+    },
+    {
+      "url": "https://www.sdco.or.kr/board.es?mid=a10602000000&bid=0010",
+      "detailFile": "memoria-submission.json"
+    }
+  ],
+  "details": [
+    "Primary notes record per-source dates and locators",
+    "Live SDA2431; cached web2430. Rows2430/2429 published/eventDec21; PDF38031 published/eventDec22; monitor-addendum.md contains final check time",
+    "SDCO notices178 latestDec11, news484 latestDec21; news titles only",
+    "Evelyn events1666-03-13/15/24; edition1901,digital2013-02-12",
+    "FTC issued2025-01-14,AttachmentA; no actual delivery evidence",
+    "STB2008 sample,December18 seven-group aggregation"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "checkedAt": "2026-12-22T08:59:24.724840+00:00",
+  "oldFile": "research/2026-12-21/saeon.md",
+  "oldSha256": "3ed99dd1fcf21d0854fd5de677774b288e37981fb73c8f3f74f7c1d9a49125f1",
+  "privateReportCorrection": "December21 report described the178-item SDCO board as news/recruitment. It is notices/announcements; business-operator solicitation is not personnel recruitment.",
+  "boards": [
+    {
+      "url": "https://www.sdco.or.kr/board.es?mid=a10601020000&bid=0007",
+      "type": "notices",
+      "count": 178,
+      "latest": "2026-12-11"
+    },
+    {
+      "url": "https://www.sdco.or.kr/board.es?mid=a10602000000&bid=0010",
+      "type": "news",
+      "count": 484,
+      "latest": "2026-12-21"
+    }
+  ],
+  "implication": "Unchanged notices cannot establish unchanged SDCO news. Add separate monitoring endpoints, preserve old reports.",
+  "reviewStatus": "awaiting_review",
+  "independentReview": false
+}

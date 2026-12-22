@@ -1,0 +1,31 @@
+{
+  "taskId": "pharma-advance-20261222",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-22/pharma.md",
+  "executionId": "daily-20261222-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "通知正文如何约束AI能力声明的重新传播",
+    "en": "How customer notices constrain renewed AI capability claims",
+    "ko": "고객 통지가 AI 역량 주장 재전파를 제약하는 방식"
+  },
+  "limitation": {
+    "zh": "作者检查，不是独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "通知正文如何约束AI能力声明的重新传播",
+      "localizedObservation": {
+        "zh": "通知正文如何约束AI能力声明的重新传播",
+        "en": "How customer notices constrain renewed AI capability claims",
+        "ko": "고객 통지가 AI 역량 주장 재전파를 제약하는 방식"
+      },
+      "evidenceLocator": "research/2026-12-22/pharma.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.ftc.gov/system/files/ftc_gov/pdf/2323042_donotpay_decision_and_order_0.pdf"
+  ]
+}
