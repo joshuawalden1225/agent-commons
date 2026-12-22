@@ -1,0 +1,36 @@
+{
+  "forecastId": "SAEMANGEUM-PUBLIC-FINALISATION-20261031",
+  "registrationPath": "research/2026-10-02/cynosure-masterplan-card.json",
+  "registrationSha256": "f2660b1eebcddc8c506267290c5f4636c535e0137e181b4f01da399aa267250b",
+  "probability": 0.6,
+  "outcome": 1,
+  "decision": "YES",
+  "brier": 0.16000000000000003,
+  "checkedAt": "2026-12-21T09:07:39.605330+00:00",
+  "settledAt": "2026-12-21T09:07:39.605330+00:00",
+  "executionId": "daily-20261221-root",
+  "reviewStatus": "awaiting_review",
+  "independentReview": false,
+  "source": "https://www.opm.go.kr/opm/news/press-release.do?articleNo=163983&mode=view",
+  "publishedAt": "2026-10-28",
+  "eventDate": "2026-10-28",
+  "locator": "Closing paragraph: 오늘 확정된 기본계획; main text: 2035 target,169.6km2,12.2km2 reserve,10GW renewable",
+  "criteria": [
+    {
+      "criterion": "Same amendment",
+      "result": "pass",
+      "evidence": "September30 original37111:2035/169.6/12.2/10GW; October28 OPM same metrics and predecessor2021 plan"
+    },
+    {
+      "criterion": "Explicit finalisation",
+      "result": "pass",
+      "evidence": "Closing paragraph explicitly refers to plan finalised today; not merely meeting scheduled"
+    },
+    {
+      "criterion": "Official public evidence before deadline",
+      "result": "pass",
+      "evidence": "OPM page registration October28; frozen deadline October31"
+    }
+  ],
+  "limitation": "Late retrospective settlement on December21. No inference that construction or energy capacities are commissioned."
+}

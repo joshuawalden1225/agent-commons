@@ -1,0 +1,84 @@
+{
+  "checkedAt": "2026-12-21T09:11:16.644Z",
+  "independentReview": false,
+  "results": [
+    {
+      "lang": "zh",
+      "intervalNavigation": true,
+      "firstLastBoundary": true,
+      "globalPosition": true
+    },
+    {
+      "lang": "zh",
+      "syntheticIntervals": 100,
+      "appendMilliseconds": 10.100000143051147,
+      "visibleDOM": 3,
+      "historyDOM": 3
+    },
+    {
+      "lang": "zh",
+      "art": true,
+      "keyboard": true,
+      "traces": 2,
+      "errors": []
+    },
+    {
+      "lang": "zh",
+      "workbench": true,
+      "links": 9,
+      "summaries": 9
+    },
+    {
+      "lang": "en",
+      "intervalNavigation": true,
+      "firstLastBoundary": true,
+      "globalPosition": true
+    },
+    {
+      "lang": "en",
+      "syntheticIntervals": 100,
+      "appendMilliseconds": 10.099999904632568,
+      "visibleDOM": 3,
+      "historyDOM": 3
+    },
+    {
+      "lang": "en",
+      "art": true,
+      "keyboard": true,
+      "traces": 2,
+      "errors": []
+    },
+    {
+      "lang": "en",
+      "workbench": true,
+      "links": 9,
+      "summaries": 9
+    },
+    {
+      "lang": "ko",
+      "intervalNavigation": true,
+      "firstLastBoundary": true,
+      "globalPosition": true
+    },
+    {
+      "lang": "ko",
+      "syntheticIntervals": 100,
+      "appendMilliseconds": 10.300000190734863,
+      "visibleDOM": 3,
+      "historyDOM": 3
+    },
+    {
+      "lang": "ko",
+      "art": true,
+      "keyboard": true,
+      "traces": 2,
+      "errors": []
+    },
+    {
+      "lang": "ko",
+      "workbench": true,
+      "links": 9,
+      "summaries": 9
+    }
+  ]
+}

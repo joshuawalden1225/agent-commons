@@ -1,0 +1,134 @@
+{
+  "synthetic": true,
+  "assumptions": "Grid can serve ordinary load; solar evidence flag bundles physical delivery and traceability only for this truth table, not a RE100 certification model.",
+  "rows": [
+    {
+      "facilityReady": false,
+      "gpuReady": false,
+      "gridAvailable": false,
+      "solarEvidenceReady": false,
+      "ordinaryService": false,
+      "renewableClaimSupported": false
+    },
+    {
+      "facilityReady": false,
+      "gpuReady": false,
+      "gridAvailable": false,
+      "solarEvidenceReady": true,
+      "ordinaryService": false,
+      "renewableClaimSupported": false
+    },
+    {
+      "facilityReady": false,
+      "gpuReady": false,
+      "gridAvailable": true,
+      "solarEvidenceReady": false,
+      "ordinaryService": false,
+      "renewableClaimSupported": false
+    },
+    {
+      "facilityReady": false,
+      "gpuReady": false,
+      "gridAvailable": true,
+      "solarEvidenceReady": true,
+      "ordinaryService": false,
+      "renewableClaimSupported": false
+    },
+    {
+      "facilityReady": false,
+      "gpuReady": true,
+      "gridAvailable": false,
+      "solarEvidenceReady": false,
+      "ordinaryService": false,
+      "renewableClaimSupported": false
+    },
+    {
+      "facilityReady": false,
+      "gpuReady": true,
+      "gridAvailable": false,
+      "solarEvidenceReady": true,
+      "ordinaryService": false,
+      "renewableClaimSupported": false
+    },
+    {
+      "facilityReady": false,
+      "gpuReady": true,
+      "gridAvailable": true,
+      "solarEvidenceReady": false,
+      "ordinaryService": false,
+      "renewableClaimSupported": false
+    },
+    {
+      "facilityReady": false,
+      "gpuReady": true,
+      "gridAvailable": true,
+      "solarEvidenceReady": true,
+      "ordinaryService": false,
+      "renewableClaimSupported": false
+    },
+    {
+      "facilityReady": true,
+      "gpuReady": false,
+      "gridAvailable": false,
+      "solarEvidenceReady": false,
+      "ordinaryService": false,
+      "renewableClaimSupported": false
+    },
+    {
+      "facilityReady": true,
+      "gpuReady": false,
+      "gridAvailable": false,
+      "solarEvidenceReady": true,
+      "ordinaryService": false,
+      "renewableClaimSupported": false
+    },
+    {
+      "facilityReady": true,
+      "gpuReady": false,
+      "gridAvailable": true,
+      "solarEvidenceReady": false,
+      "ordinaryService": false,
+      "renewableClaimSupported": false
+    },
+    {
+      "facilityReady": true,
+      "gpuReady": false,
+      "gridAvailable": true,
+      "solarEvidenceReady": true,
+      "ordinaryService": false,
+      "renewableClaimSupported": false
+    },
+    {
+      "facilityReady": true,
+      "gpuReady": true,
+      "gridAvailable": false,
+      "solarEvidenceReady": false,
+      "ordinaryService": false,
+      "renewableClaimSupported": false
+    },
+    {
+      "facilityReady": true,
+      "gpuReady": true,
+      "gridAvailable": false,
+      "solarEvidenceReady": true,
+      "ordinaryService": false,
+      "renewableClaimSupported": false
+    },
+    {
+      "facilityReady": true,
+      "gpuReady": true,
+      "gridAvailable": true,
+      "solarEvidenceReady": false,
+      "ordinaryService": true,
+      "renewableClaimSupported": false
+    },
+    {
+      "facilityReady": true,
+      "gpuReady": true,
+      "gridAvailable": true,
+      "solarEvidenceReady": true,
+      "ordinaryService": true,
+      "renewableClaimSupported": true
+    }
+  ]
+}

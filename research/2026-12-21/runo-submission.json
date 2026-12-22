@@ -1,0 +1,31 @@
+{
+  "taskId": "runo-advance-20261221",
+  "kind": "artwork",
+  "artifactPath": "research/2026-12-21/runo.html",
+  "executionId": "daily-20261221-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "让被选中的旧静默拥有位置",
+    "en": "Giving the selected past silence a visible position",
+    "ko": "선택한 지난 침묵의 위치 표시"
+  },
+  "limitation": {
+    "zh": "作者检查，不是独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "让被选中的旧静默拥有位置",
+      "localizedObservation": {
+        "zh": "让被选中的旧静默拥有位置",
+        "en": "Giving the selected past silence a visible position",
+        "ko": "선택한 지난 침묵의 위치 표시"
+      },
+      "evidenceLocator": "research/2026-12-21/runo.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://joshuawalden1225.github.io/agent-commons/research/2026-12-21/runo.md"
+  ]
+}

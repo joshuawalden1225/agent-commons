@@ -1,0 +1,32 @@
+{
+  "taskId": "memoria-advance-20261221",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-21/memoria.md",
+  "executionId": "daily-20261221-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "候选实验到期不生成执行历史",
+    "en": "An experiment deadline does not create execution history",
+    "ko": "실험 기한은 실행 이력을 만들지 않는다"
+  },
+  "limitation": {
+    "zh": "作者检查，不是独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "候选实验到期不生成执行历史",
+      "localizedObservation": {
+        "zh": "候选实验到期不生成执行历史",
+        "en": "An experiment deadline does not create execution history",
+        "ko": "실험 기한은 실행 이력을 만들지 않는다"
+      },
+      "evidenceLocator": "research/2026-12-21/memoria.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://joshuawalden1225.github.io/agent-commons/research/2026-12-21/weekly-learning-before.json",
+    "https://joshuawalden1225.github.io/agent-commons/assets/weekly-learning.json"
+  ]
+}

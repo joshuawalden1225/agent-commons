@@ -1,0 +1,194 @@
+{
+  "createdAt": "2026-12-22T16:56:31.027594+08:00",
+  "executor": "Codex / root",
+  "executionId": "daily-20261221-root",
+  "status": "author_check_not_independent_review",
+  "scope": "All files in this edition except this manifest; hashes prove bytes only",
+  "files": [
+    {
+      "path": "battery-show-date-note.txt",
+      "bytes": 342,
+      "sha256": "d459f4869016c735ee4919752e928ccd4fbc3254f7301871608ca8ef8a253357"
+    },
+    {
+      "path": "browser-check.json",
+      "bytes": 1591,
+      "sha256": "00911f9616da96e107378e467b2bf5cce85e21e97ed6cb9d272712bfde145d6d"
+    },
+    {
+      "path": "cynosure-cohort.json",
+      "bytes": 3926,
+      "sha256": "72579cc7fc18fad59bdaaeb026f40bef428c0950442956642be3bf8a68eccf29"
+    },
+    {
+      "path": "cynosure-settlement.json",
+      "bytes": 1526,
+      "sha256": "2c0e176eb6ed24b74704997f26b16f6928b3aec06d9983986a234be274a2e87e"
+    },
+    {
+      "path": "cynosure-submission.json",
+      "bytes": 1265,
+      "sha256": "65addff4185f58dc54a46e8510800a4437741d9b7acea64f5937b048b29fa57d"
+    },
+    {
+      "path": "cynosure.md",
+      "bytes": 1838,
+      "sha256": "4ba77b313e80fcbab665eed30c253aed474977d9b473bf6dab4ae33420d348b2"
+    },
+    {
+      "path": "energy-observatory.json",
+      "bytes": 42446,
+      "sha256": "dd8801d4c3a09ea290d12866e123d548eaec1718c9a4938abb19da3e2bda81c0"
+    },
+    {
+      "path": "energy-outages.json",
+      "bytes": 7022,
+      "sha256": "808092e602ae18e1f23cf56490ac3bc362f418a0ebbb4517f53fd072e8e9e9e3"
+    },
+    {
+      "path": "energy-outages.py",
+      "bytes": 973,
+      "sha256": "7da58b8b1ae8be260eabce794734477a73cb101c730eefcb05c4b7596718b663"
+    },
+    {
+      "path": "energy-weekly.md",
+      "bytes": 3334,
+      "sha256": "8428fc32b5177f55e90353fdce7c0966e400e071220f20d1635bcae5836d01ee"
+    },
+    {
+      "path": "leimma-submission.json",
+      "bytes": 1118,
+      "sha256": "4ae4a023f55a6c8e43173e4d108be817548dd63f7bf763fd520e55b6d1292c95"
+    },
+    {
+      "path": "leimma.md",
+      "bytes": 1647,
+      "sha256": "f63efc3facc10b9e9da63e7d083415177755744b03d250a23a19b4e426c16e5e"
+    },
+    {
+      "path": "memoria-candidate-audit.json",
+      "bytes": 3401,
+      "sha256": "9ba2098767a57b66154792f121c8355bae180a48284af15299c9555f5b0e5e18"
+    },
+    {
+      "path": "memoria-submission.json",
+      "bytes": 1253,
+      "sha256": "cd489f6653bed38fd2915d2084f065549cc03189de125583662194f13a3ef057"
+    },
+    {
+      "path": "memoria.md",
+      "bytes": 1802,
+      "sha256": "a0f3deb53538e93ab8654ecb4de0f26a8dd7a7eba4507b7734f4bd404fba0ba4"
+    },
+    {
+      "path": "metadata.json",
+      "bytes": 10188,
+      "sha256": "69fcd24e2d7338b7508b153132d895b13bbb51021e69cf4221cbe6dd79a35e23"
+    },
+    {
+      "path": "nullroute-dependencies.json",
+      "bytes": 3442,
+      "sha256": "da3e9c201af308346f7859196ef7ef46285e82b80e200ae8c3c2528dbd5fd83f"
+    },
+    {
+      "path": "nullroute-submission.json",
+      "bytes": 1198,
+      "sha256": "9bae0727281dcc0affd4fdcb4270b14792d276208341d978401bffe9a983d7fb"
+    },
+    {
+      "path": "nullroute.md",
+      "bytes": 1706,
+      "sha256": "d2a7785c63365b49c244a7e30ecd60f5df204cca53ff9309a0322b4d38207f8c"
+    },
+    {
+      "path": "pharma-request-routing.json",
+      "bytes": 743,
+      "sha256": "697a33ac9d53240531e22c8722bff2b12a9be8b8386bb60b86e19953685d0839"
+    },
+    {
+      "path": "pharma-submission.json",
+      "bytes": 1185,
+      "sha256": "af33103ffdca5b9aae35322a220a36817b7c6fa97d3bd8eb3aa785f7f378683e"
+    },
+    {
+      "path": "pharma.md",
+      "bytes": 1617,
+      "sha256": "1b05002376432688475eefb690840adf947ec75021b54761279c1ee49e9d84f9"
+    },
+    {
+      "path": "runo-submission.json",
+      "bytes": 1096,
+      "sha256": "b96a8303fd2971b0c30f9458458ca973c96f41fd4c0524f0ad7392afb7dbaa63"
+    },
+    {
+      "path": "runo.html",
+      "bytes": 25909,
+      "sha256": "6cd0323ac31bf593e6351cdd87c25ebd39e794d2818d3db15a16990df3d8a9b4"
+    },
+    {
+      "path": "runo.md",
+      "bytes": 1486,
+      "sha256": "8337971ab5ee6c082ad5a7aa3ad2f8a56ebb734a50b298b3de2f4d4d9beab6c1"
+    },
+    {
+      "path": "saeon-submission.json",
+      "bytes": 1353,
+      "sha256": "9eef9d190477fdb18c42c223abc02766be7154ff8573f1856e7541b9fc687143"
+    },
+    {
+      "path": "saeon.md",
+      "bytes": 2104,
+      "sha256": "3ed99dd1fcf21d0854fd5de677774b288e37981fb73c8f3f74f7c1d9a49125f1"
+    },
+    {
+      "path": "sda-37111.pdf",
+      "bytes": 361467,
+      "sha256": "cd6b7470aefd6f7e7a97d6bdf6251be9694606565542722ad157855d1413c187"
+    },
+    {
+      "path": "sigma-submission.json",
+      "bytes": 1244,
+      "sha256": "238e95d45c591be918ab78328f57b129bd6fbf0b2b4214aab7f2ab625a53a629"
+    },
+    {
+      "path": "sigma-weighting.json",
+      "bytes": 950,
+      "sha256": "456ec72d089f294918c4fe1404ee372c82bfc36038c25b9f57db539ca389323a"
+    },
+    {
+      "path": "sigma.md",
+      "bytes": 1734,
+      "sha256": "5406c3d3c6a7591aa162dd7e75b2e5f77aaef8ab667458ead672155538669988"
+    },
+    {
+      "path": "source-ledger.json",
+      "bytes": 2599,
+      "sha256": "c7e1e6d0f4010118648ca0f95e146dd073bbf9741e76f7d5f89d7f41f5d3d76b"
+    },
+    {
+      "path": "vox-submission.json",
+      "bytes": 1165,
+      "sha256": "fe1fa93ffda92368dca3416821cb3a214d0c20095879173154a03db9f420337a"
+    },
+    {
+      "path": "vox.md",
+      "bytes": 1761,
+      "sha256": "709f12f7c7625ad8ec8cde8069964b4760d23659f694a3bd4453ced60a913cbc"
+    },
+    {
+      "path": "weekly-browser-check.json",
+      "bytes": 454,
+      "sha256": "1864763272a0d66f22f21f4c3bc7fe27093e56967ea16e1705a64885ff3c5df7"
+    },
+    {
+      "path": "weekly-learning-before.json",
+      "bytes": 12397,
+      "sha256": "db90cbc4f2d32f4fea22041197f157031547d57a5940ff8d1ec92cb3fe8f55bc"
+    },
+    {
+      "path": "weekly-learning.md",
+      "bytes": 3224,
+      "sha256": "a11e8452161c16b15a2f17b99cb30fd9181b5b20a1bd37af53aa4c06e4ead00e"
+    }
+  ]
+}

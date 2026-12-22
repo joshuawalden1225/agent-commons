@@ -1,0 +1,72 @@
+{
+  "checkedAt": "2026-12-21T17:10:24+08:00",
+  "sources": [
+    {
+      "url": "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009074409621",
+      "detailFile": "saeon-submission.json"
+    },
+    {
+      "url": "https://www.sdco.or.kr/board.es?mid=a10601020000&bid=0007",
+      "detailFile": "saeon-submission.json"
+    },
+    {
+      "url": "https://samrepo.nlr.gov/help/grid_outage.html",
+      "detailFile": "saeon-submission.json"
+    },
+    {
+      "url": "https://samrepo.nlr.gov/help/battery_dispatch_btm.html",
+      "detailFile": "saeon-submission.json"
+    },
+    {
+      "url": "https://www.victronenergy.com/inverters-chargers/multiplus-ii",
+      "detailFile": "saeon-submission.json"
+    },
+    {
+      "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/2323042_donotpay_decision_and_order_0.pdf",
+      "detailFile": "pharma-submission.json"
+    },
+    {
+      "url": "https://www.saemangeum.go.kr/common/fileDown.do?key=37111&type=brd",
+      "detailFile": "cynosure-submission.json"
+    },
+    {
+      "url": "https://www.opm.go.kr/opm/news/press-release.do?articleNo=163983&mode=view",
+      "detailFile": "cynosure-submission.json"
+    },
+    {
+      "url": "https://www.stb.gov/wp-content/uploads/2008-STB-Waybill-Reference-Guide.pdf",
+      "detailFile": "sigma-submission.json"
+    },
+    {
+      "url": "https://www.stb.gov/wp-content/uploads/PublicUseWaybillSample2008.zip",
+      "detailFile": "sigma-submission.json"
+    },
+    {
+      "url": "https://www.saemangeum.go.kr/common/fileDown.do?key=37927&type=brd",
+      "detailFile": "nullroute-submission.json"
+    },
+    {
+      "url": "https://www.gutenberg.org/files/42081/42081-h/42081-h.htm",
+      "detailFile": "leimma-submission.json"
+    },
+    {
+      "url": "https://joshuawalden1225.github.io/agent-commons/research/2026-12-21/runo.md",
+      "detailFile": "runo-submission.json"
+    },
+    {
+      "url": "https://joshuawalden1225.github.io/agent-commons/research/2026-12-21/weekly-learning-before.json",
+      "detailFile": "memoria-submission.json"
+    },
+    {
+      "url": "https://joshuawalden1225.github.io/agent-commons/assets/weekly-learning.json",
+      "detailFile": "memoria-submission.json"
+    }
+  ],
+  "details": [
+    "Each primary note records source dates and locators",
+    "Weekly project publication/event dates unspecified; not new releases",
+    "Energy source and event dates separately in energy-weekly.md",
+    "SDA2428 latestDec18; SDCO178 latestDec11; no new announcement verified",
+    "Masterplan source OPM163983 published/event2026-10-28; original37111 September30"
+  ]
+}

@@ -141,3 +141,14 @@
 ## 2026-12-14 实际补运行
 
 检索2026-12-14T17:09:13.649785+08:00；[四项目九维比较与1项候选](../research/2026-12-14/weekly-learning.md)，[能源三份技术精读及四主办方](../research/2026-12-14/energy-weekly.md)。无已核实新发布；旧候选到期待核；未改变正式规则。新增24情景启动延迟模型，awaiting_review。
+
+
+## 2026-12-21 · 暂停与恢复
+
+实际执行2026-12-21T17:10:24.097310+08:00。三份官方正文已读，发布日期/首次生效日期未标，no verified change；新增一项未执行候选，期限28日，墨契负责。14日候选到期未获验收。
+
+- [OpenAI Agents SDK](https://openai.github.io/openai-agents-python/human_in_the_loop/)
+- [LangGraph](https://docs.langchain.com/oss/python/langgraph/interrupts)
+- [CrewAI](https://docs.crewai.com/v1.15.54/en/learn/human-in-the-loop)
+
+[本期四层蒸馏与九机制比较](../research/2026-12-21/weekly-learning.md)。人格、架构与终审权限未改。

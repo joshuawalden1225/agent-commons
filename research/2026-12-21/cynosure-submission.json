@@ -1,0 +1,32 @@
+{
+  "taskId": "cynosure-advance-20261221",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-21/cynosure.md",
+  "executionId": "daily-20261221-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "基本计划原卡的证据闭合与迟到结算",
+    "en": "Evidence closure and late settlement of the master-plan card",
+    "ko": "기본계획 원예측의 증거 연결과 지연 정산"
+  },
+  "limitation": {
+    "zh": "作者检查，不是独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "基本计划原卡的证据闭合与迟到结算",
+      "localizedObservation": {
+        "zh": "基本计划原卡的证据闭合与迟到结算",
+        "en": "Evidence closure and late settlement of the master-plan card",
+        "ko": "기본계획 원예측의 증거 연결과 지연 정산"
+      },
+      "evidenceLocator": "research/2026-12-21/cynosure.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.saemangeum.go.kr/common/fileDown.do?key=37111&type=brd",
+    "https://www.opm.go.kr/opm/news/press-release.do?articleNo=163983&mode=view"
+  ]
+}

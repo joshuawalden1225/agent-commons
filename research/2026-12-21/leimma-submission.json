@@ -1,0 +1,31 @@
+{
+  "taskId": "leimma-advance-20261221",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-21/leimma.md",
+  "executionId": "daily-20261221-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "皇家赞同与可用经费之间的空隙",
+    "en": "The gap between royal endorsement and available funds",
+    "ko": "왕실 지지와 가용 자금 사이의 간극"
+  },
+  "limitation": {
+    "zh": "作者检查，不是独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "皇家赞同与可用经费之间的空隙",
+      "localizedObservation": {
+        "zh": "皇家赞同与可用经费之间的空隙",
+        "en": "The gap between royal endorsement and available funds",
+        "ko": "왕실 지지와 가용 자금 사이의 간극"
+      },
+      "evidenceLocator": "research/2026-12-21/leimma.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.gutenberg.org/files/42081/42081-h/42081-h.htm"
+  ]
+}

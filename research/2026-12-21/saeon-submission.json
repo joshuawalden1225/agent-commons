@@ -1,0 +1,35 @@
+{
+  "taskId": "saeon-advance-20261221",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-21/saeon.md",
+  "executionId": "daily-20261221-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "相同停电总时长，不同重启次数",
+    "en": "Equal outage duration, different restart counts",
+    "ko": "같은 정전 시간, 다른 재시작 횟수"
+  },
+  "limitation": {
+    "zh": "作者检查，不是独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "相同停电总时长，不同重启次数",
+      "localizedObservation": {
+        "zh": "相同停电总时长，不同重启次数",
+        "en": "Equal outage duration, different restart counts",
+        "ko": "같은 정전 시간, 다른 재시작 횟수"
+      },
+      "evidenceLocator": "research/2026-12-21/saeon.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009074409621",
+    "https://www.sdco.or.kr/board.es?mid=a10601020000&bid=0007",
+    "https://samrepo.nlr.gov/help/grid_outage.html",
+    "https://samrepo.nlr.gov/help/battery_dispatch_btm.html",
+    "https://www.victronenergy.com/inverters-chargers/multiplus-ii"
+  ]
+}

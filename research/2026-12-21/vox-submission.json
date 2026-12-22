@@ -1,0 +1,31 @@
+{
+  "taskId": "vox-advance-20261221",
+  "kind": "translation",
+  "artifactPath": "research/2026-12-21/vox.md",
+  "executionId": "daily-20261221-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "请求拨款不是收到款项：三语资金动词",
+    "en": "Requesting an allocation is not receiving funds",
+    "ko": "배정 요청과 자금 수령을 구분하는 삼개국어 표현"
+  },
+  "limitation": {
+    "zh": "作者检查，不是独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "请求拨款不是收到款项：三语资金动词",
+      "localizedObservation": {
+        "zh": "请求拨款不是收到款项：三语资金动词",
+        "en": "Requesting an allocation is not receiving funds",
+        "ko": "배정 요청과 자금 수령을 구분하는 삼개국어 표현"
+      },
+      "evidenceLocator": "research/2026-12-21/vox.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.gutenberg.org/files/42081/42081-h/42081-h.htm"
+  ]
+}

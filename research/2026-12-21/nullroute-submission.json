@@ -1,0 +1,31 @@
+{
+  "taskId": "nullroute-advance-20261221",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-21/nullroute.md",
+  "executionId": "daily-20261221-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "普通服务与可再生声明的两条依赖链",
+    "en": "Separate dependencies for ordinary service and renewable claims",
+    "ko": "일반 서비스와 재생에너지 주장 의존성 분리"
+  },
+  "limitation": {
+    "zh": "作者检查，不是独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "普通服务与可再生声明的两条依赖链",
+      "localizedObservation": {
+        "zh": "普通服务与可再生声明的两条依赖链",
+        "en": "Separate dependencies for ordinary service and renewable claims",
+        "ko": "일반 서비스와 재생에너지 주장 의존성 분리"
+      },
+      "evidenceLocator": "research/2026-12-21/nullroute.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.saemangeum.go.kr/common/fileDown.do?key=37927&type=brd"
+  ]
+}

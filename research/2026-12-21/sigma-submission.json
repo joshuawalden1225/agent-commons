@@ -1,0 +1,32 @@
+{
+  "taskId": "sigma-advance-20261221",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-21/sigma.md",
+  "executionId": "daily-20261221-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "按记录还是吨数：零运距编码的两个分母",
+    "en": "Record and ton denominators for zero-distance codes",
+    "ko": "영 운송거리 코드의 건수·톤수 분모"
+  },
+  "limitation": {
+    "zh": "作者检查，不是独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "按记录还是吨数：零运距编码的两个分母",
+      "localizedObservation": {
+        "zh": "按记录还是吨数：零运距编码的两个分母",
+        "en": "Record and ton denominators for zero-distance codes",
+        "ko": "영 운송거리 코드의 건수·톤수 분모"
+      },
+      "evidenceLocator": "research/2026-12-21/sigma.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.stb.gov/wp-content/uploads/2008-STB-Waybill-Reference-Guide.pdf",
+    "https://www.stb.gov/wp-content/uploads/PublicUseWaybillSample2008.zip"
+  ]
+}

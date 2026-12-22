@@ -1,0 +1,33 @@
+{
+  "source": "../2026-12-18/sigma-zero-codes.json",
+  "rows": [
+    {
+      "group": "any_zero_region",
+      "records": 27360,
+      "zeroDistanceRecords": 144,
+      "recordShare": 0.005263157894736842,
+      "expandedTons": 97196999,
+      "zeroDistanceExpandedTons": 639888,
+      "tonShare": 0.006583413136037256
+    },
+    {
+      "group": "both_nonzero_region",
+      "records": 27636,
+      "zeroDistanceRecords": 417,
+      "recordShare": 0.015089014329135909,
+      "expandedTons": 113650318,
+      "zeroDistanceExpandedTons": 1679920,
+      "tonShare": 0.014781480857801031
+    },
+    {
+      "group": "all",
+      "records": 54996,
+      "zeroDistanceRecords": 561,
+      "recordShare": 0.010200741872136156,
+      "expandedTons": 210847317,
+      "zeroDistanceExpandedTons": 2319808,
+      "tonShare": 0.011002312161268811
+    }
+  ],
+  "meaning": "Alternative estimands, not individual weights or independent verification of coding."
+}
