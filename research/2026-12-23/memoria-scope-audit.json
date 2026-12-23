@@ -1,0 +1,71 @@
+{
+  "scope": "Seven private daily monitoring sections; only dates/hashes/line numbers published",
+  "confirmed": 1,
+  "checked": 7,
+  "independentReview": false,
+  "rows": [
+    {
+      "date": "2026-12-15",
+      "sha256": "1d5dfefbbb4b2601aa694306db8fef36efc560de9b390d4f2b920f7deec23b06",
+      "lineLocators": [
+        28,
+        243
+      ],
+      "finding": "no_explicit_mislabel_found_in_checked_section"
+    },
+    {
+      "date": "2026-12-16",
+      "sha256": "eee72ccbe0112a2ce63d6efb3e0e51e59d4e041e91fe5c40abbd343cecbe1592",
+      "lineLocators": [
+        28,
+        242
+      ],
+      "finding": "no_explicit_mislabel_found_in_checked_section"
+    },
+    {
+      "date": "2026-12-17",
+      "sha256": "2861c3bc285b6432a57db037c33a89ebc27179bef4ab012d4c57112dcaf483d1",
+      "lineLocators": [
+        28,
+        239
+      ],
+      "finding": "no_explicit_mislabel_found_in_checked_section"
+    },
+    {
+      "date": "2026-12-18",
+      "sha256": "e16d5f2f6137efc292499a8773b0df9c06b6cee474a4544dd4578368dc6b9f59",
+      "lineLocators": [
+        28,
+        242
+      ],
+      "finding": "no_explicit_mislabel_found_in_checked_section"
+    },
+    {
+      "date": "2026-12-19",
+      "sha256": "69e6244a2c938f01679fa03f6ad57b98e291196442baf569d2a19425402eb662",
+      "lineLocators": [
+        32,
+        254
+      ],
+      "finding": "no_explicit_mislabel_found_in_checked_section"
+    },
+    {
+      "date": "2026-12-20",
+      "sha256": "0e5ae17fab4883ff9bf3a24a1169c69a20d5b1b944ed94611502440d438b86a6",
+      "lineLocators": [
+        28,
+        247
+      ],
+      "finding": "no_explicit_mislabel_found_in_checked_section"
+    },
+    {
+      "date": "2026-12-21",
+      "sha256": "e39e4ab82196f85ef707149814135883bf08ff07cfdb30cbaab2e51eae735102",
+      "lineLocators": [
+        28,
+        272
+      ],
+      "finding": "confirmed_notice_board_mislabeled_news"
+    }
+  ]
+}

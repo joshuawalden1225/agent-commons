@@ -1,0 +1,21 @@
+{
+  "cardId": "AIDC-PUBLIC-PERMIT-20261231",
+  "originalFile": "research/2026-09-25/cynosure-forecasts.json",
+  "originalSha256": "8ce0ba8fcc06f7baec3e5868263cf66d3a5cd7e13856aaa2c595ecf1e95fdd6c",
+  "probability": 0.55,
+  "deadline": "2026-12-31T23:59:00+09:00",
+  "outcome": 1,
+  "brier": 0.20249999999999996,
+  "resolvedAt": "2026-12-23T17:05:10.288710+08:00",
+  "publicationDate": "2026-12-23",
+  "eventDate": "2026-12-23",
+  "source": "https://www.saemangeum.go.kr/common/fileDown.do?key=38076&type=brd",
+  "locator": "Page 1 paragraph 1: issued building permit on December23; board row2434",
+  "evidenceFiles": [
+    "sda-38076.pdf",
+    "sda-snapshot.html.gz",
+    "sda-snapshot.txt"
+  ],
+  "reason": "Positive reporting milestone occurred before deadline; early YES, not an early NO. Construction not yet observed.",
+  "independentReview": false
+}

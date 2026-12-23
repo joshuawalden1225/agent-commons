@@ -1,0 +1,32 @@
+{
+  "taskId": "pharma-advance-20261223",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-23/pharma.md",
+  "executionId": "daily-20261223-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "智慧工地的AI安全主张：从演示到救援责任",
+    "en": "AI safety claims on smart construction sites: demonstration to response",
+    "ko": "스마트 건설현장의 AI 안전 주장: 시연에서 대응 책임까지"
+  },
+  "limitation": {
+    "zh": "作者检查，不是独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "智慧工地的AI安全主张：从演示到救援责任",
+      "localizedObservation": {
+        "zh": "智慧工地的AI安全主张：从演示到救援责任",
+        "en": "AI safety claims on smart construction sites: demonstration to response",
+        "ko": "스마트 건설현장의 AI 안전 주장: 시연에서 대응 책임까지"
+      },
+      "evidenceLocator": "research/2026-12-23/pharma.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.saemangeum.go.kr/common/fileDown.do?key=38046&type=brd",
+    "https://www.ftc.gov/legal-library/browse/cases-proceedings/donotpay"
+  ]
+}

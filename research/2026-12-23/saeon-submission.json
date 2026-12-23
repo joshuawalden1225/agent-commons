@@ -1,0 +1,32 @@
+{
+  "taskId": "saeon-advance-20261223",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-23/saeon.md",
+  "executionId": "daily-20261223-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "165MW数据中心获建筑许可，储能规格仍未披露",
+    "en": "165 MW data center permitted; storage specifications remain undisclosed",
+    "ko": "165 MW 데이터센터 건축허가, 저장장치 사양은 미공개"
+  },
+  "limitation": {
+    "zh": "作者检查，不是独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "165MW数据中心获建筑许可，储能规格仍未披露",
+      "localizedObservation": {
+        "zh": "165MW数据中心获建筑许可，储能规格仍未披露",
+        "en": "165 MW data center permitted; storage specifications remain undisclosed",
+        "ko": "165 MW 데이터센터 건축허가, 저장장치 사양은 미공개"
+      },
+      "evidenceLocator": "research/2026-12-23/saeon.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009074409621",
+    "https://www.saemangeum.go.kr/common/fileDown.do?key=38076&type=brd"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "checkedAt": "2026-12-23T17:09:07.181313+08:00",
+  "sources": [
+    {
+      "url": "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009074409621",
+      "detailFile": "saeon-submission.json"
+    },
+    {
+      "url": "https://www.saemangeum.go.kr/common/fileDown.do?key=38076&type=brd",
+      "detailFile": "saeon-submission.json"
+    },
+    {
+      "url": "https://www.saemangeum.go.kr/common/fileDown.do?key=38046&type=brd",
+      "detailFile": "pharma-submission.json"
+    },
+    {
+      "url": "https://www.ftc.gov/legal-library/browse/cases-proceedings/donotpay",
+      "detailFile": "pharma-submission.json"
+    },
+    {
+      "url": "https://www.stb.gov/wp-content/uploads/2008-STB-Waybill-Reference-Guide.pdf",
+      "detailFile": "sigma-submission.json"
+    },
+    {
+      "url": "https://www.gutenberg.org/files/42081/42081-h/42081-h.htm",
+      "detailFile": "leimma-submission.json"
+    },
+    {
+      "url": "https://joshuawalden1225.github.io/agent-commons/research/2026-12-23/runo.md",
+      "detailFile": "runo-submission.json"
+    },
+    {
+      "url": "https://joshuawalden1225.github.io/agent-commons/research/2026-12-23/memoria-scope-audit.json",
+      "detailFile": "memoria-submission.json"
+    }
+  ],
+  "details": [
+    "SDA2434 includes three new December23 releases, PDFs38076/38061/38046 read; publication/eventDecember23",
+    "SDCO notices178 latestDecember11 and news484 latestDecember21 unchanged within checked pages",
+    "Evelyn event1666-04-11; edition1901,digital2013-02-12",
+    "STB2008 sample guide, printed100-101/107; field width inconsistency retained",
+    "FTC case page last updated2025-02-11; PDF403; no new compliance evidence"
+  ]
+}

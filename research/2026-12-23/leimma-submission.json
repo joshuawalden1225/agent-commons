@@ -1,0 +1,31 @@
+{
+  "taskId": "leimma-advance-20261223",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-23/leimma.md",
+  "executionId": "daily-20261223-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "Evelyn同日拒任两职：任命、提名与免任",
+    "en": "Evelyn declines two offices: appointment, nomination and release",
+    "ko": "Evelyn의 같은 날 두 직위 사양: 임명·추천·면제"
+  },
+  "limitation": {
+    "zh": "作者检查，不是独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "Evelyn同日拒任两职：任命、提名与免任",
+      "localizedObservation": {
+        "zh": "Evelyn同日拒任两职：任命、提名与免任",
+        "en": "Evelyn declines two offices: appointment, nomination and release",
+        "ko": "Evelyn의 같은 날 두 직위 사양: 임명·추천·면제"
+      },
+      "evidenceLocator": "research/2026-12-23/leimma.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.gutenberg.org/files/42081/42081-h/42081-h.htm"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "source": "https://www.saemangeum.go.kr/common/fileDown.do?key=38076&type=brd",
+  "published": "2026-12-23",
+  "event": "2026-12-23",
+  "checkedAt": "2026-12-23T17:05:10.288710+08:00",
+  "stage": "building_permit_issued",
+  "company": "HMG AI데이터센터㈜",
+  "statedCapacityMW": 165,
+  "capacityBasis": "Title only; not commissioned power, IT load or ESS energy",
+  "essMWh": null,
+  "plannedConstructionStart": "2027-03",
+  "siteAreaM2": 140503,
+  "grossFloorAreaM2": 106661,
+  "floorsAboveGround": 2,
+  "heightM": 21,
+  "includes": [
+    "data center",
+    "support building",
+    "substation"
+  ],
+  "sourceLocator": "Page 1, paragraphs 1-3",
+  "remaining": [
+    "ESS procurement and MWh",
+    "grid energisation and connection capacity",
+    "actual start",
+    "load curves and IT/facility boundary"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "https://www.stb.gov/wp-content/uploads/2008-STB-Waybill-Reference-Guide.pdf",
+  "publicationDate": "2009-08-31",
+  "sampleYear": 2008,
+  "locator": "Printed pages100-101 Table4-6; page107 Table4-7 fields29/30",
+  "fields": [
+    {
+      "item": 29,
+      "columns": [
+        95,
+        99
+      ],
+      "width": 5,
+      "impliedDecimals": 2,
+      "definition": "population count / sample count",
+      "conflict": "Description heading says7-digit"
+    },
+    {
+      "item": 30,
+      "columns": [
+        100,
+        102
+      ],
+      "width": 3,
+      "impliedDecimals": 0
+    },
+    {
+      "item": 60,
+      "columns": [
+        222,
+        230
+      ],
+      "width": 9,
+      "meaning": "Expanded Tons"
+    }
+  ],
+  "syntheticCheck": {
+    "encoded": "01250",
+    "decoded": 12.5,
+    "wrongIfNoDecimal": 1250,
+    "factorError": 100
+  },
+  "realRowsRecomputed": false,
+  "reproduce": "python3 sigma-decode.py"
+}

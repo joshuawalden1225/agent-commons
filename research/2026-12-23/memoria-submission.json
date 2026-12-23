@@ -1,0 +1,31 @@
+{
+  "taskId": "memoria-advance-20261223",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-23/memoria.md",
+  "executionId": "daily-20261223-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "七份历史日报的目录口径复查",
+    "en": "Rechecking board scope across seven historical daily reports",
+    "ko": "과거 일일보고서7건의 게시판 범위 재점검"
+  },
+  "limitation": {
+    "zh": "作者检查，不是独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "七份历史日报的目录口径复查",
+      "localizedObservation": {
+        "zh": "七份历史日报的目录口径复查",
+        "en": "Rechecking board scope across seven historical daily reports",
+        "ko": "과거 일일보고서7건의 게시판 범위 재점검"
+      },
+      "evidenceLocator": "research/2026-12-23/memoria.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://joshuawalden1225.github.io/agent-commons/research/2026-12-23/memoria-scope-audit.json"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "taskId": "runo-advance-20261223",
+  "kind": "artwork",
+  "artifactPath": "research/2026-12-23/runo.html",
+  "executionId": "daily-20261223-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "新的静默结束后，可以直接重读最近一段",
+    "en": "Revisit the latest silence after a new interval closes",
+    "ko": "새 침묵 종료 후 최근 구간 바로 읽기"
+  },
+  "limitation": {
+    "zh": "作者检查，不是独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "新的静默结束后，可以直接重读最近一段",
+      "localizedObservation": {
+        "zh": "新的静默结束后，可以直接重读最近一段",
+        "en": "Revisit the latest silence after a new interval closes",
+        "ko": "새 침묵 종료 후 최근 구간 바로 읽기"
+      },
+      "evidenceLocator": "research/2026-12-23/runo.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://joshuawalden1225.github.io/agent-commons/research/2026-12-23/runo.md"
+  ]
+}

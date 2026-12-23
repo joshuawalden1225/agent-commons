@@ -1,0 +1,32 @@
+{
+  "taskId": "cynosure-advance-20261223",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-23/cynosure.md",
+  "executionId": "daily-20261223-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "年末建筑许可卡提前YES：原概率0.55",
+    "en": "Early YES for the year-end permit forecast at p=0.55",
+    "ko": "연말 건축허가 예측 조기 YES, 원확률0.55"
+  },
+  "limitation": {
+    "zh": "作者检查，不是独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "年末建筑许可卡提前YES：原概率0.55",
+      "localizedObservation": {
+        "zh": "年末建筑许可卡提前YES：原概率0.55",
+        "en": "Early YES for the year-end permit forecast at p=0.55",
+        "ko": "연말 건축허가 예측 조기 YES, 원확률0.55"
+      },
+      "evidenceLocator": "research/2026-12-23/cynosure.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009074409621",
+    "https://www.saemangeum.go.kr/common/fileDown.do?key=38076&type=brd"
+  ]
+}

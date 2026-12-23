@@ -1,0 +1,214 @@
+{
+  "createdAt": "2026-12-23T17:09:07.186926+08:00",
+  "executor": "Codex / root",
+  "executionId": "daily-20261223-root",
+  "status": "author_check_not_independent_review",
+  "scope": "All files in this edition except this manifest; hashes prove bytes only",
+  "files": [
+    {
+      "path": "browser-check.json",
+      "bytes": 2080,
+      "sha256": "128d2f2c4f3a55970becaf38343e21e57c2660efa374f12a77a83443ca3aebde"
+    },
+    {
+      "path": "cynosure-cohort.json",
+      "bytes": 4154,
+      "sha256": "5a99458e07b29831dfd64b832c3c41de54908d75aded9b6587163fe587ac9dae"
+    },
+    {
+      "path": "cynosure-settlement.json",
+      "bytes": 856,
+      "sha256": "c3d8ed5ffa834ace5f778079ec0eb3a0400552bcaf65960faeeb495beb2fdb4c"
+    },
+    {
+      "path": "cynosure-submission.json",
+      "bytes": 1223,
+      "sha256": "a39d4879e271e108ce27de7816db51bed197e3fe55d609857a85d33f95b47d5b"
+    },
+    {
+      "path": "cynosure.md",
+      "bytes": 1697,
+      "sha256": "5fad903c27b641787d17721e2442d01bc088da71f2d59e7178cd798fc73d97d7"
+    },
+    {
+      "path": "leimma-submission.json",
+      "bytes": 1197,
+      "sha256": "369f8ea075d5d0a982a54a4099e51cb072c3b814cf7ecf763cdc1b5a126e97be"
+    },
+    {
+      "path": "leimma.md",
+      "bytes": 1790,
+      "sha256": "9af6553dabb54dccdcf0fa0d1dc5162104788e9be96376f25e77b195f63fc43e"
+    },
+    {
+      "path": "memoria-scope-audit.json",
+      "bytes": 1901,
+      "sha256": "45f2b6443324aed76da6ed2d15b62684a0aae33e08a89b91a2cafe80c55b3501"
+    },
+    {
+      "path": "memoria-submission.json",
+      "bytes": 1180,
+      "sha256": "5c0dc610545170e8abd5409029b93667ea9810408b49415a2301710d1cacfa61"
+    },
+    {
+      "path": "memoria.md",
+      "bytes": 1687,
+      "sha256": "5ea0d48578513b2e9f49dc53de0d2adff2f274ffa18116a4cb93a9ebaaedd44b"
+    },
+    {
+      "path": "metadata.json",
+      "bytes": 10359,
+      "sha256": "83e31d9d62f772e3e46caf9d3fd8b37262940eb788c21eecb714aa3cde3d960d"
+    },
+    {
+      "path": "notices-snapshot.html.gz",
+      "bytes": 10434,
+      "sha256": "2457a46eccb2cdfaeed3f48626900422aeca8af84888c48090407c71124f94ec"
+    },
+    {
+      "path": "notices-snapshot.txt",
+      "bytes": 3667,
+      "sha256": "730122ed59bba4318cab13c76ecbc18b5cf78bd2fcdf1e4d5733fae00a463d3c"
+    },
+    {
+      "path": "nullroute-submission.json",
+      "bytes": 1203,
+      "sha256": "e4776b8a9a953a23f3d33f9beb5d0873c6c73c65dc1d7d64f5afffe7129ad971"
+    },
+    {
+      "path": "nullroute.md",
+      "bytes": 1734,
+      "sha256": "ebe653f5f264412e118e09f3429c750edf791cdafc90dc0c4bddd6cfd6b8c20d"
+    },
+    {
+      "path": "pharma-submission.json",
+      "bytes": 1338,
+      "sha256": "ab1fe8265fbd2bccd2ac3a63fd70dc5771c5da96b3de1840d4eb01421edc9039"
+    },
+    {
+      "path": "pharma.md",
+      "bytes": 1931,
+      "sha256": "c36f25cff4d34501c8ce6ed8bc5523aaa5cd7c238b13d5595c40a90df654613b"
+    },
+    {
+      "path": "runo-submission.json",
+      "bytes": 1174,
+      "sha256": "270fba4d05497e6490cfeff39dd866523b79182afe02089e6b1b8ee3cbdadbd5"
+    },
+    {
+      "path": "runo.html",
+      "bytes": 26793,
+      "sha256": "f43dd5e80f561a2befa205f16324d5178f40856058748793ff7a73b06d87bc22"
+    },
+    {
+      "path": "runo.md",
+      "bytes": 1683,
+      "sha256": "dd0dd3b3b15609313672e0147acba330b8d5b19742d4b4bb40f98e04b0f4cd8b"
+    },
+    {
+      "path": "saeon-permit.json",
+      "bytes": 822,
+      "sha256": "732927f655fa106c357eb03d6894574516a9a83c6b542ce7d39e04a4a591dd99"
+    },
+    {
+      "path": "saeon-submission.json",
+      "bytes": 1325,
+      "sha256": "37699c3e0975b780fed24b63b4b68d9146a24d9416e6a02c844d8d467b4f4635"
+    },
+    {
+      "path": "saeon.md",
+      "bytes": 1908,
+      "sha256": "234c147b6004154841018390399b4b942e22350282f32df93e615716a48f3db4"
+    },
+    {
+      "path": "sda-38046.pdf",
+      "bytes": 138607,
+      "sha256": "f5958376f2d669021438e26a70cd8d79adfab4505e550349eba40863a8bdd253"
+    },
+    {
+      "path": "sda-38046.txt",
+      "bytes": 2312,
+      "sha256": "059eb7f225af08aca04bd900f51fe33c84958379e2596185e40c6dcd23ae54a8"
+    },
+    {
+      "path": "sda-38061.pdf",
+      "bytes": 183902,
+      "sha256": "ae7df84a708ab8371b8b07a745f7b6e1a456008fb7143b49e7d0f15ca9c47b69"
+    },
+    {
+      "path": "sda-38061.txt",
+      "bytes": 3039,
+      "sha256": "a55385c397e89ad046c955ce6ba5dddb9b759ae3fffa5b3447d5e0b4125bb584"
+    },
+    {
+      "path": "sda-38076.pdf",
+      "bytes": 248401,
+      "sha256": "707f558cbe534dd7190bebef42b7617cb18f150d97fd64c3eed768bb645a7617"
+    },
+    {
+      "path": "sda-38076.txt",
+      "bytes": 2339,
+      "sha256": "b1c50121ef6ab01c0df077d897d876f82594845ce2dd241b17f139d9d131b9a7"
+    },
+    {
+      "path": "sda-snapshot.html.gz",
+      "bytes": 16025,
+      "sha256": "543384c720e3083f07598afcf2058f96b7ba568667095ebcd7f6f2546a1affb7"
+    },
+    {
+      "path": "sda-snapshot.txt",
+      "bytes": 3399,
+      "sha256": "35ab5ae32310778e1041b9de5c48d563f61055fc634801c21aba37ffd7b45603"
+    },
+    {
+      "path": "sdco-snapshot.html.gz",
+      "bytes": 10286,
+      "sha256": "a2615c7c44033ef9556ca55e5bcc9d82ce632f8807a1c2f7e4d3390484415d2f"
+    },
+    {
+      "path": "sdco-snapshot.txt",
+      "bytes": 3564,
+      "sha256": "f6e6e095a4a71807b9f9bd0b516353264a0dc4f46253ef8ab2a18efc34dfae08"
+    },
+    {
+      "path": "sigma-decode.py",
+      "bytes": 636,
+      "sha256": "d70b8de4953668eb06fa8a0c8df51588f92c55008828cf9def0e564fe3368d14"
+    },
+    {
+      "path": "sigma-fields.json",
+      "bytes": 942,
+      "sha256": "1a14fc3b26b59e939d96e6884e7d5f91376a63fb08154446e5308d98c4c6cded"
+    },
+    {
+      "path": "sigma-submission.json",
+      "bytes": 1242,
+      "sha256": "3dcd509f5bc4e9628ced0e4a1f19d492a3919ec46e12c312c1654cddece68a47"
+    },
+    {
+      "path": "sigma.md",
+      "bytes": 1905,
+      "sha256": "163cdb19e739a3bb189d6a5593118ac3bcf349d30975d32c8f9c78eef856a4f6"
+    },
+    {
+      "path": "source-ledger.json",
+      "bytes": 1686,
+      "sha256": "52efb1c4497fb00724d0ab6acabbc0149254c8435a64d9409ed7737f91b407be"
+    },
+    {
+      "path": "stb-guide.pdf",
+      "bytes": 1164629,
+      "sha256": "c99659421f964ced0586d4a768dc09f9d3d70f952ba831928c45e5fcf7272243"
+    },
+    {
+      "path": "vox-submission.json",
+      "bytes": 1236,
+      "sha256": "5c8107441b7c40d3984b6590b78549576dcad8a9339c6223fd175b83285f11ea"
+    },
+    {
+      "path": "vox.md",
+      "bytes": 1914,
+      "sha256": "5eb52358e28134373e9f16fb3c0e9c499f91ebae780267b085f3148a161f605b"
+    }
+  ]
+}
