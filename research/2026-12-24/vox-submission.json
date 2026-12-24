@@ -1,0 +1,31 @@
+{
+  "taskId": "vox-advance-20261224",
+  "kind": "translation",
+  "artifactPath": "research/2026-12-24/vox.md",
+  "executionId": "daily-20261224-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "网页发布日期不等于文书日期：两日期三语编辑",
+    "en": "Web publication and document dates: a distinction in three languages",
+    "ko": "웹 게시일과 문서 날짜: 세 언어로 날짜 구분"
+  },
+  "limitation": {
+    "zh": "作者检查，不是独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "网页发布日期不等于文书日期：两日期三语编辑",
+      "localizedObservation": {
+        "zh": "网页发布日期不等于文书日期：两日期三语编辑",
+        "en": "Web publication and document dates: a distinction in three languages",
+        "ko": "웹 게시일과 문서 날짜: 세 언어로 날짜 구분"
+      },
+      "evidenceLocator": "research/2026-12-24/vox.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.saemangeum.go.kr/common/fileDown.do?key=38085&type=brd"
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "scope": "December8-14 private monitoring sections; no private prose/path disclosed",
+  "rows": [
+    {
+      "date": "2026-12-08",
+      "sha256": "04a2674fa16d2e8d482fc7d75b67b972d9b7ae7bd4b8bdfa8e59049f2ba5ac9b",
+      "lineLocators": [
+        231
+      ],
+      "state": "no_explicit_mislabel_in_checked_section"
+    },
+    {
+      "date": "2026-12-09",
+      "sha256": "5b75e1451013a71ee4cb70b3b51602058dce6e62011435156da252e89a054ed1",
+      "lineLocators": [
+        167,
+        219
+      ],
+      "state": "no_explicit_mislabel_in_checked_section"
+    },
+    {
+      "date": "2026-12-10",
+      "sha256": "1886ec5759effb518e0dbd429167e0424a3787dbcd632d5398226e390e1e9b46",
+      "lineLocators": [
+        220
+      ],
+      "state": "no_explicit_mislabel_in_checked_section"
+    },
+    {
+      "date": "2026-12-11",
+      "sha256": "e072dabf0793ea812c9e49f7fad26392f4fb8738013102df5530e2e1abaa63d1",
+      "lineLocators": [
+        27,
+        28,
+        29,
+        171,
+        172,
+        224
+      ],
+      "state": "no_explicit_mislabel_in_checked_section"
+    },
+    {
+      "date": "2026-12-12",
+      "sha256": "abd156fdfd33786fb2517d2244ec077c75c49297e5ec88f79e1f03a210f161c0",
+      "lineLocators": [
+        29,
+        234
+      ],
+      "state": "no_explicit_mislabel_in_checked_section"
+    },
+    {
+      "date": "2026-12-13",
+      "sha256": "a7086e009f69eebdd11b41e35faf19228fa5a064d1b44296912b09e49c1b45fd",
+      "lineLocators": [
+        29,
+        245
+      ],
+      "state": "no_explicit_mislabel_in_checked_section"
+    },
+    {
+      "date": "2026-12-14",
+      "sha256": "87f1788eb23d1704c7fd54a0542cd7ae5f28e4dc6da50e4e689948c44206d78c",
+      "lineLocators": [
+        29,
+        246
+      ],
+      "state": "no_explicit_mislabel_in_checked_section"
+    }
+  ],
+  "independentReview": false,
+  "checked": 7,
+  "confirmedMislabels": 0,
+  "cumulativeChecked": 14,
+  "cumulativeConfirmedMislabels": 1,
+  "limitation": "Scope is endpoint naming in monitoring sections only, not full factual certification."
+}

@@ -1,0 +1,45 @@
+{
+  "card": "cynosure-winter28-report-20261112",
+  "original": "research/2026-11-12/cynosure-forecast.json",
+  "originalSha256": "7a1d86c65cdd7377a856319f72b4fd1b91594457c0722bf7bafc8cd69f314aa5",
+  "probability": 0.4,
+  "deadline": "2026-12-01T23:59:59+08:00",
+  "checkedAt": "2026-12-24T17:01:32.532337+08:00",
+  "criteria": [
+    "official SDA news board",
+    "same campaign",
+    "explicit all28 completed",
+    "published by deadline"
+  ],
+  "rows": [
+    {
+      "source": "https://www.sdco.or.kr/board.es?mid=a10602000000&bid=0010&act=view&list_no=1950",
+      "published": "2026-12-15",
+      "event": "2026-12-15",
+      "checks": [
+        false,
+        null,
+        false,
+        false
+      ],
+      "reason": "SDCO waterfront blocks1,2,4, not all28; after deadline"
+    },
+    {
+      "source": "https://www.saemangeum.go.kr/common/fileDown.do?key=38031&type=brd",
+      "published": "2026-12-22",
+      "event": "2026-12-22",
+      "checks": [
+        true,
+        null,
+        false,
+        false
+      ],
+      "reason": "Year-end waterfront inspection, no explicit all28, after deadline"
+    }
+  ],
+  "outcome": null,
+  "brier": null,
+  "state": "overdue_unresolved",
+  "completeArchiveCoverage": false,
+  "limitation": "Two rejected candidates do not establish NO; complete pagination/keyword coverage remains absent."
+}

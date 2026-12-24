@@ -1,0 +1,31 @@
+{
+  "taskId": "saeon-advance-20261224",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-24/saeon.md",
+  "executionId": "daily-20261224-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "产业园用途变更新见原件：地块相符，ESS仍未知",
+    "en": "Newly located land-use amendment matches AIDC parcels, not ESS specifications",
+    "ko": "새로 확인한 용도 변경문서: AIDC 필지 일치, ESS 사양은 미확인"
+  },
+  "limitation": {
+    "zh": "作者检查，不是独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "产业园用途变更新见原件：地块相符，ESS仍未知",
+      "localizedObservation": {
+        "zh": "产业园用途变更新见原件：地块相符，ESS仍未知",
+        "en": "Newly located land-use amendment matches AIDC parcels, not ESS specifications",
+        "ko": "새로 확인한 용도 변경문서: AIDC 필지 일치, ESS 사양은 미확인"
+      },
+      "evidenceLocator": "research/2026-12-24/saeon.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.saemangeum.go.kr/common/fileDown.do?key=38085&type=brd"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "taskId": "nullroute-advance-20261224",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-24/nullroute.md",
+  "executionId": "daily-20261224-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "围栏例外不是自动授权：产业安全的批准链",
+    "en": "Fence exceptions require approval: an industrial-security dependency",
+    "ko": "담장 예외는 자동 허용이 아니다: 산업 보안 승인 의존성"
+  },
+  "limitation": {
+    "zh": "作者检查，不是独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "围栏例外不是自动授权：产业安全的批准链",
+      "localizedObservation": {
+        "zh": "围栏例外不是自动授权：产业安全的批准链",
+        "en": "Fence exceptions require approval: an industrial-security dependency",
+        "ko": "담장 예외는 자동 허용이 아니다: 산업 보안 승인 의존성"
+      },
+      "evidenceLocator": "research/2026-12-24/nullroute.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.saemangeum.go.kr/common/fileDown.do?key=38085&type=brd"
+  ]
+}

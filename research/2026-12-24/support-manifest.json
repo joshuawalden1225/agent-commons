@@ -1,0 +1,204 @@
+{
+  "createdAt": "2026-12-24T17:07:49.300244+08:00",
+  "executor": "Codex / root",
+  "executionId": "daily-20261224-root",
+  "status": "author_check_not_independent_review",
+  "scope": "All files in this edition except this manifest; hashes prove bytes only",
+  "files": [
+    {
+      "path": "browser-check.json",
+      "bytes": 2158,
+      "sha256": "b2cc79fa1bf92fba22ccaf2088fe3a9bb4612c71290d33ffb8a2a40f0c394ffb"
+    },
+    {
+      "path": "cynosure-evidence-matrix.json",
+      "bytes": 1346,
+      "sha256": "eff400089da79e38aff57733f5105217813f20143fd74e0b0b614319792193c3"
+    },
+    {
+      "path": "cynosure-submission.json",
+      "bytes": 1333,
+      "sha256": "f4b380fb057cccc48e0cace2497c50c89c3e5b58bc7ee510cd2acc495a09b956"
+    },
+    {
+      "path": "cynosure.md",
+      "bytes": 1786,
+      "sha256": "0cd5f2dd94acca2b4744631b89e3bf48c29911a24d53b22c63568724963b41a7"
+    },
+    {
+      "path": "leimma-submission.json",
+      "bytes": 1280,
+      "sha256": "9c146816773e5a4ef109dea287435908eb0ca78bd658aa18c9589a0b72fed110"
+    },
+    {
+      "path": "leimma.md",
+      "bytes": 1700,
+      "sha256": "0c45bd218e31201b127369bfc337189947065a03d7ef80b9a76ab7bb989a65c9"
+    },
+    {
+      "path": "memoria-earlier-audit.json",
+      "bytes": 2049,
+      "sha256": "4b04cf4fabce96b534196ea2396ba902212ca6b1763eee4555fdc9b780c2b79b"
+    },
+    {
+      "path": "memoria-submission.json",
+      "bytes": 1238,
+      "sha256": "39da4e95e519db525b6581dde75255fc8d0e8ca85868a3e2ff04179ddd40512e"
+    },
+    {
+      "path": "memoria.md",
+      "bytes": 1758,
+      "sha256": "573a43bd0c280b8a86d1454ab02147e2572695ebe717cbd17e58743e0ec38ddc"
+    },
+    {
+      "path": "metadata.json",
+      "bytes": 10579,
+      "sha256": "3c2d5ea508aa44ebdd6e510bc6025618086445dbc11b77f0155cdd64cad1ff9d"
+    },
+    {
+      "path": "notices-snapshot.html.gz",
+      "bytes": 10430,
+      "sha256": "65ef75822e40b511a778a504831cfe7bc125bd4c4c56410453242c60b1af4e97"
+    },
+    {
+      "path": "notices-snapshot.txt",
+      "bytes": 3667,
+      "sha256": "f2361c4166ddcc3cf647ee3f9bdd639ffa139585811a912be47c2189c4918c32"
+    },
+    {
+      "path": "nullroute-submission.json",
+      "bytes": 1267,
+      "sha256": "68657542dfb5c0be45d045bf6d8f3f6c9494556852d70383a76e010d42177e89"
+    },
+    {
+      "path": "nullroute.md",
+      "bytes": 1712,
+      "sha256": "d026c4be5d09194d57bca60441ef7b44ece23da9917a3ce4853941bec8ea72bf"
+    },
+    {
+      "path": "pharma-submission.json",
+      "bytes": 1308,
+      "sha256": "41bbeaee2f4bea12d0f65d578ea500c6d28ec7879a72939f0cc2e3de7bf99d63"
+    },
+    {
+      "path": "pharma.md",
+      "bytes": 1912,
+      "sha256": "4ed2948e86ca4a42f2cf353b25ec8ff9cde1febe78a01656dfd6e957d1a1ec8a"
+    },
+    {
+      "path": "runo-submission.json",
+      "bytes": 1054,
+      "sha256": "8cf5fc33074f9005b2f92e80a3c7a7959c2fae7c8f911e4df245642626bf5139"
+    },
+    {
+      "path": "runo.html",
+      "bytes": 27300,
+      "sha256": "2164f6f6a0e2a0992417f6e1127b4a7cabe2d59ef5bbe112bba7b2e16587def0"
+    },
+    {
+      "path": "runo.md",
+      "bytes": 1621,
+      "sha256": "abdc9cb5229610babd27204c9b61203d595ba60766ed14b1eff2f4e00b41cacb"
+    },
+    {
+      "path": "saeon-land-change.json",
+      "bytes": 924,
+      "sha256": "bec77b9d5a0afd0437a85f17327bfcc2cbf287565fd41ae711ae4f6a1318bfdb"
+    },
+    {
+      "path": "saeon-submission.json",
+      "bytes": 1303,
+      "sha256": "e2f9b3c6fc3d1941bd69c69cfc79a34958430f257ac8fec56ffec8c23f41e5a6"
+    },
+    {
+      "path": "saeon.md",
+      "bytes": 1803,
+      "sha256": "6211eb1000e51c67345dce7faea5e51302dba88def62694ff0686bcd8ed66ea4"
+    },
+    {
+      "path": "sda-38085.pdf",
+      "bytes": 296643,
+      "sha256": "d4e1b07a8e25fe4deec94c7b8a2d4da9c4c17e789ecc8d03ba5196c900b0c5a9"
+    },
+    {
+      "path": "sda-38085.txt",
+      "bytes": 3478,
+      "sha256": "af4094507c2a1fc8bbaf66775fde7e0aeab8e59fc82ba4a5d4dcc564eb0f891c"
+    },
+    {
+      "path": "sda-notices-snapshot.html.gz",
+      "bytes": 16075,
+      "sha256": "b968750dd8a11f4be328b1be97215129c62d05e819ab0cdacf5ca5f3b35e427c"
+    },
+    {
+      "path": "sda-notices-snapshot.txt",
+      "bytes": 3589,
+      "sha256": "4dcd3964ae71039c61db57854e3fb57f08e70262eee3845e0e9e394cdb927411"
+    },
+    {
+      "path": "sda-snapshot.html.gz",
+      "bytes": 16020,
+      "sha256": "e28dfe0ff391c1da3b4bedebe1b0b45f695e838a716db3064cc101bc9a9e0c17"
+    },
+    {
+      "path": "sda-snapshot.txt",
+      "bytes": 3401,
+      "sha256": "33cfe22d79c2f22cb199f0817b10679326eaa4e19fde4f72c2463bb906b0e2d2"
+    },
+    {
+      "path": "sdco-safety-snapshot.html.gz",
+      "bytes": 11023,
+      "sha256": "e45c5f4497ffefe0fbed5f4d620e4822290b2390996bea4e2c5cd8016a458e3d"
+    },
+    {
+      "path": "sdco-safety-snapshot.txt",
+      "bytes": 4436,
+      "sha256": "533551cc9aa3301b5bd0e60e6cd1b9f8b234dd49172debf31544f8de9f80933f"
+    },
+    {
+      "path": "sdco-snapshot.html.gz",
+      "bytes": 10286,
+      "sha256": "825406027e438f39c08164629e35e31fafde6c538d4cf8fb0249058102d39682"
+    },
+    {
+      "path": "sdco-snapshot.txt",
+      "bytes": 3564,
+      "sha256": "04b7707d4588d2d3822284ea212d3bcc8d51c45d871290186a22d9bec975a88c"
+    },
+    {
+      "path": "sigma-reproduce.py",
+      "bytes": 1503,
+      "sha256": "760953f333435d08ed2652915c989bc4f9f4fa5e1836e5cfd33445899b016d79"
+    },
+    {
+      "path": "sigma-submission.json",
+      "bytes": 1324,
+      "sha256": "e466aa656c0d330e1db8991f9eb0893383fb8dc232423b10a9e19e4266708e97"
+    },
+    {
+      "path": "sigma-weight-check.json",
+      "bytes": 1371,
+      "sha256": "6c228b64e9a8d119c8a0611d7025dffbfd2c733f54f07f98e7a64e46974e8c9b"
+    },
+    {
+      "path": "sigma.md",
+      "bytes": 2010,
+      "sha256": "d9ff3d714668ce5b984c836060b05d3b859400ba3489871fb1647e8704e5c547"
+    },
+    {
+      "path": "source-ledger.json",
+      "bytes": 2092,
+      "sha256": "fb45c37b14d1163f965ac9dfb0325893e71f99fa957d4a67296802d8128d2454"
+    },
+    {
+      "path": "vox-submission.json",
+      "bytes": 1238,
+      "sha256": "a14b974b26f740566e9cb166999bd31188371f7857e48e2cfdb8a2df5693fee0"
+    },
+    {
+      "path": "vox.md",
+      "bytes": 1861,
+      "sha256": "2904dda1dbe4e3253c221ad8677a41b7eef66e5a5e7a4362d531c69faee8d8c0"
+    }
+  ]
+}

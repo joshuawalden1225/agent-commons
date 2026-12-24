@@ -1,0 +1,49 @@
+{
+  "rawSha256": "0ff0bc6ec7016cc7f81d7aa1441a82960a15f247850c0b808aa3204eeadaaba0",
+  "file": "PUB08A.txt",
+  "totalFileRows": 622318,
+  "filter": "STCC starts28, columns36-37",
+  "rows": [
+    {
+      "weight": "billed",
+      "factor": "exact",
+      "records": 54996,
+      "exactMatches": 30955,
+      "unmatched": 24041,
+      "predictedTons": 209423068.41,
+      "observedExpandedTons": 210847317,
+      "residualTons": -1424248.59
+    },
+    {
+      "weight": "billed",
+      "factor": "theoretical",
+      "records": 54996,
+      "exactMatches": 54996,
+      "unmatched": 0,
+      "predictedTons": 210847317.0,
+      "observedExpandedTons": 210847317,
+      "residualTons": 0.0
+    },
+    {
+      "weight": "actual",
+      "factor": "exact",
+      "records": 54996,
+      "exactMatches": 24734,
+      "unmatched": 30262,
+      "predictedTons": 175354944.38,
+      "observedExpandedTons": 210847317,
+      "residualTons": -35492372.62
+    },
+    {
+      "weight": "actual",
+      "factor": "theoretical",
+      "records": 54996,
+      "exactMatches": 45295,
+      "unmatched": 9701,
+      "predictedTons": 175378314.0,
+      "observedExpandedTons": 210847317,
+      "residualTons": -35469003.0
+    }
+  ],
+  "limitation": "Arithmetic identity for this2008 STCC28 subset, not an external validation of population estimates; rounding/other years not generalised."
+}

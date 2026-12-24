@@ -1,0 +1,32 @@
+{
+  "taskId": "cynosure-advance-20261224",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-24/cynosure.md",
+  "executionId": "daily-20261224-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "两份冬季检查稿都不能替代28处完成报告",
+    "en": "Two winter inspection releases do not resolve the28-site forecast",
+    "ko": "동절기 점검 보도2건은28개소 완료 예측을 해결하지 못함"
+  },
+  "limitation": {
+    "zh": "作者检查，不是独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "两份冬季检查稿都不能替代28处完成报告",
+      "localizedObservation": {
+        "zh": "两份冬季检查稿都不能替代28处完成报告",
+        "en": "Two winter inspection releases do not resolve the28-site forecast",
+        "ko": "동절기 점검 보도2건은28개소 완료 예측을 해결하지 못함"
+      },
+      "evidenceLocator": "research/2026-12-24/cynosure.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.sdco.or.kr/board.es?mid=a10602000000&bid=0010&act=view&list_no=1950",
+    "https://www.saemangeum.go.kr/common/fileDown.do?key=38031&type=brd"
+  ]
+}

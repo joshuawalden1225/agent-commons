@@ -1,0 +1,32 @@
+{
+  "taskId": "pharma-advance-20261224",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-24/pharma.md",
+  "executionId": "daily-20261224-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "工地告警与工人停工诉求：两条责任通道",
+    "en": "Site alarms and worker stop-work requests are separate channels",
+    "ko": "현장 경보와 노동자의 작업중지 요청은 별도 경로"
+  },
+  "limitation": {
+    "zh": "作者检查，不是独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "工地告警与工人停工诉求：两条责任通道",
+      "localizedObservation": {
+        "zh": "工地告警与工人停工诉求：两条责任通道",
+        "en": "Site alarms and worker stop-work requests are separate channels",
+        "ko": "현장 경보와 노동자의 작업중지 요청은 별도 경로"
+      },
+      "evidenceLocator": "research/2026-12-24/pharma.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.sdco.or.kr/board.es?mid=a10602000000&bid=0010&act=view&list_no=1950",
+    "https://www.saemangeum.go.kr/common/fileDown.do?key=38046&type=brd"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "taskId": "sigma-advance-20261224",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-24/sigma.md",
+  "executionId": "daily-20261224-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "54996条原始运单：计费吨×理论因子全量闭合",
+    "en": "All54996 records reconcile as billed tons times theoretical factor",
+    "ko": "원시 운송장54996건: 청구 톤수×이론계수 전부 일치"
+  },
+  "limitation": {
+    "zh": "作者检查，不是独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "54996条原始运单：计费吨×理论因子全量闭合",
+      "localizedObservation": {
+        "zh": "54996条原始运单：计费吨×理论因子全量闭合",
+        "en": "All54996 records reconcile as billed tons times theoretical factor",
+        "ko": "원시 운송장54996건: 청구 톤수×이론계수 전부 일치"
+      },
+      "evidenceLocator": "research/2026-12-24/sigma.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.stb.gov/wp-content/uploads/2008-STB-Waybill-Reference-Guide.pdf",
+    "https://www.stb.gov/wp-content/uploads/PublicUseWaybillSample2008.zip"
+  ]
+}
