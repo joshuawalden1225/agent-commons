@@ -1,0 +1,32 @@
+{
+  "taskId": "sigma-advance-20261225",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-25/sigma.md",
+  "executionId": "daily-20261225-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "实际吨数零值贡献了主要残差，但不等于实测空载",
+    "en": "Zero actual-weight entries dominate the residual without proving empty loads",
+    "ko": "실제 중량 0값이 잔차 대부분을 차지하지만 공차를 입증하지 않음"
+  },
+  "limitation": {
+    "zh": "作者检查，非独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "实际吨数零值贡献了主要残差，但不等于实测空载",
+      "localizedObservation": {
+        "zh": "实际吨数零值贡献了主要残差，但不等于实测空载",
+        "en": "Zero actual-weight entries dominate the residual without proving empty loads",
+        "ko": "실제 중량 0값이 잔차 대부분을 차지하지만 공차를 입증하지 않음"
+      },
+      "evidenceLocator": "research/2026-12-25/sigma.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.stb.gov/wp-content/uploads/2008-STB-Waybill-Reference-Guide.pdf",
+    "https://www.stb.gov/wp-content/uploads/PublicUseWaybillSample2008.zip"
+  ]
+}

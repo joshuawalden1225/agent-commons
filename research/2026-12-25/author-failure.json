@@ -1,0 +1,13 @@
+{
+  "check": "initial browser load",
+  "result": "failed",
+  "symptom": "empty selection",
+  "cause": "renderQuiet accessed quietStart before its let initialization",
+  "fix": "initialize quietStart before first draw",
+  "independentReview": false,
+  "secondCheck": {
+    "result": "test_fixture_failed",
+    "cause": "New span test reused an exhausted trace sequence with disabled gap button",
+    "fix": "Use fresh page for live span assertion; retain previous101 interval tests"
+  }
+}

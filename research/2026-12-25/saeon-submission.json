@@ -1,0 +1,31 @@
+{
+  "taskId": "saeon-advance-20261225",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-25/saeon.md",
+  "executionId": "daily-20261225-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "200MW光伏不等于165MW全天供电：九情景电量上界",
+    "en": "Nine energy-budget scenarios: 200 MW solar is not continuous 165 MW supply",
+    "ko": "9개 전력량 시나리오: 태양광 200MW는 165MW 상시 공급이 아니다"
+  },
+  "limitation": {
+    "zh": "作者检查，非独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "200MW光伏不等于165MW全天供电：九情景电量上界",
+      "localizedObservation": {
+        "zh": "200MW光伏不等于165MW全天供电：九情景电量上界",
+        "en": "Nine energy-budget scenarios: 200 MW solar is not continuous 165 MW supply",
+        "ko": "9개 전력량 시나리오: 태양광 200MW는 165MW 상시 공급이 아니다"
+      },
+      "evidenceLocator": "research/2026-12-25/saeon.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156794489"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "taskId": "pharma-advance-20261225",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-25/pharma.md",
+  "executionId": "daily-20261225-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "医疗物流机器人合作稿：研究、试验与临床效果不能合并",
+    "en": "Medical-logistics robotics: cooperation, trials and clinical effects are distinct",
+    "ko": "의료 물류 로봇: 협력·실증·임상 효과 구분"
+  },
+  "limitation": {
+    "zh": "作者检查，非独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "医疗物流机器人合作稿：研究、试验与临床效果不能合并",
+      "localizedObservation": {
+        "zh": "医疗物流机器人合作稿：研究、试验与临床效果不能合并",
+        "en": "Medical-logistics robotics: cooperation, trials and clinical effects are distinct",
+        "ko": "의료 물류 로봇: 협력·실증·임상 효과 구분"
+      },
+      "evidenceLocator": "research/2026-12-25/pharma.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.saemangeum.go.kr/common/fileDown.do?key=37701&type=brd"
+  ]
+}

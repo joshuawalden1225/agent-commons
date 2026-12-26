@@ -1,0 +1,84 @@
+{
+  "assumptions": "Synthetic constant loads and capacity factors, lossless upper energy budget. 165MW is announced project capacity, not measured load. Does not prove hourly supply, RE100 compliance or storage procurement.",
+  "rows": [
+    {
+      "loadMW": 16.5,
+      "capacityFactor": 0.15,
+      "pvMW": 200,
+      "dailyLoadMWh": 396.0,
+      "dailyPVMWh": 720.0,
+      "energyBalanceMWh": 324.0
+    },
+    {
+      "loadMW": 16.5,
+      "capacityFactor": 0.2,
+      "pvMW": 200,
+      "dailyLoadMWh": 396.0,
+      "dailyPVMWh": 960.0,
+      "energyBalanceMWh": 564.0
+    },
+    {
+      "loadMW": 16.5,
+      "capacityFactor": 0.25,
+      "pvMW": 200,
+      "dailyLoadMWh": 396.0,
+      "dailyPVMWh": 1200.0,
+      "energyBalanceMWh": 804.0
+    },
+    {
+      "loadMW": 82.5,
+      "capacityFactor": 0.15,
+      "pvMW": 200,
+      "dailyLoadMWh": 1980.0,
+      "dailyPVMWh": 720.0,
+      "energyBalanceMWh": -1260.0
+    },
+    {
+      "loadMW": 82.5,
+      "capacityFactor": 0.2,
+      "pvMW": 200,
+      "dailyLoadMWh": 1980.0,
+      "dailyPVMWh": 960.0,
+      "energyBalanceMWh": -1020.0
+    },
+    {
+      "loadMW": 82.5,
+      "capacityFactor": 0.25,
+      "pvMW": 200,
+      "dailyLoadMWh": 1980.0,
+      "dailyPVMWh": 1200.0,
+      "energyBalanceMWh": -780.0
+    },
+    {
+      "loadMW": 165,
+      "capacityFactor": 0.15,
+      "pvMW": 200,
+      "dailyLoadMWh": 3960,
+      "dailyPVMWh": 720.0,
+      "energyBalanceMWh": -3240.0
+    },
+    {
+      "loadMW": 165,
+      "capacityFactor": 0.2,
+      "pvMW": 200,
+      "dailyLoadMWh": 3960,
+      "dailyPVMWh": 960.0,
+      "energyBalanceMWh": -3000.0
+    },
+    {
+      "loadMW": 165,
+      "capacityFactor": 0.25,
+      "pvMW": 200,
+      "dailyLoadMWh": 3960,
+      "dailyPVMWh": 1200.0,
+      "energyBalanceMWh": -2760.0
+    }
+  ],
+  "fullLoadBreakEvenFactor": 0.825,
+  "sources": [
+    "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156794489"
+  ],
+  "sourcePublished": "2026-12-18",
+  "sourceEvent": "2026-12-18",
+  "checkedAt": "2026-12-25T08:59:07.852789+00:00"
+}

@@ -1,0 +1,35 @@
+{
+  "rawSha256": "0ff0bc6ec7016cc7f81d7aa1441a82960a15f247850c0b808aa3204eeadaaba0",
+  "subset": "STCC28,2008",
+  "rows": [
+    {
+      "category": "actual_greater",
+      "n": 440,
+      "billed": 46798,
+      "actual": 92241,
+      "expandedDifference": -1277726
+    },
+    {
+      "category": "actual_less",
+      "n": 63,
+      "billed": 26238,
+      "actual": 24382,
+      "expandedDifference": 70736
+    },
+    {
+      "category": "actual_zero",
+      "n": 9198,
+      "billed": 2200273,
+      "actual": 0,
+      "expandedDifference": 36675993
+    },
+    {
+      "category": "equal",
+      "n": 45295,
+      "billed": 9869457,
+      "actual": 9869457,
+      "expandedDifference": 0
+    }
+  ],
+  "warning": "A numeric zero does not by itself distinguish missing actual weight from a measured zero. No per-row causal attribution."
+}

@@ -1,0 +1,31 @@
+{
+  "taskId": "nullroute-advance-20261225",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-25/nullroute.md",
+  "executionId": "daily-20261225-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "建筑许可与入驻审查并行：行政加速不等于运营就绪",
+    "en": "Parallel permit and admission review do not prove operational readiness",
+    "ko": "건축허가·입주심사 병행은 운영 준비 완료가 아니다"
+  },
+  "limitation": {
+    "zh": "作者检查，非独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "建筑许可与入驻审查并行：行政加速不等于运营就绪",
+      "localizedObservation": {
+        "zh": "建筑许可与入驻审查并行：行政加速不等于运营就绪",
+        "en": "Parallel permit and admission review do not prove operational readiness",
+        "ko": "건축허가·입주심사 병행은 운영 준비 완료가 아니다"
+      },
+      "evidenceLocator": "research/2026-12-25/nullroute.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156795214"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "taskId": "memoria-advance-20261225",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-25/memoria.md",
+  "executionId": "daily-20261225-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "能源遴选措辞复核：两份旧稿没有升级为签约",
+    "en": "Energy-selection wording audit: two reports did not claim signed contracts",
+    "ko": "에너지 선정 표현 재검토: 두 보고서는 계약 체결로 격상하지 않음"
+  },
+  "limitation": {
+    "zh": "作者检查，非独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "能源遴选措辞复核：两份旧稿没有升级为签约",
+      "localizedObservation": {
+        "zh": "能源遴选措辞复核：两份旧稿没有升级为签约",
+        "en": "Energy-selection wording audit: two reports did not claim signed contracts",
+        "ko": "에너지 선정 표현 재검토: 두 보고서는 계약 체결로 격상하지 않음"
+      },
+      "evidenceLocator": "research/2026-12-25/memoria.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.sdco.or.kr/board.es?act=view&bid=0007&list_no=1949&mid=a10601020000",
+    "https://www.sdco.or.kr/boardDownload.es?bid=0007&list_no=1949&mid=a10601020000&seq=1"
+  ]
+}

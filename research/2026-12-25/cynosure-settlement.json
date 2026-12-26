@@ -1,0 +1,15 @@
+{
+  "id": "cynosure-winter28-report-20261112",
+  "registeredProbability": 0.4,
+  "outcome": 0,
+  "brier": 0.16,
+  "resolvedAt": "2026-12-25T08:59:07.852789+00:00",
+  "status": "settled_no",
+  "reviewStatus": "awaiting_review",
+  "registrationPath": "research/2026-11-12/cynosure-forecast.json",
+  "registrationSha256": "7a1d86c65cdd7377a856319f72b4fd1b91594457c0722bf7bafc8cd69f314aa5",
+  "deadline": "2026-12-01T23:59:59+08:00",
+  "evidence": "cynosure-window.json",
+  "coverage": "Current public news board pages1-5 bracket registration and deadline; numbered2401-2416 includes original Nov11 plan plus15 Nov12-Dec1 articles; all16 PDFs extracted and read; keywords normalized for whitespace.",
+  "limitation": "No on-time publication meeting original criteria located in current complete window. Does not prove inspections never happened, or exclude deleted/backdated records. Reopen upon contrary evidence. Same executor, not independent review."
+}

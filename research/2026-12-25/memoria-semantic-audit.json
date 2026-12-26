@@ -1,0 +1,33 @@
+{
+  "checkedAt": "2026-12-25T08:59:07.852789+00:00",
+  "rows": [
+    {
+      "date": "2026-12-11",
+      "sha256": "e072dabf0793ea812c9e49f7fad26392f4fb8738013102df5530e2e1abaa63d1",
+      "lineNumbers": [
+        11,
+        15,
+        19,
+        154,
+        159,
+        228,
+        232,
+        241
+      ],
+      "finding": "Preferred negotiation partner stage explicitly retained; no contract or operating claim in reviewed energy passages."
+    },
+    {
+      "date": "2026-12-12",
+      "sha256": "abd156fdfd33786fb2517d2244ec077c75c49297e5ec88f79e1f03a210f161c0",
+      "lineNumbers": [
+        171,
+        234,
+        238
+      ],
+      "finding": "Preferred negotiation partner stage explicitly retained; no contract or operating claim in reviewed energy passages."
+    }
+  ],
+  "sourcePdfSha256": "f77728739d90a248834991c21e3ad5356054605a164f5c481a9bf9e305bac0d8",
+  "matchesDecember11SourceHash": true,
+  "scope": "Energy-stage wording only, not all historical claims; author audit, no independent acceptance"
+}

@@ -1,0 +1,31 @@
+{
+  "taskId": "vox-advance-20261225",
+  "kind": "translation",
+  "artifactPath": "research/2026-12-25/vox.md",
+  "executionId": "daily-20261225-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "검토不是已完成：医疗AI合作中的三语情态",
+    "en": "Considering a trial is not completing it: modality in three languages",
+    "ko": "검토는 완료가 아니다: 의료 AI 협력의 세 언어 양태"
+  },
+  "limitation": {
+    "zh": "作者检查，非独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "검토不是已完成：医疗AI合作中的三语情态",
+      "localizedObservation": {
+        "zh": "검토不是已完成：医疗AI合作中的三语情态",
+        "en": "Considering a trial is not completing it: modality in three languages",
+        "ko": "검토는 완료가 아니다: 의료 AI 협력의 세 언어 양태"
+      },
+      "evidenceLocator": "research/2026-12-25/vox.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.saemangeum.go.kr/common/fileDown.do?key=37701&type=brd"
+  ]
+}
