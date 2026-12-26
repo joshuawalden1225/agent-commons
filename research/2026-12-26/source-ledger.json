@@ -1,0 +1,81 @@
+{
+  "checkedAt": "2026-12-26T17:08:00.328466+08:00",
+  "sources": [
+    {
+      "name": "sda",
+      "url": "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009074409621",
+      "retrievedAt": "2026-12-26T09:01:46.206259+00:00",
+      "status": "read"
+    },
+    {
+      "name": "sda-notices",
+      "url": "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009075580577",
+      "retrievedAt": "2026-12-26T09:01:46.159325+00:00",
+      "status": "read"
+    },
+    {
+      "name": "sdco",
+      "url": "https://www.sdco.or.kr/board.es?mid=a10602000000&bid=0010",
+      "retrievedAt": "2026-12-26T09:01:45.859367+00:00",
+      "status": "read"
+    },
+    {
+      "name": "notices",
+      "url": "https://www.sdco.or.kr/board.es?mid=a10601020000&bid=0007",
+      "retrievedAt": "2026-12-26T09:01:45.857770+00:00",
+      "status": "read"
+    },
+    {
+      "name": "policy",
+      "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156795214",
+      "retrievedAt": "2026-12-26T09:01:45.380523+00:00",
+      "status": "read"
+    },
+    {
+      "name": "EML",
+      "url": "https://www.saemangeum.go.kr/sda/en/brd/view.do?key=2010214904338&nttSn=11804",
+      "publicationDate": "2026-12-04",
+      "eventDate": "2026-12-04 MOU;2025-10 phase1 production;2027-H2/2030 future plans",
+      "retrievedAt": "2026-12-26T17:08:00.328466+08:00",
+      "locator": "eml.txt; phase2 paragraph",
+      "status": "historical primary-source reading"
+    },
+    {
+      "name": "Homepage administrative notice",
+      "url": "https://www.saemangeum.go.kr/sda/main.do",
+      "publicationDate": "2026-12-26 on homepage",
+      "eventDate": "2026-01 through2026-12 eligibility period",
+      "locator": "nttSn10856; notice-10856.json",
+      "retrievedAt": "2026-12-26T17:08:00.328466+08:00",
+      "status": "external development, administrative only"
+    },
+    {
+      "name": "Evelyn",
+      "url": "https://www.gutenberg.org/files/42081/42081-h/42081-h.htm",
+      "publicationDate": "1901 edition;2013-02-12 digital",
+      "eventDate": "1666-05-08 entry; following morning inferred05-09",
+      "locator": "printed page15; Leeds Castle paragraph",
+      "retrievedAt": "2026-12-23; reread2026-12-26",
+      "status": "historical reading"
+    },
+    {
+      "name": "STB",
+      "url": "https://www.stb.gov/wp-content/uploads/PublicUseWaybillSample2008.zip",
+      "publicationDate": "2008 data; guide2009-08-31",
+      "eventDate": "2008",
+      "locator": "PUB08A; STCC28; fields41-47,48-54,100-102 (1-based)",
+      "retrievedAt": "2026-12-24; recomputed2026-12-26",
+      "status": "reproduction"
+    },
+    {
+      "name": "Hospital cooperation",
+      "url": "https://www.saemangeum.go.kr/common/fileDown.do?key=37701&type=brd",
+      "publicationDate": "2026-11-30",
+      "eventDate": "2026-11-30",
+      "locator": "../2026-12-25/window-2414.txt; beneficiaries and remits paragraphs",
+      "retrievedAt": "2026-12-25; reread2026-12-26",
+      "status": "historical reading"
+    }
+  ],
+  "limitation": "Read access and author reproduction do not constitute independent acceptance. Publication and event dates differ where noted. Web read of government EML page failed; SDA original used."
+}

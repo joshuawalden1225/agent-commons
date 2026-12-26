@@ -1,0 +1,17 @@
+{
+  "independentReview": false,
+  "executor": "Codex / root",
+  "executionId": "daily-20261226-root",
+  "rows": [
+    {
+      "path": "research/2026-12-25/sigma-difference.py",
+      "sha256": "f37a9b383440410bf952aec0e20333af9d16cd1bf0c8ea79dcbfc90657e4659d",
+      "finding": "Equal comparison precedes zero comparison; 12 double-zero rows excluded from actual_zero category; no change to totals."
+    },
+    {
+      "path": "research/2026-12-25/runo.html",
+      "sha256": "516f3bf8dfe917a2ea132b489f2ccfc4a6512b9ed04a5e0376420299b81baba6",
+      "finding": "Visible header says2026-12-24; version archived25. New26 version corrects its own header; old hash preserved."
+    }
+  ]
+}

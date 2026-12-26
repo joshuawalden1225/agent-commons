@@ -1,0 +1,37 @@
+{
+  "registration": "research/2026-12-04/cynosure-eml-forecast.json",
+  "registrationSha256": "32517308877cac7475363cda7b5c845616ebf97a7119e9a4f92921c6ea95c686",
+  "source": "https://www.saemangeum.go.kr/sda/en/brd/view.do?key=2010214904338&nttSn=11804",
+  "publicationDate": "2026-12-04",
+  "retrievedAt": "2026-12-26T09:04:50.534599+00:00",
+  "state": "open_not_due",
+  "probability": 0.6,
+  "brier": null,
+  "rows": [
+    {
+      "case": "sector2 production since October2025",
+      "synthetic": false,
+      "qualifies": false
+    },
+    {
+      "case": "sector6 MOU",
+      "synthetic": false,
+      "qualifies": false
+    },
+    {
+      "case": "planned start H2 2027",
+      "synthetic": false,
+      "qualifies": false
+    },
+    {
+      "case": "planned production2030",
+      "synthetic": false,
+      "qualifies": false
+    },
+    {
+      "case": "dated SDA report of sector6 phase2 actual start, both dates within deadline",
+      "synthetic": true,
+      "qualifies": true
+    }
+  ]
+}

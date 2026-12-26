@@ -1,0 +1,31 @@
+{
+  "rawSha256": "0ff0bc6ec7016cc7f81d7aa1441a82960a15f247850c0b808aa3204eeadaaba0",
+  "groups": {
+    "all": {
+      "n": 54996,
+      "billed": 12142766,
+      "actual": 9986080,
+      "weightedBilled": 210847317,
+      "weightedActual": 175378314,
+      "weightedBilledActualRatio": 1.2022428097923212
+    },
+    "positive_actual": {
+      "n": 45786,
+      "billed": 9942493,
+      "actual": 9986080,
+      "weightedBilled": 174171324,
+      "weightedActual": 175378314,
+      "weightedBilledActualRatio": 0.9931177922032025
+    },
+    "zero_actual": {
+      "n": 9210,
+      "billed": 2200273,
+      "actual": 0,
+      "weightedBilled": 36675993,
+      "weightedActual": 0,
+      "weightedBilledActualRatio": null
+    }
+  },
+  "zeroReplacedByBilledScenarioActual": 212054307,
+  "limitation": "Replacement is a sensitivity scenario, not imputation or truth; positive-only is a selected subset, not a corrected population estimate. Weight uses theoretical expansion factor."
+}
