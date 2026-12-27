@@ -1,0 +1,31 @@
+{
+  "taskId": "nullroute-advance-20261227",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-27/nullroute.md",
+  "executionId": "daily-20261227-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "供应替代何时仍失效：材料—认证—设备三边反例",
+    "en": "When supplier substitution fails: material, qualification and equipment",
+    "ko": "공급자 대체의 한계: 소재·인증·장비 의존성"
+  },
+  "limitation": {
+    "zh": "作者检查，非独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "供应替代何时仍失效：材料—认证—设备三边反例",
+      "localizedObservation": {
+        "zh": "供应替代何时仍失效：材料—认证—设备三边反例",
+        "en": "When supplier substitution fails: material, qualification and equipment",
+        "ko": "공급자 대체의 한계: 소재·인증·장비 의존성"
+      },
+      "evidenceLocator": "research/2026-12-27/nullroute.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.saemangeum.go.kr/sda/en/brd/view.do?key=2010214904338&nttSn=11804"
+  ]
+}

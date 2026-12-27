@@ -1,0 +1,4406 @@
+{
+  "assumptions": "Synthetic rectangle80MW06-18;load16.5MW; charge efficiency.9/discharge1;48h;initialSOC0;no grid or degradation;not plant design.",
+  "rows": [
+    {
+      "capacityMWh": 100,
+      "powerMW": 10,
+      "initialMWh": 0,
+      "day1UnservedMWh": 138.0,
+      "day2UnservedMWh": 98.0,
+      "hours": [
+        {
+          "hour": 0,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 0,
+          "socMWh": 0.0,
+          "unservedMWh": 16.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 1,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 0.0,
+          "socMWh": 0.0,
+          "unservedMWh": 16.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 2,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 0.0,
+          "socMWh": 0.0,
+          "unservedMWh": 16.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 3,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 0.0,
+          "socMWh": 0.0,
+          "unservedMWh": 16.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 4,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 0.0,
+          "socMWh": 0.0,
+          "unservedMWh": 16.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 5,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 0.0,
+          "socMWh": 0.0,
+          "unservedMWh": 16.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 6,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 10,
+          "dischargeMWh": 0,
+          "socMWh": 9.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 53.5
+        },
+        {
+          "hour": 7,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 10,
+          "dischargeMWh": 0,
+          "socMWh": 18.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 53.5
+        },
+        {
+          "hour": 8,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 10,
+          "dischargeMWh": 0,
+          "socMWh": 27.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 53.5
+        },
+        {
+          "hour": 9,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 10,
+          "dischargeMWh": 0,
+          "socMWh": 36.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 53.5
+        },
+        {
+          "hour": 10,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 10,
+          "dischargeMWh": 0,
+          "socMWh": 45.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 53.5
+        },
+        {
+          "hour": 11,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 10,
+          "dischargeMWh": 0,
+          "socMWh": 54.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 53.5
+        },
+        {
+          "hour": 12,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 10,
+          "dischargeMWh": 0,
+          "socMWh": 63.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 53.5
+        },
+        {
+          "hour": 13,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 10,
+          "dischargeMWh": 0,
+          "socMWh": 72.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 53.5
+        },
+        {
+          "hour": 14,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 10,
+          "dischargeMWh": 0,
+          "socMWh": 81.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 53.5
+        },
+        {
+          "hour": 15,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 10,
+          "dischargeMWh": 0,
+          "socMWh": 90.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 53.5
+        },
+        {
+          "hour": 16,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 10,
+          "dischargeMWh": 0,
+          "socMWh": 99.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 53.5
+        },
+        {
+          "hour": 17,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 1.1111111111111112,
+          "dischargeMWh": 0,
+          "socMWh": 100.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 62.388888888888886
+        },
+        {
+          "hour": 18,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 10,
+          "socMWh": 90.0,
+          "unservedMWh": 6.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 19,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 10,
+          "socMWh": 80.0,
+          "unservedMWh": 6.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 20,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 10,
+          "socMWh": 70.0,
+          "unservedMWh": 6.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 21,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 10,
+          "socMWh": 60.0,
+          "unservedMWh": 6.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 22,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 10,
+          "socMWh": 50.0,
+          "unservedMWh": 6.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 23,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 10,
+          "socMWh": 40.0,
+          "unservedMWh": 6.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 24,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 10,
+          "socMWh": 30.0,
+          "unservedMWh": 6.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 25,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 10,
+          "socMWh": 20.0,
+          "unservedMWh": 6.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 26,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 10,
+          "socMWh": 10.0,
+          "unservedMWh": 6.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 27,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 10,
+          "socMWh": 0.0,
+          "unservedMWh": 6.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 28,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 0.0,
+          "socMWh": 0.0,
+          "unservedMWh": 16.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 29,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 0.0,
+          "socMWh": 0.0,
+          "unservedMWh": 16.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 30,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 10,
+          "dischargeMWh": 0,
+          "socMWh": 9.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 53.5
+        },
+        {
+          "hour": 31,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 10,
+          "dischargeMWh": 0,
+          "socMWh": 18.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 53.5
+        },
+        {
+          "hour": 32,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 10,
+          "dischargeMWh": 0,
+          "socMWh": 27.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 53.5
+        },
+        {
+          "hour": 33,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 10,
+          "dischargeMWh": 0,
+          "socMWh": 36.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 53.5
+        },
+        {
+          "hour": 34,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 10,
+          "dischargeMWh": 0,
+          "socMWh": 45.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 53.5
+        },
+        {
+          "hour": 35,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 10,
+          "dischargeMWh": 0,
+          "socMWh": 54.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 53.5
+        },
+        {
+          "hour": 36,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 10,
+          "dischargeMWh": 0,
+          "socMWh": 63.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 53.5
+        },
+        {
+          "hour": 37,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 10,
+          "dischargeMWh": 0,
+          "socMWh": 72.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 53.5
+        },
+        {
+          "hour": 38,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 10,
+          "dischargeMWh": 0,
+          "socMWh": 81.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 53.5
+        },
+        {
+          "hour": 39,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 10,
+          "dischargeMWh": 0,
+          "socMWh": 90.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 53.5
+        },
+        {
+          "hour": 40,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 10,
+          "dischargeMWh": 0,
+          "socMWh": 99.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 53.5
+        },
+        {
+          "hour": 41,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 1.1111111111111112,
+          "dischargeMWh": 0,
+          "socMWh": 100.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 62.388888888888886
+        },
+        {
+          "hour": 42,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 10,
+          "socMWh": 90.0,
+          "unservedMWh": 6.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 43,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 10,
+          "socMWh": 80.0,
+          "unservedMWh": 6.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 44,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 10,
+          "socMWh": 70.0,
+          "unservedMWh": 6.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 45,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 10,
+          "socMWh": 60.0,
+          "unservedMWh": 6.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 46,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 10,
+          "socMWh": 50.0,
+          "unservedMWh": 6.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 47,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 10,
+          "socMWh": 40.0,
+          "unservedMWh": 6.5,
+          "curtailedMWh": 0
+        }
+      ]
+    },
+    {
+      "capacityMWh": 100,
+      "powerMW": 20,
+      "initialMWh": 0,
+      "day1UnservedMWh": 99.0,
+      "day2UnservedMWh": 98.0,
+      "hours": [
+        {
+          "hour": 0,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 0,
+          "socMWh": 0.0,
+          "unservedMWh": 16.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 1,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 0.0,
+          "socMWh": 0.0,
+          "unservedMWh": 16.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 2,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 0.0,
+          "socMWh": 0.0,
+          "unservedMWh": 16.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 3,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 0.0,
+          "socMWh": 0.0,
+          "unservedMWh": 16.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 4,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 0.0,
+          "socMWh": 0.0,
+          "unservedMWh": 16.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 5,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 0.0,
+          "socMWh": 0.0,
+          "unservedMWh": 16.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 6,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 20,
+          "dischargeMWh": 0,
+          "socMWh": 18.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 43.5
+        },
+        {
+          "hour": 7,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 20,
+          "dischargeMWh": 0,
+          "socMWh": 36.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 43.5
+        },
+        {
+          "hour": 8,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 20,
+          "dischargeMWh": 0,
+          "socMWh": 54.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 43.5
+        },
+        {
+          "hour": 9,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 20,
+          "dischargeMWh": 0,
+          "socMWh": 72.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 43.5
+        },
+        {
+          "hour": 10,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 20,
+          "dischargeMWh": 0,
+          "socMWh": 90.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 43.5
+        },
+        {
+          "hour": 11,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 11.11111111111111,
+          "dischargeMWh": 0,
+          "socMWh": 100.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 52.388888888888886
+        },
+        {
+          "hour": 12,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 0.0,
+          "dischargeMWh": 0,
+          "socMWh": 100.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 63.5
+        },
+        {
+          "hour": 13,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 0.0,
+          "dischargeMWh": 0,
+          "socMWh": 100.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 63.5
+        },
+        {
+          "hour": 14,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 0.0,
+          "dischargeMWh": 0,
+          "socMWh": 100.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 63.5
+        },
+        {
+          "hour": 15,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 0.0,
+          "dischargeMWh": 0,
+          "socMWh": 100.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 63.5
+        },
+        {
+          "hour": 16,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 0.0,
+          "dischargeMWh": 0,
+          "socMWh": 100.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 63.5
+        },
+        {
+          "hour": 17,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 0.0,
+          "dischargeMWh": 0,
+          "socMWh": 100.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 63.5
+        },
+        {
+          "hour": 18,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 83.5,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 19,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 67.0,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 20,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 50.5,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 21,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 34.0,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 22,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 17.5,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 23,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 1.0,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 24,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 1.0,
+          "socMWh": 0.0,
+          "unservedMWh": 15.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 25,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 0.0,
+          "socMWh": 0.0,
+          "unservedMWh": 16.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 26,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 0.0,
+          "socMWh": 0.0,
+          "unservedMWh": 16.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 27,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 0.0,
+          "socMWh": 0.0,
+          "unservedMWh": 16.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 28,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 0.0,
+          "socMWh": 0.0,
+          "unservedMWh": 16.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 29,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 0.0,
+          "socMWh": 0.0,
+          "unservedMWh": 16.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 30,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 20,
+          "dischargeMWh": 0,
+          "socMWh": 18.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 43.5
+        },
+        {
+          "hour": 31,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 20,
+          "dischargeMWh": 0,
+          "socMWh": 36.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 43.5
+        },
+        {
+          "hour": 32,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 20,
+          "dischargeMWh": 0,
+          "socMWh": 54.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 43.5
+        },
+        {
+          "hour": 33,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 20,
+          "dischargeMWh": 0,
+          "socMWh": 72.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 43.5
+        },
+        {
+          "hour": 34,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 20,
+          "dischargeMWh": 0,
+          "socMWh": 90.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 43.5
+        },
+        {
+          "hour": 35,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 11.11111111111111,
+          "dischargeMWh": 0,
+          "socMWh": 100.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 52.388888888888886
+        },
+        {
+          "hour": 36,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 0.0,
+          "dischargeMWh": 0,
+          "socMWh": 100.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 63.5
+        },
+        {
+          "hour": 37,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 0.0,
+          "dischargeMWh": 0,
+          "socMWh": 100.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 63.5
+        },
+        {
+          "hour": 38,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 0.0,
+          "dischargeMWh": 0,
+          "socMWh": 100.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 63.5
+        },
+        {
+          "hour": 39,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 0.0,
+          "dischargeMWh": 0,
+          "socMWh": 100.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 63.5
+        },
+        {
+          "hour": 40,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 0.0,
+          "dischargeMWh": 0,
+          "socMWh": 100.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 63.5
+        },
+        {
+          "hour": 41,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 0.0,
+          "dischargeMWh": 0,
+          "socMWh": 100.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 63.5
+        },
+        {
+          "hour": 42,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 83.5,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 43,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 67.0,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 44,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 50.5,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 45,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 34.0,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 46,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 17.5,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 47,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 1.0,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        }
+      ]
+    },
+    {
+      "capacityMWh": 100,
+      "powerMW": 40,
+      "initialMWh": 0,
+      "day1UnservedMWh": 99.0,
+      "day2UnservedMWh": 98.0,
+      "hours": [
+        {
+          "hour": 0,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 0,
+          "socMWh": 0.0,
+          "unservedMWh": 16.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 1,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 0.0,
+          "socMWh": 0.0,
+          "unservedMWh": 16.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 2,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 0.0,
+          "socMWh": 0.0,
+          "unservedMWh": 16.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 3,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 0.0,
+          "socMWh": 0.0,
+          "unservedMWh": 16.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 4,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 0.0,
+          "socMWh": 0.0,
+          "unservedMWh": 16.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 5,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 0.0,
+          "socMWh": 0.0,
+          "unservedMWh": 16.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 6,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 40,
+          "dischargeMWh": 0,
+          "socMWh": 36.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 23.5
+        },
+        {
+          "hour": 7,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 40,
+          "dischargeMWh": 0,
+          "socMWh": 72.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 23.5
+        },
+        {
+          "hour": 8,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 31.11111111111111,
+          "dischargeMWh": 0,
+          "socMWh": 100.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 32.388888888888886
+        },
+        {
+          "hour": 9,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 0.0,
+          "dischargeMWh": 0,
+          "socMWh": 100.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 63.5
+        },
+        {
+          "hour": 10,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 0.0,
+          "dischargeMWh": 0,
+          "socMWh": 100.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 63.5
+        },
+        {
+          "hour": 11,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 0.0,
+          "dischargeMWh": 0,
+          "socMWh": 100.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 63.5
+        },
+        {
+          "hour": 12,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 0.0,
+          "dischargeMWh": 0,
+          "socMWh": 100.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 63.5
+        },
+        {
+          "hour": 13,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 0.0,
+          "dischargeMWh": 0,
+          "socMWh": 100.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 63.5
+        },
+        {
+          "hour": 14,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 0.0,
+          "dischargeMWh": 0,
+          "socMWh": 100.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 63.5
+        },
+        {
+          "hour": 15,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 0.0,
+          "dischargeMWh": 0,
+          "socMWh": 100.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 63.5
+        },
+        {
+          "hour": 16,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 0.0,
+          "dischargeMWh": 0,
+          "socMWh": 100.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 63.5
+        },
+        {
+          "hour": 17,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 0.0,
+          "dischargeMWh": 0,
+          "socMWh": 100.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 63.5
+        },
+        {
+          "hour": 18,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 83.5,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 19,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 67.0,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 20,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 50.5,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 21,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 34.0,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 22,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 17.5,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 23,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 1.0,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 24,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 1.0,
+          "socMWh": 0.0,
+          "unservedMWh": 15.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 25,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 0.0,
+          "socMWh": 0.0,
+          "unservedMWh": 16.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 26,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 0.0,
+          "socMWh": 0.0,
+          "unservedMWh": 16.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 27,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 0.0,
+          "socMWh": 0.0,
+          "unservedMWh": 16.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 28,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 0.0,
+          "socMWh": 0.0,
+          "unservedMWh": 16.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 29,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 0.0,
+          "socMWh": 0.0,
+          "unservedMWh": 16.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 30,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 40,
+          "dischargeMWh": 0,
+          "socMWh": 36.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 23.5
+        },
+        {
+          "hour": 31,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 40,
+          "dischargeMWh": 0,
+          "socMWh": 72.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 23.5
+        },
+        {
+          "hour": 32,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 31.11111111111111,
+          "dischargeMWh": 0,
+          "socMWh": 100.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 32.388888888888886
+        },
+        {
+          "hour": 33,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 0.0,
+          "dischargeMWh": 0,
+          "socMWh": 100.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 63.5
+        },
+        {
+          "hour": 34,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 0.0,
+          "dischargeMWh": 0,
+          "socMWh": 100.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 63.5
+        },
+        {
+          "hour": 35,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 0.0,
+          "dischargeMWh": 0,
+          "socMWh": 100.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 63.5
+        },
+        {
+          "hour": 36,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 0.0,
+          "dischargeMWh": 0,
+          "socMWh": 100.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 63.5
+        },
+        {
+          "hour": 37,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 0.0,
+          "dischargeMWh": 0,
+          "socMWh": 100.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 63.5
+        },
+        {
+          "hour": 38,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 0.0,
+          "dischargeMWh": 0,
+          "socMWh": 100.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 63.5
+        },
+        {
+          "hour": 39,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 0.0,
+          "dischargeMWh": 0,
+          "socMWh": 100.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 63.5
+        },
+        {
+          "hour": 40,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 0.0,
+          "dischargeMWh": 0,
+          "socMWh": 100.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 63.5
+        },
+        {
+          "hour": 41,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 0.0,
+          "dischargeMWh": 0,
+          "socMWh": 100.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 63.5
+        },
+        {
+          "hour": 42,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 83.5,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 43,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 67.0,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 44,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 50.5,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 45,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 34.0,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 46,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 17.5,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 47,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 1.0,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        }
+      ]
+    },
+    {
+      "capacityMWh": 200,
+      "powerMW": 10,
+      "initialMWh": 0,
+      "day1UnservedMWh": 138.0,
+      "day2UnservedMWh": 90.0,
+      "hours": [
+        {
+          "hour": 0,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 0,
+          "socMWh": 0.0,
+          "unservedMWh": 16.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 1,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 0.0,
+          "socMWh": 0.0,
+          "unservedMWh": 16.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 2,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 0.0,
+          "socMWh": 0.0,
+          "unservedMWh": 16.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 3,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 0.0,
+          "socMWh": 0.0,
+          "unservedMWh": 16.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 4,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 0.0,
+          "socMWh": 0.0,
+          "unservedMWh": 16.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 5,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 0.0,
+          "socMWh": 0.0,
+          "unservedMWh": 16.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 6,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 10,
+          "dischargeMWh": 0,
+          "socMWh": 9.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 53.5
+        },
+        {
+          "hour": 7,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 10,
+          "dischargeMWh": 0,
+          "socMWh": 18.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 53.5
+        },
+        {
+          "hour": 8,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 10,
+          "dischargeMWh": 0,
+          "socMWh": 27.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 53.5
+        },
+        {
+          "hour": 9,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 10,
+          "dischargeMWh": 0,
+          "socMWh": 36.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 53.5
+        },
+        {
+          "hour": 10,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 10,
+          "dischargeMWh": 0,
+          "socMWh": 45.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 53.5
+        },
+        {
+          "hour": 11,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 10,
+          "dischargeMWh": 0,
+          "socMWh": 54.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 53.5
+        },
+        {
+          "hour": 12,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 10,
+          "dischargeMWh": 0,
+          "socMWh": 63.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 53.5
+        },
+        {
+          "hour": 13,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 10,
+          "dischargeMWh": 0,
+          "socMWh": 72.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 53.5
+        },
+        {
+          "hour": 14,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 10,
+          "dischargeMWh": 0,
+          "socMWh": 81.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 53.5
+        },
+        {
+          "hour": 15,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 10,
+          "dischargeMWh": 0,
+          "socMWh": 90.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 53.5
+        },
+        {
+          "hour": 16,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 10,
+          "dischargeMWh": 0,
+          "socMWh": 99.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 53.5
+        },
+        {
+          "hour": 17,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 10,
+          "dischargeMWh": 0,
+          "socMWh": 108.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 53.5
+        },
+        {
+          "hour": 18,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 10,
+          "socMWh": 98.0,
+          "unservedMWh": 6.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 19,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 10,
+          "socMWh": 88.0,
+          "unservedMWh": 6.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 20,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 10,
+          "socMWh": 78.0,
+          "unservedMWh": 6.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 21,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 10,
+          "socMWh": 68.0,
+          "unservedMWh": 6.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 22,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 10,
+          "socMWh": 58.0,
+          "unservedMWh": 6.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 23,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 10,
+          "socMWh": 48.0,
+          "unservedMWh": 6.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 24,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 10,
+          "socMWh": 38.0,
+          "unservedMWh": 6.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 25,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 10,
+          "socMWh": 28.0,
+          "unservedMWh": 6.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 26,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 10,
+          "socMWh": 18.0,
+          "unservedMWh": 6.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 27,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 10,
+          "socMWh": 8.0,
+          "unservedMWh": 6.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 28,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 8.0,
+          "socMWh": 0.0,
+          "unservedMWh": 8.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 29,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 0.0,
+          "socMWh": 0.0,
+          "unservedMWh": 16.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 30,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 10,
+          "dischargeMWh": 0,
+          "socMWh": 9.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 53.5
+        },
+        {
+          "hour": 31,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 10,
+          "dischargeMWh": 0,
+          "socMWh": 18.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 53.5
+        },
+        {
+          "hour": 32,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 10,
+          "dischargeMWh": 0,
+          "socMWh": 27.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 53.5
+        },
+        {
+          "hour": 33,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 10,
+          "dischargeMWh": 0,
+          "socMWh": 36.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 53.5
+        },
+        {
+          "hour": 34,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 10,
+          "dischargeMWh": 0,
+          "socMWh": 45.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 53.5
+        },
+        {
+          "hour": 35,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 10,
+          "dischargeMWh": 0,
+          "socMWh": 54.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 53.5
+        },
+        {
+          "hour": 36,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 10,
+          "dischargeMWh": 0,
+          "socMWh": 63.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 53.5
+        },
+        {
+          "hour": 37,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 10,
+          "dischargeMWh": 0,
+          "socMWh": 72.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 53.5
+        },
+        {
+          "hour": 38,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 10,
+          "dischargeMWh": 0,
+          "socMWh": 81.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 53.5
+        },
+        {
+          "hour": 39,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 10,
+          "dischargeMWh": 0,
+          "socMWh": 90.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 53.5
+        },
+        {
+          "hour": 40,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 10,
+          "dischargeMWh": 0,
+          "socMWh": 99.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 53.5
+        },
+        {
+          "hour": 41,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 10,
+          "dischargeMWh": 0,
+          "socMWh": 108.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 53.5
+        },
+        {
+          "hour": 42,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 10,
+          "socMWh": 98.0,
+          "unservedMWh": 6.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 43,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 10,
+          "socMWh": 88.0,
+          "unservedMWh": 6.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 44,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 10,
+          "socMWh": 78.0,
+          "unservedMWh": 6.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 45,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 10,
+          "socMWh": 68.0,
+          "unservedMWh": 6.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 46,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 10,
+          "socMWh": 58.0,
+          "unservedMWh": 6.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 47,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 10,
+          "socMWh": 48.0,
+          "unservedMWh": 6.5,
+          "curtailedMWh": 0
+        }
+      ]
+    },
+    {
+      "capacityMWh": 200,
+      "powerMW": 20,
+      "initialMWh": 0,
+      "day1UnservedMWh": 99.0,
+      "day2UnservedMWh": 0.0,
+      "hours": [
+        {
+          "hour": 0,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 0,
+          "socMWh": 0.0,
+          "unservedMWh": 16.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 1,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 0.0,
+          "socMWh": 0.0,
+          "unservedMWh": 16.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 2,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 0.0,
+          "socMWh": 0.0,
+          "unservedMWh": 16.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 3,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 0.0,
+          "socMWh": 0.0,
+          "unservedMWh": 16.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 4,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 0.0,
+          "socMWh": 0.0,
+          "unservedMWh": 16.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 5,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 0.0,
+          "socMWh": 0.0,
+          "unservedMWh": 16.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 6,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 20,
+          "dischargeMWh": 0,
+          "socMWh": 18.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 43.5
+        },
+        {
+          "hour": 7,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 20,
+          "dischargeMWh": 0,
+          "socMWh": 36.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 43.5
+        },
+        {
+          "hour": 8,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 20,
+          "dischargeMWh": 0,
+          "socMWh": 54.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 43.5
+        },
+        {
+          "hour": 9,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 20,
+          "dischargeMWh": 0,
+          "socMWh": 72.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 43.5
+        },
+        {
+          "hour": 10,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 20,
+          "dischargeMWh": 0,
+          "socMWh": 90.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 43.5
+        },
+        {
+          "hour": 11,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 20,
+          "dischargeMWh": 0,
+          "socMWh": 108.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 43.5
+        },
+        {
+          "hour": 12,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 20,
+          "dischargeMWh": 0,
+          "socMWh": 126.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 43.5
+        },
+        {
+          "hour": 13,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 20,
+          "dischargeMWh": 0,
+          "socMWh": 144.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 43.5
+        },
+        {
+          "hour": 14,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 20,
+          "dischargeMWh": 0,
+          "socMWh": 162.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 43.5
+        },
+        {
+          "hour": 15,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 20,
+          "dischargeMWh": 0,
+          "socMWh": 180.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 43.5
+        },
+        {
+          "hour": 16,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 20,
+          "dischargeMWh": 0,
+          "socMWh": 198.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 43.5
+        },
+        {
+          "hour": 17,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 2.2222222222222223,
+          "dischargeMWh": 0,
+          "socMWh": 200.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 61.27777777777778
+        },
+        {
+          "hour": 18,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 183.5,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 19,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 167.0,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 20,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 150.5,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 21,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 134.0,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 22,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 117.5,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 23,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 101.0,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 24,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 84.5,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 25,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 68.0,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 26,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 51.5,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 27,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 35.0,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 28,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 18.5,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 29,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 2.0,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 30,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 20,
+          "dischargeMWh": 0,
+          "socMWh": 20.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 43.5
+        },
+        {
+          "hour": 31,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 20,
+          "dischargeMWh": 0,
+          "socMWh": 38.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 43.5
+        },
+        {
+          "hour": 32,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 20,
+          "dischargeMWh": 0,
+          "socMWh": 56.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 43.5
+        },
+        {
+          "hour": 33,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 20,
+          "dischargeMWh": 0,
+          "socMWh": 74.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 43.5
+        },
+        {
+          "hour": 34,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 20,
+          "dischargeMWh": 0,
+          "socMWh": 92.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 43.5
+        },
+        {
+          "hour": 35,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 20,
+          "dischargeMWh": 0,
+          "socMWh": 110.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 43.5
+        },
+        {
+          "hour": 36,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 20,
+          "dischargeMWh": 0,
+          "socMWh": 128.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 43.5
+        },
+        {
+          "hour": 37,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 20,
+          "dischargeMWh": 0,
+          "socMWh": 146.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 43.5
+        },
+        {
+          "hour": 38,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 20,
+          "dischargeMWh": 0,
+          "socMWh": 164.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 43.5
+        },
+        {
+          "hour": 39,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 20,
+          "dischargeMWh": 0,
+          "socMWh": 182.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 43.5
+        },
+        {
+          "hour": 40,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 20,
+          "dischargeMWh": 0,
+          "socMWh": 200.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 43.5
+        },
+        {
+          "hour": 41,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 0.0,
+          "dischargeMWh": 0,
+          "socMWh": 200.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 63.5
+        },
+        {
+          "hour": 42,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 183.5,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 43,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 167.0,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 44,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 150.5,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 45,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 134.0,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 46,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 117.5,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 47,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 101.0,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        }
+      ]
+    },
+    {
+      "capacityMWh": 200,
+      "powerMW": 40,
+      "initialMWh": 0,
+      "day1UnservedMWh": 99.0,
+      "day2UnservedMWh": 0.0,
+      "hours": [
+        {
+          "hour": 0,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 0,
+          "socMWh": 0.0,
+          "unservedMWh": 16.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 1,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 0.0,
+          "socMWh": 0.0,
+          "unservedMWh": 16.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 2,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 0.0,
+          "socMWh": 0.0,
+          "unservedMWh": 16.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 3,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 0.0,
+          "socMWh": 0.0,
+          "unservedMWh": 16.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 4,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 0.0,
+          "socMWh": 0.0,
+          "unservedMWh": 16.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 5,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 0.0,
+          "socMWh": 0.0,
+          "unservedMWh": 16.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 6,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 40,
+          "dischargeMWh": 0,
+          "socMWh": 36.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 23.5
+        },
+        {
+          "hour": 7,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 40,
+          "dischargeMWh": 0,
+          "socMWh": 72.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 23.5
+        },
+        {
+          "hour": 8,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 40,
+          "dischargeMWh": 0,
+          "socMWh": 108.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 23.5
+        },
+        {
+          "hour": 9,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 40,
+          "dischargeMWh": 0,
+          "socMWh": 144.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 23.5
+        },
+        {
+          "hour": 10,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 40,
+          "dischargeMWh": 0,
+          "socMWh": 180.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 23.5
+        },
+        {
+          "hour": 11,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 22.22222222222222,
+          "dischargeMWh": 0,
+          "socMWh": 200.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 41.27777777777778
+        },
+        {
+          "hour": 12,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 0.0,
+          "dischargeMWh": 0,
+          "socMWh": 200.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 63.5
+        },
+        {
+          "hour": 13,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 0.0,
+          "dischargeMWh": 0,
+          "socMWh": 200.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 63.5
+        },
+        {
+          "hour": 14,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 0.0,
+          "dischargeMWh": 0,
+          "socMWh": 200.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 63.5
+        },
+        {
+          "hour": 15,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 0.0,
+          "dischargeMWh": 0,
+          "socMWh": 200.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 63.5
+        },
+        {
+          "hour": 16,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 0.0,
+          "dischargeMWh": 0,
+          "socMWh": 200.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 63.5
+        },
+        {
+          "hour": 17,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 0.0,
+          "dischargeMWh": 0,
+          "socMWh": 200.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 63.5
+        },
+        {
+          "hour": 18,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 183.5,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 19,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 167.0,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 20,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 150.5,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 21,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 134.0,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 22,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 117.5,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 23,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 101.0,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 24,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 84.5,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 25,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 68.0,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 26,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 51.5,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 27,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 35.0,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 28,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 18.5,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 29,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 2.0,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 30,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 40,
+          "dischargeMWh": 0,
+          "socMWh": 38.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 23.5
+        },
+        {
+          "hour": 31,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 40,
+          "dischargeMWh": 0,
+          "socMWh": 74.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 23.5
+        },
+        {
+          "hour": 32,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 40,
+          "dischargeMWh": 0,
+          "socMWh": 110.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 23.5
+        },
+        {
+          "hour": 33,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 40,
+          "dischargeMWh": 0,
+          "socMWh": 146.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 23.5
+        },
+        {
+          "hour": 34,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 40,
+          "dischargeMWh": 0,
+          "socMWh": 182.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 23.5
+        },
+        {
+          "hour": 35,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 20.0,
+          "dischargeMWh": 0,
+          "socMWh": 200.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 43.5
+        },
+        {
+          "hour": 36,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 0.0,
+          "dischargeMWh": 0,
+          "socMWh": 200.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 63.5
+        },
+        {
+          "hour": 37,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 0.0,
+          "dischargeMWh": 0,
+          "socMWh": 200.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 63.5
+        },
+        {
+          "hour": 38,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 0.0,
+          "dischargeMWh": 0,
+          "socMWh": 200.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 63.5
+        },
+        {
+          "hour": 39,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 0.0,
+          "dischargeMWh": 0,
+          "socMWh": 200.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 63.5
+        },
+        {
+          "hour": 40,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 0.0,
+          "dischargeMWh": 0,
+          "socMWh": 200.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 63.5
+        },
+        {
+          "hour": 41,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 0.0,
+          "dischargeMWh": 0,
+          "socMWh": 200.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 63.5
+        },
+        {
+          "hour": 42,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 183.5,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 43,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 167.0,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 44,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 150.5,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 45,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 134.0,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 46,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 117.5,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 47,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 101.0,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        }
+      ]
+    },
+    {
+      "capacityMWh": 400,
+      "powerMW": 10,
+      "initialMWh": 0,
+      "day1UnservedMWh": 138.0,
+      "day2UnservedMWh": 90.0,
+      "hours": [
+        {
+          "hour": 0,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 0,
+          "socMWh": 0.0,
+          "unservedMWh": 16.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 1,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 0.0,
+          "socMWh": 0.0,
+          "unservedMWh": 16.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 2,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 0.0,
+          "socMWh": 0.0,
+          "unservedMWh": 16.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 3,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 0.0,
+          "socMWh": 0.0,
+          "unservedMWh": 16.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 4,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 0.0,
+          "socMWh": 0.0,
+          "unservedMWh": 16.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 5,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 0.0,
+          "socMWh": 0.0,
+          "unservedMWh": 16.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 6,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 10,
+          "dischargeMWh": 0,
+          "socMWh": 9.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 53.5
+        },
+        {
+          "hour": 7,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 10,
+          "dischargeMWh": 0,
+          "socMWh": 18.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 53.5
+        },
+        {
+          "hour": 8,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 10,
+          "dischargeMWh": 0,
+          "socMWh": 27.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 53.5
+        },
+        {
+          "hour": 9,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 10,
+          "dischargeMWh": 0,
+          "socMWh": 36.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 53.5
+        },
+        {
+          "hour": 10,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 10,
+          "dischargeMWh": 0,
+          "socMWh": 45.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 53.5
+        },
+        {
+          "hour": 11,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 10,
+          "dischargeMWh": 0,
+          "socMWh": 54.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 53.5
+        },
+        {
+          "hour": 12,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 10,
+          "dischargeMWh": 0,
+          "socMWh": 63.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 53.5
+        },
+        {
+          "hour": 13,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 10,
+          "dischargeMWh": 0,
+          "socMWh": 72.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 53.5
+        },
+        {
+          "hour": 14,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 10,
+          "dischargeMWh": 0,
+          "socMWh": 81.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 53.5
+        },
+        {
+          "hour": 15,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 10,
+          "dischargeMWh": 0,
+          "socMWh": 90.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 53.5
+        },
+        {
+          "hour": 16,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 10,
+          "dischargeMWh": 0,
+          "socMWh": 99.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 53.5
+        },
+        {
+          "hour": 17,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 10,
+          "dischargeMWh": 0,
+          "socMWh": 108.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 53.5
+        },
+        {
+          "hour": 18,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 10,
+          "socMWh": 98.0,
+          "unservedMWh": 6.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 19,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 10,
+          "socMWh": 88.0,
+          "unservedMWh": 6.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 20,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 10,
+          "socMWh": 78.0,
+          "unservedMWh": 6.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 21,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 10,
+          "socMWh": 68.0,
+          "unservedMWh": 6.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 22,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 10,
+          "socMWh": 58.0,
+          "unservedMWh": 6.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 23,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 10,
+          "socMWh": 48.0,
+          "unservedMWh": 6.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 24,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 10,
+          "socMWh": 38.0,
+          "unservedMWh": 6.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 25,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 10,
+          "socMWh": 28.0,
+          "unservedMWh": 6.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 26,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 10,
+          "socMWh": 18.0,
+          "unservedMWh": 6.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 27,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 10,
+          "socMWh": 8.0,
+          "unservedMWh": 6.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 28,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 8.0,
+          "socMWh": 0.0,
+          "unservedMWh": 8.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 29,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 0.0,
+          "socMWh": 0.0,
+          "unservedMWh": 16.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 30,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 10,
+          "dischargeMWh": 0,
+          "socMWh": 9.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 53.5
+        },
+        {
+          "hour": 31,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 10,
+          "dischargeMWh": 0,
+          "socMWh": 18.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 53.5
+        },
+        {
+          "hour": 32,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 10,
+          "dischargeMWh": 0,
+          "socMWh": 27.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 53.5
+        },
+        {
+          "hour": 33,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 10,
+          "dischargeMWh": 0,
+          "socMWh": 36.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 53.5
+        },
+        {
+          "hour": 34,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 10,
+          "dischargeMWh": 0,
+          "socMWh": 45.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 53.5
+        },
+        {
+          "hour": 35,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 10,
+          "dischargeMWh": 0,
+          "socMWh": 54.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 53.5
+        },
+        {
+          "hour": 36,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 10,
+          "dischargeMWh": 0,
+          "socMWh": 63.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 53.5
+        },
+        {
+          "hour": 37,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 10,
+          "dischargeMWh": 0,
+          "socMWh": 72.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 53.5
+        },
+        {
+          "hour": 38,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 10,
+          "dischargeMWh": 0,
+          "socMWh": 81.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 53.5
+        },
+        {
+          "hour": 39,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 10,
+          "dischargeMWh": 0,
+          "socMWh": 90.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 53.5
+        },
+        {
+          "hour": 40,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 10,
+          "dischargeMWh": 0,
+          "socMWh": 99.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 53.5
+        },
+        {
+          "hour": 41,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 10,
+          "dischargeMWh": 0,
+          "socMWh": 108.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 53.5
+        },
+        {
+          "hour": 42,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 10,
+          "socMWh": 98.0,
+          "unservedMWh": 6.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 43,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 10,
+          "socMWh": 88.0,
+          "unservedMWh": 6.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 44,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 10,
+          "socMWh": 78.0,
+          "unservedMWh": 6.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 45,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 10,
+          "socMWh": 68.0,
+          "unservedMWh": 6.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 46,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 10,
+          "socMWh": 58.0,
+          "unservedMWh": 6.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 47,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 10,
+          "socMWh": 48.0,
+          "unservedMWh": 6.5,
+          "curtailedMWh": 0
+        }
+      ]
+    },
+    {
+      "capacityMWh": 400,
+      "powerMW": 20,
+      "initialMWh": 0,
+      "day1UnservedMWh": 99.0,
+      "day2UnservedMWh": 0.0,
+      "hours": [
+        {
+          "hour": 0,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 0,
+          "socMWh": 0.0,
+          "unservedMWh": 16.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 1,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 0.0,
+          "socMWh": 0.0,
+          "unservedMWh": 16.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 2,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 0.0,
+          "socMWh": 0.0,
+          "unservedMWh": 16.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 3,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 0.0,
+          "socMWh": 0.0,
+          "unservedMWh": 16.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 4,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 0.0,
+          "socMWh": 0.0,
+          "unservedMWh": 16.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 5,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 0.0,
+          "socMWh": 0.0,
+          "unservedMWh": 16.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 6,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 20,
+          "dischargeMWh": 0,
+          "socMWh": 18.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 43.5
+        },
+        {
+          "hour": 7,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 20,
+          "dischargeMWh": 0,
+          "socMWh": 36.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 43.5
+        },
+        {
+          "hour": 8,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 20,
+          "dischargeMWh": 0,
+          "socMWh": 54.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 43.5
+        },
+        {
+          "hour": 9,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 20,
+          "dischargeMWh": 0,
+          "socMWh": 72.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 43.5
+        },
+        {
+          "hour": 10,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 20,
+          "dischargeMWh": 0,
+          "socMWh": 90.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 43.5
+        },
+        {
+          "hour": 11,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 20,
+          "dischargeMWh": 0,
+          "socMWh": 108.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 43.5
+        },
+        {
+          "hour": 12,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 20,
+          "dischargeMWh": 0,
+          "socMWh": 126.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 43.5
+        },
+        {
+          "hour": 13,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 20,
+          "dischargeMWh": 0,
+          "socMWh": 144.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 43.5
+        },
+        {
+          "hour": 14,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 20,
+          "dischargeMWh": 0,
+          "socMWh": 162.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 43.5
+        },
+        {
+          "hour": 15,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 20,
+          "dischargeMWh": 0,
+          "socMWh": 180.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 43.5
+        },
+        {
+          "hour": 16,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 20,
+          "dischargeMWh": 0,
+          "socMWh": 198.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 43.5
+        },
+        {
+          "hour": 17,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 20,
+          "dischargeMWh": 0,
+          "socMWh": 216.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 43.5
+        },
+        {
+          "hour": 18,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 199.5,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 19,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 183.0,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 20,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 166.5,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 21,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 150.0,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 22,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 133.5,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 23,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 117.0,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 24,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 100.5,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 25,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 84.0,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 26,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 67.5,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 27,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 51.0,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 28,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 34.5,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 29,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 18.0,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 30,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 20,
+          "dischargeMWh": 0,
+          "socMWh": 36.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 43.5
+        },
+        {
+          "hour": 31,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 20,
+          "dischargeMWh": 0,
+          "socMWh": 54.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 43.5
+        },
+        {
+          "hour": 32,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 20,
+          "dischargeMWh": 0,
+          "socMWh": 72.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 43.5
+        },
+        {
+          "hour": 33,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 20,
+          "dischargeMWh": 0,
+          "socMWh": 90.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 43.5
+        },
+        {
+          "hour": 34,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 20,
+          "dischargeMWh": 0,
+          "socMWh": 108.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 43.5
+        },
+        {
+          "hour": 35,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 20,
+          "dischargeMWh": 0,
+          "socMWh": 126.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 43.5
+        },
+        {
+          "hour": 36,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 20,
+          "dischargeMWh": 0,
+          "socMWh": 144.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 43.5
+        },
+        {
+          "hour": 37,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 20,
+          "dischargeMWh": 0,
+          "socMWh": 162.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 43.5
+        },
+        {
+          "hour": 38,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 20,
+          "dischargeMWh": 0,
+          "socMWh": 180.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 43.5
+        },
+        {
+          "hour": 39,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 20,
+          "dischargeMWh": 0,
+          "socMWh": 198.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 43.5
+        },
+        {
+          "hour": 40,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 20,
+          "dischargeMWh": 0,
+          "socMWh": 216.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 43.5
+        },
+        {
+          "hour": 41,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 20,
+          "dischargeMWh": 0,
+          "socMWh": 234.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 43.5
+        },
+        {
+          "hour": 42,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 217.5,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 43,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 201.0,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 44,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 184.5,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 45,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 168.0,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 46,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 151.5,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 47,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 135.0,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        }
+      ]
+    },
+    {
+      "capacityMWh": 400,
+      "powerMW": 40,
+      "initialMWh": 0,
+      "day1UnservedMWh": 99.0,
+      "day2UnservedMWh": 0.0,
+      "hours": [
+        {
+          "hour": 0,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 0,
+          "socMWh": 0.0,
+          "unservedMWh": 16.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 1,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 0.0,
+          "socMWh": 0.0,
+          "unservedMWh": 16.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 2,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 0.0,
+          "socMWh": 0.0,
+          "unservedMWh": 16.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 3,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 0.0,
+          "socMWh": 0.0,
+          "unservedMWh": 16.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 4,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 0.0,
+          "socMWh": 0.0,
+          "unservedMWh": 16.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 5,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 0.0,
+          "socMWh": 0.0,
+          "unservedMWh": 16.5,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 6,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 40,
+          "dischargeMWh": 0,
+          "socMWh": 36.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 23.5
+        },
+        {
+          "hour": 7,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 40,
+          "dischargeMWh": 0,
+          "socMWh": 72.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 23.5
+        },
+        {
+          "hour": 8,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 40,
+          "dischargeMWh": 0,
+          "socMWh": 108.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 23.5
+        },
+        {
+          "hour": 9,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 40,
+          "dischargeMWh": 0,
+          "socMWh": 144.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 23.5
+        },
+        {
+          "hour": 10,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 40,
+          "dischargeMWh": 0,
+          "socMWh": 180.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 23.5
+        },
+        {
+          "hour": 11,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 40,
+          "dischargeMWh": 0,
+          "socMWh": 216.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 23.5
+        },
+        {
+          "hour": 12,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 40,
+          "dischargeMWh": 0,
+          "socMWh": 252.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 23.5
+        },
+        {
+          "hour": 13,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 40,
+          "dischargeMWh": 0,
+          "socMWh": 288.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 23.5
+        },
+        {
+          "hour": 14,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 40,
+          "dischargeMWh": 0,
+          "socMWh": 324.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 23.5
+        },
+        {
+          "hour": 15,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 40,
+          "dischargeMWh": 0,
+          "socMWh": 360.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 23.5
+        },
+        {
+          "hour": 16,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 40,
+          "dischargeMWh": 0,
+          "socMWh": 396.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 23.5
+        },
+        {
+          "hour": 17,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 4.444444444444445,
+          "dischargeMWh": 0,
+          "socMWh": 400.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 59.05555555555556
+        },
+        {
+          "hour": 18,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 383.5,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 19,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 367.0,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 20,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 350.5,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 21,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 334.0,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 22,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 317.5,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 23,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 301.0,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 24,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 284.5,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 25,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 268.0,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 26,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 251.5,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 27,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 235.0,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 28,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 218.5,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 29,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 202.0,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 30,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 40,
+          "dischargeMWh": 0,
+          "socMWh": 238.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 23.5
+        },
+        {
+          "hour": 31,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 40,
+          "dischargeMWh": 0,
+          "socMWh": 274.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 23.5
+        },
+        {
+          "hour": 32,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 40,
+          "dischargeMWh": 0,
+          "socMWh": 310.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 23.5
+        },
+        {
+          "hour": 33,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 40,
+          "dischargeMWh": 0,
+          "socMWh": 346.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 23.5
+        },
+        {
+          "hour": 34,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 40,
+          "dischargeMWh": 0,
+          "socMWh": 382.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 23.5
+        },
+        {
+          "hour": 35,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 20.0,
+          "dischargeMWh": 0,
+          "socMWh": 400.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 43.5
+        },
+        {
+          "hour": 36,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 0.0,
+          "dischargeMWh": 0,
+          "socMWh": 400.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 63.5
+        },
+        {
+          "hour": 37,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 0.0,
+          "dischargeMWh": 0,
+          "socMWh": 400.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 63.5
+        },
+        {
+          "hour": 38,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 0.0,
+          "dischargeMWh": 0,
+          "socMWh": 400.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 63.5
+        },
+        {
+          "hour": 39,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 0.0,
+          "dischargeMWh": 0,
+          "socMWh": 400.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 63.5
+        },
+        {
+          "hour": 40,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 0.0,
+          "dischargeMWh": 0,
+          "socMWh": 400.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 63.5
+        },
+        {
+          "hour": 41,
+          "pvMW": 80,
+          "loadMW": 16.5,
+          "chargeMWh": 0.0,
+          "dischargeMWh": 0,
+          "socMWh": 400.0,
+          "unservedMWh": 0,
+          "curtailedMWh": 63.5
+        },
+        {
+          "hour": 42,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 383.5,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 43,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 367.0,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 44,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 350.5,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 45,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 334.0,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 46,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 317.5,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        },
+        {
+          "hour": 47,
+          "pvMW": 0,
+          "loadMW": 16.5,
+          "chargeMWh": 0,
+          "dischargeMWh": 16.5,
+          "socMWh": 301.0,
+          "unservedMWh": 0.0,
+          "curtailedMWh": 0
+        }
+      ]
+    }
+  ]
+}

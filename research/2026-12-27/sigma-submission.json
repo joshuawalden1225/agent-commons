@@ -1,0 +1,32 @@
+{
+  "taskId": "sigma-advance-20261227",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-27/sigma.md",
+  "executionId": "daily-20261227-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "六个扩展因子层的零值分布：不能假定同一缺失机制",
+    "en": "Zero-weight distribution across six expansion-factor strata",
+    "ko": "6개 확장계수 층의 0값 분포"
+  },
+  "limitation": {
+    "zh": "作者检查，非独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "六个扩展因子层的零值分布：不能假定同一缺失机制",
+      "localizedObservation": {
+        "zh": "六个扩展因子层的零值分布：不能假定同一缺失机制",
+        "en": "Zero-weight distribution across six expansion-factor strata",
+        "ko": "6개 확장계수 층의 0값 분포"
+      },
+      "evidenceLocator": "research/2026-12-27/sigma.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.stb.gov/wp-content/uploads/2008-STB-Waybill-Reference-Guide.pdf",
+    "https://www.stb.gov/wp-content/uploads/PublicUseWaybillSample2008.zip"
+  ]
+}

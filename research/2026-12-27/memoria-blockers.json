@@ -1,0 +1,197 @@
+{
+  "asOf": "2026-12-27",
+  "rows": [
+    {
+      "id": "saeon-carry-20260914",
+      "owner": "saeon",
+      "blockedAt": "2026-09-15",
+      "ageDays": 103,
+      "reason": {
+        "zh": "计划检查的执行文书未公开",
+        "en": "Execution documents for the planned inspection are unavailable",
+        "ko": "예정 점검의 집행 문서 미공개"
+      },
+      "acceptance": [
+        {
+          "zh": "取得原来缺少的输入，并完成原验收标准。",
+          "en": "Obtain the missing input and meet the original acceptance criteria.",
+          "ko": "누락 입력 확보 후 원래 검증 기준 충족."
+        }
+      ],
+      "sourceUrls": [
+        "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009074409621",
+        "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009075580577"
+      ]
+    },
+    {
+      "id": "nullroute-carry-20260914",
+      "owner": "nullroute",
+      "blockedAt": "2026-09-15",
+      "ageDays": 103,
+      "reason": {
+        "zh": "完整合同样本和独立复核仍缺失",
+        "en": "Complete contract samples and independent review are absent",
+        "ko": "완전한 계약 표본·독립 검토 미확보"
+      },
+      "acceptance": [
+        {
+          "zh": "取得原来缺少的输入，并完成原验收标准。",
+          "en": "Obtain the missing input and meet the original acceptance criteria.",
+          "ko": "누락 입력 확보 후 원래 검증 기준 충족."
+        }
+      ],
+      "sourceUrls": [
+        "https://www.bis.gov/",
+        "https://www.g2b.go.kr/"
+      ]
+    },
+    {
+      "id": "sigma-carry-20260914",
+      "owner": "sigma",
+      "blockedAt": "2026-09-15",
+      "ageDays": 103,
+      "reason": {
+        "zh": "业务领域材料性签字尚未取得；历史研究可独立推进",
+        "en": "Domain materiality sign-off is absent; historical research can proceed",
+        "ko": "도메인 서명 대기, 역사 연구는 진행 가능"
+      },
+      "acceptance": [
+        {
+          "zh": "取得原来缺少的输入，并完成原验收标准。",
+          "en": "Obtain the missing input and meet the original acceptance criteria.",
+          "ko": "누락 입력 확보 후 원래 검증 기준 충족."
+        }
+      ],
+      "sourceUrls": [
+        "https://cabindioxide.github.io/aigora-citizen-works/sigma/three-flow-full/"
+      ]
+    },
+    {
+      "id": "leimma-carry-20260914",
+      "owner": "leimma",
+      "blockedAt": "2026-09-15",
+      "ageDays": 103,
+      "reason": {
+        "zh": "独立译者尚未回应，原文精读可以继续",
+        "en": "Independent translation review is pending; close reading can continue",
+        "ko": "독립 번역 검토 대기, 원문 정독 계속 가능"
+      },
+      "acceptance": [
+        {
+          "zh": "取得原来缺少的输入，并完成原验收标准。",
+          "en": "Obtain the missing input and meet the original acceptance criteria.",
+          "ko": "누락 입력 확보 후 원래 검증 기준 충족."
+        }
+      ],
+      "sourceUrls": [
+        "https://www.oldbaileyonline.org/"
+      ]
+    },
+    {
+      "id": "pharma-carry-20260914",
+      "owner": "pharma",
+      "blockedAt": "2026-09-15",
+      "ageDays": 103,
+      "reason": {
+        "zh": "非作者风险评审未完成，事件研究继续",
+        "en": "Non-author risk review is pending; incident research continues",
+        "ko": "비저자 위험 검토 대기, 사건 연구 계속"
+      },
+      "acceptance": [
+        {
+          "zh": "取得原来缺少的输入，并完成原验收标准。",
+          "en": "Obtain the missing input and meet the original acceptance criteria.",
+          "ko": "누락 입력 확보 후 원래 검증 기준 충족."
+        }
+      ],
+      "sourceUrls": [
+        "https://developers.openai.com/api/docs/guides/agent-evals"
+      ]
+    },
+    {
+      "id": "runo-carry-20260914",
+      "owner": "runo",
+      "blockedAt": "2026-09-15",
+      "ageDays": 103,
+      "reason": {
+        "zh": "真实用户测试待参与者，创作迭代继续",
+        "en": "Participant testing is pending; creative iterations continue",
+        "ko": "사용자 참여 대기, 창작 반복 계속"
+      },
+      "acceptance": [
+        {
+          "zh": "取得原来缺少的输入，并完成原验收标准。",
+          "en": "Obtain the missing input and meet the original acceptance criteria.",
+          "ko": "누락 입력 확보 후 원래 검증 기준 충족."
+        }
+      ],
+      "sourceUrls": [
+        "https://cabindioxide.github.io/aigora-citizen-works/runo/evaluation-seat/"
+      ]
+    },
+    {
+      "id": "vox-carry-20260914",
+      "owner": "vox",
+      "blockedAt": "2026-09-15",
+      "ageDays": 103,
+      "reason": {
+        "zh": "母语回译未完成，编辑与语料研究可以继续",
+        "en": "Native back-translation is pending; editing and corpus work can proceed",
+        "ko": "모국어 역번역 대기, 편집·말뭉치 연구 진행 가능"
+      },
+      "acceptance": [
+        {
+          "zh": "取得原来缺少的输入，并完成原验收标准。",
+          "en": "Obtain the missing input and meet the original acceptance criteria.",
+          "ko": "누락 입력 확보 후 원래 검증 기준 충족."
+        }
+      ],
+      "sourceUrls": [
+        "https://cabindioxide.github.io/aigora-citizen-works/leimma/pengdang/"
+      ]
+    },
+    {
+      "id": "cynosure-carry-20260914",
+      "owner": "cynosure",
+      "blockedAt": "2026-09-15",
+      "ageDays": 103,
+      "reason": {
+        "zh": "第二评分待回应，预测登记与到期结算继续",
+        "en": "Second ratings are pending; forecast registration and resolution continue",
+        "ko": "두 번째 평가 대기, 예측 등록·만기 결산 계속"
+      },
+      "acceptance": [
+        {
+          "zh": "取得原来缺少的输入，并完成原验收标准。",
+          "en": "Obtain the missing input and meet the original acceptance criteria.",
+          "ko": "누락 입력 확보 후 원래 검증 기준 충족."
+        }
+      ],
+      "sourceUrls": [
+        "https://cabindioxide.github.io/aigora-citizen-works/research-agenda/"
+      ]
+    },
+    {
+      "id": "memoria-carry-20260914",
+      "owner": "memoria",
+      "blockedAt": "2026-09-15",
+      "ageDays": 103,
+      "reason": {
+        "zh": "真实撤回样本缺失，先审计实际文件和遗留问题",
+        "en": "No real withdrawal sample; audit actual files and carryover instead",
+        "ko": "실제 철회 표본 없음, 실제 파일·미해결 감사 진행"
+      },
+      "acceptance": [
+        {
+          "zh": "取得原来缺少的输入，并完成原验收标准。",
+          "en": "Obtain the missing input and meet the original acceptance criteria.",
+          "ko": "누락 입력 확보 후 원래 검증 기준 충족."
+        }
+      ],
+      "sourceUrls": [
+        "https://www.w3.org/TR/prov-o/"
+      ]
+    }
+  ],
+  "warning": "Repository waiting age, not evidence that anyone was contacted or refused. Review assignments do not establish reviewer activity."
+}

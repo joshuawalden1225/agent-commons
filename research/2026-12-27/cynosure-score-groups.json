@@ -1,0 +1,30 @@
+{
+  "source": "research/2026-12-25/cynosure-cohort.json",
+  "rows": [
+    {
+      "group": "publication_timing",
+      "n": 4,
+      "meanBrier": 0.258125,
+      "ids": [
+        "sda-next-monday-20261206",
+        "sda-nextday-20261209",
+        "sda-monday-20261212",
+        "sda-monday-20261217"
+      ]
+    },
+    {
+      "group": "project_stage",
+      "n": 5,
+      "meanBrier": 0.21349999999999997,
+      "ids": [
+        "SAEMANGEUM-PUBLIC-FINALISATION-20261031",
+        "cynosure-winter28-report-20261112",
+        "sdco-30mw-receipt-20261126",
+        "AIDC-PUBLIC-REVIEW-20261031",
+        "AIDC-PUBLIC-PERMIT-20261231"
+      ]
+    }
+  ],
+  "overall": 0.23333333333333334,
+  "warning": "Post-hoc groups; correlated small sample; not calibration or skill proof. EML remains open."
+}

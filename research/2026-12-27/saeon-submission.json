@@ -1,0 +1,31 @@
+{
+  "taskId": "saeon-advance-20261227",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-27/saeon.md",
+  "executionId": "daily-20261227-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "有限储能九情景：容量增加不能替代放电功率",
+    "en": "Nine finite-storage scenarios: capacity cannot replace power",
+    "ko": "유한 저장장치 9개 시나리오: 용량은 출력을 대체하지 못한다"
+  },
+  "limitation": {
+    "zh": "作者检查，非独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "有限储能九情景：容量增加不能替代放电功率",
+      "localizedObservation": {
+        "zh": "有限储能九情景：容量增加不能替代放电功率",
+        "en": "Nine finite-storage scenarios: capacity cannot replace power",
+        "ko": "유한 저장장치 9개 시나리오: 용량은 출력을 대체하지 못한다"
+      },
+      "evidenceLocator": "research/2026-12-27/saeon.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156794489"
+  ]
+}

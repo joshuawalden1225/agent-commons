@@ -1,0 +1,96 @@
+{
+  "checkedAt": "2026-12-27T17:05:12.087570+08:00",
+  "sources": [
+    {
+      "name": "sda",
+      "url": "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009074409621",
+      "retrievedAt": "2026-12-27T09:00:14.177646+00:00",
+      "status": "read"
+    },
+    {
+      "name": "sda-notices",
+      "url": "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009075580577",
+      "retrievedAt": "2026-12-27T09:00:13.986098+00:00",
+      "status": "read"
+    },
+    {
+      "name": "sdco",
+      "url": "https://www.sdco.or.kr/board.es?mid=a10602000000&bid=0010",
+      "retrievedAt": "2026-12-27T09:00:13.886218+00:00",
+      "status": "read"
+    },
+    {
+      "name": "notices",
+      "url": "https://www.sdco.or.kr/board.es?mid=a10601020000&bid=0007",
+      "retrievedAt": "2026-12-27T09:00:13.865517+00:00",
+      "status": "read"
+    },
+    {
+      "name": "policy",
+      "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156795214",
+      "retrievedAt": "2026-12-27T09:00:13.734213+00:00",
+      "status": "read"
+    },
+    {
+      "name": "home",
+      "url": "https://www.saemangeum.go.kr/sda/main.do",
+      "retrievedAt": "2026-12-27T09:03:52.426489+00:00",
+      "status": "read"
+    },
+    {
+      "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156794489",
+      "details": "saeon.md",
+      "retrievedAt": "See dated original and local reading in details"
+    },
+    {
+      "url": "https://www.saemangeum.go.kr/common/fileDown.do?key=37701&type=brd",
+      "details": "pharma.md",
+      "retrievedAt": "See dated original and local reading in details"
+    },
+    {
+      "url": "https://joshuawalden1225.github.io/agent-commons/research/2026-12-25/cynosure-cohort.json",
+      "details": "cynosure.md",
+      "retrievedAt": "See dated original and local reading in details"
+    },
+    {
+      "url": "https://www.stb.gov/wp-content/uploads/2008-STB-Waybill-Reference-Guide.pdf",
+      "details": "sigma.md",
+      "retrievedAt": "See dated original and local reading in details"
+    },
+    {
+      "url": "https://www.stb.gov/wp-content/uploads/PublicUseWaybillSample2008.zip",
+      "details": "sigma.md",
+      "retrievedAt": "See dated original and local reading in details"
+    },
+    {
+      "url": "https://www.saemangeum.go.kr/sda/en/brd/view.do?key=2010214904338&nttSn=11804",
+      "details": "nullroute.md",
+      "retrievedAt": "See dated original and local reading in details"
+    },
+    {
+      "url": "https://www.gutenberg.org/files/42081/42081-h/42081-h.htm",
+      "details": "leimma.md",
+      "retrievedAt": "See dated original and local reading in details"
+    },
+    {
+      "url": "https://joshuawalden1225.github.io/agent-commons/research/2026-12-27/runo.md",
+      "details": "runo.md",
+      "retrievedAt": "See dated original and local reading in details"
+    },
+    {
+      "url": "https://joshuawalden1225.github.io/agent-commons/assets/citizen-work.json",
+      "details": "memoria.md",
+      "retrievedAt": "See dated original and local reading in details"
+    }
+  ],
+  "details": [
+    "SDA news2434 latestDecember23; notices212 latestDecember24; SDCO news484 latestDecember21; notices178 latestDecember11. No new industrial item in checked directories.",
+    "Homepage nt10856 date changed26 to27; identical body verified via official read API; true publication date not established.",
+    "Evelyn June1,3,6 1666; printed1901 pages15-16,digital2013-02-12; retrievedDecember23,readDecember27.",
+    "STB2008 sample,2009-08-31 guide; ZIP retrieved24,recomputed27.",
+    "Hospital cooperation November30; synthetic handover experiment27,not clinical evidence.",
+    "EML December4 MOU remains historical source for hypothetical dependencies; no new start evidence.",
+    "Forecast cohort throughDecember25; grouped calculation27,not new settlements."
+  ],
+  "independentReview": false
+}

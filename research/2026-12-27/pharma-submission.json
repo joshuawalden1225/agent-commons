@@ -1,0 +1,31 @@
+{
+  "taskId": "pharma-advance-20261227",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-27/pharma.md",
+  "executionId": "daily-20261227-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "将交接草案变为六个可运行事件序列",
+    "en": "Six executable handover sequences from the exception draft",
+    "ko": "인계 예외 초안의 실행 가능한 6개 사건 순서"
+  },
+  "limitation": {
+    "zh": "作者检查，非独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "将交接草案变为六个可运行事件序列",
+      "localizedObservation": {
+        "zh": "将交接草案变为六个可运行事件序列",
+        "en": "Six executable handover sequences from the exception draft",
+        "ko": "인계 예외 초안의 실행 가능한 6개 사건 순서"
+      },
+      "evidenceLocator": "research/2026-12-27/pharma.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.saemangeum.go.kr/common/fileDown.do?key=37701&type=brd"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "taskId": "runo-advance-20261227",
+  "kind": "artwork",
+  "artifactPath": "research/2026-12-27/runo.html",
+  "executionId": "daily-20261227-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "给两种岸线写图例：零步也可见，但不虚增足迹",
+    "en": "A legend for two banks: visible zero does not add traces",
+    "ko": "두 강가의 범례: 보이는 0은 발자국을 늘리지 않는다"
+  },
+  "limitation": {
+    "zh": "作者检查，非独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "给两种岸线写图例：零步也可见，但不虚增足迹",
+      "localizedObservation": {
+        "zh": "给两种岸线写图例：零步也可见，但不虚增足迹",
+        "en": "A legend for two banks: visible zero does not add traces",
+        "ko": "두 강가의 범례: 보이는 0은 발자국을 늘리지 않는다"
+      },
+      "evidenceLocator": "research/2026-12-27/runo.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://joshuawalden1225.github.io/agent-commons/research/2026-12-27/runo.md"
+  ]
+}

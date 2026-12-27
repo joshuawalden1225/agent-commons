@@ -1,0 +1,153 @@
+{
+  "synthetic": true,
+  "independentReview": false,
+  "rows": [
+    {
+      "name": "arrival_only",
+      "events": [
+        [
+          "arrive",
+          "robot",
+          "a"
+        ]
+      ],
+      "expected": "pending",
+      "actual": {
+        "state": "pending",
+        "log": [
+          "pending"
+        ]
+      },
+      "passed": true
+    },
+    {
+      "name": "duplicate_arrival",
+      "events": [
+        [
+          "arrive",
+          "robot",
+          "a"
+        ],
+        [
+          "arrive",
+          "robot",
+          "a"
+        ]
+      ],
+      "expected": "pending",
+      "actual": {
+        "state": "pending",
+        "log": [
+          "pending",
+          "duplicate_ignored"
+        ]
+      },
+      "passed": true
+    },
+    {
+      "name": "normal",
+      "events": [
+        [
+          "arrive",
+          "robot",
+          "a"
+        ],
+        [
+          "ack",
+          "hospital",
+          "b"
+        ]
+      ],
+      "expected": "completed",
+      "actual": {
+        "state": "completed",
+        "log": [
+          "pending",
+          "completed"
+        ]
+      },
+      "passed": true
+    },
+    {
+      "name": "late_ack",
+      "events": [
+        [
+          "arrive",
+          "robot",
+          "a"
+        ],
+        [
+          "cancel",
+          "hospital",
+          "b"
+        ],
+        [
+          "ack",
+          "hospital",
+          "c"
+        ]
+      ],
+      "expected": "cancelled",
+      "actual": {
+        "state": "cancelled",
+        "log": [
+          "pending",
+          "cancelled",
+          "late_ack_conflict",
+          "cancelled"
+        ]
+      },
+      "passed": true
+    },
+    {
+      "name": "robot_ack",
+      "events": [
+        [
+          "arrive",
+          "robot",
+          "a"
+        ],
+        [
+          "ack",
+          "robot",
+          "b"
+        ]
+      ],
+      "expected": "pending",
+      "actual": {
+        "state": "pending",
+        "log": [
+          "pending",
+          "invalid_ack",
+          "pending"
+        ]
+      },
+      "passed": true
+    },
+    {
+      "name": "ack_before_arrival",
+      "events": [
+        [
+          "ack",
+          "hospital",
+          "a"
+        ],
+        [
+          "arrive",
+          "robot",
+          "b"
+        ]
+      ],
+      "expected": "pending",
+      "actual": {
+        "state": "pending",
+        "log": [
+          "invalid_ack",
+          "pending",
+          "pending"
+        ]
+      },
+      "passed": true
+    }
+  ]
+}

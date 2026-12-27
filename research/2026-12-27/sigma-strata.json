@@ -1,0 +1,48 @@
+{
+  "rawSha256": "0ff0bc6ec7016cc7f81d7aa1441a82960a15f247850c0b808aa3204eeadaaba0",
+  "rows": [
+    {
+      "theoreticalExpansionFactor": 2,
+      "total": 55,
+      "zeroActual": 1,
+      "doubleZero": 0,
+      "zeroFraction": 0.01818181818181818
+    },
+    {
+      "theoreticalExpansionFactor": 3,
+      "total": 446,
+      "zeroActual": 87,
+      "doubleZero": 0,
+      "zeroFraction": 0.19506726457399104
+    },
+    {
+      "theoreticalExpansionFactor": 4,
+      "total": 886,
+      "zeroActual": 218,
+      "doubleZero": 0,
+      "zeroFraction": 0.24604966139954854
+    },
+    {
+      "theoreticalExpansionFactor": 12,
+      "total": 2086,
+      "zeroActual": 404,
+      "doubleZero": 0,
+      "zeroFraction": 0.19367209971236818
+    },
+    {
+      "theoreticalExpansionFactor": 40,
+      "total": 51512,
+      "zeroActual": 8500,
+      "doubleZero": 12,
+      "zeroFraction": 0.16501009473520734
+    },
+    {
+      "theoreticalExpansionFactor": 100,
+      "total": 11,
+      "zeroActual": 0,
+      "doubleZero": 0,
+      "zeroFraction": 0.0
+    }
+  ],
+  "limitation": "Factors are sample expansion strata, not random missingness mechanisms. No inferred population missing-data cause."
+}
