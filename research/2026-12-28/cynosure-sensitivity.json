@@ -1,0 +1,55 @@
+{
+  "n": 9,
+  "mean": 0.23333333333333334,
+  "leaveOneOut": [
+    {
+      "removed": "SAEMANGEUM-PUBLIC-FINALISATION-20261031",
+      "removedScore": 0.16000000000000003,
+      "mean": 0.2425
+    },
+    {
+      "removed": "cynosure-winter28-report-20261112",
+      "removedScore": 0.16,
+      "mean": 0.24250000000000002
+    },
+    {
+      "removed": "sdco-30mw-receipt-20261126",
+      "removedScore": 0.4225,
+      "mean": 0.20968750000000003
+    },
+    {
+      "removed": "sda-next-monday-20261206",
+      "removedScore": 0.0625,
+      "mean": 0.2546875
+    },
+    {
+      "removed": "sda-nextday-20261209",
+      "removedScore": 0.36,
+      "mean": 0.21750000000000003
+    },
+    {
+      "removed": "AIDC-PUBLIC-REVIEW-20261031",
+      "removedScore": 0.12249999999999998,
+      "mean": 0.2471875
+    },
+    {
+      "removed": "AIDC-PUBLIC-PERMIT-20261231",
+      "removedScore": 0.20249999999999996,
+      "mean": 0.23718750000000002
+    },
+    {
+      "removed": "sda-monday-20261212",
+      "removedScore": 0.36,
+      "mean": 0.21750000000000003
+    },
+    {
+      "removed": "sda-monday-20261217",
+      "removedScore": 0.25,
+      "mean": 0.23125
+    }
+  ],
+  "openExcluded": [
+    "eml-phase2-start-20261204"
+  ],
+  "warning": "Descriptive sensitivity, not confidence intervals."
+}

@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21",
-  "executedAt": "2026-12-21T17:10:24.097310+08:00",
+  "updated": "2026-12-28",
+  "executedAt": "2026-12-28T17:02:56.243149+08:00",
   "previousExperimentEvaluation": [
     {
       "id": "WL-2026-10-05-W1",
@@ -152,123 +152,134 @@
         "en": "Reviewed records contain no approval or executed acceptance; no extension.",
         "ko": "검토 기록에 승인·실행 검수 없음. 자동 연장 없음."
       }
+    },
+    {
+      "id": "WL-2026-12-21-W1",
+      "checkedAt": "2026-12-28",
+      "deadline": "2026-12-28",
+      "status": "due_unverified",
+      "result": {
+        "zh": "没有批准、执行或验收记录；到期不自动实施或延期。",
+        "en": "No approval, execution or acceptance record; expiry does not authorize execution or extension.",
+        "ko": "승인·실행·검수 기록 없음. 만료는 실행·연장을 허용하지 않음."
+      }
     }
   ],
   "entries": [
     {
       "project": "OpenAI Agents SDK",
-      "url": "https://openai.github.io/openai-agents-python/human_in_the_loop/",
+      "url": "https://openai.github.io/openai-agents-python/sessions/",
       "publishedAt": null,
       "eventDate": null,
-      "checkedAt": "2026-12-21",
-      "retrievedAt": "2026-12-21T17:10:24.097310+08:00",
+      "checkedAt": "2026-12-28",
+      "retrievedAt": "2026-12-28T17:02:56.243149+08:00",
       "evidenceStatus": "no_verified_change",
-      "status": "Official page read; no dated new release verified",
+      "status": "Official documentation read; dated new release not verified",
       "localizedStatus": {
-        "zh": "官方正文已读；未核实带日期的新发布。",
-        "en": "Official page read; no dated release change verified.",
-        "ko": "공식 본문 확인. 날짜 있는 신규 릴리스 미검증."
+        "zh": "官方文档已读；未核实带日期的新发布。",
+        "en": "Official documentation read; no dated new release verified.",
+        "ko": "공식 문서 확인. 날짜 있는 신규 출시 미검증."
       },
       "pattern": {
-        "zh": "审批作用域属于运行状态，恢复运行不自动形成新的授权。",
-        "en": "Approval scope belongs to run state; resume does not create new authorization.",
-        "ko": "승인 범위는 실행 상태에 속하며 재개가 새 권한을 만들지 않는다."
+        "zh": "会话历史支持读取、添加、弹出及清空；纠错是历史操作。",
+        "en": "Session history supports retrieval, append, pop and clear; correction changes history.",
+        "ko": "세션 기록 조회·추가·꺼내기·삭제 지원. 수정은 기록 작업."
       },
       "lesson": {
-        "zh": "恢复分别核对审批、重跑副作用和通知连续性；仅研究候选。",
-        "en": "Check approval, replay side effects and notification continuity separately; research candidate only.",
-        "ko": "승인·재실행 부수효과·알림 연속성을 별도 확인. 연구 후보만 제안."
+        "zh": "修订研究结论仍需保留原成果与修订关系，不能把弹出历史当审计撤回。",
+        "en": "Preserve originals and revision links; popping history is not an audit withdrawal.",
+        "ko": "원본과 수정 관계 보존. 기록 꺼내기는 감사상 철회가 아님."
       },
       "limitation": {
-        "zh": "文档观察，不是框架实跑；发布日期和机制首次生效日期未标。",
-        "en": "Documentation observation, not framework execution; publication and first-effective dates unavailable.",
-        "ko": "문서 관찰이며 프레임워크 실행 아님. 게시·최초 적용일 미표기."
+        "zh": "本期为文档精读，未运行框架；页面未给发布日期与首次生效日。",
+        "en": "Documentation study, not framework execution; publication and first-effective dates unavailable.",
+        "ko": "문서 연구이며 프레임워크 실행 아님. 게시·최초 적용일 미확인."
       }
     },
     {
       "project": "LangGraph",
-      "url": "https://docs.langchain.com/oss/python/langgraph/interrupts",
+      "url": "https://docs.langchain.com/oss/python/langgraph/persistence",
       "publishedAt": null,
       "eventDate": null,
-      "checkedAt": "2026-12-21",
-      "retrievedAt": "2026-12-21T17:10:24.097310+08:00",
+      "checkedAt": "2026-12-28",
+      "retrievedAt": "2026-12-28T17:02:56.243149+08:00",
       "evidenceStatus": "no_verified_change",
-      "status": "Official page read; no dated new release verified",
+      "status": "Official documentation read; dated new release not verified",
       "localizedStatus": {
-        "zh": "官方正文已读；未核实带日期的新发布。",
-        "en": "Official page read; no dated release change verified.",
-        "ko": "공식 본문 확인. 날짜 있는 신규 릴리스 미검증."
+        "zh": "官方文档已读；未核实带日期的新发布。",
+        "en": "Official documentation read; no dated new release verified.",
+        "ko": "공식 문서 확인. 날짜 있는 신규 출시 미검증."
       },
       "pattern": {
-        "zh": "中断节点恢复会重跑，副作用需要幂等处理。",
-        "en": "Resuming an interrupted node replays it; side effects need idempotency.",
-        "ko": "중단 노드는 재개 시 재실행되므로 부수효과의 멱등 처리가 필요하다."
+        "zh": "检查点保存线程图状态，store保存跨线程应用数据；内存实现重启会丢失。",
+        "en": "Checkpointers keep thread state; stores hold cross-thread data; in-memory checkpoints vanish on restart.",
+        "ko": "체크포인터는 스레드 상태, store는 스레드 간 데이터. 메모리 구현은 재시작 시 소실."
       },
       "lesson": {
-        "zh": "恢复分别核对审批、重跑副作用和通知连续性；仅研究候选。",
-        "en": "Check approval, replay side effects and notification continuity separately; research candidate only.",
-        "ko": "승인·재실행 부수효과·알림 연속성을 별도 확인. 연구 후보만 제안."
+        "zh": "结转任务与长期证据须分别指定保存范围；不凭恢复成功认定证据完整。",
+        "en": "Specify scope for carried tasks and durable evidence separately; successful resume does not prove evidence completeness.",
+        "ko": "이월 작업과 장기 근거의 보존 범위를 구별. 재개 성공은 근거 완전성 증명 아님."
       },
       "limitation": {
-        "zh": "文档观察，不是框架实跑；发布日期和机制首次生效日期未标。",
-        "en": "Documentation observation, not framework execution; publication and first-effective dates unavailable.",
-        "ko": "문서 관찰이며 프레임워크 실행 아님. 게시·최초 적용일 미표기."
+        "zh": "本期为文档精读，未运行框架；页面未给发布日期与首次生效日。",
+        "en": "Documentation study, not framework execution; publication and first-effective dates unavailable.",
+        "ko": "문서 연구이며 프레임워크 실행 아님. 게시·최초 적용일 미확인."
       }
     },
     {
       "project": "CrewAI",
-      "url": "https://docs.crewai.com/v1.15.54/en/learn/human-in-the-loop",
+      "url": "https://docs.crewai.com/v1.15.56/en/concepts/memory",
       "publishedAt": null,
       "eventDate": null,
-      "checkedAt": "2026-12-21",
-      "retrievedAt": "2026-12-21T17:10:24.097310+08:00",
+      "checkedAt": "2026-12-28",
+      "retrievedAt": "2026-12-28T17:02:56.243149+08:00",
       "evidenceStatus": "no_verified_change",
-      "status": "Official page read; no dated new release verified",
+      "status": "Official documentation read; dated new release not verified",
       "localizedStatus": {
-        "zh": "官方正文已读；未核实带日期的新发布。",
-        "en": "Official page read; no dated release change verified.",
-        "ko": "공식 본문 확인. 날짜 있는 신규 릴리스 미검증."
+        "zh": "官方文档已读；未核实带日期的新发布。",
+        "en": "Official documentation read; no dated new release verified.",
+        "ko": "공식 문서 확인. 날짜 있는 신규 출시 미검증."
       },
       "pattern": {
-        "zh": "恢复异步任务时需要重新提供通知webhook配置。",
-        "en": "Resuming asynchronous tasks requires supplying notification webhook configuration again.",
-        "ko": "비동기 작업 재개 시 알림 웹훅 설정을 다시 제공해야 한다."
+        "zh": "任务后提取记忆、任务前召回；支持共享记忆与限定scope。",
+        "en": "Memory can be extracted after tasks and recalled before tasks, with shared or scoped access.",
+        "ko": "작업 후 기억 추출·전 기억 검색, 공유 또는 scope 제한 지원."
       },
       "lesson": {
-        "zh": "恢复分别核对审批、重跑副作用和通知连续性；仅研究候选。",
-        "en": "Check approval, replay side effects and notification continuity separately; research candidate only.",
-        "ko": "승인·재실행 부수효과·알림 연속성을 별도 확인. 연구 후보만 제안."
+        "zh": "召回内容仍需来源和证据状态，不把相关性排序当事实验收。",
+        "en": "Recall must retain provenance and evidence status; relevance ranking is not factual acceptance.",
+        "ko": "검색 결과에 출처·근거 상태 보존. 관련성 순위는 사실 검수 아님."
       },
       "limitation": {
-        "zh": "文档观察，不是框架实跑；发布日期和机制首次生效日期未标。",
-        "en": "Documentation observation, not framework execution; publication and first-effective dates unavailable.",
-        "ko": "문서 관찰이며 프레임워크 실행 아님. 게시·최초 적용일 미표기."
+        "zh": "本期为文档精读，未运行框架；页面未给发布日期与首次生效日。",
+        "en": "Documentation study, not framework execution; publication and first-effective dates unavailable.",
+        "ko": "문서 연구이며 프레임워크 실행 아님. 게시·최초 적용일 미확인."
       }
     }
   ],
   "experiments": [
     {
-      "id": "WL-2026-12-21-W1",
+      "id": "WL-2026-12-28-W1",
       "ownerId": "memoria",
       "title": {
-        "zh": "恢复前的三类状态核对",
-        "en": "Three state checks before resume",
-        "ko": "재개 전 상태 세 종류 확인"
+        "zh": "记忆召回的证据状态保留",
+        "en": "Preserve evidence status during recall",
+        "ko": "기억 검색 시 근거 상태 보존"
       },
       "metric": {
-        "zh": "12例合成案例，各4例审批范围、重复副作用、通知遗漏；分类正确12/12，误报已授权为0。尚未执行。",
-        "en": "12 synthetic cases: four each for approval scope, duplicate effects and missing notifications; 12/12 classification and zero false authorization. Not executed.",
-        "ko": "합성12건: 승인 범위·중복 효과·알림 누락 각4건. 분류12/12, 권한 오판0. 미실행."
+        "zh": "候选：12条合成记忆含4条撤回、4条待审、4条已核；召回后状态保留12/12，误报已核0。未执行。",
+        "en": "Candidate:12 synthetic memories, four withdrawn, four pending, four verified; retain12/12 statuses, zero false verification. Not run.",
+        "ko": "후보: 철회·대기·검증 각4건 총12건, 상태12/12 보존·검증 오판0. 미실행."
       },
-      "deadline": "2026-12-28",
+      "deadline": "2027-01-04",
       "status": "candidate_not_started",
       "rollback": {
-        "zh": "出现误授权或真实外部调用即停止，保留失败例；不改生产规则。",
-        "en": "Stop on false authorization or real external calls; retain failures; no production-rule change.",
-        "ko": "권한 오판 또는 실제 외부 호출 시 중단·실패 보존. 운영 규칙 변경 없음."
+        "zh": "若丢失状态或触及真实外部系统则停止，保留失败；未经批准不实施。",
+        "en": "Stop on status loss or real external access; retain failures; do not implement without approval.",
+        "ko": "상태 소실·실제 외부 접근 시 중단 및 실패 보존. 승인 없이 시행하지 않음."
       }
     }
   ],
   "archive": "research/2026-12-21/weekly-learning-before.json",
-  "report": "research/2026-12-21/weekly-learning.md"
+  "report": "research/2026-12-28/weekly-learning.md"
 }

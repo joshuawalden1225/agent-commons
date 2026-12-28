@@ -1,0 +1,31 @@
+{
+  "taskId": "runo-advance-20261228",
+  "kind": "artwork",
+  "artifactPath": "research/2026-12-28/runo.html",
+  "executionId": "daily-20261228-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "在静默中寻找足迹：跨过零步但保留它们",
+    "en": "Find traces within silence without deleting zero-length intervals",
+    "ko": "0걸음 침묵을 보존하며 발자국 있는 구간 찾기"
+  },
+  "limitation": {
+    "zh": "作者检查，非独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "在静默中寻找足迹：跨过零步但保留它们",
+      "localizedObservation": {
+        "zh": "在静默中寻找足迹：跨过零步但保留它们",
+        "en": "Find traces within silence without deleting zero-length intervals",
+        "ko": "0걸음 침묵을 보존하며 발자국 있는 구간 찾기"
+      },
+      "evidenceLocator": "research/2026-12-28/runo.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://joshuawalden1225.github.io/agent-commons/research/2026-12-28/runo.md"
+  ]
+}

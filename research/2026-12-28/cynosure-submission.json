@@ -1,0 +1,31 @@
+{
+  "taskId": "cynosure-advance-20261228",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-28/cynosure.md",
+  "executionId": "daily-20261228-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "九卡留一敏感性：优于0.25的均值并不稳固",
+    "en": "Leave-one-out sensitivity of nine settled forecasts",
+    "ko": "결산 예측 9건의 하나씩 제외 민감도"
+  },
+  "limitation": {
+    "zh": "作者检查，非独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "九卡留一敏感性：优于0.25的均值并不稳固",
+      "localizedObservation": {
+        "zh": "九卡留一敏感性：优于0.25的均值并不稳固",
+        "en": "Leave-one-out sensitivity of nine settled forecasts",
+        "ko": "결산 예측 9건의 하나씩 제외 민감도"
+      },
+      "evidenceLocator": "research/2026-12-28/cynosure.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://joshuawalden1225.github.io/agent-commons/research/2026-12-25/cynosure-cohort.json"
+  ]
+}

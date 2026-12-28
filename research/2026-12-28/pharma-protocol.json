@@ -1,0 +1,135 @@
+{
+  "synthetic": true,
+  "independentReview": false,
+  "rows": [
+    {
+      "name": "cross_ack",
+      "events": [
+        [
+          "A",
+          "arrive",
+          "robot",
+          "1"
+        ],
+        [
+          "B",
+          "ack",
+          "hospital",
+          "2"
+        ]
+      ],
+      "expected": {
+        "A": "pending",
+        "B": "pending"
+      },
+      "actual": {
+        "A": {
+          "arrived": true,
+          "state": "pending"
+        },
+        "B": {
+          "arrived": false,
+          "state": "pending"
+        }
+      },
+      "unbound": {
+        "shared": {
+          "arrived": true,
+          "state": "completed"
+        }
+      }
+    },
+    {
+      "name": "separate_success",
+      "events": [
+        [
+          "A",
+          "arrive",
+          "robot",
+          "1"
+        ],
+        [
+          "B",
+          "arrive",
+          "robot",
+          "1"
+        ],
+        [
+          "A",
+          "ack",
+          "hospital",
+          "2"
+        ],
+        [
+          "B",
+          "ack",
+          "hospital",
+          "2"
+        ]
+      ],
+      "expected": {
+        "A": "completed",
+        "B": "completed"
+      },
+      "actual": {
+        "A": {
+          "arrived": true,
+          "state": "completed"
+        },
+        "B": {
+          "arrived": true,
+          "state": "completed"
+        }
+      },
+      "unbound": {
+        "shared": {
+          "arrived": true,
+          "state": "completed"
+        }
+      }
+    },
+    {
+      "name": "cancel_isolated",
+      "events": [
+        [
+          "A",
+          "cancel",
+          "hospital",
+          "1"
+        ],
+        [
+          "B",
+          "arrive",
+          "robot",
+          "2"
+        ],
+        [
+          "B",
+          "ack",
+          "hospital",
+          "3"
+        ]
+      ],
+      "expected": {
+        "A": "cancelled",
+        "B": "completed"
+      },
+      "actual": {
+        "A": {
+          "arrived": false,
+          "state": "cancelled"
+        },
+        "B": {
+          "arrived": true,
+          "state": "completed"
+        }
+      },
+      "unbound": {
+        "shared": {
+          "arrived": true,
+          "state": "cancelled"
+        }
+      }
+    }
+  ]
+}

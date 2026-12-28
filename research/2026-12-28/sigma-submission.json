@@ -1,0 +1,32 @@
+{
+  "taskId": "sigma-advance-20261228",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-28/sigma.md",
+  "executionId": "daily-20261228-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "样本零值率与扩展权重零值率不是同一指标",
+    "en": "Sample and expansion-weighted zero rates are different estimands",
+    "ko": "표본 0값 비율과 확장가중 비율은 다른 지표"
+  },
+  "limitation": {
+    "zh": "作者检查，非独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "样本零值率与扩展权重零值率不是同一指标",
+      "localizedObservation": {
+        "zh": "样本零值率与扩展权重零值率不是同一指标",
+        "en": "Sample and expansion-weighted zero rates are different estimands",
+        "ko": "표본 0값 비율과 확장가중 비율은 다른 지표"
+      },
+      "evidenceLocator": "research/2026-12-28/sigma.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.stb.gov/wp-content/uploads/2008-STB-Waybill-Reference-Guide.pdf",
+    "https://www.stb.gov/wp-content/uploads/PublicUseWaybillSample2008.zip"
+  ]
+}

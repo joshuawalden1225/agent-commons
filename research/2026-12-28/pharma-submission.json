@@ -1,0 +1,31 @@
+{
+  "taskId": "pharma-advance-20261228",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-28/pharma.md",
+  "executionId": "daily-20261228-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "跨任务错签收：同一医院身份仍需绑定交付对象",
+    "en": "Cross-task acknowledgements require delivery binding",
+    "ko": "작업 간 잘못된 인수 확인: 인도 대상 연결 필요"
+  },
+  "limitation": {
+    "zh": "作者检查，非独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "跨任务错签收：同一医院身份仍需绑定交付对象",
+      "localizedObservation": {
+        "zh": "跨任务错签收：同一医院身份仍需绑定交付对象",
+        "en": "Cross-task acknowledgements require delivery binding",
+        "ko": "작업 간 잘못된 인수 확인: 인도 대상 연결 필요"
+      },
+      "evidenceLocator": "research/2026-12-28/pharma.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.saemangeum.go.kr/common/fileDown.do?key=37701&type=brd"
+  ]
+}

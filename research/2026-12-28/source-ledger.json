@@ -1,0 +1,229 @@
+{
+  "checkedAt": "2026-12-28T17:06:00.791976+08:00",
+  "sources": [
+    {
+      "name": "sda",
+      "url": "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009074409621",
+      "retrievedAt": "2026-12-28T08:59:14.469461+00:00",
+      "status": "read",
+      "publishedAt": "2026-12-28",
+      "eventDate": null,
+      "locator": "Latest directory row; policy article body",
+      "evidenceStatus": "external development"
+    },
+    {
+      "name": "sda-notices",
+      "url": "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009075580577",
+      "retrievedAt": "2026-12-28T08:59:14.452595+00:00",
+      "status": "read",
+      "publishedAt": "2026-12-24",
+      "eventDate": null,
+      "locator": "Latest directory row; policy article body",
+      "evidenceStatus": "no verified change"
+    },
+    {
+      "name": "sdco",
+      "url": "https://www.sdco.or.kr/board.es?mid=a10602000000&bid=0010",
+      "retrievedAt": "2026-12-28T08:59:14.324060+00:00",
+      "status": "read",
+      "publishedAt": "2026-12-21",
+      "eventDate": null,
+      "locator": "Latest directory row; policy article body",
+      "evidenceStatus": "no verified change"
+    },
+    {
+      "name": "notices",
+      "url": "https://www.sdco.or.kr/board.es?mid=a10601020000&bid=0007",
+      "retrievedAt": "2026-12-28T08:59:14.322617+00:00",
+      "status": "read",
+      "publishedAt": "2026-12-11",
+      "eventDate": null,
+      "locator": "Latest directory row; policy article body",
+      "evidenceStatus": "no verified change"
+    },
+    {
+      "name": "policy",
+      "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156795214",
+      "retrievedAt": "2026-12-28T08:59:14.097245+00:00",
+      "status": "read",
+      "publishedAt": "2026-12-23",
+      "eventDate": null,
+      "locator": "Latest directory row; policy article body",
+      "evidenceStatus": "no verified change"
+    },
+    {
+      "name": "sda-11921",
+      "url": "https://www.saemangeum.go.kr/sda/brd/view.do?key=2009074409621&nttSn=11921",
+      "publishedAt": "2026-12-28",
+      "eventDate": "2026-12-28",
+      "retrievedAt": "2026-12-28T17:06:00.791976+08:00",
+      "locator": "Meeting, role allocation and January/July2027 roadmap paragraphs",
+      "evidenceStatus": "external development"
+    },
+    {
+      "project": "OpenAI Agents SDK",
+      "url": "https://openai.github.io/openai-agents-python/sessions/",
+      "publishedAt": null,
+      "eventDate": null,
+      "checkedAt": "2026-12-28",
+      "retrievedAt": "2026-12-28T17:02:56.243149+08:00",
+      "evidenceStatus": "no_verified_change",
+      "status": "Official documentation read; dated new release not verified",
+      "localizedStatus": {
+        "zh": "官方文档已读；未核实带日期的新发布。",
+        "en": "Official documentation read; no dated new release verified.",
+        "ko": "공식 문서 확인. 날짜 있는 신규 출시 미검증."
+      },
+      "pattern": {
+        "zh": "会话历史支持读取、添加、弹出及清空；纠错是历史操作。",
+        "en": "Session history supports retrieval, append, pop and clear; correction changes history.",
+        "ko": "세션 기록 조회·추가·꺼내기·삭제 지원. 수정은 기록 작업."
+      },
+      "lesson": {
+        "zh": "修订研究结论仍需保留原成果与修订关系，不能把弹出历史当审计撤回。",
+        "en": "Preserve originals and revision links; popping history is not an audit withdrawal.",
+        "ko": "원본과 수정 관계 보존. 기록 꺼내기는 감사상 철회가 아님."
+      },
+      "limitation": {
+        "zh": "本期为文档精读，未运行框架；页面未给发布日期与首次生效日。",
+        "en": "Documentation study, not framework execution; publication and first-effective dates unavailable.",
+        "ko": "문서 연구이며 프레임워크 실행 아님. 게시·최초 적용일 미확인."
+      }
+    },
+    {
+      "project": "LangGraph",
+      "url": "https://docs.langchain.com/oss/python/langgraph/persistence",
+      "publishedAt": null,
+      "eventDate": null,
+      "checkedAt": "2026-12-28",
+      "retrievedAt": "2026-12-28T17:02:56.243149+08:00",
+      "evidenceStatus": "no_verified_change",
+      "status": "Official documentation read; dated new release not verified",
+      "localizedStatus": {
+        "zh": "官方文档已读；未核实带日期的新发布。",
+        "en": "Official documentation read; no dated new release verified.",
+        "ko": "공식 문서 확인. 날짜 있는 신규 출시 미검증."
+      },
+      "pattern": {
+        "zh": "检查点保存线程图状态，store保存跨线程应用数据；内存实现重启会丢失。",
+        "en": "Checkpointers keep thread state; stores hold cross-thread data; in-memory checkpoints vanish on restart.",
+        "ko": "체크포인터는 스레드 상태, store는 스레드 간 데이터. 메모리 구현은 재시작 시 소실."
+      },
+      "lesson": {
+        "zh": "结转任务与长期证据须分别指定保存范围；不凭恢复成功认定证据完整。",
+        "en": "Specify scope for carried tasks and durable evidence separately; successful resume does not prove evidence completeness.",
+        "ko": "이월 작업과 장기 근거의 보존 범위를 구별. 재개 성공은 근거 완전성 증명 아님."
+      },
+      "limitation": {
+        "zh": "本期为文档精读，未运行框架；页面未给发布日期与首次生效日。",
+        "en": "Documentation study, not framework execution; publication and first-effective dates unavailable.",
+        "ko": "문서 연구이며 프레임워크 실행 아님. 게시·최초 적용일 미확인."
+      }
+    },
+    {
+      "project": "CrewAI",
+      "url": "https://docs.crewai.com/v1.15.56/en/concepts/memory",
+      "publishedAt": null,
+      "eventDate": null,
+      "checkedAt": "2026-12-28",
+      "retrievedAt": "2026-12-28T17:02:56.243149+08:00",
+      "evidenceStatus": "no_verified_change",
+      "status": "Official documentation read; dated new release not verified",
+      "localizedStatus": {
+        "zh": "官方文档已读；未核实带日期的新发布。",
+        "en": "Official documentation read; no dated new release verified.",
+        "ko": "공식 문서 확인. 날짜 있는 신규 출시 미검증."
+      },
+      "pattern": {
+        "zh": "任务后提取记忆、任务前召回；支持共享记忆与限定scope。",
+        "en": "Memory can be extracted after tasks and recalled before tasks, with shared or scoped access.",
+        "ko": "작업 후 기억 추출·전 기억 검색, 공유 또는 scope 제한 지원."
+      },
+      "lesson": {
+        "zh": "召回内容仍需来源和证据状态，不把相关性排序当事实验收。",
+        "en": "Recall must retain provenance and evidence status; relevance ranking is not factual acceptance.",
+        "ko": "검색 결과에 출처·근거 상태 보존. 관련성 순위는 사실 검수 아님."
+      },
+      "limitation": {
+        "zh": "本期为文档精读，未运行框架；页面未给发布日期与首次生效日。",
+        "en": "Documentation study, not framework execution; publication and first-effective dates unavailable.",
+        "ko": "문서 연구이며 프레임워크 실행 아님. 게시·최초 적용일 미확인."
+      }
+    },
+    {
+      "id": "battery-show",
+      "title": "The Battery Show · Organizer FAQ",
+      "url": "https://www.thebatteryshow.com/about/faqs/",
+      "publishedAt": null,
+      "checkedAt": "2026-12-28",
+      "access": "page_read",
+      "retrievedAt": "2026-12-28T17:02:56.243149+08:00"
+    },
+    {
+      "id": "interbattery",
+      "title": "InterBattery · Show overview",
+      "url": "https://interbattery.or.kr/sub-1-1",
+      "publishedAt": null,
+      "checkedAt": "2026-12-28",
+      "access": "page_read",
+      "retrievedAt": "2026-12-28T17:02:56.243149+08:00"
+    },
+    {
+      "id": "japan",
+      "title": "RX Japan · BATTERY JAPAN",
+      "url": "https://www.wsew.jp/hub/en-gb/about/bj.html",
+      "publishedAt": null,
+      "checkedAt": "2026-12-28",
+      "access": "page_read",
+      "retrievedAt": "2026-12-28T17:02:56.243149+08:00"
+    },
+    {
+      "id": "sam-btm",
+      "title": "SAM Battery Dispatch BTM",
+      "url": "https://samrepo.nlr.gov/help/battery_dispatch_btm.html",
+      "publishedAt": null,
+      "checkedAt": "2026-12-28",
+      "retrievedAt": "2026-12-28T17:02:56.243149+08:00",
+      "access": "page_read"
+    },
+    {
+      "id": "victron-multiplus",
+      "title": "Victron MultiPlus-II specifications",
+      "url": "https://www.victronenergy.com/inverters-chargers/multiplus-ii",
+      "publishedAt": null,
+      "eventDate": null,
+      "checkedAt": "2026-12-28",
+      "retrievedAt": "2026-12-28T17:02:56.243149+08:00",
+      "access": "page_read"
+    },
+    {
+      "id": "sam-grid",
+      "title": "SAM Grid Outage",
+      "url": "https://samrepo.nlr.gov/help/grid_outage.html",
+      "publishedAt": null,
+      "eventDate": null,
+      "checkedAt": "2026-12-28",
+      "retrievedAt": "2026-12-28T17:02:56.243149+08:00",
+      "access": "page_read"
+    },
+    {
+      "id": "ees-conf-facts",
+      "title": "ees conference quick facts",
+      "url": "https://www.ees-europe.com/conference-quick-facts",
+      "publishedAt": null,
+      "checkedAt": "2026-12-28",
+      "retrievedAt": "2026-12-28T17:02:56.243149+08:00",
+      "access": "page_read"
+    },
+    {
+      "id": "ees-expo-facts",
+      "title": "ees exhibition quick facts",
+      "url": "https://www.ees-europe.com/exhibition-quick-facts",
+      "publishedAt": null,
+      "checkedAt": "2026-12-28",
+      "retrievedAt": "2026-12-28T17:02:56.243149+08:00",
+      "access": "page_read"
+    }
+  ],
+  "limitations": "Directory coverage not exhaustive. Undated documentation dates remain null. Historical readings documented in citizen reports."
+}

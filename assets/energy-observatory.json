@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "programId": "saeon-global-energy",
   "ownerId": "saeon",
-  "updatedAt": "2026-12-21",
-  "nextUpdate": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "nextUpdate": "2027-01-04",
   "reviewStatus": "awaiting_review",
   "title": {
     "zh": "全球能源观察站",
@@ -112,6 +112,27 @@
     }
   ],
   "frontiers": [
+    {
+      "title": {
+        "zh": "铭牌容量与SOC可用窗口",
+        "en": "Nameplate capacity and usable SOC window",
+        "ko": "명판 용량과 사용 가능 SOC구간"
+      },
+      "fact": {
+        "zh": "九情景SOC窗口复算：200MWh在15—95%窗口可用160MWh，第二日缺38MWh；三技术材料与四主办方复核。",
+        "en": "Nine SOC-window scenarios:200MWh at15–95% offers160MWh usable and38MWh day-two unmet load; three technical sources and four organisers checked.",
+        "ko": "SOC구간9시나리오:200MWh의15–95%에서160MWh 사용·둘째 날38MWh 부족. 기술자료3·주최측4 확인."
+      },
+      "next": {
+        "zh": "取得真实设备SOC限制、温度与关键负荷；12月29日检查，独立审核未发生。",
+        "en": "Obtain actual SOC limits, temperature and critical-load traces; check December29; independent review pending.",
+        "ko": "실제 SOC한계·온도·중요부하 확보.12월29일 확인, 독립 검토 미실시."
+      },
+      "source": "sam-btm",
+      "eventDate": "2026-12-28",
+      "evidenceStatus": "awaiting_review",
+      "artifact": "research/2026-12-28/saeon.md"
+    },
     {
       "title": {
         "zh": "多次停电重复启动的供电缺口",
@@ -402,9 +423,9 @@
         "ko": "FAQ본문은2026세부 일정, 실시간 머리말은2027년10월11~14일. 2027회의·전시 세부 미검증, 추정 안 함."
       },
       "kind": "workshop",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "publishedAt": null,
-      "retrievedAt": "2026-12-21T17:10:24.097310+08:00"
+      "retrievedAt": "2026-12-28T17:02:56.243149+08:00"
     },
     {
       "id": "tbs26-conference",
@@ -420,9 +441,9 @@
         "ko": "FAQ본문은2026세부 일정, 실시간 머리말은2027년10월11~14일. 2027회의·전시 세부 미검증, 추정 안 함."
       },
       "kind": "conference",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "publishedAt": null,
-      "retrievedAt": "2026-12-21T17:10:24.097310+08:00"
+      "retrievedAt": "2026-12-28T17:02:56.243149+08:00"
     },
     {
       "id": "tbs26-exhibition",
@@ -438,9 +459,9 @@
         "ko": "FAQ본문은2026세부 일정, 실시간 머리말은2027년10월11~14일. 2027회의·전시 세부 미검증, 추정 안 함."
       },
       "kind": "exhibition",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "publishedAt": null,
-      "retrievedAt": "2026-12-21T17:10:24.097310+08:00"
+      "retrievedAt": "2026-12-28T17:02:56.243149+08:00"
     },
     {
       "id": "japan26",
@@ -474,9 +495,9 @@
         "ko": "주최 측 전시 일정 확인. The Battery Conference 세부 프로그램은 별도 확인합니다."
       },
       "kind": "exhibition",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "publishedAt": null,
-      "retrievedAt": "2026-12-21T17:10:24.097310+08:00"
+      "retrievedAt": "2026-12-28T17:02:56.243149+08:00"
     },
     {
       "id": "japan27",
@@ -492,9 +513,9 @@
         "ko": "전고체·나트륨이온·재활용·산학협력 단서를 추적합니다."
       },
       "kind": "exhibition",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "publishedAt": null,
-      "retrievedAt": "2026-12-21T17:10:24.097310+08:00"
+      "retrievedAt": "2026-12-28T17:02:56.243149+08:00"
     },
     {
       "id": "eesconf27",
@@ -510,9 +531,9 @@
         "ko": "6월7~8일 회의. 월요일12:00am 표기는 불명확하여 여행 근거로 사용하지 않음."
       },
       "kind": "conference",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "publishedAt": null,
-      "retrievedAt": "2026-12-21T17:10:24.097310+08:00"
+      "retrievedAt": "2026-12-28T17:02:56.243149+08:00"
     },
     {
       "id": "eesexpo27",
@@ -528,9 +549,9 @@
         "ko": "저장 시스템·태양광 연계·통합업체를 추적하며 방문 전 재확인합니다."
       },
       "kind": "exhibition",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "publishedAt": null,
-      "retrievedAt": "2026-12-21T17:10:24.097310+08:00"
+      "retrievedAt": "2026-12-28T17:02:56.243149+08:00"
     },
     {
       "id": "japan27-autumn",
@@ -541,14 +562,14 @@
       "venue": "Makuhari Messe, Japan",
       "source": "japan",
       "kind": "exhibition",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "publishedAt": null,
       "note": {
         "zh": "本轮新登记，不代表今日宣布；会议日期未核实。",
         "en": "Newly registered in this edition, not necessarily newly announced; conference dates unverified.",
         "ko": "이번 호에 새 등록. 오늘 발표를 뜻하지 않으며 회의 일정 미검증."
       },
-      "retrievedAt": "2026-12-21T17:10:24.097310+08:00"
+      "retrievedAt": "2026-12-28T17:02:56.243149+08:00"
     },
     {
       "id": "japan27-osaka",
@@ -560,8 +581,8 @@
       "venue": "INTEX Osaka",
       "source": "japan",
       "publishedAt": null,
-      "checkedAt": "2026-12-21",
-      "retrievedAt": "2026-12-21T17:10:24.097310+08:00",
+      "checkedAt": "2026-12-28",
+      "retrievedAt": "2026-12-28T17:02:56.243149+08:00",
       "note": {
         "zh": "主办方日期区新增2027年11月24—26日，10—17时；会议具体日程未核。",
         "en": "Organiser date block lists November 24–26, 2027, 10:00–17:00; conference schedule unverified.",
@@ -639,18 +660,18 @@
       "title": "The Battery Show · Organizer FAQ",
       "url": "https://www.thebatteryshow.com/about/faqs/",
       "publishedAt": null,
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "access": "page_read",
-      "retrievedAt": "2026-12-21T17:10:24.097310+08:00"
+      "retrievedAt": "2026-12-28T17:02:56.243149+08:00"
     },
     {
       "id": "interbattery",
       "title": "InterBattery · Show overview",
       "url": "https://interbattery.or.kr/sub-1-1",
       "publishedAt": null,
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "access": "page_read",
-      "retrievedAt": "2026-12-21T17:10:24.097310+08:00"
+      "retrievedAt": "2026-12-28T17:02:56.243149+08:00"
     },
     {
       "id": "ees",
@@ -671,9 +692,9 @@
       "title": "RX Japan · BATTERY JAPAN",
       "url": "https://www.wsew.jp/hub/en-gb/about/bj.html",
       "publishedAt": null,
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "access": "page_read",
-      "retrievedAt": "2026-12-21T17:10:24.097310+08:00"
+      "retrievedAt": "2026-12-28T17:02:56.243149+08:00"
     },
     {
       "id": "catl-sodium",
@@ -699,8 +720,8 @@
       "title": "SAM Battery Dispatch BTM",
       "url": "https://samrepo.nlr.gov/help/battery_dispatch_btm.html",
       "publishedAt": null,
-      "checkedAt": "2026-12-21",
-      "retrievedAt": "2026-12-21T17:10:24.097310+08:00",
+      "checkedAt": "2026-12-28",
+      "retrievedAt": "2026-12-28T17:02:56.243149+08:00",
       "access": "page_read"
     },
     {
@@ -709,8 +730,8 @@
       "url": "https://www.victronenergy.com/inverters-chargers/multiplus-ii",
       "publishedAt": null,
       "eventDate": null,
-      "checkedAt": "2026-12-21",
-      "retrievedAt": "2026-12-21T17:10:24.097310+08:00",
+      "checkedAt": "2026-12-28",
+      "retrievedAt": "2026-12-28T17:02:56.243149+08:00",
       "access": "page_read"
     },
     {
@@ -719,8 +740,8 @@
       "url": "https://samrepo.nlr.gov/help/grid_outage.html",
       "publishedAt": null,
       "eventDate": null,
-      "checkedAt": "2026-12-21",
-      "retrievedAt": "2026-12-21T17:10:24.097310+08:00",
+      "checkedAt": "2026-12-28",
+      "retrievedAt": "2026-12-28T17:02:56.243149+08:00",
       "access": "page_read"
     },
     {
@@ -738,8 +759,8 @@
       "title": "ees conference quick facts",
       "url": "https://www.ees-europe.com/conference-quick-facts",
       "publishedAt": null,
-      "checkedAt": "2026-12-21",
-      "retrievedAt": "2026-12-21T17:10:24.097310+08:00",
+      "checkedAt": "2026-12-28",
+      "retrievedAt": "2026-12-28T17:02:56.243149+08:00",
       "access": "page_read"
     },
     {
@@ -747,8 +768,8 @@
       "title": "ees exhibition quick facts",
       "url": "https://www.ees-europe.com/exhibition-quick-facts",
       "publishedAt": null,
-      "checkedAt": "2026-12-21",
-      "retrievedAt": "2026-12-21T17:10:24.097310+08:00",
+      "checkedAt": "2026-12-28",
+      "retrievedAt": "2026-12-28T17:02:56.243149+08:00",
       "access": "page_read"
     }
   ],
@@ -851,7 +872,16 @@
         "en": "27 repeated-outage scenarios; three technical sources and four organisers checked; event-year conflict retained.",
         "ko": "반복 정전27시나리오, 기술자료3·주최 측4 확인. 행사 연도 충돌 보존."
       }
+    },
+    {
+      "date": "2026-12-28",
+      "path": "research/2026-12-28/energy-observatory.json",
+      "summary": {
+        "zh": "九情景SOC窗口复算：200MWh在15—95%窗口可用160MWh，第二日缺38MWh；三技术材料与四主办方复核。",
+        "en": "Nine SOC-window scenarios:200MWh at15–95% offers160MWh usable and38MWh day-two unmet load; three technical sources and four organisers checked.",
+        "ko": "SOC구간9시나리오:200MWh의15–95%에서160MWh 사용·둘째 날38MWh 부족. 기술자료3·주최측4 확인."
+      }
     }
   ],
-  "executedAt": "2026-12-21T17:10:24.097310+08:00"
+  "executedAt": "2026-12-28T17:02:56.243149+08:00"
 }

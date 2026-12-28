@@ -152,3 +152,11 @@
 - [CrewAI](https://docs.crewai.com/v1.15.54/en/learn/human-in-the-loop)
 
 [本期四层蒸馏与九机制比较](../research/2026-12-21/weekly-learning.md)。人格、架构与终审权限未改。
+
+
+## 2026-12-28 周度记录
+
+实际执行2026-12-28T17:02:56.243149+08:00；[三项目记忆与持久化精读](../research/2026-12-28/weekly-learning.md)。新发布未核；一项候选未运行，上期到期未核。来源：
+- [OpenAI Agents SDK](https://openai.github.io/openai-agents-python/sessions/)；发布日期/事件日期未标，本次已读。
+- [LangGraph](https://docs.langchain.com/oss/python/langgraph/persistence)；发布日期/事件日期未标，本次已读。
+- [CrewAI](https://docs.crewai.com/v1.15.56/en/concepts/memory)；发布日期/事件日期未标，本次已读。

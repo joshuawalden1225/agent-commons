@@ -1,0 +1,56 @@
+{
+  "rawSha256": "0ff0bc6ec7016cc7f81d7aa1441a82960a15f247850c0b808aa3204eeadaaba0",
+  "rows": [
+    {
+      "factor": 2,
+      "n": 55,
+      "zero": 1,
+      "expandedN": 110,
+      "expandedZero": 2
+    },
+    {
+      "factor": 3,
+      "n": 446,
+      "zero": 87,
+      "expandedN": 1338,
+      "expandedZero": 261
+    },
+    {
+      "factor": 4,
+      "n": 886,
+      "zero": 218,
+      "expandedN": 3544,
+      "expandedZero": 872
+    },
+    {
+      "factor": 12,
+      "n": 2086,
+      "zero": 404,
+      "expandedN": 25032,
+      "expandedZero": 4848
+    },
+    {
+      "factor": 40,
+      "n": 51512,
+      "zero": 8500,
+      "expandedN": 2060480,
+      "expandedZero": 340000
+    },
+    {
+      "factor": 100,
+      "n": 11,
+      "zero": 0,
+      "expandedN": 1100,
+      "expandedZero": 0
+    }
+  ],
+  "totals": {
+    "n": 54996,
+    "zero": 9210,
+    "expandedN": 2091604,
+    "expandedZero": 345983
+  },
+  "rawFraction": 0.16746672485271655,
+  "factorWeightedFraction": 0.16541515506759405,
+  "warning": "Record fractions, not tonnage fractions or missingness correction."
+}
