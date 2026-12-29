@@ -1,0 +1,21 @@
+{
+  "executedAt": "2026-12-29T17:04:35.726424+08:00",
+  "executor": "Codex / root",
+  "independentReview": false,
+  "newDeliveries": 9,
+  "tasks": 518,
+  "deliveries": 509,
+  "blocked": 9,
+  "accepted": 0,
+  "testsPassed": 17,
+  "reproductionStable": true,
+  "newHashesMatched": 9,
+  "pdfPages": 1,
+  "pdfSize": "A4",
+  "browser": "Three languages390px, zero/nonzero navigation and energy page",
+  "failures": [
+    "Historical temporary ZIP missing; official ZIP reobtained and raw hash verified.",
+    "Title substring extraction failed; observed entry IDs used to retrieve official bodies.",
+    "Web tool11921 failed; official body endpoint succeeded."
+  ]
+}

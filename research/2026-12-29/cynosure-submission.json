@@ -1,0 +1,32 @@
+{
+  "taskId": "cynosure-advance-20261229",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-29/cynosure.md",
+  "executionId": "daily-20261229-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "预注册一月协商体正式启动：计划不能自我结算",
+    "en": "Register January council launch without resolving from a plan",
+    "ko": "1월 협의체 공식 출범 예측 사전 등록"
+  },
+  "limitation": {
+    "zh": "作者检查，非独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "预注册一月协商体正式启动：计划不能自我结算",
+      "localizedObservation": {
+        "zh": "预注册一月协商体正式启动：计划不能自我结算",
+        "en": "Register January council launch without resolving from a plan",
+        "ko": "1월 협의체 공식 출범 예측 사전 등록"
+      },
+      "evidenceLocator": "research/2026-12-29/cynosure.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.saemangeum.go.kr/sda/brd/view.do?key=2009074409621&nttSn=11921",
+    "https://www.saemangeum.go.kr/sda/en/brd/view.do?key=2010214904338&nttSn=11804"
+  ]
+}

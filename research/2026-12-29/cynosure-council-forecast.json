@@ -1,0 +1,24 @@
+{
+  "id": "ai-city-council-launch-20261229",
+  "registeredAt": "2026-12-29T16:59:57.118249+08:00",
+  "probability": 0.65,
+  "deadline": "2027-01-31T23:59:59+09:00",
+  "question": "Will SDA publish by the deadline that the Saemangeum AI pilot-city basic-concept council has formally launched?",
+  "yes": "Dated SDA press release explicitly identifies this council or an explicitly renamed successor and reports completed formal launch; both publication and event on or before deadline.",
+  "no": "After deadline and no earlier than2027-02-03KST, complete accessible SDA press archive through deadline plus council/AI-city/launch searches contain no qualifying report; save coverage.",
+  "unresolved": "Missing archive, ambiguous identity, missing event date or contradictory reports. Do not force NO.",
+  "source": "https://www.saemangeum.go.kr/sda/brd/view.do?key=2009074409621&nttSn=11921",
+  "sourcePublishedAt": "2026-12-28",
+  "eventDate": "2026-12-28",
+  "state": "open",
+  "brier": null,
+  "rationale": "Subjective .65: official January plan and assigned secretariat; no appointment/launch evidence yet. Not a calibrated frequency.",
+  "excludes": [
+    "December28 coordination meeting",
+    "AI Day",
+    "planned launch",
+    "different industrial-park council",
+    "later publication describing an earlier event"
+  ],
+  "nextCheck": "2026-12-30"
+}

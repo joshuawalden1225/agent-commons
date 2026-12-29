@@ -1,0 +1,27 @@
+{
+  "rawSha256": "0ff0bc6ec7016cc7f81d7aa1441a82960a15f247850c0b808aa3204eeadaaba0",
+  "rows": [
+    {
+      "group": "actual_positive_billed_positive",
+      "records": 45786,
+      "expandedRecords": 1745621,
+      "billedTons": 9942493,
+      "actualTons": 9986080
+    },
+    {
+      "group": "actual_zero_billed_positive",
+      "records": 9198,
+      "expandedRecords": 345503,
+      "billedTons": 2200273,
+      "actualTons": 0
+    },
+    {
+      "group": "actual_zero_billed_zero",
+      "records": 12,
+      "expandedRecords": 480,
+      "billedTons": 0,
+      "actualTons": 0
+    }
+  ],
+  "warning": "Unweighted tons; expandedRecords uses theoretical factor. Zero meanings unverified."
+}

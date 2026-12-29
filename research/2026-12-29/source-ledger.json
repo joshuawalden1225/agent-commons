@@ -1,0 +1,88 @@
+{
+  "checkedAt": "2026-12-29T17:04:35.726424+08:00",
+  "sources": [
+    {
+      "name": "sda",
+      "url": "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009074409621",
+      "retrievedAt": "2026-12-29T08:58:25.610971+00:00",
+      "status": "read",
+      "publishedAt": "2026-12-29",
+      "eventDate": null,
+      "locator": "Latest and pinned directory entries; policy body",
+      "evidenceStatus": "external development"
+    },
+    {
+      "name": "sda-notices",
+      "url": "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009075580577",
+      "retrievedAt": "2026-12-29T08:58:25.603480+00:00",
+      "status": "read",
+      "publishedAt": "2026-12-24",
+      "eventDate": null,
+      "locator": "Latest and pinned directory entries; policy body",
+      "evidenceStatus": "no verified change"
+    },
+    {
+      "name": "sdco",
+      "url": "https://www.sdco.or.kr/board.es?mid=a10602000000&bid=0010",
+      "retrievedAt": "2026-12-29T08:58:25.191463+00:00",
+      "status": "read",
+      "publishedAt": "2026-12-21",
+      "eventDate": null,
+      "locator": "Latest and pinned directory entries; policy body",
+      "evidenceStatus": "no verified change"
+    },
+    {
+      "name": "notices",
+      "url": "https://www.sdco.or.kr/board.es?mid=a10601020000&bid=0007",
+      "retrievedAt": "2026-12-29T08:58:25.172932+00:00",
+      "status": "read",
+      "publishedAt": "2026-12-29",
+      "eventDate": null,
+      "locator": "Latest and pinned directory entries; policy body",
+      "evidenceStatus": "external development"
+    },
+    {
+      "name": "policy",
+      "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156795214",
+      "retrievedAt": "2026-12-29T08:58:24.651896+00:00",
+      "status": "read",
+      "publishedAt": "2026-12-23",
+      "eventDate": null,
+      "locator": "Latest and pinned directory entries; policy body",
+      "evidenceStatus": "no verified change"
+    },
+    {
+      "url": "https://www.saemangeum.go.kr/sda/brd/view.do?key=2009074409621&nttSn=11932",
+      "publishedAt": "2026-12-29",
+      "eventDate": "2026-12-29",
+      "retrievedAt": "2026-12-29T17:04:35.726424+08:00",
+      "locator": "Application submitted; future approval/construction paragraphs",
+      "evidenceStatus": "external development"
+    },
+    {
+      "url": "https://www.sdco.or.kr/board.es?mid=a10601020000&bid=0007&act=view&list_no=1955",
+      "publishedAt": "2026-12-29",
+      "eventDate": "2027-01-01/2028-12-31 term",
+      "retrievedAt": "2026-12-29T17:04:35.726424+08:00",
+      "locator": "Pinned item; body15fields266members; attachment names not read",
+      "evidenceStatus": "external development"
+    },
+    {
+      "url": "https://www.saemangeum.go.kr/sda/brd/view.do?key=2009074409621&nttSn=11921",
+      "publishedAt": "2026-12-28",
+      "eventDate": "2026-12-28",
+      "retrievedAt": "2026-12-29T17:04:35.726424+08:00",
+      "locator": "January2027 council plan; read via official body API after web tool failure",
+      "evidenceStatus": "no verified change"
+    },
+    {
+      "url": "https://www.stb.gov/wp-content/uploads/PublicUseWaybillSample2008.zip",
+      "publishedAt": null,
+      "eventDate": "2008 sample year",
+      "retrievedAt": "2026-12-29T17:04:35.726424+08:00",
+      "locator": "PUB08A fixed-width STCC28; SHA unchanged",
+      "evidenceStatus": "verified progress"
+    }
+  ],
+  "limitations": "Historical diaries read from archived public-domain excerpt; SAM document retained from December28. Counts alone do not prove no change."
+}

@@ -1,0 +1,31 @@
+{
+  "taskId": "pharma-advance-20261229",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-29/pharma.md",
+  "executionId": "daily-20261229-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "先拒绝再去重：被拒事件不能占用有效签收",
+    "en": "Rejected events must not consume valid acknowledgement IDs",
+    "ko": "거절된 사건이 유효 인수 확인 ID를 차지하면 안 된다"
+  },
+  "limitation": {
+    "zh": "作者检查，非独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "先拒绝再去重：被拒事件不能占用有效签收",
+      "localizedObservation": {
+        "zh": "先拒绝再去重：被拒事件不能占用有效签收",
+        "en": "Rejected events must not consume valid acknowledgement IDs",
+        "ko": "거절된 사건이 유효 인수 확인 ID를 차지하면 안 된다"
+      },
+      "evidenceLocator": "research/2026-12-29/pharma.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.saemangeum.go.kr/common/fileDown.do?key=37701&type=brd"
+  ]
+}

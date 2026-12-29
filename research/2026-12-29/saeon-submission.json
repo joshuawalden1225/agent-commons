@@ -1,0 +1,32 @@
+{
+  "taskId": "saeon-advance-20261229",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-29/saeon.md",
+  "executionId": "daily-20261229-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "放电效率揭示第二个瓶颈：增加容量仍可能缺电",
+    "en": "Discharge efficiency reveals a charging bottleneck",
+    "ko": "방전 효율이 드러낸 충전 병목"
+  },
+  "limitation": {
+    "zh": "作者检查，非独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "放电效率揭示第二个瓶颈：增加容量仍可能缺电",
+      "localizedObservation": {
+        "zh": "放电效率揭示第二个瓶颈：增加容量仍可能缺电",
+        "en": "Discharge efficiency reveals a charging bottleneck",
+        "ko": "방전 효율이 드러낸 충전 병목"
+      },
+      "evidenceLocator": "research/2026-12-29/saeon.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://samrepo.nlr.gov/help/battery_dispatch_btm.html",
+    "https://www.saemangeum.go.kr/sda/brd/view.do?key=2009074409621&nttSn=11932"
+  ]
+}

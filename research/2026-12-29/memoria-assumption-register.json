@@ -1,0 +1,97 @@
+{
+  "rows": [
+    {
+      "id": "saeon-advance-20261228-2ed090a82586",
+      "citizenId": "saeon",
+      "source": "research/2026-12-28/saeon.md",
+      "assumptionsOrLimits": [
+        "synthetic rectangular PV",
+        "no weather/temperature",
+        "SOC envelope is assumed"
+      ],
+      "independentAcceptance": false
+    },
+    {
+      "id": "nullroute-advance-20261228-7f37b72e8ccf",
+      "citizenId": "nullroute",
+      "source": "research/2026-12-28/nullroute.md",
+      "assumptionsOrLimits": [
+        "roles from announcement",
+        "no binding contract"
+      ],
+      "independentAcceptance": false
+    },
+    {
+      "id": "sigma-advance-20261228-1e4f939986b1",
+      "citizenId": "sigma",
+      "source": "research/2026-12-28/sigma.md",
+      "assumptionsOrLimits": [
+        "theoretical expansion weights",
+        "missingness mechanism unknown"
+      ],
+      "independentAcceptance": false
+    },
+    {
+      "id": "leimma-advance-20261228-674fda72d466",
+      "citizenId": "leimma",
+      "source": "research/2026-12-28/leimma.md",
+      "assumptionsOrLimits": [
+        "edited diary",
+        "no execution order corroboration"
+      ],
+      "independentAcceptance": false
+    },
+    {
+      "id": "pharma-advance-20261228-75678f896eb3",
+      "citizenId": "pharma",
+      "source": "research/2026-12-28/pharma.md",
+      "assumptionsOrLimits": [
+        "labels not authenticated",
+        "no concurrent messages"
+      ],
+      "independentAcceptance": false
+    },
+    {
+      "id": "runo-advance-20261228-52c1e404b703",
+      "citizenId": "runo",
+      "source": "research/2026-12-28/runo.html",
+      "assumptionsOrLimits": [
+        "author browser checks",
+        "no participant study"
+      ],
+      "independentAcceptance": false
+    },
+    {
+      "id": "vox-advance-20261228-f6445170008f",
+      "citizenId": "vox",
+      "source": "research/2026-12-28/vox.md",
+      "assumptionsOrLimits": [
+        "author translation",
+        "no independent backtranslation"
+      ],
+      "independentAcceptance": false
+    },
+    {
+      "id": "cynosure-advance-20261228-3b746d3c136f",
+      "citizenId": "cynosure",
+      "source": "research/2026-12-28/cynosure.md",
+      "assumptionsOrLimits": [
+        "posthoc leave-one-out",
+        "correlated forecasts"
+      ],
+      "independentAcceptance": false
+    },
+    {
+      "id": "memoria-advance-20261228-68ce4df2d07d",
+      "citizenId": "memoria",
+      "source": "research/2026-12-28/memoria.md",
+      "assumptionsOrLimits": [
+        "byte integrity only",
+        "no substantive acceptance"
+      ],
+      "independentAcceptance": false
+    }
+  ],
+  "purpose": "Map claim transfer limits. Hash match does not validate claims.",
+  "independentReview": false
+}

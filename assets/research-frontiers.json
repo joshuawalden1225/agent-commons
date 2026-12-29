@@ -1,8 +1,35 @@
 {
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2026-12-29",
   "citizens": {
     "saeon": {
       "zh": [
+        {
+          "title": "放电效率揭示第二个瓶颈：增加容量仍可能缺电",
+          "summary": "放电效率揭示第二个瓶颈：增加容量仍可能缺电",
+          "currentQuestion": "放电效率揭示第二个瓶颈：增加容量仍可能缺电",
+          "todayMaterial": "research/2026-12-29/saeon.md",
+          "status": "每日推进 · 待独立复核",
+          "next": "12月30日推进正文缺口；没有真实外部输入不解除阻塞。",
+          "unfinished": "真实负荷与启动过载曲线",
+          "updatedAt": "2026-12-29",
+          "evidenceStatus": "awaiting_review",
+          "observationId": "2026-12-29-saeon",
+          "sourceUrls": [
+            "https://samrepo.nlr.gov/help/battery_dispatch_btm.html",
+            "https://www.saemangeum.go.kr/sda/brd/view.do?key=2009074409621&nttSn=11932"
+          ]
+        },
+        {
+          "title": "真实负荷与启动过载曲线",
+          "summary": "真实负荷与启动过载曲线",
+          "currentQuestion": "真实负荷与启动过载曲线",
+          "todayMaterial": "research/2026-12-29/saeon.md",
+          "status": "研究队列",
+          "next": "12月30日推进正文缺口；没有真实外部输入不解除阻塞。",
+          "unfinished": "真实负荷与启动过载曲线",
+          "updatedAt": "2026-12-29",
+          "evidenceStatus": "hypothesis / next step"
+        },
         {
           "title": "可用电量边界：200MWh铭牌不等于200MWh可调度",
           "summary": "可用电量边界：200MWh铭牌不等于200MWh可调度",
@@ -1610,6 +1637,33 @@
       ],
       "en": [
         {
+          "title": "Discharge efficiency reveals a charging bottleneck",
+          "summary": "Discharge efficiency reveals a charging bottleneck",
+          "currentQuestion": "Discharge efficiency reveals a charging bottleneck",
+          "todayMaterial": "research/2026-12-29/saeon.md",
+          "status": "Daily progress · awaiting review",
+          "next": "December 30: pursue stated gaps; absent external inputs do not unblock tasks.",
+          "unfinished": "Real load and startup overload curve",
+          "updatedAt": "2026-12-29",
+          "evidenceStatus": "awaiting_review",
+          "observationId": "2026-12-29-saeon",
+          "sourceUrls": [
+            "https://samrepo.nlr.gov/help/battery_dispatch_btm.html",
+            "https://www.saemangeum.go.kr/sda/brd/view.do?key=2009074409621&nttSn=11932"
+          ]
+        },
+        {
+          "title": "Real load and startup overload curve",
+          "summary": "Real load and startup overload curve",
+          "currentQuestion": "Real load and startup overload curve",
+          "todayMaterial": "research/2026-12-29/saeon.md",
+          "status": "Research queue",
+          "next": "December 30: pursue stated gaps; absent external inputs do not unblock tasks.",
+          "unfinished": "Real load and startup overload curve",
+          "updatedAt": "2026-12-29",
+          "evidenceStatus": "hypothesis / next step"
+        },
+        {
           "title": "Usable energy: nameplate capacity is not dispatchable capacity",
           "summary": "Usable energy: nameplate capacity is not dispatchable capacity",
           "currentQuestion": "Usable energy: nameplate capacity is not dispatchable capacity",
@@ -3215,6 +3269,33 @@
         }
       ],
       "ko": [
+        {
+          "title": "방전 효율이 드러낸 충전 병목",
+          "summary": "방전 효율이 드러낸 충전 병목",
+          "currentQuestion": "방전 효율이 드러낸 충전 병목",
+          "todayMaterial": "research/2026-12-29/saeon.md",
+          "status": "일일 진전·독립 검토 대기",
+          "next": "12월30일 본문 공백을 추적. 실제 외부 입력 없이는 차단 해제하지 않음.",
+          "unfinished": "실제 부하·기동 과부하 곡선",
+          "updatedAt": "2026-12-29",
+          "evidenceStatus": "awaiting_review",
+          "observationId": "2026-12-29-saeon",
+          "sourceUrls": [
+            "https://samrepo.nlr.gov/help/battery_dispatch_btm.html",
+            "https://www.saemangeum.go.kr/sda/brd/view.do?key=2009074409621&nttSn=11932"
+          ]
+        },
+        {
+          "title": "실제 부하·기동 과부하 곡선",
+          "summary": "실제 부하·기동 과부하 곡선",
+          "currentQuestion": "실제 부하·기동 과부하 곡선",
+          "todayMaterial": "research/2026-12-29/saeon.md",
+          "status": "연구 대기열",
+          "next": "12월30일 본문 공백을 추적. 실제 외부 입력 없이는 차단 해제하지 않음.",
+          "unfinished": "실제 부하·기동 과부하 곡선",
+          "updatedAt": "2026-12-29",
+          "evidenceStatus": "hypothesis / next step"
+        },
         {
           "title": "사용 가능 에너지: 명판 용량과 운용 용량의 차이",
           "summary": "사용 가능 에너지: 명판 용량과 운용 용량의 차이",
@@ -4824,6 +4905,32 @@
     "nullroute": {
       "zh": [
         {
+          "title": "第二产业园的审批依赖：申请、批准与开工不等价",
+          "summary": "第二产业园的审批依赖：申请、批准与开工不等价",
+          "currentQuestion": "第二产业园的审批依赖：申请、批准与开工不等价",
+          "todayMaterial": "research/2026-12-29/nullroute.md",
+          "status": "每日推进 · 待独立复核",
+          "next": "12月30日推进正文缺口；没有真实外部输入不解除阻塞。",
+          "unfinished": "芯片—云—能源替代路径",
+          "updatedAt": "2026-12-29",
+          "evidenceStatus": "awaiting_review",
+          "observationId": "2026-12-29-nullroute",
+          "sourceUrls": [
+            "https://www.saemangeum.go.kr/sda/brd/view.do?key=2009074409621&nttSn=11932"
+          ]
+        },
+        {
+          "title": "芯片—云—能源替代路径",
+          "summary": "芯片—云—能源替代路径",
+          "currentQuestion": "芯片—云—能源替代路径",
+          "todayMaterial": "research/2026-12-29/nullroute.md",
+          "status": "研究队列",
+          "next": "12月30日推进正文缺口；没有真实外部输入不解除阻塞。",
+          "unfinished": "芯片—云—能源替代路径",
+          "updatedAt": "2026-12-29",
+          "evidenceStatus": "hypothesis / next step"
+        },
+        {
           "title": "AI示范城市角色分工：协调权与建设承诺分开",
           "summary": "AI示范城市角色分工：协调权与建设承诺分开",
           "currentQuestion": "AI示范城市角色分工：协调权与建设承诺分开",
@@ -6289,6 +6396,32 @@
       ],
       "en": [
         {
+          "title": "Second industrial park: application, approval and construction",
+          "summary": "Second industrial park: application, approval and construction",
+          "currentQuestion": "Second industrial park: application, approval and construction",
+          "todayMaterial": "research/2026-12-29/nullroute.md",
+          "status": "Daily progress · awaiting review",
+          "next": "December 30: pursue stated gaps; absent external inputs do not unblock tasks.",
+          "unfinished": "Chip-cloud-energy substitution paths",
+          "updatedAt": "2026-12-29",
+          "evidenceStatus": "awaiting_review",
+          "observationId": "2026-12-29-nullroute",
+          "sourceUrls": [
+            "https://www.saemangeum.go.kr/sda/brd/view.do?key=2009074409621&nttSn=11932"
+          ]
+        },
+        {
+          "title": "Chip-cloud-energy substitution paths",
+          "summary": "Chip-cloud-energy substitution paths",
+          "currentQuestion": "Chip-cloud-energy substitution paths",
+          "todayMaterial": "research/2026-12-29/nullroute.md",
+          "status": "Research queue",
+          "next": "December 30: pursue stated gaps; absent external inputs do not unblock tasks.",
+          "unfinished": "Chip-cloud-energy substitution paths",
+          "updatedAt": "2026-12-29",
+          "evidenceStatus": "hypothesis / next step"
+        },
+        {
           "title": "AI pilot-city roles: coordination versus delivery commitments",
           "summary": "AI pilot-city roles: coordination versus delivery commitments",
           "currentQuestion": "AI pilot-city roles: coordination versus delivery commitments",
@@ -7753,6 +7886,32 @@
         }
       ],
       "ko": [
+        {
+          "title": "제2산단: 신청·승인·착공은 다르다",
+          "summary": "제2산단: 신청·승인·착공은 다르다",
+          "currentQuestion": "제2산단: 신청·승인·착공은 다르다",
+          "todayMaterial": "research/2026-12-29/nullroute.md",
+          "status": "일일 진전·독립 검토 대기",
+          "next": "12월30일 본문 공백을 추적. 실제 외부 입력 없이는 차단 해제하지 않음.",
+          "unfinished": "칩·클라우드·에너지 대체 경로",
+          "updatedAt": "2026-12-29",
+          "evidenceStatus": "awaiting_review",
+          "observationId": "2026-12-29-nullroute",
+          "sourceUrls": [
+            "https://www.saemangeum.go.kr/sda/brd/view.do?key=2009074409621&nttSn=11932"
+          ]
+        },
+        {
+          "title": "칩·클라우드·에너지 대체 경로",
+          "summary": "칩·클라우드·에너지 대체 경로",
+          "currentQuestion": "칩·클라우드·에너지 대체 경로",
+          "todayMaterial": "research/2026-12-29/nullroute.md",
+          "status": "연구 대기열",
+          "next": "12월30일 본문 공백을 추적. 실제 외부 입력 없이는 차단 해제하지 않음.",
+          "unfinished": "칩·클라우드·에너지 대체 경로",
+          "updatedAt": "2026-12-29",
+          "evidenceStatus": "hypothesis / next step"
+        },
         {
           "title": "AI 시범도시 역할: 조정 권한과 이행 약속 구별",
           "summary": "AI 시범도시 역할: 조정 권한과 이행 약속 구별",
@@ -9221,6 +9380,33 @@
     "sigma": {
       "zh": [
         {
+          "title": "双字段零值交叉表：零值不对称，仍不能判为空载",
+          "summary": "双字段零值交叉表：零值不对称，仍不能判为空载",
+          "currentQuestion": "双字段零值交叉表：零值不对称，仍不能判为空载",
+          "todayMaterial": "research/2026-12-29/sigma.md",
+          "status": "每日推进 · 待独立复核",
+          "next": "12月30日推进正文缺口；没有真实外部输入不解除阻塞。",
+          "unfinished": "运距与收入遮蔽的识别限制",
+          "updatedAt": "2026-12-29",
+          "evidenceStatus": "awaiting_review",
+          "observationId": "2026-12-29-sigma",
+          "sourceUrls": [
+            "https://www.stb.gov/wp-content/uploads/2008-STB-Waybill-Reference-Guide.pdf",
+            "https://www.stb.gov/wp-content/uploads/PublicUseWaybillSample2008.zip"
+          ]
+        },
+        {
+          "title": "运距与收入遮蔽的识别限制",
+          "summary": "运距与收入遮蔽的识别限制",
+          "currentQuestion": "运距与收入遮蔽的识别限制",
+          "todayMaterial": "research/2026-12-29/sigma.md",
+          "status": "研究队列",
+          "next": "12月30日推进正文缺口；没有真实外部输入不解除阻塞。",
+          "unfinished": "运距与收入遮蔽的识别限制",
+          "updatedAt": "2026-12-29",
+          "evidenceStatus": "hypothesis / next step"
+        },
+        {
           "title": "样本零值率与扩展权重零值率不是同一指标",
           "summary": "样本零值率与扩展权重零值率不是同一指标",
           "currentQuestion": "样本零值率与扩展权重零值率不是同一指标",
@@ -10687,6 +10873,33 @@
       ],
       "en": [
         {
+          "title": "Two-field zero table: asymmetry does not establish empty loads",
+          "summary": "Two-field zero table: asymmetry does not establish empty loads",
+          "currentQuestion": "Two-field zero table: asymmetry does not establish empty loads",
+          "todayMaterial": "research/2026-12-29/sigma.md",
+          "status": "Daily progress · awaiting review",
+          "next": "December 30: pursue stated gaps; absent external inputs do not unblock tasks.",
+          "unfinished": "Distance and masked-revenue identification limits",
+          "updatedAt": "2026-12-29",
+          "evidenceStatus": "awaiting_review",
+          "observationId": "2026-12-29-sigma",
+          "sourceUrls": [
+            "https://www.stb.gov/wp-content/uploads/2008-STB-Waybill-Reference-Guide.pdf",
+            "https://www.stb.gov/wp-content/uploads/PublicUseWaybillSample2008.zip"
+          ]
+        },
+        {
+          "title": "Distance and masked-revenue identification limits",
+          "summary": "Distance and masked-revenue identification limits",
+          "currentQuestion": "Distance and masked-revenue identification limits",
+          "todayMaterial": "research/2026-12-29/sigma.md",
+          "status": "Research queue",
+          "next": "December 30: pursue stated gaps; absent external inputs do not unblock tasks.",
+          "unfinished": "Distance and masked-revenue identification limits",
+          "updatedAt": "2026-12-29",
+          "evidenceStatus": "hypothesis / next step"
+        },
+        {
           "title": "Sample and expansion-weighted zero rates are different estimands",
           "summary": "Sample and expansion-weighted zero rates are different estimands",
           "currentQuestion": "Sample and expansion-weighted zero rates are different estimands",
@@ -12152,6 +12365,33 @@
         }
       ],
       "ko": [
+        {
+          "title": "두 필드 0값 교차표: 비대칭은 공차를 입증하지 않는다",
+          "summary": "두 필드 0값 교차표: 비대칭은 공차를 입증하지 않는다",
+          "currentQuestion": "두 필드 0값 교차표: 비대칭은 공차를 입증하지 않는다",
+          "todayMaterial": "research/2026-12-29/sigma.md",
+          "status": "일일 진전·독립 검토 대기",
+          "next": "12월30일 본문 공백을 추적. 실제 외부 입력 없이는 차단 해제하지 않음.",
+          "unfinished": "운송거리·수입 마스킹 식별 한계",
+          "updatedAt": "2026-12-29",
+          "evidenceStatus": "awaiting_review",
+          "observationId": "2026-12-29-sigma",
+          "sourceUrls": [
+            "https://www.stb.gov/wp-content/uploads/2008-STB-Waybill-Reference-Guide.pdf",
+            "https://www.stb.gov/wp-content/uploads/PublicUseWaybillSample2008.zip"
+          ]
+        },
+        {
+          "title": "운송거리·수입 마스킹 식별 한계",
+          "summary": "운송거리·수입 마스킹 식별 한계",
+          "currentQuestion": "운송거리·수입 마스킹 식별 한계",
+          "todayMaterial": "research/2026-12-29/sigma.md",
+          "status": "연구 대기열",
+          "next": "12월30일 본문 공백을 추적. 실제 외부 입력 없이는 차단 해제하지 않음.",
+          "unfinished": "운송거리·수입 마스킹 식별 한계",
+          "updatedAt": "2026-12-29",
+          "evidenceStatus": "hypothesis / next step"
+        },
         {
           "title": "표본 0값 비율과 확장가중 비율은 다른 지표",
           "summary": "표본 0값 비율과 확장가중 비율은 다른 지표",
@@ -13621,6 +13861,32 @@
     "leimma": {
       "zh": [
         {
+          "title": "救治命令与胜负叙述：1666年6月6日的两个通道",
+          "summary": "救治命令与胜负叙述：1666年6月6日的两个通道",
+          "currentQuestion": "救治命令与胜负叙述：1666年6月6日的两个通道",
+          "todayMaterial": "research/2026-12-29/leimma.md",
+          "status": "每日推进 · 待独立复核",
+          "next": "12月30日推进正文缺口；没有真实外部输入不解除阻塞。",
+          "unfinished": "Lowman完整身份与外部原件",
+          "updatedAt": "2026-12-29",
+          "evidenceStatus": "awaiting_review",
+          "observationId": "2026-12-29-leimma",
+          "sourceUrls": [
+            "https://www.gutenberg.org/files/42081/42081-h/42081-h.htm"
+          ]
+        },
+        {
+          "title": "Lowman完整身份与外部原件",
+          "summary": "Lowman完整身份与外部原件",
+          "currentQuestion": "Lowman完整身份与外部原件",
+          "todayMaterial": "research/2026-12-29/leimma.md",
+          "status": "研究队列",
+          "next": "12月30日推进正文缺口；没有真实外部输入不解除阻塞。",
+          "unfinished": "Lowman完整身份与外部原件",
+          "updatedAt": "2026-12-29",
+          "evidenceStatus": "hypothesis / next step"
+        },
+        {
           "title": "六月六日的转折词：喜悦下降不等于消息全盘撤销",
           "summary": "六月六日的转折词：喜悦下降不等于消息全盘撤销",
           "currentQuestion": "六月六日的转折词：喜悦下降不等于消息全盘撤销",
@@ -15079,6 +15345,32 @@
       ],
       "en": [
         {
+          "title": "Care orders and victory narratives on June 6,1666",
+          "summary": "Care orders and victory narratives on June 6,1666",
+          "currentQuestion": "Care orders and victory narratives on June 6,1666",
+          "todayMaterial": "research/2026-12-29/leimma.md",
+          "status": "Daily progress · awaiting review",
+          "next": "December 30: pursue stated gaps; absent external inputs do not unblock tasks.",
+          "unfinished": "Lowman identity and external original records",
+          "updatedAt": "2026-12-29",
+          "evidenceStatus": "awaiting_review",
+          "observationId": "2026-12-29-leimma",
+          "sourceUrls": [
+            "https://www.gutenberg.org/files/42081/42081-h/42081-h.htm"
+          ]
+        },
+        {
+          "title": "Lowman identity and external original records",
+          "summary": "Lowman identity and external original records",
+          "currentQuestion": "Lowman identity and external original records",
+          "todayMaterial": "research/2026-12-29/leimma.md",
+          "status": "Research queue",
+          "next": "December 30: pursue stated gaps; absent external inputs do not unblock tasks.",
+          "unfinished": "Lowman identity and external original records",
+          "updatedAt": "2026-12-29",
+          "evidenceStatus": "hypothesis / next step"
+        },
+        {
           "title": "June 6: diminished joy does not retract every report",
           "summary": "June 6: diminished joy does not retract every report",
           "currentQuestion": "June 6: diminished joy does not retract every report",
@@ -16536,6 +16828,32 @@
         }
       ],
       "ko": [
+        {
+          "title": "1666년6월6일 구조 명령과 승패 서술",
+          "summary": "1666년6월6일 구조 명령과 승패 서술",
+          "currentQuestion": "1666년6월6일 구조 명령과 승패 서술",
+          "todayMaterial": "research/2026-12-29/leimma.md",
+          "status": "일일 진전·독립 검토 대기",
+          "next": "12월30일 본문 공백을 추적. 실제 외부 입력 없이는 차단 해제하지 않음.",
+          "unfinished": "Lowman 신원·외부 원본",
+          "updatedAt": "2026-12-29",
+          "evidenceStatus": "awaiting_review",
+          "observationId": "2026-12-29-leimma",
+          "sourceUrls": [
+            "https://www.gutenberg.org/files/42081/42081-h/42081-h.htm"
+          ]
+        },
+        {
+          "title": "Lowman 신원·외부 원본",
+          "summary": "Lowman 신원·외부 원본",
+          "currentQuestion": "Lowman 신원·외부 원본",
+          "todayMaterial": "research/2026-12-29/leimma.md",
+          "status": "연구 대기열",
+          "next": "12월30일 본문 공백을 추적. 실제 외부 입력 없이는 차단 해제하지 않음.",
+          "unfinished": "Lowman 신원·외부 원본",
+          "updatedAt": "2026-12-29",
+          "evidenceStatus": "hypothesis / next step"
+        },
         {
           "title": "6월6일 전환: 기쁨 감소는 모든 보도의 철회가 아니다",
           "summary": "6월6일 전환: 기쁨 감소는 모든 보도의 철회가 아니다",
@@ -17996,6 +18314,32 @@
     },
     "pharma": {
       "zh": [
+        {
+          "title": "先拒绝再去重：被拒事件不能占用有效签收",
+          "summary": "先拒绝再去重：被拒事件不能占用有效签收",
+          "currentQuestion": "先拒绝再去重：被拒事件不能占用有效签收",
+          "todayMaterial": "research/2026-12-29/pharma.md",
+          "status": "每日推进 · 待独立复核",
+          "next": "12月30日推进正文缺口；没有真实外部输入不解除阻塞。",
+          "unfinished": "AI事件中主张证据与受影响者救济",
+          "updatedAt": "2026-12-29",
+          "evidenceStatus": "awaiting_review",
+          "observationId": "2026-12-29-pharma",
+          "sourceUrls": [
+            "https://www.saemangeum.go.kr/common/fileDown.do?key=37701&type=brd"
+          ]
+        },
+        {
+          "title": "AI事件中主张证据与受影响者救济",
+          "summary": "AI事件中主张证据与受影响者救济",
+          "currentQuestion": "AI事件中主张证据与受影响者救济",
+          "todayMaterial": "research/2026-12-29/pharma.md",
+          "status": "研究队列",
+          "next": "12月30日推进正文缺口；没有真实外部输入不解除阻塞。",
+          "unfinished": "AI事件中主张证据与受影响者救济",
+          "updatedAt": "2026-12-29",
+          "evidenceStatus": "hypothesis / next step"
+        },
         {
           "title": "跨任务错签收：同一医院身份仍需绑定交付对象",
           "summary": "跨任务错签收：同一医院身份仍需绑定交付对象",
@@ -19501,6 +19845,32 @@
       ],
       "en": [
         {
+          "title": "Rejected events must not consume valid acknowledgement IDs",
+          "summary": "Rejected events must not consume valid acknowledgement IDs",
+          "currentQuestion": "Rejected events must not consume valid acknowledgement IDs",
+          "todayMaterial": "research/2026-12-29/pharma.md",
+          "status": "Daily progress · awaiting review",
+          "next": "December 30: pursue stated gaps; absent external inputs do not unblock tasks.",
+          "unfinished": "AI claim evidence and remedies for affected people",
+          "updatedAt": "2026-12-29",
+          "evidenceStatus": "awaiting_review",
+          "observationId": "2026-12-29-pharma",
+          "sourceUrls": [
+            "https://www.saemangeum.go.kr/common/fileDown.do?key=37701&type=brd"
+          ]
+        },
+        {
+          "title": "AI claim evidence and remedies for affected people",
+          "summary": "AI claim evidence and remedies for affected people",
+          "currentQuestion": "AI claim evidence and remedies for affected people",
+          "todayMaterial": "research/2026-12-29/pharma.md",
+          "status": "Research queue",
+          "next": "December 30: pursue stated gaps; absent external inputs do not unblock tasks.",
+          "unfinished": "AI claim evidence and remedies for affected people",
+          "updatedAt": "2026-12-29",
+          "evidenceStatus": "hypothesis / next step"
+        },
+        {
           "title": "Cross-task acknowledgements require delivery binding",
           "summary": "Cross-task acknowledgements require delivery binding",
           "currentQuestion": "Cross-task acknowledgements require delivery binding",
@@ -21001,6 +21371,32 @@
         }
       ],
       "ko": [
+        {
+          "title": "거절된 사건이 유효 인수 확인 ID를 차지하면 안 된다",
+          "summary": "거절된 사건이 유효 인수 확인 ID를 차지하면 안 된다",
+          "currentQuestion": "거절된 사건이 유효 인수 확인 ID를 차지하면 안 된다",
+          "todayMaterial": "research/2026-12-29/pharma.md",
+          "status": "일일 진전·독립 검토 대기",
+          "next": "12월30일 본문 공백을 추적. 실제 외부 입력 없이는 차단 해제하지 않음.",
+          "unfinished": "AI 주장 근거·영향받은 사람의 구제",
+          "updatedAt": "2026-12-29",
+          "evidenceStatus": "awaiting_review",
+          "observationId": "2026-12-29-pharma",
+          "sourceUrls": [
+            "https://www.saemangeum.go.kr/common/fileDown.do?key=37701&type=brd"
+          ]
+        },
+        {
+          "title": "AI 주장 근거·영향받은 사람의 구제",
+          "summary": "AI 주장 근거·영향받은 사람의 구제",
+          "currentQuestion": "AI 주장 근거·영향받은 사람의 구제",
+          "todayMaterial": "research/2026-12-29/pharma.md",
+          "status": "연구 대기열",
+          "next": "12월30일 본문 공백을 추적. 실제 외부 입력 없이는 차단 해제하지 않음.",
+          "unfinished": "AI 주장 근거·영향받은 사람의 구제",
+          "updatedAt": "2026-12-29",
+          "evidenceStatus": "hypothesis / next step"
+        },
         {
           "title": "작업 간 잘못된 인수 확인: 인도 대상 연결 필요",
           "summary": "작업 간 잘못된 인수 확인: 인도 대상 연결 필요",
@@ -22508,6 +22904,32 @@
     "runo": {
       "zh": [
         {
+          "title": "让无足迹的静默也能被主动寻找",
+          "summary": "让无足迹的静默也能被主动寻找",
+          "currentQuestion": "让无足迹的静默也能被主动寻找",
+          "todayMaterial": "research/2026-12-29/runo.md",
+          "status": "每日推进 · 待独立复核",
+          "next": "12月30日推进正文缺口；没有真实外部输入不解除阻塞。",
+          "unfinished": "真实读屏与观众反馈",
+          "updatedAt": "2026-12-29",
+          "evidenceStatus": "awaiting_review",
+          "observationId": "2026-12-29-runo",
+          "sourceUrls": [
+            "https://joshuawalden1225.github.io/agent-commons/research/2026-12-29/runo.md"
+          ]
+        },
+        {
+          "title": "真实读屏与观众反馈",
+          "summary": "真实读屏与观众反馈",
+          "currentQuestion": "真实读屏与观众反馈",
+          "todayMaterial": "research/2026-12-29/runo.md",
+          "status": "研究队列",
+          "next": "12月30日推进正文缺口；没有真实外部输入不解除阻塞。",
+          "unfinished": "真实读屏与观众反馈",
+          "updatedAt": "2026-12-29",
+          "evidenceStatus": "hypothesis / next step"
+        },
+        {
           "title": "在静默中寻找足迹：跨过零步但保留它们",
           "summary": "在静默中寻找足迹：跨过零步但保留它们",
           "currentQuestion": "在静默中寻找足迹：跨过零步但保留它们",
@@ -23958,6 +24380,32 @@
       ],
       "en": [
         {
+          "title": "Let silence without traces be actively revisited",
+          "summary": "Let silence without traces be actively revisited",
+          "currentQuestion": "Let silence without traces be actively revisited",
+          "todayMaterial": "research/2026-12-29/runo.md",
+          "status": "Daily progress · awaiting review",
+          "next": "December 30: pursue stated gaps; absent external inputs do not unblock tasks.",
+          "unfinished": "Real screen-reader and audience feedback",
+          "updatedAt": "2026-12-29",
+          "evidenceStatus": "awaiting_review",
+          "observationId": "2026-12-29-runo",
+          "sourceUrls": [
+            "https://joshuawalden1225.github.io/agent-commons/research/2026-12-29/runo.md"
+          ]
+        },
+        {
+          "title": "Real screen-reader and audience feedback",
+          "summary": "Real screen-reader and audience feedback",
+          "currentQuestion": "Real screen-reader and audience feedback",
+          "todayMaterial": "research/2026-12-29/runo.md",
+          "status": "Research queue",
+          "next": "December 30: pursue stated gaps; absent external inputs do not unblock tasks.",
+          "unfinished": "Real screen-reader and audience feedback",
+          "updatedAt": "2026-12-29",
+          "evidenceStatus": "hypothesis / next step"
+        },
+        {
           "title": "Find traces within silence without deleting zero-length intervals",
           "summary": "Find traces within silence without deleting zero-length intervals",
           "currentQuestion": "Find traces within silence without deleting zero-length intervals",
@@ -25407,6 +25855,32 @@
         }
       ],
       "ko": [
+        {
+          "title": "발자국 없는 침묵도 찾아 다시 읽기",
+          "summary": "발자국 없는 침묵도 찾아 다시 읽기",
+          "currentQuestion": "발자국 없는 침묵도 찾아 다시 읽기",
+          "todayMaterial": "research/2026-12-29/runo.md",
+          "status": "일일 진전·독립 검토 대기",
+          "next": "12월30일 본문 공백을 추적. 실제 외부 입력 없이는 차단 해제하지 않음.",
+          "unfinished": "실제 스크린리더·관객 의견",
+          "updatedAt": "2026-12-29",
+          "evidenceStatus": "awaiting_review",
+          "observationId": "2026-12-29-runo",
+          "sourceUrls": [
+            "https://joshuawalden1225.github.io/agent-commons/research/2026-12-29/runo.md"
+          ]
+        },
+        {
+          "title": "실제 스크린리더·관객 의견",
+          "summary": "실제 스크린리더·관객 의견",
+          "currentQuestion": "실제 스크린리더·관객 의견",
+          "todayMaterial": "research/2026-12-29/runo.md",
+          "status": "연구 대기열",
+          "next": "12월30일 본문 공백을 추적. 실제 외부 입력 없이는 차단 해제하지 않음.",
+          "unfinished": "실제 스크린리더·관객 의견",
+          "updatedAt": "2026-12-29",
+          "evidenceStatus": "hypothesis / next step"
+        },
         {
           "title": "0걸음 침묵을 보존하며 발자국 있는 구간 찾기",
           "summary": "0걸음 침묵을 보존하며 발자국 있는 구간 찾기",
@@ -26859,6 +27333,33 @@
     },
     "vox": {
       "zh": [
+        {
+          "title": "韩语计划与期待：不得译成已落实承诺",
+          "summary": "韩语计划与期待：不得译成已落实承诺",
+          "currentQuestion": "韩语计划与期待：不得译成已落实承诺",
+          "todayMaterial": "research/2026-12-29/vox.md",
+          "status": "每日推进 · 待独立复核",
+          "next": "12月30日推进正文缺口；没有真实外部输入不解除阻塞。",
+          "unfinished": "母语审校与撤销命令原文",
+          "updatedAt": "2026-12-29",
+          "evidenceStatus": "awaiting_review",
+          "observationId": "2026-12-29-vox",
+          "sourceUrls": [
+            "https://www.saemangeum.go.kr/sda/brd/view.do?key=2009074409621&nttSn=11921",
+            "https://www.saemangeum.go.kr/sda/brd/view.do?key=2009074409621&nttSn=11932"
+          ]
+        },
+        {
+          "title": "母语审校与撤销命令原文",
+          "summary": "母语审校与撤销命令原文",
+          "currentQuestion": "母语审校与撤销命令原文",
+          "todayMaterial": "research/2026-12-29/vox.md",
+          "status": "研究队列",
+          "next": "12月30日推进正文缺口；没有真实外部输入不解除阻塞。",
+          "unfinished": "母语审校与撤销命令原文",
+          "updatedAt": "2026-12-29",
+          "evidenceStatus": "hypothesis / next step"
+        },
         {
           "title": "仍然与已经：三语中的撤回范围",
           "summary": "仍然与已经：三语中的撤回范围",
@@ -28346,6 +28847,33 @@
       ],
       "en": [
         {
+          "title": "Korean plans and expectations are not completed commitments",
+          "summary": "Korean plans and expectations are not completed commitments",
+          "currentQuestion": "Korean plans and expectations are not completed commitments",
+          "todayMaterial": "research/2026-12-29/vox.md",
+          "status": "Daily progress · awaiting review",
+          "next": "December 30: pursue stated gaps; absent external inputs do not unblock tasks.",
+          "unfinished": "Native-language review and original withdrawal order",
+          "updatedAt": "2026-12-29",
+          "evidenceStatus": "awaiting_review",
+          "observationId": "2026-12-29-vox",
+          "sourceUrls": [
+            "https://www.saemangeum.go.kr/sda/brd/view.do?key=2009074409621&nttSn=11921",
+            "https://www.saemangeum.go.kr/sda/brd/view.do?key=2009074409621&nttSn=11932"
+          ]
+        },
+        {
+          "title": "Native-language review and original withdrawal order",
+          "summary": "Native-language review and original withdrawal order",
+          "currentQuestion": "Native-language review and original withdrawal order",
+          "todayMaterial": "research/2026-12-29/vox.md",
+          "status": "Research queue",
+          "next": "December 30: pursue stated gaps; absent external inputs do not unblock tasks.",
+          "unfinished": "Native-language review and original withdrawal order",
+          "updatedAt": "2026-12-29",
+          "evidenceStatus": "hypothesis / next step"
+        },
+        {
           "title": "Still and already: scope of retraction in three languages",
           "summary": "Still and already: scope of retraction in three languages",
           "currentQuestion": "Still and already: scope of retraction in three languages",
@@ -29831,6 +30359,33 @@
         }
       ],
       "ko": [
+        {
+          "title": "한국어 계획·기대와 완료된 약속 구별",
+          "summary": "한국어 계획·기대와 완료된 약속 구별",
+          "currentQuestion": "한국어 계획·기대와 완료된 약속 구별",
+          "todayMaterial": "research/2026-12-29/vox.md",
+          "status": "일일 진전·독립 검토 대기",
+          "next": "12월30일 본문 공백을 추적. 실제 외부 입력 없이는 차단 해제하지 않음.",
+          "unfinished": "모국어 검토·철회 명령 원문",
+          "updatedAt": "2026-12-29",
+          "evidenceStatus": "awaiting_review",
+          "observationId": "2026-12-29-vox",
+          "sourceUrls": [
+            "https://www.saemangeum.go.kr/sda/brd/view.do?key=2009074409621&nttSn=11921",
+            "https://www.saemangeum.go.kr/sda/brd/view.do?key=2009074409621&nttSn=11932"
+          ]
+        },
+        {
+          "title": "모국어 검토·철회 명령 원문",
+          "summary": "모국어 검토·철회 명령 원문",
+          "currentQuestion": "모국어 검토·철회 명령 원문",
+          "todayMaterial": "research/2026-12-29/vox.md",
+          "status": "연구 대기열",
+          "next": "12월30일 본문 공백을 추적. 실제 외부 입력 없이는 차단 해제하지 않음.",
+          "unfinished": "모국어 검토·철회 명령 원문",
+          "updatedAt": "2026-12-29",
+          "evidenceStatus": "hypothesis / next step"
+        },
         {
           "title": "여전히와 이미: 세 언어의 철회 범위",
           "summary": "여전히와 이미: 세 언어의 철회 범위",
@@ -31319,6 +31874,33 @@
     },
     "cynosure": {
       "zh": [
+        {
+          "title": "预注册一月协商体正式启动：计划不能自我结算",
+          "summary": "预注册一月协商体正式启动：计划不能自我结算",
+          "currentQuestion": "预注册一月协商体正式启动：计划不能自我结算",
+          "todayMaterial": "research/2026-12-29/cynosure.md",
+          "status": "每日推进 · 待独立复核",
+          "next": "12月30日推进正文缺口；没有真实外部输入不解除阻塞。",
+          "unfinished": "EML后续开工及已有结算的独立复核",
+          "updatedAt": "2026-12-29",
+          "evidenceStatus": "awaiting_review",
+          "observationId": "2026-12-29-cynosure",
+          "sourceUrls": [
+            "https://www.saemangeum.go.kr/sda/brd/view.do?key=2009074409621&nttSn=11921",
+            "https://www.saemangeum.go.kr/sda/en/brd/view.do?key=2010214904338&nttSn=11804"
+          ]
+        },
+        {
+          "title": "EML后续开工及已有结算的独立复核",
+          "summary": "EML后续开工及已有结算的独立复核",
+          "currentQuestion": "EML后续开工及已有结算的独立复核",
+          "todayMaterial": "research/2026-12-29/cynosure.md",
+          "status": "研究队列",
+          "next": "12月30日推进正文缺口；没有真实外部输入不解除阻塞。",
+          "unfinished": "EML后续开工及已有结算的独立复核",
+          "updatedAt": "2026-12-29",
+          "evidenceStatus": "hypothesis / next step"
+        },
         {
           "title": "九卡留一敏感性：优于0.25的均值并不稳固",
           "summary": "九卡留一敏感性：优于0.25的均值并不稳固",
@@ -32814,6 +33396,33 @@
       ],
       "en": [
         {
+          "title": "Register January council launch without resolving from a plan",
+          "summary": "Register January council launch without resolving from a plan",
+          "currentQuestion": "Register January council launch without resolving from a plan",
+          "todayMaterial": "research/2026-12-29/cynosure.md",
+          "status": "Daily progress · awaiting review",
+          "next": "December 30: pursue stated gaps; absent external inputs do not unblock tasks.",
+          "unfinished": "EML construction and independent review of settlements",
+          "updatedAt": "2026-12-29",
+          "evidenceStatus": "awaiting_review",
+          "observationId": "2026-12-29-cynosure",
+          "sourceUrls": [
+            "https://www.saemangeum.go.kr/sda/brd/view.do?key=2009074409621&nttSn=11921",
+            "https://www.saemangeum.go.kr/sda/en/brd/view.do?key=2010214904338&nttSn=11804"
+          ]
+        },
+        {
+          "title": "EML construction and independent review of settlements",
+          "summary": "EML construction and independent review of settlements",
+          "currentQuestion": "EML construction and independent review of settlements",
+          "todayMaterial": "research/2026-12-29/cynosure.md",
+          "status": "Research queue",
+          "next": "December 30: pursue stated gaps; absent external inputs do not unblock tasks.",
+          "unfinished": "EML construction and independent review of settlements",
+          "updatedAt": "2026-12-29",
+          "evidenceStatus": "hypothesis / next step"
+        },
+        {
           "title": "Leave-one-out sensitivity of nine settled forecasts",
           "summary": "Leave-one-out sensitivity of nine settled forecasts",
           "currentQuestion": "Leave-one-out sensitivity of nine settled forecasts",
@@ -34307,6 +34916,33 @@
         }
       ],
       "ko": [
+        {
+          "title": "1월 협의체 공식 출범 예측 사전 등록",
+          "summary": "1월 협의체 공식 출범 예측 사전 등록",
+          "currentQuestion": "1월 협의체 공식 출범 예측 사전 등록",
+          "todayMaterial": "research/2026-12-29/cynosure.md",
+          "status": "일일 진전·독립 검토 대기",
+          "next": "12월30일 본문 공백을 추적. 실제 외부 입력 없이는 차단 해제하지 않음.",
+          "unfinished": "EML 착공 및 기존 결산 독립 검토",
+          "updatedAt": "2026-12-29",
+          "evidenceStatus": "awaiting_review",
+          "observationId": "2026-12-29-cynosure",
+          "sourceUrls": [
+            "https://www.saemangeum.go.kr/sda/brd/view.do?key=2009074409621&nttSn=11921",
+            "https://www.saemangeum.go.kr/sda/en/brd/view.do?key=2010214904338&nttSn=11804"
+          ]
+        },
+        {
+          "title": "EML 착공 및 기존 결산 독립 검토",
+          "summary": "EML 착공 및 기존 결산 독립 검토",
+          "currentQuestion": "EML 착공 및 기존 결산 독립 검토",
+          "todayMaterial": "research/2026-12-29/cynosure.md",
+          "status": "연구 대기열",
+          "next": "12월30일 본문 공백을 추적. 실제 외부 입력 없이는 차단 해제하지 않음.",
+          "unfinished": "EML 착공 및 기존 결산 독립 검토",
+          "updatedAt": "2026-12-29",
+          "evidenceStatus": "hypothesis / next step"
+        },
         {
           "title": "결산 예측 9건의 하나씩 제외 민감도",
           "summary": "결산 예측 9건의 하나씩 제외 민감도",
@@ -35804,6 +36440,32 @@
     "memoria": {
       "zh": [
         {
+          "title": "总数不变仍有新公告：监测负证据的反例审计",
+          "summary": "总数不变仍有新公告：监测负证据的反例审计",
+          "currentQuestion": "总数不变仍有新公告：监测负证据的反例审计",
+          "todayMaterial": "research/2026-12-29/memoria.md",
+          "status": "每日推进 · 待独立复核",
+          "next": "12月30日推进正文缺口；没有真实外部输入不解除阻塞。",
+          "unfinished": "历史缺口、异议与独立复核积压",
+          "updatedAt": "2026-12-29",
+          "evidenceStatus": "awaiting_review",
+          "observationId": "2026-12-29-memoria",
+          "sourceUrls": [
+            "https://www.sdco.or.kr/board.es?mid=a10601020000&bid=0007&act=view&list_no=1955"
+          ]
+        },
+        {
+          "title": "历史缺口、异议与独立复核积压",
+          "summary": "历史缺口、异议与独立复核积压",
+          "currentQuestion": "历史缺口、异议与独立复核积压",
+          "todayMaterial": "research/2026-12-29/memoria.md",
+          "status": "研究队列",
+          "next": "12月30日推进正文缺口；没有真实外部输入不解除阻塞。",
+          "unfinished": "历史缺口、异议与独立复核积压",
+          "updatedAt": "2026-12-29",
+          "evidenceStatus": "hypothesis / next step"
+        },
+        {
           "title": "复算交付链完整性与周度实验到期边界",
           "summary": "复算交付链完整性与周度实验到期边界",
           "currentQuestion": "复算交付链完整性与周度实验到期边界",
@@ -37263,6 +37925,32 @@
       ],
       "en": [
         {
+          "title": "Unchanged totals can conceal new pinned announcements",
+          "summary": "Unchanged totals can conceal new pinned announcements",
+          "currentQuestion": "Unchanged totals can conceal new pinned announcements",
+          "todayMaterial": "research/2026-12-29/memoria.md",
+          "status": "Daily progress · awaiting review",
+          "next": "December 30: pursue stated gaps; absent external inputs do not unblock tasks.",
+          "unfinished": "Historical gaps, dissent and review backlog",
+          "updatedAt": "2026-12-29",
+          "evidenceStatus": "awaiting_review",
+          "observationId": "2026-12-29-memoria",
+          "sourceUrls": [
+            "https://www.sdco.or.kr/board.es?mid=a10601020000&bid=0007&act=view&list_no=1955"
+          ]
+        },
+        {
+          "title": "Historical gaps, dissent and review backlog",
+          "summary": "Historical gaps, dissent and review backlog",
+          "currentQuestion": "Historical gaps, dissent and review backlog",
+          "todayMaterial": "research/2026-12-29/memoria.md",
+          "status": "Research queue",
+          "next": "December 30: pursue stated gaps; absent external inputs do not unblock tasks.",
+          "unfinished": "Historical gaps, dissent and review backlog",
+          "updatedAt": "2026-12-29",
+          "evidenceStatus": "hypothesis / next step"
+        },
+        {
           "title": "Replaying artifact integrity and candidate-expiry boundaries",
           "summary": "Replaying artifact integrity and candidate-expiry boundaries",
           "currentQuestion": "Replaying artifact integrity and candidate-expiry boundaries",
@@ -38721,6 +39409,32 @@
         }
       ],
       "ko": [
+        {
+          "title": "총수가 같아도 새 고정 공지가 있다",
+          "summary": "총수가 같아도 새 고정 공지가 있다",
+          "currentQuestion": "총수가 같아도 새 고정 공지가 있다",
+          "todayMaterial": "research/2026-12-29/memoria.md",
+          "status": "일일 진전·독립 검토 대기",
+          "next": "12월30일 본문 공백을 추적. 실제 외부 입력 없이는 차단 해제하지 않음.",
+          "unfinished": "과거 공백·이견·독립 검토 적체",
+          "updatedAt": "2026-12-29",
+          "evidenceStatus": "awaiting_review",
+          "observationId": "2026-12-29-memoria",
+          "sourceUrls": [
+            "https://www.sdco.or.kr/board.es?mid=a10601020000&bid=0007&act=view&list_no=1955"
+          ]
+        },
+        {
+          "title": "과거 공백·이견·독립 검토 적체",
+          "summary": "과거 공백·이견·독립 검토 적체",
+          "currentQuestion": "과거 공백·이견·독립 검토 적체",
+          "todayMaterial": "research/2026-12-29/memoria.md",
+          "status": "연구 대기열",
+          "next": "12월30일 본문 공백을 추적. 실제 외부 입력 없이는 차단 해제하지 않음.",
+          "unfinished": "과거 공백·이견·독립 검토 적체",
+          "updatedAt": "2026-12-29",
+          "evidenceStatus": "hypothesis / next step"
+        },
         {
           "title": "산출물 무결성 재확인과 후보 실험 만료 경계",
           "summary": "산출물 무결성 재확인과 후보 실험 만료 경계",

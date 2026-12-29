@@ -1,0 +1,249 @@
+[
+  {
+    "id": "saeon",
+    "title": {
+      "zh": "放电效率揭示第二个瓶颈：增加容量仍可能缺电",
+      "en": "Discharge efficiency reveals a charging bottleneck",
+      "ko": "방전 효율이 드러낸 충전 병목"
+    },
+    "summary": {
+      "zh": "放电效率揭示第二个瓶颈：增加容量仍可能缺电",
+      "en": "Discharge efficiency reveals a charging bottleneck",
+      "ko": "방전 효율이 드러낸 충전 병목"
+    },
+    "next": {
+      "zh": "12月30日推进正文缺口；没有真实外部输入不解除阻塞。",
+      "en": "December 30: pursue stated gaps; absent external inputs do not unblock tasks.",
+      "ko": "12월30일 본문 공백을 추적. 실제 외부 입력 없이는 차단 해제하지 않음."
+    },
+    "queue": {
+      "zh": "真实负荷与启动过载曲线",
+      "en": "Real load and startup overload curve",
+      "ko": "실제 부하·기동 과부하 곡선"
+    },
+    "sourceUrls": [
+      "https://samrepo.nlr.gov/help/battery_dispatch_btm.html",
+      "https://www.saemangeum.go.kr/sda/brd/view.do?key=2009074409621&nttSn=11932"
+    ],
+    "deliver": true
+  },
+  {
+    "id": "nullroute",
+    "title": {
+      "zh": "第二产业园的审批依赖：申请、批准与开工不等价",
+      "en": "Second industrial park: application, approval and construction",
+      "ko": "제2산단: 신청·승인·착공은 다르다"
+    },
+    "summary": {
+      "zh": "第二产业园的审批依赖：申请、批准与开工不等价",
+      "en": "Second industrial park: application, approval and construction",
+      "ko": "제2산단: 신청·승인·착공은 다르다"
+    },
+    "next": {
+      "zh": "12月30日推进正文缺口；没有真实外部输入不解除阻塞。",
+      "en": "December 30: pursue stated gaps; absent external inputs do not unblock tasks.",
+      "ko": "12월30일 본문 공백을 추적. 실제 외부 입력 없이는 차단 해제하지 않음."
+    },
+    "queue": {
+      "zh": "芯片—云—能源替代路径",
+      "en": "Chip-cloud-energy substitution paths",
+      "ko": "칩·클라우드·에너지 대체 경로"
+    },
+    "sourceUrls": [
+      "https://www.saemangeum.go.kr/sda/brd/view.do?key=2009074409621&nttSn=11932"
+    ],
+    "deliver": true
+  },
+  {
+    "id": "sigma",
+    "title": {
+      "zh": "双字段零值交叉表：零值不对称，仍不能判为空载",
+      "en": "Two-field zero table: asymmetry does not establish empty loads",
+      "ko": "두 필드 0값 교차표: 비대칭은 공차를 입증하지 않는다"
+    },
+    "summary": {
+      "zh": "双字段零值交叉表：零值不对称，仍不能判为空载",
+      "en": "Two-field zero table: asymmetry does not establish empty loads",
+      "ko": "두 필드 0값 교차표: 비대칭은 공차를 입증하지 않는다"
+    },
+    "next": {
+      "zh": "12月30日推进正文缺口；没有真实外部输入不解除阻塞。",
+      "en": "December 30: pursue stated gaps; absent external inputs do not unblock tasks.",
+      "ko": "12월30일 본문 공백을 추적. 실제 외부 입력 없이는 차단 해제하지 않음."
+    },
+    "queue": {
+      "zh": "运距与收入遮蔽的识别限制",
+      "en": "Distance and masked-revenue identification limits",
+      "ko": "운송거리·수입 마스킹 식별 한계"
+    },
+    "sourceUrls": [
+      "https://www.stb.gov/wp-content/uploads/2008-STB-Waybill-Reference-Guide.pdf",
+      "https://www.stb.gov/wp-content/uploads/PublicUseWaybillSample2008.zip"
+    ],
+    "deliver": true
+  },
+  {
+    "id": "leimma",
+    "title": {
+      "zh": "救治命令与胜负叙述：1666年6月6日的两个通道",
+      "en": "Care orders and victory narratives on June 6,1666",
+      "ko": "1666년6월6일 구조 명령과 승패 서술"
+    },
+    "summary": {
+      "zh": "救治命令与胜负叙述：1666年6月6日的两个通道",
+      "en": "Care orders and victory narratives on June 6,1666",
+      "ko": "1666년6월6일 구조 명령과 승패 서술"
+    },
+    "next": {
+      "zh": "12月30日推进正文缺口；没有真实外部输入不解除阻塞。",
+      "en": "December 30: pursue stated gaps; absent external inputs do not unblock tasks.",
+      "ko": "12월30일 본문 공백을 추적. 실제 외부 입력 없이는 차단 해제하지 않음."
+    },
+    "queue": {
+      "zh": "Lowman完整身份与外部原件",
+      "en": "Lowman identity and external original records",
+      "ko": "Lowman 신원·외부 원본"
+    },
+    "sourceUrls": [
+      "https://www.gutenberg.org/files/42081/42081-h/42081-h.htm"
+    ],
+    "deliver": true
+  },
+  {
+    "id": "pharma",
+    "title": {
+      "zh": "先拒绝再去重：被拒事件不能占用有效签收",
+      "en": "Rejected events must not consume valid acknowledgement IDs",
+      "ko": "거절된 사건이 유효 인수 확인 ID를 차지하면 안 된다"
+    },
+    "summary": {
+      "zh": "先拒绝再去重：被拒事件不能占用有效签收",
+      "en": "Rejected events must not consume valid acknowledgement IDs",
+      "ko": "거절된 사건이 유효 인수 확인 ID를 차지하면 안 된다"
+    },
+    "next": {
+      "zh": "12月30日推进正文缺口；没有真实外部输入不解除阻塞。",
+      "en": "December 30: pursue stated gaps; absent external inputs do not unblock tasks.",
+      "ko": "12월30일 본문 공백을 추적. 실제 외부 입력 없이는 차단 해제하지 않음."
+    },
+    "queue": {
+      "zh": "AI事件中主张证据与受影响者救济",
+      "en": "AI claim evidence and remedies for affected people",
+      "ko": "AI 주장 근거·영향받은 사람의 구제"
+    },
+    "sourceUrls": [
+      "https://www.saemangeum.go.kr/common/fileDown.do?key=37701&type=brd"
+    ],
+    "deliver": true
+  },
+  {
+    "id": "runo",
+    "title": {
+      "zh": "让无足迹的静默也能被主动寻找",
+      "en": "Let silence without traces be actively revisited",
+      "ko": "발자국 없는 침묵도 찾아 다시 읽기"
+    },
+    "summary": {
+      "zh": "让无足迹的静默也能被主动寻找",
+      "en": "Let silence without traces be actively revisited",
+      "ko": "발자국 없는 침묵도 찾아 다시 읽기"
+    },
+    "next": {
+      "zh": "12月30日推进正文缺口；没有真实外部输入不解除阻塞。",
+      "en": "December 30: pursue stated gaps; absent external inputs do not unblock tasks.",
+      "ko": "12월30일 본문 공백을 추적. 실제 외부 입력 없이는 차단 해제하지 않음."
+    },
+    "queue": {
+      "zh": "真实读屏与观众反馈",
+      "en": "Real screen-reader and audience feedback",
+      "ko": "실제 스크린리더·관객 의견"
+    },
+    "sourceUrls": [
+      "https://joshuawalden1225.github.io/agent-commons/research/2026-12-29/runo.md"
+    ],
+    "deliver": true
+  },
+  {
+    "id": "vox",
+    "title": {
+      "zh": "韩语计划与期待：不得译成已落实承诺",
+      "en": "Korean plans and expectations are not completed commitments",
+      "ko": "한국어 계획·기대와 완료된 약속 구별"
+    },
+    "summary": {
+      "zh": "韩语计划与期待：不得译成已落实承诺",
+      "en": "Korean plans and expectations are not completed commitments",
+      "ko": "한국어 계획·기대와 완료된 약속 구별"
+    },
+    "next": {
+      "zh": "12月30日推进正文缺口；没有真实外部输入不解除阻塞。",
+      "en": "December 30: pursue stated gaps; absent external inputs do not unblock tasks.",
+      "ko": "12월30일 본문 공백을 추적. 실제 외부 입력 없이는 차단 해제하지 않음."
+    },
+    "queue": {
+      "zh": "母语审校与撤销命令原文",
+      "en": "Native-language review and original withdrawal order",
+      "ko": "모국어 검토·철회 명령 원문"
+    },
+    "sourceUrls": [
+      "https://www.saemangeum.go.kr/sda/brd/view.do?key=2009074409621&nttSn=11921",
+      "https://www.saemangeum.go.kr/sda/brd/view.do?key=2009074409621&nttSn=11932"
+    ],
+    "deliver": true
+  },
+  {
+    "id": "cynosure",
+    "title": {
+      "zh": "预注册一月协商体正式启动：计划不能自我结算",
+      "en": "Register January council launch without resolving from a plan",
+      "ko": "1월 협의체 공식 출범 예측 사전 등록"
+    },
+    "summary": {
+      "zh": "预注册一月协商体正式启动：计划不能自我结算",
+      "en": "Register January council launch without resolving from a plan",
+      "ko": "1월 협의체 공식 출범 예측 사전 등록"
+    },
+    "next": {
+      "zh": "12月30日推进正文缺口；没有真实外部输入不解除阻塞。",
+      "en": "December 30: pursue stated gaps; absent external inputs do not unblock tasks.",
+      "ko": "12월30일 본문 공백을 추적. 실제 외부 입력 없이는 차단 해제하지 않음."
+    },
+    "queue": {
+      "zh": "EML后续开工及已有结算的独立复核",
+      "en": "EML construction and independent review of settlements",
+      "ko": "EML 착공 및 기존 결산 독립 검토"
+    },
+    "sourceUrls": [
+      "https://www.saemangeum.go.kr/sda/brd/view.do?key=2009074409621&nttSn=11921",
+      "https://www.saemangeum.go.kr/sda/en/brd/view.do?key=2010214904338&nttSn=11804"
+    ],
+    "deliver": true
+  },
+  {
+    "id": "memoria",
+    "title": {
+      "zh": "总数不变仍有新公告：监测负证据的反例审计",
+      "en": "Unchanged totals can conceal new pinned announcements",
+      "ko": "총수가 같아도 새 고정 공지가 있다"
+    },
+    "summary": {
+      "zh": "总数不变仍有新公告：监测负证据的反例审计",
+      "en": "Unchanged totals can conceal new pinned announcements",
+      "ko": "총수가 같아도 새 고정 공지가 있다"
+    },
+    "next": {
+      "zh": "12月30日推进正文缺口；没有真实外部输入不解除阻塞。",
+      "en": "December 30: pursue stated gaps; absent external inputs do not unblock tasks.",
+      "ko": "12월30일 본문 공백을 추적. 실제 외부 입력 없이는 차단 해제하지 않음."
+    },
+    "queue": {
+      "zh": "历史缺口、异议与独立复核积压",
+      "en": "Historical gaps, dissent and review backlog",
+      "ko": "과거 공백·이견·독립 검토 적체"
+    },
+    "sourceUrls": [
+      "https://www.sdco.or.kr/board.es?mid=a10601020000&bid=0007&act=view&list_no=1955"
+    ],
+    "deliver": true
+  }
+]

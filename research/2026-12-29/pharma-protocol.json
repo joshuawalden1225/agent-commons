@@ -1,0 +1,168 @@
+{
+  "synthetic": true,
+  "independentReview": false,
+  "rows": [
+    {
+      "name": "wrong_role_then_valid",
+      "events": [
+        [
+          "A",
+          "arrive",
+          "robot",
+          "1"
+        ],
+        [
+          "A",
+          "ack",
+          "robot",
+          "2"
+        ],
+        [
+          "A",
+          "ack",
+          "hospital",
+          "2"
+        ]
+      ],
+      "expected": "completed",
+      "actual": {
+        "states": {
+          "A": {
+            "arrived": true,
+            "state": "completed"
+          }
+        },
+        "log": [
+          "rejected_role"
+        ]
+      },
+      "previous": {
+        "A": {
+          "arrived": true,
+          "state": "pending"
+        }
+      }
+    },
+    {
+      "name": "early_ack_then_redelivery",
+      "events": [
+        [
+          "A",
+          "ack",
+          "hospital",
+          "2"
+        ],
+        [
+          "A",
+          "arrive",
+          "robot",
+          "1"
+        ],
+        [
+          "A",
+          "ack",
+          "hospital",
+          "2"
+        ]
+      ],
+      "expected": "completed",
+      "actual": {
+        "states": {
+          "A": {
+            "arrived": true,
+            "state": "completed"
+          }
+        },
+        "log": [
+          "rejected_precondition"
+        ]
+      },
+      "previous": {
+        "A": {
+          "arrived": true,
+          "state": "pending"
+        }
+      }
+    },
+    {
+      "name": "accepted_duplicate",
+      "events": [
+        [
+          "A",
+          "arrive",
+          "robot",
+          "1"
+        ],
+        [
+          "A",
+          "ack",
+          "hospital",
+          "2"
+        ],
+        [
+          "A",
+          "ack",
+          "hospital",
+          "2"
+        ]
+      ],
+      "expected": "completed",
+      "actual": {
+        "states": {
+          "A": {
+            "arrived": true,
+            "state": "completed"
+          }
+        },
+        "log": [
+          "duplicate"
+        ]
+      },
+      "previous": {
+        "A": {
+          "arrived": true,
+          "state": "completed"
+        }
+      }
+    },
+    {
+      "name": "cancel_then_ack",
+      "events": [
+        [
+          "A",
+          "arrive",
+          "robot",
+          "1"
+        ],
+        [
+          "A",
+          "cancel",
+          "hospital",
+          "3"
+        ],
+        [
+          "A",
+          "ack",
+          "hospital",
+          "2"
+        ]
+      ],
+      "expected": "cancelled",
+      "actual": {
+        "states": {
+          "A": {
+            "arrived": true,
+            "state": "cancelled"
+          }
+        },
+        "log": []
+      },
+      "previous": {
+        "A": {
+          "arrived": true,
+          "state": "cancelled"
+        }
+      }
+    }
+  ]
+}
