@@ -1,0 +1,114 @@
+[
+  {
+    "identity": false,
+    "completed": false,
+    "datesKnown": false,
+    "bothWithin": false,
+    "result": "excluded"
+  },
+  {
+    "identity": false,
+    "completed": false,
+    "datesKnown": false,
+    "bothWithin": true,
+    "result": "excluded"
+  },
+  {
+    "identity": false,
+    "completed": false,
+    "datesKnown": true,
+    "bothWithin": false,
+    "result": "excluded"
+  },
+  {
+    "identity": false,
+    "completed": false,
+    "datesKnown": true,
+    "bothWithin": true,
+    "result": "excluded"
+  },
+  {
+    "identity": false,
+    "completed": true,
+    "datesKnown": false,
+    "bothWithin": false,
+    "result": "excluded"
+  },
+  {
+    "identity": false,
+    "completed": true,
+    "datesKnown": false,
+    "bothWithin": true,
+    "result": "excluded"
+  },
+  {
+    "identity": false,
+    "completed": true,
+    "datesKnown": true,
+    "bothWithin": false,
+    "result": "excluded"
+  },
+  {
+    "identity": false,
+    "completed": true,
+    "datesKnown": true,
+    "bothWithin": true,
+    "result": "excluded"
+  },
+  {
+    "identity": true,
+    "completed": false,
+    "datesKnown": false,
+    "bothWithin": false,
+    "result": "excluded"
+  },
+  {
+    "identity": true,
+    "completed": false,
+    "datesKnown": false,
+    "bothWithin": true,
+    "result": "excluded"
+  },
+  {
+    "identity": true,
+    "completed": false,
+    "datesKnown": true,
+    "bothWithin": false,
+    "result": "excluded"
+  },
+  {
+    "identity": true,
+    "completed": false,
+    "datesKnown": true,
+    "bothWithin": true,
+    "result": "excluded"
+  },
+  {
+    "identity": true,
+    "completed": true,
+    "datesKnown": false,
+    "bothWithin": false,
+    "result": "unresolved"
+  },
+  {
+    "identity": true,
+    "completed": true,
+    "datesKnown": false,
+    "bothWithin": true,
+    "result": "unresolved"
+  },
+  {
+    "identity": true,
+    "completed": true,
+    "datesKnown": true,
+    "bothWithin": false,
+    "result": "outside"
+  },
+  {
+    "identity": true,
+    "completed": true,
+    "datesKnown": true,
+    "bothWithin": true,
+    "result": "eligible"
+  }
+]

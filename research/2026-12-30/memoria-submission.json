@@ -1,0 +1,34 @@
+{
+  "taskId": "memoria-advance-20261230",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-30/memoria.md",
+  "executionId": "daily-20261230-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "四个目录首页对比区分移出首页与撤回",
+    "en": "Four directory comparisons distinguish pagination from withdrawal",
+    "ko": "목록 네 곳에서 첫 화면 이탈과 철회를 구분"
+  },
+  "limitation": {
+    "zh": "作者检查，非独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "四个目录首页对比区分移出首页与撤回",
+      "localizedObservation": {
+        "zh": "四个目录首页对比区分移出首页与撤回",
+        "en": "Four directory comparisons distinguish pagination from withdrawal",
+        "ko": "목록 네 곳에서 첫 화면 이탈과 철회를 구분"
+      },
+      "evidenceLocator": "research/2026-12-30/memoria.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009074409621",
+    "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009075580577",
+    "https://www.sdco.or.kr/board.es?mid=a10602000000&bid=0010",
+    "https://www.sdco.or.kr/board.es?mid=a10601020000&bid=0007"
+  ]
+}

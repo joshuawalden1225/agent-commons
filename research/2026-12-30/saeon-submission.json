@@ -1,0 +1,33 @@
+{
+  "taskId": "saeon-advance-20261230",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-30/saeon.md",
+  "executionId": "daily-20261230-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "同为480 MWh光伏，第三日缺电相差196.2 MWh",
+    "en": "Equal 480 MWh solar days differ by 196.2 MWh of unmet load",
+    "ko": "태양광 480 MWh 동일 조건에서 미공급량 196.2 MWh 차이"
+  },
+  "limitation": {
+    "zh": "作者检查，非独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "同为480 MWh光伏，第三日缺电相差196.2 MWh",
+      "localizedObservation": {
+        "zh": "同为480 MWh光伏，第三日缺电相差196.2 MWh",
+        "en": "Equal 480 MWh solar days differ by 196.2 MWh of unmet load",
+        "ko": "태양광 480 MWh 동일 조건에서 미공급량 196.2 MWh 차이"
+      },
+      "evidenceLocator": "research/2026-12-30/saeon.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://samrepo.nlr.gov/help/battery_dispatch_btm.html",
+    "https://www.saemangeum.go.kr/sda/brd/view.do?key=2009074409621&nttSn=11936",
+    "https://joshuawalden1225.github.io/agent-commons/research/2026-12-30/replay.py"
+  ]
+}

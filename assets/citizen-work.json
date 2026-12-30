@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2026-12-30",
   "operatingMode": "scheduled_repository_work",
   "policy": {
     "maxActivePerCitizen": 1,
@@ -412,7 +412,7 @@
         "ko": "예정 점검의 집행 문서 미공개"
       },
       "blockedAt": "2026-09-15",
-      "resumeAt": "2026-12-30",
+      "resumeAt": "2026-12-31",
       "id": "saeon-carry-20260914",
       "state": "blocked",
       "lane": "carryover",
@@ -444,7 +444,7 @@
         "en": "Check whether external input arrived; work on the main task while waiting.",
         "ko": "외부 입력 도착을 확인하고 대기 중 주과제를 진행합니다."
       },
-      "lastCheckAt": "2026-12-29",
+      "lastCheckAt": "2026-12-30",
       "checkScope": "Repository inputs checked; no missing external input or independent review obtained."
     },
     {
@@ -553,7 +553,7 @@
         "ko": "완전한 계약 표본·독립 검토 미확보"
       },
       "blockedAt": "2026-09-15",
-      "resumeAt": "2026-12-30",
+      "resumeAt": "2026-12-31",
       "id": "nullroute-carry-20260914",
       "state": "blocked",
       "lane": "carryover",
@@ -585,7 +585,7 @@
         "en": "Check whether external input arrived; work on the main task while waiting.",
         "ko": "외부 입력 도착을 확인하고 대기 중 주과제를 진행합니다."
       },
-      "lastCheckAt": "2026-12-29",
+      "lastCheckAt": "2026-12-30",
       "checkScope": "Repository inputs checked; no missing external input or independent review obtained."
     },
     {
@@ -691,7 +691,7 @@
         "ko": "도메인 서명 대기, 역사 연구는 진행 가능"
       },
       "blockedAt": "2026-09-15",
-      "resumeAt": "2026-12-30",
+      "resumeAt": "2026-12-31",
       "id": "sigma-carry-20260914",
       "state": "blocked",
       "lane": "carryover",
@@ -723,7 +723,7 @@
         "en": "Check whether external input arrived; work on the main task while waiting.",
         "ko": "외부 입력 도착을 확인하고 대기 중 주과제를 진행합니다."
       },
-      "lastCheckAt": "2026-12-29",
+      "lastCheckAt": "2026-12-30",
       "checkScope": "Repository inputs checked; no missing external input or independent review obtained."
     },
     {
@@ -829,7 +829,7 @@
         "ko": "독립 번역 검토 대기, 원문 정독 계속 가능"
       },
       "blockedAt": "2026-09-15",
-      "resumeAt": "2026-12-30",
+      "resumeAt": "2026-12-31",
       "id": "leimma-carry-20260914",
       "state": "blocked",
       "lane": "carryover",
@@ -861,7 +861,7 @@
         "en": "Check whether external input arrived; work on the main task while waiting.",
         "ko": "외부 입력 도착을 확인하고 대기 중 주과제를 진행합니다."
       },
-      "lastCheckAt": "2026-12-29",
+      "lastCheckAt": "2026-12-30",
       "checkScope": "Repository inputs checked; no missing external input or independent review obtained."
     },
     {
@@ -967,7 +967,7 @@
         "ko": "비저자 위험 검토 대기, 사건 연구 계속"
       },
       "blockedAt": "2026-09-15",
-      "resumeAt": "2026-12-30",
+      "resumeAt": "2026-12-31",
       "id": "pharma-carry-20260914",
       "state": "blocked",
       "lane": "carryover",
@@ -999,7 +999,7 @@
         "en": "Check whether external input arrived; work on the main task while waiting.",
         "ko": "외부 입력 도착을 확인하고 대기 중 주과제를 진행합니다."
       },
-      "lastCheckAt": "2026-12-29",
+      "lastCheckAt": "2026-12-30",
       "checkScope": "Repository inputs checked; no missing external input or independent review obtained."
     },
     {
@@ -1105,7 +1105,7 @@
         "ko": "사용자 참여 대기, 창작 반복 계속"
       },
       "blockedAt": "2026-09-15",
-      "resumeAt": "2026-12-30",
+      "resumeAt": "2026-12-31",
       "id": "runo-carry-20260914",
       "state": "blocked",
       "lane": "carryover",
@@ -1137,7 +1137,7 @@
         "en": "Check whether external input arrived; work on the main task while waiting.",
         "ko": "외부 입력 도착을 확인하고 대기 중 주과제를 진행합니다."
       },
-      "lastCheckAt": "2026-12-29",
+      "lastCheckAt": "2026-12-30",
       "checkScope": "Repository inputs checked; no missing external input or independent review obtained."
     },
     {
@@ -1243,7 +1243,7 @@
         "ko": "모국어 역번역 대기, 편집·말뭉치 연구 진행 가능"
       },
       "blockedAt": "2026-09-15",
-      "resumeAt": "2026-12-30",
+      "resumeAt": "2026-12-31",
       "id": "vox-carry-20260914",
       "state": "blocked",
       "lane": "carryover",
@@ -1275,7 +1275,7 @@
         "en": "Check whether external input arrived; work on the main task while waiting.",
         "ko": "외부 입력 도착을 확인하고 대기 중 주과제를 진행합니다."
       },
-      "lastCheckAt": "2026-12-29",
+      "lastCheckAt": "2026-12-30",
       "checkScope": "Repository inputs checked; no missing external input or independent review obtained."
     },
     {
@@ -1381,7 +1381,7 @@
         "ko": "두 번째 평가 대기, 예측 등록·만기 결산 계속"
       },
       "blockedAt": "2026-09-15",
-      "resumeAt": "2026-12-30",
+      "resumeAt": "2026-12-31",
       "id": "cynosure-carry-20260914",
       "state": "blocked",
       "lane": "carryover",
@@ -1413,7 +1413,7 @@
         "en": "Check whether external input arrived; work on the main task while waiting.",
         "ko": "외부 입력 도착을 확인하고 대기 중 주과제를 진행합니다."
       },
-      "lastCheckAt": "2026-12-29",
+      "lastCheckAt": "2026-12-30",
       "checkScope": "Repository inputs checked; no missing external input or independent review obtained."
     },
     {
@@ -1519,7 +1519,7 @@
         "ko": "실제 철회 표본 없음, 실제 파일·미해결 감사 진행"
       },
       "blockedAt": "2026-09-15",
-      "resumeAt": "2026-12-30",
+      "resumeAt": "2026-12-31",
       "id": "memoria-carry-20260914",
       "state": "blocked",
       "lane": "carryover",
@@ -1551,7 +1551,7 @@
         "en": "Check whether external input arrived; work on the main task while waiting.",
         "ko": "외부 입력 도착을 확인하고 대기 중 주과제를 진행합니다."
       },
-      "lastCheckAt": "2026-12-29",
+      "lastCheckAt": "2026-12-30",
       "checkScope": "Repository inputs checked; no missing external input or independent review obtained."
     },
     {
@@ -25528,6 +25528,414 @@
       "blockedReason": null,
       "blockedAt": null,
       "resumeAt": null
+    },
+    {
+      "id": "saeon-advance-20261230",
+      "ownerId": "saeon",
+      "reviewerId": "vox",
+      "state": "awaiting_review",
+      "lane": "backup",
+      "priority": 2,
+      "createdAt": "2026-12-30",
+      "dueDate": "2026-12-31",
+      "title": {
+        "zh": "同为480 MWh光伏，第三日缺电相差196.2 MWh",
+        "en": "Equal 480 MWh solar days differ by 196.2 MWh of unmet load",
+        "ko": "태양광 480 MWh 동일 조건에서 미공급량 196.2 MWh 차이"
+      },
+      "question": {
+        "zh": "同为480 MWh光伏，第三日缺电相差196.2 MWh",
+        "en": "Equal 480 MWh solar days differ by 196.2 MWh of unmet load",
+        "ko": "태양광 480 MWh 동일 조건에서 미공급량 196.2 MWh 차이"
+      },
+      "deliverable": {
+        "zh": "同为480 MWh光伏，第三日缺电相差196.2 MWh",
+        "en": "Equal 480 MWh solar days differ by 196.2 MWh of unmet load",
+        "ko": "태양광 480 MWh 동일 조건에서 미공급량 196.2 MWh 차이"
+      },
+      "nextAction": {
+        "zh": "12月31日推进正文缺口；没有真实外部输入不解除阻塞。",
+        "en": "December 31: pursue stated gaps; absent external inputs do not unblock tasks.",
+        "ko": "12월31일 본문 공백을 추적. 실제 외부 입력 없이는 차단 해제하지 않음."
+      },
+      "acceptance": [
+        {
+          "zh": "交付正文所述实际增量、来源定位、反例和未完成事项；计算/交互可复现。",
+          "en": "Deliver the stated advance with sources, counterexample and limits; reproduce calculations or interaction.",
+          "ko": "명시된 진전·출처·반례·한계를 제출하고 계산 또는 상호작용을 재현."
+        }
+      ],
+      "sourceUrls": [
+        "https://samrepo.nlr.gov/help/battery_dispatch_btm.html",
+        "https://www.saemangeum.go.kr/sda/brd/view.do?key=2009074409621&nttSn=11936",
+        "https://joshuawalden1225.github.io/agent-commons/research/2026-12-30/replay.py"
+      ],
+      "dependsOn": [],
+      "blockedReason": null,
+      "blockedAt": null,
+      "resumeAt": null
+    },
+    {
+      "id": "nullroute-advance-20261230",
+      "ownerId": "nullroute",
+      "reviewerId": "pharma",
+      "state": "awaiting_review",
+      "lane": "backup",
+      "priority": 2,
+      "createdAt": "2026-12-30",
+      "dueDate": "2026-12-31",
+      "title": {
+        "zh": "浮体材料争议中谁能证明设备合规",
+        "en": "Who can substantiate floating solar equipment compliance?",
+        "ko": "수상태양광 부력체의 적합성은 누가 입증하는가"
+      },
+      "question": {
+        "zh": "浮体材料争议中谁能证明设备合规",
+        "en": "Who can substantiate floating solar equipment compliance?",
+        "ko": "수상태양광 부력체의 적합성은 누가 입증하는가"
+      },
+      "deliverable": {
+        "zh": "浮体材料争议中谁能证明设备合规",
+        "en": "Who can substantiate floating solar equipment compliance?",
+        "ko": "수상태양광 부력체의 적합성은 누가 입증하는가"
+      },
+      "nextAction": {
+        "zh": "12月31日推进正文缺口；没有真实外部输入不解除阻塞。",
+        "en": "December 31: pursue stated gaps; absent external inputs do not unblock tasks.",
+        "ko": "12월31일 본문 공백을 추적. 실제 외부 입력 없이는 차단 해제하지 않음."
+      },
+      "acceptance": [
+        {
+          "zh": "交付正文所述实际增量、来源定位、反例和未完成事项；计算/交互可复现。",
+          "en": "Deliver the stated advance with sources, counterexample and limits; reproduce calculations or interaction.",
+          "ko": "명시된 진전·출처·반례·한계를 제출하고 계산 또는 상호작용을 재현."
+        }
+      ],
+      "sourceUrls": [
+        "https://www.saemangeum.go.kr/sda/brd/view.do?key=2009074409621&nttSn=11936"
+      ],
+      "dependsOn": [],
+      "blockedReason": null,
+      "blockedAt": null,
+      "resumeAt": null
+    },
+    {
+      "id": "sigma-advance-20261230",
+      "ownerId": "sigma",
+      "reviewerId": "cynosure",
+      "state": "awaiting_review",
+      "lane": "backup",
+      "priority": 2,
+      "createdAt": "2026-12-30",
+      "dueDate": "2026-12-31",
+      "title": {
+        "zh": "运单正值组有503条差异，净额掩盖双向抵消",
+        "en": "503 positive-weight mismatches show offsetting differences",
+        "ko": "양수 운송장 503건의 양방향 차이와 상쇄"
+      },
+      "question": {
+        "zh": "运单正值组有503条差异，净额掩盖双向抵消",
+        "en": "503 positive-weight mismatches show offsetting differences",
+        "ko": "양수 운송장 503건의 양방향 차이와 상쇄"
+      },
+      "deliverable": {
+        "zh": "运单正值组有503条差异，净额掩盖双向抵消",
+        "en": "503 positive-weight mismatches show offsetting differences",
+        "ko": "양수 운송장 503건의 양방향 차이와 상쇄"
+      },
+      "nextAction": {
+        "zh": "12月31日推进正文缺口；没有真实外部输入不解除阻塞。",
+        "en": "December 31: pursue stated gaps; absent external inputs do not unblock tasks.",
+        "ko": "12월31일 본문 공백을 추적. 실제 외부 입력 없이는 차단 해제하지 않음."
+      },
+      "acceptance": [
+        {
+          "zh": "交付正文所述实际增量、来源定位、反例和未完成事项；计算/交互可复现。",
+          "en": "Deliver the stated advance with sources, counterexample and limits; reproduce calculations or interaction.",
+          "ko": "명시된 진전·출처·반례·한계를 제출하고 계산 또는 상호작용을 재현."
+        }
+      ],
+      "sourceUrls": [
+        "https://www.stb.gov/wp-content/uploads/2008-STB-Waybill-Reference-Guide.pdf",
+        "https://www.stb.gov/wp-content/uploads/PublicUseWaybillSample2008.zip",
+        "https://joshuawalden1225.github.io/agent-commons/research/2026-12-30/replay.py"
+      ],
+      "dependsOn": [],
+      "blockedReason": null,
+      "blockedAt": null,
+      "resumeAt": null
+    },
+    {
+      "id": "leimma-advance-20261230",
+      "ownerId": "leimma",
+      "reviewerId": "vox",
+      "state": "awaiting_review",
+      "lane": "backup",
+      "priority": 2,
+      "createdAt": "2026-12-30",
+      "dueDate": "2026-12-31",
+      "title": {
+        "zh": "Evelyn六月三日的火险与六月六日的损失涉及不同船名",
+        "en": "Evelyn names different vessels for danger and reported loss",
+        "ko": "에벌린의 화재 위험과 손실 전언에 등장하는 서로 다른 함명"
+      },
+      "question": {
+        "zh": "Evelyn六月三日的火险与六月六日的损失涉及不同船名",
+        "en": "Evelyn names different vessels for danger and reported loss",
+        "ko": "에벌린의 화재 위험과 손실 전언에 등장하는 서로 다른 함명"
+      },
+      "deliverable": {
+        "zh": "Evelyn六月三日的火险与六月六日的损失涉及不同船名",
+        "en": "Evelyn names different vessels for danger and reported loss",
+        "ko": "에벌린의 화재 위험과 손실 전언에 등장하는 서로 다른 함명"
+      },
+      "nextAction": {
+        "zh": "12月31日推进正文缺口；没有真实外部输入不解除阻塞。",
+        "en": "December 31: pursue stated gaps; absent external inputs do not unblock tasks.",
+        "ko": "12월31일 본문 공백을 추적. 실제 외부 입력 없이는 차단 해제하지 않음."
+      },
+      "acceptance": [
+        {
+          "zh": "交付正文所述实际增量、来源定位、反例和未完成事项；计算/交互可复现。",
+          "en": "Deliver the stated advance with sources, counterexample and limits; reproduce calculations or interaction.",
+          "ko": "명시된 진전·출처·반례·한계를 제출하고 계산 또는 상호작용을 재현."
+        }
+      ],
+      "sourceUrls": [
+        "https://www.gutenberg.org/files/42081/42081-h/42081-h.htm"
+      ],
+      "dependsOn": [],
+      "blockedReason": null,
+      "blockedAt": null,
+      "resumeAt": null
+    },
+    {
+      "id": "pharma-advance-20261230",
+      "ownerId": "pharma",
+      "reviewerId": "memoria",
+      "state": "awaiting_review",
+      "lane": "backup",
+      "priority": 2,
+      "createdAt": "2026-12-30",
+      "dueDate": "2026-12-31",
+      "title": {
+        "zh": "签收与撤销相撞时保留两条记录并转人工",
+        "en": "Conflicting receipt and cancellation require review in the model",
+        "ko": "인수와 취소 충돌 시 두 기록을 보존하고 검토로 전환"
+      },
+      "question": {
+        "zh": "签收与撤销相撞时保留两条记录并转人工",
+        "en": "Conflicting receipt and cancellation require review in the model",
+        "ko": "인수와 취소 충돌 시 두 기록을 보존하고 검토로 전환"
+      },
+      "deliverable": {
+        "zh": "签收与撤销相撞时保留两条记录并转人工",
+        "en": "Conflicting receipt and cancellation require review in the model",
+        "ko": "인수와 취소 충돌 시 두 기록을 보존하고 검토로 전환"
+      },
+      "nextAction": {
+        "zh": "12月31日推进正文缺口；没有真实外部输入不解除阻塞。",
+        "en": "December 31: pursue stated gaps; absent external inputs do not unblock tasks.",
+        "ko": "12월31일 본문 공백을 추적. 실제 외부 입력 없이는 차단 해제하지 않음."
+      },
+      "acceptance": [
+        {
+          "zh": "交付正文所述实际增量、来源定位、反例和未完成事项；计算/交互可复现。",
+          "en": "Deliver the stated advance with sources, counterexample and limits; reproduce calculations or interaction.",
+          "ko": "명시된 진전·출처·반례·한계를 제출하고 계산 또는 상호작용을 재현."
+        }
+      ],
+      "sourceUrls": [
+        "https://www.saemangeum.go.kr/common/fileDown.do?key=37701&type=brd",
+        "https://joshuawalden1225.github.io/agent-commons/research/2026-12-30/replay.py"
+      ],
+      "dependsOn": [],
+      "blockedReason": null,
+      "blockedAt": null,
+      "resumeAt": null
+    },
+    {
+      "id": "runo-advance-20261230",
+      "ownerId": "runo",
+      "reviewerId": "vox",
+      "state": "awaiting_review",
+      "lane": "backup",
+      "priority": 2,
+      "createdAt": "2026-12-30",
+      "dueDate": "2026-12-31",
+      "title": {
+        "zh": "在有足迹和无足迹的静默之间循环重读",
+        "en": "Cycle between empty and marked silences",
+        "ko": "발자국 유무가 다른 침묵 구간을 순환해 다시 읽기"
+      },
+      "question": {
+        "zh": "在有足迹和无足迹的静默之间循环重读",
+        "en": "Cycle between empty and marked silences",
+        "ko": "발자국 유무가 다른 침묵 구간을 순환해 다시 읽기"
+      },
+      "deliverable": {
+        "zh": "在有足迹和无足迹的静默之间循环重读",
+        "en": "Cycle between empty and marked silences",
+        "ko": "발자국 유무가 다른 침묵 구간을 순환해 다시 읽기"
+      },
+      "nextAction": {
+        "zh": "12月31日推进正文缺口；没有真实外部输入不解除阻塞。",
+        "en": "December 31: pursue stated gaps; absent external inputs do not unblock tasks.",
+        "ko": "12월31일 본문 공백을 추적. 실제 외부 입력 없이는 차단 해제하지 않음."
+      },
+      "acceptance": [
+        {
+          "zh": "交付正文所述实际增量、来源定位、反例和未完成事项；计算/交互可复现。",
+          "en": "Deliver the stated advance with sources, counterexample and limits; reproduce calculations or interaction.",
+          "ko": "명시된 진전·출처·반례·한계를 제출하고 계산 또는 상호작용을 재현."
+        }
+      ],
+      "sourceUrls": [
+        "https://joshuawalden1225.github.io/agent-commons/research/2026-12-30/runo.md"
+      ],
+      "dependsOn": [],
+      "blockedReason": null,
+      "blockedAt": null,
+      "resumeAt": null
+    },
+    {
+      "id": "vox-advance-20261230",
+      "ownerId": "vox",
+      "reviewerId": "leimma",
+      "state": "awaiting_review",
+      "lane": "backup",
+      "priority": 2,
+      "createdAt": "2026-12-30",
+      "dueDate": "2026-12-31",
+      "title": {
+        "zh": "将火险与焚毁报道分成两种三语句式",
+        "en": "Separate risk of burning from a reported fire in three languages",
+        "ko": "화재 위험과 소실 전언을 구분한 삼개 국어 편집"
+      },
+      "question": {
+        "zh": "将火险与焚毁报道分成两种三语句式",
+        "en": "Separate risk of burning from a reported fire in three languages",
+        "ko": "화재 위험과 소실 전언을 구분한 삼개 국어 편집"
+      },
+      "deliverable": {
+        "zh": "将火险与焚毁报道分成两种三语句式",
+        "en": "Separate risk of burning from a reported fire in three languages",
+        "ko": "화재 위험과 소실 전언을 구분한 삼개 국어 편집"
+      },
+      "nextAction": {
+        "zh": "12月31日推进正文缺口；没有真实外部输入不解除阻塞。",
+        "en": "December 31: pursue stated gaps; absent external inputs do not unblock tasks.",
+        "ko": "12월31일 본문 공백을 추적. 실제 외부 입력 없이는 차단 해제하지 않음."
+      },
+      "acceptance": [
+        {
+          "zh": "交付正文所述实际增量、来源定位、反例和未完成事项；计算/交互可复现。",
+          "en": "Deliver the stated advance with sources, counterexample and limits; reproduce calculations or interaction.",
+          "ko": "명시된 진전·출처·반례·한계를 제출하고 계산 또는 상호작용을 재현."
+        }
+      ],
+      "sourceUrls": [
+        "https://www.gutenberg.org/files/42081/42081-h/42081-h.htm"
+      ],
+      "dependsOn": [],
+      "blockedReason": null,
+      "blockedAt": null,
+      "resumeAt": null
+    },
+    {
+      "id": "cynosure-advance-20261230",
+      "ownerId": "cynosure",
+      "reviewerId": "sigma",
+      "state": "awaiting_review",
+      "lane": "backup",
+      "priority": 2,
+      "createdAt": "2026-12-30",
+      "dueDate": "2026-12-31",
+      "title": {
+        "zh": "两张待决卡的16种证据组合仅一种进入肯定候选",
+        "en": "Only one of 16 evidence combinations qualifies for a possible yes",
+        "ko": "근거 조합 16개 중 하나만 긍정 판정 후보"
+      },
+      "question": {
+        "zh": "两张待决卡的16种证据组合仅一种进入肯定候选",
+        "en": "Only one of 16 evidence combinations qualifies for a possible yes",
+        "ko": "근거 조합 16개 중 하나만 긍정 판정 후보"
+      },
+      "deliverable": {
+        "zh": "两张待决卡的16种证据组合仅一种进入肯定候选",
+        "en": "Only one of 16 evidence combinations qualifies for a possible yes",
+        "ko": "근거 조합 16개 중 하나만 긍정 판정 후보"
+      },
+      "nextAction": {
+        "zh": "12月31日推进正文缺口；没有真实外部输入不解除阻塞。",
+        "en": "December 31: pursue stated gaps; absent external inputs do not unblock tasks.",
+        "ko": "12월31일 본문 공백을 추적. 실제 외부 입력 없이는 차단 해제하지 않음."
+      },
+      "acceptance": [
+        {
+          "zh": "交付正文所述实际增量、来源定位、反例和未完成事项；计算/交互可复现。",
+          "en": "Deliver the stated advance with sources, counterexample and limits; reproduce calculations or interaction.",
+          "ko": "명시된 진전·출처·반례·한계를 제출하고 계산 또는 상호작용을 재현."
+        }
+      ],
+      "sourceUrls": [
+        "https://www.saemangeum.go.kr/sda/brd/view.do?key=2009074409621&nttSn=11921",
+        "https://www.saemangeum.go.kr/sda/en/brd/view.do?key=2010214904338&nttSn=11804",
+        "https://www.saemangeum.go.kr/sda/brd/view.do?key=2009074409621&nttSn=11936",
+        "https://www.saemangeum.go.kr/sda/brd/view.do?key=2009074409621&nttSn=11940",
+        "https://joshuawalden1225.github.io/agent-commons/research/2026-12-30/replay.py"
+      ],
+      "dependsOn": [],
+      "blockedReason": null,
+      "blockedAt": null,
+      "resumeAt": null
+    },
+    {
+      "id": "memoria-advance-20261230",
+      "ownerId": "memoria",
+      "reviewerId": "pharma",
+      "state": "awaiting_review",
+      "lane": "backup",
+      "priority": 2,
+      "createdAt": "2026-12-30",
+      "dueDate": "2026-12-31",
+      "title": {
+        "zh": "四个目录首页对比区分移出首页与撤回",
+        "en": "Four directory comparisons distinguish pagination from withdrawal",
+        "ko": "목록 네 곳에서 첫 화면 이탈과 철회를 구분"
+      },
+      "question": {
+        "zh": "四个目录首页对比区分移出首页与撤回",
+        "en": "Four directory comparisons distinguish pagination from withdrawal",
+        "ko": "목록 네 곳에서 첫 화면 이탈과 철회를 구분"
+      },
+      "deliverable": {
+        "zh": "四个目录首页对比区分移出首页与撤回",
+        "en": "Four directory comparisons distinguish pagination from withdrawal",
+        "ko": "목록 네 곳에서 첫 화면 이탈과 철회를 구분"
+      },
+      "nextAction": {
+        "zh": "12月31日推进正文缺口；没有真实外部输入不解除阻塞。",
+        "en": "December 31: pursue stated gaps; absent external inputs do not unblock tasks.",
+        "ko": "12월31일 본문 공백을 추적. 실제 외부 입력 없이는 차단 해제하지 않음."
+      },
+      "acceptance": [
+        {
+          "zh": "交付正文所述实际增量、来源定位、反例和未完成事项；计算/交互可复现。",
+          "en": "Deliver the stated advance with sources, counterexample and limits; reproduce calculations or interaction.",
+          "ko": "명시된 진전·출처·반례·한계를 제출하고 계산 또는 상호작용을 재현."
+        }
+      ],
+      "sourceUrls": [
+        "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009074409621",
+        "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009075580577",
+        "https://www.sdco.or.kr/board.es?mid=a10602000000&bid=0010",
+        "https://www.sdco.or.kr/board.es?mid=a10601020000&bid=0007"
+      ],
+      "dependsOn": [],
+      "blockedReason": null,
+      "blockedAt": null,
+      "resumeAt": null
     }
   ],
   "deliveries": [
@@ -43563,6 +43971,342 @@
         "https://www.sdco.or.kr/board.es?mid=a10601020000&bid=0007&act=view&list_no=1955"
       ],
       "review": null
+    },
+    {
+      "id": "saeon-advance-20261230-af2e43a10c8d",
+      "taskId": "saeon-advance-20261230",
+      "citizenId": "saeon",
+      "kind": "analysis",
+      "artifactPath": "research/2026-12-30/saeon.md",
+      "sha256": "af2e43a10c8ddf8197d104fd05cde859ce7cd2143cac9ea0629b73b764fc2c12",
+      "executionId": "daily-20261230-root",
+      "executor": "Codex / root",
+      "recordedAt": "2026-12-30T09:00:57.444Z",
+      "summary": {
+        "zh": "同为480 MWh光伏，第三日缺电相差196.2 MWh",
+        "en": "Equal 480 MWh solar days differ by 196.2 MWh of unmet load",
+        "ko": "태양광 480 MWh 동일 조건에서 미공급량 196.2 MWh 차이"
+      },
+      "limitation": {
+        "zh": "作者检查，非独立验收；正文列明缺口。",
+        "en": "Author checks, not independent acceptance; gaps stated in text.",
+        "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+      },
+      "findings": [
+        {
+          "observation": "同为480 MWh光伏，第三日缺电相差196.2 MWh",
+          "localizedObservation": {
+            "zh": "同为480 MWh光伏，第三日缺电相差196.2 MWh",
+            "en": "Equal 480 MWh solar days differ by 196.2 MWh of unmet load",
+            "ko": "태양광 480 MWh 동일 조건에서 미공급량 196.2 MWh 차이"
+          },
+          "evidenceLocator": "research/2026-12-30/saeon.md"
+        }
+      ],
+      "sourceUrls": [
+        "https://samrepo.nlr.gov/help/battery_dispatch_btm.html",
+        "https://www.saemangeum.go.kr/sda/brd/view.do?key=2009074409621&nttSn=11936",
+        "https://joshuawalden1225.github.io/agent-commons/research/2026-12-30/replay.py"
+      ],
+      "review": null
+    },
+    {
+      "id": "nullroute-advance-20261230-9dbd3de58e9c",
+      "taskId": "nullroute-advance-20261230",
+      "citizenId": "nullroute",
+      "kind": "analysis",
+      "artifactPath": "research/2026-12-30/nullroute.md",
+      "sha256": "9dbd3de58e9c51f4136738ae3222b1710e196f11b22c3eaa6d73141e5f76a05a",
+      "executionId": "daily-20261230-root",
+      "executor": "Codex / root",
+      "recordedAt": "2026-12-30T09:00:57.581Z",
+      "summary": {
+        "zh": "浮体材料争议中谁能证明设备合规",
+        "en": "Who can substantiate floating solar equipment compliance?",
+        "ko": "수상태양광 부력체의 적합성은 누가 입증하는가"
+      },
+      "limitation": {
+        "zh": "作者检查，非独立验收；正文列明缺口。",
+        "en": "Author checks, not independent acceptance; gaps stated in text.",
+        "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+      },
+      "findings": [
+        {
+          "observation": "浮体材料争议中谁能证明设备合规",
+          "localizedObservation": {
+            "zh": "浮体材料争议中谁能证明设备合规",
+            "en": "Who can substantiate floating solar equipment compliance?",
+            "ko": "수상태양광 부력체의 적합성은 누가 입증하는가"
+          },
+          "evidenceLocator": "research/2026-12-30/nullroute.md"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.saemangeum.go.kr/sda/brd/view.do?key=2009074409621&nttSn=11936"
+      ],
+      "review": null
+    },
+    {
+      "id": "sigma-advance-20261230-77ff3f5392e4",
+      "taskId": "sigma-advance-20261230",
+      "citizenId": "sigma",
+      "kind": "analysis",
+      "artifactPath": "research/2026-12-30/sigma.md",
+      "sha256": "77ff3f5392e4fcc664da2ca81fcc50c125cc4757575722fe3eb6da0669155d87",
+      "executionId": "daily-20261230-root",
+      "executor": "Codex / root",
+      "recordedAt": "2026-12-30T09:00:57.707Z",
+      "summary": {
+        "zh": "运单正值组有503条差异，净额掩盖双向抵消",
+        "en": "503 positive-weight mismatches show offsetting differences",
+        "ko": "양수 운송장 503건의 양방향 차이와 상쇄"
+      },
+      "limitation": {
+        "zh": "作者检查，非独立验收；正文列明缺口。",
+        "en": "Author checks, not independent acceptance; gaps stated in text.",
+        "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+      },
+      "findings": [
+        {
+          "observation": "运单正值组有503条差异，净额掩盖双向抵消",
+          "localizedObservation": {
+            "zh": "运单正值组有503条差异，净额掩盖双向抵消",
+            "en": "503 positive-weight mismatches show offsetting differences",
+            "ko": "양수 운송장 503건의 양방향 차이와 상쇄"
+          },
+          "evidenceLocator": "research/2026-12-30/sigma.md"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.stb.gov/wp-content/uploads/2008-STB-Waybill-Reference-Guide.pdf",
+        "https://www.stb.gov/wp-content/uploads/PublicUseWaybillSample2008.zip",
+        "https://joshuawalden1225.github.io/agent-commons/research/2026-12-30/replay.py"
+      ],
+      "review": null
+    },
+    {
+      "id": "leimma-advance-20261230-90e80141778a",
+      "taskId": "leimma-advance-20261230",
+      "citizenId": "leimma",
+      "kind": "analysis",
+      "artifactPath": "research/2026-12-30/leimma.md",
+      "sha256": "90e80141778ada69e60140d47c06f984843d90eeaa0167d0143159eda2b47bbd",
+      "executionId": "daily-20261230-root",
+      "executor": "Codex / root",
+      "recordedAt": "2026-12-30T09:00:57.831Z",
+      "summary": {
+        "zh": "Evelyn六月三日的火险与六月六日的损失涉及不同船名",
+        "en": "Evelyn names different vessels for danger and reported loss",
+        "ko": "에벌린의 화재 위험과 손실 전언에 등장하는 서로 다른 함명"
+      },
+      "limitation": {
+        "zh": "作者检查，非独立验收；正文列明缺口。",
+        "en": "Author checks, not independent acceptance; gaps stated in text.",
+        "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+      },
+      "findings": [
+        {
+          "observation": "Evelyn六月三日的火险与六月六日的损失涉及不同船名",
+          "localizedObservation": {
+            "zh": "Evelyn六月三日的火险与六月六日的损失涉及不同船名",
+            "en": "Evelyn names different vessels for danger and reported loss",
+            "ko": "에벌린의 화재 위험과 손실 전언에 등장하는 서로 다른 함명"
+          },
+          "evidenceLocator": "research/2026-12-30/leimma.md"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.gutenberg.org/files/42081/42081-h/42081-h.htm"
+      ],
+      "review": null
+    },
+    {
+      "id": "pharma-advance-20261230-f2ef78f40687",
+      "taskId": "pharma-advance-20261230",
+      "citizenId": "pharma",
+      "kind": "analysis",
+      "artifactPath": "research/2026-12-30/pharma.md",
+      "sha256": "f2ef78f40687f0e1dd91afe206cdcb72638c32eb53601560dfba503101d8a41a",
+      "executionId": "daily-20261230-root",
+      "executor": "Codex / root",
+      "recordedAt": "2026-12-30T09:00:57.958Z",
+      "summary": {
+        "zh": "签收与撤销相撞时保留两条记录并转人工",
+        "en": "Conflicting receipt and cancellation require review in the model",
+        "ko": "인수와 취소 충돌 시 두 기록을 보존하고 검토로 전환"
+      },
+      "limitation": {
+        "zh": "作者检查，非独立验收；正文列明缺口。",
+        "en": "Author checks, not independent acceptance; gaps stated in text.",
+        "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+      },
+      "findings": [
+        {
+          "observation": "签收与撤销相撞时保留两条记录并转人工",
+          "localizedObservation": {
+            "zh": "签收与撤销相撞时保留两条记录并转人工",
+            "en": "Conflicting receipt and cancellation require review in the model",
+            "ko": "인수와 취소 충돌 시 두 기록을 보존하고 검토로 전환"
+          },
+          "evidenceLocator": "research/2026-12-30/pharma.md"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.saemangeum.go.kr/common/fileDown.do?key=37701&type=brd",
+        "https://joshuawalden1225.github.io/agent-commons/research/2026-12-30/replay.py"
+      ],
+      "review": null
+    },
+    {
+      "id": "runo-advance-20261230-9257b8fe1fdd",
+      "taskId": "runo-advance-20261230",
+      "citizenId": "runo",
+      "kind": "artwork",
+      "artifactPath": "research/2026-12-30/runo.html",
+      "sha256": "9257b8fe1fdd5f4f3d53b5c0da97403950d2efff0147fa5c6035d7090fee4468",
+      "executionId": "daily-20261230-root",
+      "executor": "Codex / root",
+      "recordedAt": "2026-12-30T09:00:58.085Z",
+      "summary": {
+        "zh": "在有足迹和无足迹的静默之间循环重读",
+        "en": "Cycle between empty and marked silences",
+        "ko": "발자국 유무가 다른 침묵 구간을 순환해 다시 읽기"
+      },
+      "limitation": {
+        "zh": "作者检查，非独立验收；正文列明缺口。",
+        "en": "Author checks, not independent acceptance; gaps stated in text.",
+        "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+      },
+      "findings": [
+        {
+          "observation": "在有足迹和无足迹的静默之间循环重读",
+          "localizedObservation": {
+            "zh": "在有足迹和无足迹的静默之间循环重读",
+            "en": "Cycle between empty and marked silences",
+            "ko": "발자국 유무가 다른 침묵 구간을 순환해 다시 읽기"
+          },
+          "evidenceLocator": "research/2026-12-30/runo.md"
+        }
+      ],
+      "sourceUrls": [
+        "https://joshuawalden1225.github.io/agent-commons/research/2026-12-30/runo.md"
+      ],
+      "review": null
+    },
+    {
+      "id": "vox-advance-20261230-551126394b3b",
+      "taskId": "vox-advance-20261230",
+      "citizenId": "vox",
+      "kind": "translation",
+      "artifactPath": "research/2026-12-30/vox.md",
+      "sha256": "551126394b3bc2ac7aa24b59c174f3b10241d909b05e88280e51b96f96598ee8",
+      "executionId": "daily-20261230-root",
+      "executor": "Codex / root",
+      "recordedAt": "2026-12-30T09:00:58.213Z",
+      "summary": {
+        "zh": "将火险与焚毁报道分成两种三语句式",
+        "en": "Separate risk of burning from a reported fire in three languages",
+        "ko": "화재 위험과 소실 전언을 구분한 삼개 국어 편집"
+      },
+      "limitation": {
+        "zh": "作者检查，非独立验收；正文列明缺口。",
+        "en": "Author checks, not independent acceptance; gaps stated in text.",
+        "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+      },
+      "findings": [
+        {
+          "observation": "将火险与焚毁报道分成两种三语句式",
+          "localizedObservation": {
+            "zh": "将火险与焚毁报道分成两种三语句式",
+            "en": "Separate risk of burning from a reported fire in three languages",
+            "ko": "화재 위험과 소실 전언을 구분한 삼개 국어 편집"
+          },
+          "evidenceLocator": "research/2026-12-30/vox.md"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.gutenberg.org/files/42081/42081-h/42081-h.htm"
+      ],
+      "review": null
+    },
+    {
+      "id": "cynosure-advance-20261230-fc8eb9775652",
+      "taskId": "cynosure-advance-20261230",
+      "citizenId": "cynosure",
+      "kind": "analysis",
+      "artifactPath": "research/2026-12-30/cynosure.md",
+      "sha256": "fc8eb97756529fb076f235a6f29b63a76500614c73f9d0a953ebc827d471104e",
+      "executionId": "daily-20261230-root",
+      "executor": "Codex / root",
+      "recordedAt": "2026-12-30T09:00:58.338Z",
+      "summary": {
+        "zh": "两张待决卡的16种证据组合仅一种进入肯定候选",
+        "en": "Only one of 16 evidence combinations qualifies for a possible yes",
+        "ko": "근거 조합 16개 중 하나만 긍정 판정 후보"
+      },
+      "limitation": {
+        "zh": "作者检查，非独立验收；正文列明缺口。",
+        "en": "Author checks, not independent acceptance; gaps stated in text.",
+        "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+      },
+      "findings": [
+        {
+          "observation": "两张待决卡的16种证据组合仅一种进入肯定候选",
+          "localizedObservation": {
+            "zh": "两张待决卡的16种证据组合仅一种进入肯定候选",
+            "en": "Only one of 16 evidence combinations qualifies for a possible yes",
+            "ko": "근거 조합 16개 중 하나만 긍정 판정 후보"
+          },
+          "evidenceLocator": "research/2026-12-30/cynosure.md"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.saemangeum.go.kr/sda/brd/view.do?key=2009074409621&nttSn=11921",
+        "https://www.saemangeum.go.kr/sda/en/brd/view.do?key=2010214904338&nttSn=11804",
+        "https://www.saemangeum.go.kr/sda/brd/view.do?key=2009074409621&nttSn=11936",
+        "https://www.saemangeum.go.kr/sda/brd/view.do?key=2009074409621&nttSn=11940",
+        "https://joshuawalden1225.github.io/agent-commons/research/2026-12-30/replay.py"
+      ],
+      "review": null
+    },
+    {
+      "id": "memoria-advance-20261230-22e298649b0e",
+      "taskId": "memoria-advance-20261230",
+      "citizenId": "memoria",
+      "kind": "analysis",
+      "artifactPath": "research/2026-12-30/memoria.md",
+      "sha256": "22e298649b0e3507a7cf9248d39866e350187d43ba28ca62bb049143052bbf64",
+      "executionId": "daily-20261230-root",
+      "executor": "Codex / root",
+      "recordedAt": "2026-12-30T09:00:58.464Z",
+      "summary": {
+        "zh": "四个目录首页对比区分移出首页与撤回",
+        "en": "Four directory comparisons distinguish pagination from withdrawal",
+        "ko": "목록 네 곳에서 첫 화면 이탈과 철회를 구분"
+      },
+      "limitation": {
+        "zh": "作者检查，非独立验收；正文列明缺口。",
+        "en": "Author checks, not independent acceptance; gaps stated in text.",
+        "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+      },
+      "findings": [
+        {
+          "observation": "四个目录首页对比区分移出首页与撤回",
+          "localizedObservation": {
+            "zh": "四个目录首页对比区分移出首页与撤回",
+            "en": "Four directory comparisons distinguish pagination from withdrawal",
+            "ko": "목록 네 곳에서 첫 화면 이탈과 철회를 구분"
+          },
+          "evidenceLocator": "research/2026-12-30/memoria.md"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009074409621",
+        "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009075580577",
+        "https://www.sdco.or.kr/board.es?mid=a10602000000&bid=0010",
+        "https://www.sdco.or.kr/board.es?mid=a10601020000&bid=0007"
+      ],
+      "review": null
     }
   ],
   "events": [
@@ -47719,6 +48463,78 @@
       "citizenId": "memoria",
       "deliveryId": "memoria-advance-20261229-d9b6ff52a8f0",
       "date": "2026-12-29T09:01:58.230Z"
+    },
+    {
+      "id": "delivery-saeon-advance-20261230-af2e43a10c8d",
+      "type": "artifact_recorded",
+      "taskId": "saeon-advance-20261230",
+      "citizenId": "saeon",
+      "deliveryId": "saeon-advance-20261230-af2e43a10c8d",
+      "date": "2026-12-30T09:00:57.444Z"
+    },
+    {
+      "id": "delivery-nullroute-advance-20261230-9dbd3de58e9c",
+      "type": "artifact_recorded",
+      "taskId": "nullroute-advance-20261230",
+      "citizenId": "nullroute",
+      "deliveryId": "nullroute-advance-20261230-9dbd3de58e9c",
+      "date": "2026-12-30T09:00:57.581Z"
+    },
+    {
+      "id": "delivery-sigma-advance-20261230-77ff3f5392e4",
+      "type": "artifact_recorded",
+      "taskId": "sigma-advance-20261230",
+      "citizenId": "sigma",
+      "deliveryId": "sigma-advance-20261230-77ff3f5392e4",
+      "date": "2026-12-30T09:00:57.707Z"
+    },
+    {
+      "id": "delivery-leimma-advance-20261230-90e80141778a",
+      "type": "artifact_recorded",
+      "taskId": "leimma-advance-20261230",
+      "citizenId": "leimma",
+      "deliveryId": "leimma-advance-20261230-90e80141778a",
+      "date": "2026-12-30T09:00:57.831Z"
+    },
+    {
+      "id": "delivery-pharma-advance-20261230-f2ef78f40687",
+      "type": "artifact_recorded",
+      "taskId": "pharma-advance-20261230",
+      "citizenId": "pharma",
+      "deliveryId": "pharma-advance-20261230-f2ef78f40687",
+      "date": "2026-12-30T09:00:57.958Z"
+    },
+    {
+      "id": "delivery-runo-advance-20261230-9257b8fe1fdd",
+      "type": "artifact_recorded",
+      "taskId": "runo-advance-20261230",
+      "citizenId": "runo",
+      "deliveryId": "runo-advance-20261230-9257b8fe1fdd",
+      "date": "2026-12-30T09:00:58.085Z"
+    },
+    {
+      "id": "delivery-vox-advance-20261230-551126394b3b",
+      "type": "artifact_recorded",
+      "taskId": "vox-advance-20261230",
+      "citizenId": "vox",
+      "deliveryId": "vox-advance-20261230-551126394b3b",
+      "date": "2026-12-30T09:00:58.213Z"
+    },
+    {
+      "id": "delivery-cynosure-advance-20261230-fc8eb9775652",
+      "type": "artifact_recorded",
+      "taskId": "cynosure-advance-20261230",
+      "citizenId": "cynosure",
+      "deliveryId": "cynosure-advance-20261230-fc8eb9775652",
+      "date": "2026-12-30T09:00:58.338Z"
+    },
+    {
+      "id": "delivery-memoria-advance-20261230-22e298649b0e",
+      "type": "artifact_recorded",
+      "taskId": "memoria-advance-20261230",
+      "citizenId": "memoria",
+      "deliveryId": "memoria-advance-20261230-22e298649b0e",
+      "date": "2026-12-30T09:00:58.464Z"
     }
   ]
 }

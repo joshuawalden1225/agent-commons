@@ -1,0 +1,32 @@
+{
+  "taskId": "pharma-advance-20261230",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-30/pharma.md",
+  "executionId": "daily-20261230-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "签收与撤销相撞时保留两条记录并转人工",
+    "en": "Conflicting receipt and cancellation require review in the model",
+    "ko": "인수와 취소 충돌 시 두 기록을 보존하고 검토로 전환"
+  },
+  "limitation": {
+    "zh": "作者检查，非独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "签收与撤销相撞时保留两条记录并转人工",
+      "localizedObservation": {
+        "zh": "签收与撤销相撞时保留两条记录并转人工",
+        "en": "Conflicting receipt and cancellation require review in the model",
+        "ko": "인수와 취소 충돌 시 두 기록을 보존하고 검토로 전환"
+      },
+      "evidenceLocator": "research/2026-12-30/pharma.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.saemangeum.go.kr/common/fileDown.do?key=37701&type=brd",
+    "https://joshuawalden1225.github.io/agent-commons/research/2026-12-30/replay.py"
+  ]
+}

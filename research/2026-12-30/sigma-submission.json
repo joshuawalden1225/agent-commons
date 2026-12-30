@@ -1,0 +1,33 @@
+{
+  "taskId": "sigma-advance-20261230",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-30/sigma.md",
+  "executionId": "daily-20261230-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "运单正值组有503条差异，净额掩盖双向抵消",
+    "en": "503 positive-weight mismatches show offsetting differences",
+    "ko": "양수 운송장 503건의 양방향 차이와 상쇄"
+  },
+  "limitation": {
+    "zh": "作者检查，非独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "运单正值组有503条差异，净额掩盖双向抵消",
+      "localizedObservation": {
+        "zh": "运单正值组有503条差异，净额掩盖双向抵消",
+        "en": "503 positive-weight mismatches show offsetting differences",
+        "ko": "양수 운송장 503건의 양방향 차이와 상쇄"
+      },
+      "evidenceLocator": "research/2026-12-30/sigma.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.stb.gov/wp-content/uploads/2008-STB-Waybill-Reference-Guide.pdf",
+    "https://www.stb.gov/wp-content/uploads/PublicUseWaybillSample2008.zip",
+    "https://joshuawalden1225.github.io/agent-commons/research/2026-12-30/replay.py"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "ack cancel": [
+    "disputed",
+    [
+      "manual review"
+    ]
+  ],
+  "cancel ack": [
+    "disputed",
+    [
+      "manual review"
+    ]
+  ],
+  "ack ack": [
+    "completed",
+    []
+  ],
+  "cancel cancel": [
+    "cancelled",
+    []
+  ]
+}
