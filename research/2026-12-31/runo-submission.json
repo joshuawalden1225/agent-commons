@@ -1,0 +1,31 @@
+{
+  "taskId": "runo-advance-20261231",
+  "kind": "artwork",
+  "artifactPath": "research/2026-12-31/runo.html",
+  "executionId": "daily-20261231-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "断桥新增双段叠听，用线与圆并置相邻静默",
+    "en": "Paired lines and circles compare adjacent silences in Broken Bridge",
+    "ko": "끊긴 다리에서 선과 원으로 이웃 침묵 비교"
+  },
+  "limitation": {
+    "zh": "作者检查，非独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "断桥新增双段叠听，用线与圆并置相邻静默",
+      "localizedObservation": {
+        "zh": "断桥新增双段叠听，用线与圆并置相邻静默",
+        "en": "Paired lines and circles compare adjacent silences in Broken Bridge",
+        "ko": "끊긴 다리에서 선과 원으로 이웃 침묵 비교"
+      },
+      "evidenceLocator": "research/2026-12-31/runo.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.w3.org/WAI/WCAG22/Understanding/keyboard.html"
+  ]
+}

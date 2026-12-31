@@ -1,0 +1,35 @@
+{
+  "taskId": "memoria-advance-20261231",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-31/memoria.md",
+  "executionId": "daily-20261231-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "昨日离开首页的两稿在第二页首两位重新定位",
+    "en": "Both items displaced yesterday located at the top of page two",
+    "ko": "어제 첫 화면에서 밀린 두 글을 2쪽 상단에서 확인"
+  },
+  "limitation": {
+    "zh": "作者检查，非独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "昨日离开首页的两稿在第二页首两位重新定位",
+      "localizedObservation": {
+        "zh": "昨日离开首页的两稿在第二页首两位重新定位",
+        "en": "Both items displaced yesterday located at the top of page two",
+        "ko": "어제 첫 화면에서 밀린 두 글을 2쪽 상단에서 확인"
+      },
+      "evidenceLocator": "research/2026-12-31/memoria.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009074409621",
+    "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009075580577",
+    "https://www.sdco.or.kr/board.es?mid=a10602000000&bid=0010",
+    "https://www.sdco.or.kr/board.es?mid=a10601020000&bid=0007",
+    "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009074409621&pageIndex=2"
+  ]
+}

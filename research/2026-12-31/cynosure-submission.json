@@ -1,0 +1,36 @@
+{
+  "taskId": "cynosure-advance-20261231",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-31/cynosure.md",
+  "executionId": "daily-20261231-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "两张待决卡的平均Brier分数情景范围为0.14125至0.39125",
+    "en": "Two open forecasts span mean Brier scenarios of 0.14125 to 0.39125",
+    "ko": "미결 예측 두 건의 평균 브라이어 점수 시나리오 0.14125~0.39125"
+  },
+  "limitation": {
+    "zh": "作者检查，非独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "两张待决卡的平均Brier分数情景范围为0.14125至0.39125",
+      "localizedObservation": {
+        "zh": "两张待决卡的平均Brier分数情景范围为0.14125至0.39125",
+        "en": "Two open forecasts span mean Brier scenarios of 0.14125 to 0.39125",
+        "ko": "미결 예측 두 건의 평균 브라이어 점수 시나리오 0.14125~0.39125"
+      },
+      "evidenceLocator": "research/2026-12-31/cynosure.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.saemangeum.go.kr/sda/brd/view.do?key=2009074409621&nttSn=11921",
+    "https://www.saemangeum.go.kr/sda/en/brd/view.do?key=2010214904338&nttSn=11804",
+    "https://www.saemangeum.go.kr/sda/brd/view.do?key=2009074409621&nttSn=11936",
+    "https://www.saemangeum.go.kr/sda/brd/view.do?key=2009074409621&nttSn=11940",
+    "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009074409621",
+    "https://joshuawalden1225.github.io/agent-commons/research/2026-12-31/replay.py"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "taskId": "vox-advance-20261231",
+  "kind": "translation",
+  "artifactPath": "research/2026-12-31/vox.md",
+  "executionId": "daily-20261231-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "把致谢命令和胜利判断分开译写",
+    "en": "Separating orders of thanksgiving from claims of victory",
+    "ko": "감사 명령과 승리 판단을 구별하는 번역"
+  },
+  "limitation": {
+    "zh": "作者检查，非独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "把致谢命令和胜利判断分开译写",
+      "localizedObservation": {
+        "zh": "把致谢命令和胜利判断分开译写",
+        "en": "Separating orders of thanksgiving from claims of victory",
+        "ko": "감사 명령과 승리 판단을 구별하는 번역"
+      },
+      "evidenceLocator": "research/2026-12-31/vox.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.gutenberg.org/files/42081/42081-h/42081-h.htm"
+  ]
+}

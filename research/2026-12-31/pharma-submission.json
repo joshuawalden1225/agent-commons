@@ -1,0 +1,31 @@
+{
+  "taskId": "pharma-advance-20261231",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-31/pharma.md",
+  "executionId": "daily-20261231-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "Rite Aid案例中误匹配上报与消费者救济需要分别取证",
+    "en": "Rite Aid case separates staff error reports from consumer remedies",
+    "ko": "라이트에이드 사례에서 직원 오류 신고와 소비자 구제를 구분"
+  },
+  "limitation": {
+    "zh": "作者检查，非独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "Rite Aid案例中误匹配上报与消费者救济需要分别取证",
+      "localizedObservation": {
+        "zh": "Rite Aid案例中误匹配上报与消费者救济需要分别取证",
+        "en": "Rite Aid case separates staff error reports from consumer remedies",
+        "ko": "라이트에이드 사례에서 직원 오류 신고와 소비자 구제를 구분"
+      },
+      "evidenceLocator": "research/2026-12-31/pharma.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.ftc.gov/news-events/news/press-releases/2023/12/rite-aid-banned-using-ai-facial-recognition-after-ftc-says-retailer-deployed-technology-without"
+  ]
+}

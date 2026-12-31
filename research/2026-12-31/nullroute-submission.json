@@ -1,0 +1,31 @@
+{
+  "taskId": "nullroute-advance-20261231",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-31/nullroute.md",
+  "executionId": "daily-20261231-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "把浮体换批风险拆为采购、安装与替换三次控制",
+    "en": "Three controls for float lots at purchase, installation and replacement",
+    "ko": "부유체 구매·설치·교체 단계별 로트 통제"
+  },
+  "limitation": {
+    "zh": "作者检查，非独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "把浮体换批风险拆为采购、安装与替换三次控制",
+      "localizedObservation": {
+        "zh": "把浮体换批风险拆为采购、安装与替换三次控制",
+        "en": "Three controls for float lots at purchase, installation and replacement",
+        "ko": "부유체 구매·설치·교체 단계별 로트 통제"
+      },
+      "evidenceLocator": "research/2026-12-31/nullroute.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.saemangeum.go.kr/sda/brd/view.do?key=2009074409621&nttSn=11936"
+  ]
+}

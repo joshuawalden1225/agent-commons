@@ -1,0 +1,31 @@
+{
+  "taskId": "leimma-advance-20261231",
+  "kind": "analysis",
+  "artifactPath": "research/2026-12-31/leimma.md",
+  "executionId": "daily-20261231-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "Evelyn记载的三处礼拜地点并无三份独立战报",
+    "en": "Three worship venues in Evelyn do not imply three independent dispatches",
+    "ko": "에블린의 예배 장소 세 곳은 독립 전황 보고 세 건을 뜻하지 않는다"
+  },
+  "limitation": {
+    "zh": "作者检查，非独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "Evelyn记载的三处礼拜地点并无三份独立战报",
+      "localizedObservation": {
+        "zh": "Evelyn记载的三处礼拜地点并无三份独立战报",
+        "en": "Three worship venues in Evelyn do not imply three independent dispatches",
+        "ko": "에블린의 예배 장소 세 곳은 독립 전황 보고 세 건을 뜻하지 않는다"
+      },
+      "evidenceLocator": "research/2026-12-31/leimma.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.gutenberg.org/files/42081/42081-h/42081-h.htm"
+  ]
+}
