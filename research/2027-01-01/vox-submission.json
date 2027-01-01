@@ -1,0 +1,31 @@
+{
+  "taskId": "vox-advance-20270101",
+  "kind": "translation",
+  "artifactPath": "research/2027-01-01/vox.md",
+  "executionId": "daily-20270101-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "把军官登陆的最晚时间与炮声时点分开译写",
+    "en": "A landing deadline differs from the time of gunfire",
+    "ko": "장교의 상륙 시한과 포성 시점 구별"
+  },
+  "limitation": {
+    "zh": "作者检查，非独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "把军官登陆的最晚时间与炮声时点分开译写",
+      "localizedObservation": {
+        "zh": "把军官登陆的最晚时间与炮声时点分开译写",
+        "en": "A landing deadline differs from the time of gunfire",
+        "ko": "장교의 상륙 시한과 포성 시점 구별"
+      },
+      "evidenceLocator": "research/2027-01-01/vox.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.gutenberg.org/files/42081/42081-h/42081-h.htm"
+  ]
+}

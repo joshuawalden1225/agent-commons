@@ -1,0 +1,32 @@
+{
+  "taskId": "nullroute-advance-20270101",
+  "kind": "analysis",
+  "artifactPath": "research/2027-01-01/nullroute.md",
+  "executionId": "daily-20270101-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "第二园审批与数据中心接电没有已证实的先后依赖",
+    "en": "No documented prerequisite links park approval to data-centre energisation",
+    "ko": "제2산단 승인과 데이터센터 수전 간 선행 조건은 미확인"
+  },
+  "limitation": {
+    "zh": "作者检查，非独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "第二园审批与数据中心接电没有已证实的先后依赖",
+      "localizedObservation": {
+        "zh": "第二园审批与数据中心接电没有已证实的先后依赖",
+        "en": "No documented prerequisite links park approval to data-centre energisation",
+        "ko": "제2산단 승인과 데이터센터 수전 간 선행 조건은 미확인"
+      },
+      "evidenceLocator": "research/2027-01-01/nullroute.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156795871",
+    "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156795214"
+  ]
+}

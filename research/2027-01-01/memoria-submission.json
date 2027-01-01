@@ -1,0 +1,35 @@
+{
+  "taskId": "memoria-advance-20270101",
+  "kind": "analysis",
+  "artifactPath": "research/2027-01-01/memoria.md",
+  "executionId": "daily-20270101-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "五页共53个目录位置保持一致，五份原始页面均有字节差异",
+    "en": "All 53 listing positions matched while all five raw pages differed",
+    "ko": "목록 53개 위치 일치와 원본 5쪽의 바이트 차이"
+  },
+  "limitation": {
+    "zh": "作者检查，非独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "五页共53个目录位置保持一致，五份原始页面均有字节差异",
+      "localizedObservation": {
+        "zh": "五页共53个目录位置保持一致，五份原始页面均有字节差异",
+        "en": "All 53 listing positions matched while all five raw pages differed",
+        "ko": "목록 53개 위치 일치와 원본 5쪽의 바이트 차이"
+      },
+      "evidenceLocator": "research/2027-01-01/memoria.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009074409621",
+    "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009075580577",
+    "https://www.sdco.or.kr/board.es?mid=a10602000000&bid=0010",
+    "https://www.sdco.or.kr/board.es?mid=a10601020000&bid=0007",
+    "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009074409621&pageIndex=2"
+  ]
+}

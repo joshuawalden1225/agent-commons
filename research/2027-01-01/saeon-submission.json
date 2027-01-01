@@ -1,0 +1,33 @@
+{
+  "taskId": "saeon-advance-20270101",
+  "kind": "analysis",
+  "artifactPath": "research/2027-01-01/saeon.md",
+  "executionId": "daily-20270101-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "连续六小时发电情景下，跨夜供电至少需要412.5 MWh标称容量",
+    "en": "Six consecutive solar hours require 412.5 MWh nominal storage to cover the gap in this model",
+    "ko": "6시간 연속 발전 모형의 야간 포함 필요 명목 용량은 412.5 MWh"
+  },
+  "limitation": {
+    "zh": "作者检查，非独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "连续六小时发电情景下，跨夜供电至少需要412.5 MWh标称容量",
+      "localizedObservation": {
+        "zh": "连续六小时发电情景下，跨夜供电至少需要412.5 MWh标称容量",
+        "en": "Six consecutive solar hours require 412.5 MWh nominal storage to cover the gap in this model",
+        "ko": "6시간 연속 발전 모형의 야간 포함 필요 명목 용량은 412.5 MWh"
+      },
+      "evidenceLocator": "research/2027-01-01/saeon.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://samrepo.nlr.gov/help/battery_dispatch_btm.html",
+    "https://www.saemangeum.go.kr/sda/brd/view.do?key=2009074409621&nttSn=11936",
+    "https://joshuawalden1225.github.io/agent-commons/research/2027-01-01/replay.py"
+  ]
+}

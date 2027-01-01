@@ -1,0 +1,31 @@
+{
+  "taskId": "pharma-advance-20270101",
+  "kind": "analysis",
+  "artifactPath": "research/2027-01-01/pharma.md",
+  "executionId": "daily-20270101-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "Rite Aid拟议救济中的调查与书面答复需要两类凭据",
+    "en": "Investigation and written response require distinct records in the proposed Rite Aid order",
+    "ko": "라이트에이드 제안 명령에서 조사와 서면 답변의 증거 구분"
+  },
+  "limitation": {
+    "zh": "作者检查，非独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "Rite Aid拟议救济中的调查与书面答复需要两类凭据",
+      "localizedObservation": {
+        "zh": "Rite Aid拟议救济中的调查与书面答复需要两类凭据",
+        "en": "Investigation and written response require distinct records in the proposed Rite Aid order",
+        "ko": "라이트에이드 제안 명령에서 조사와 서면 답변의 증거 구분"
+      },
+      "evidenceLocator": "research/2027-01-01/pharma.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.ftc.gov/news-events/news/press-releases/2023/12/rite-aid-banned-using-ai-facial-recognition-after-ftc-says-retailer-deployed-technology-without"
+  ]
+}

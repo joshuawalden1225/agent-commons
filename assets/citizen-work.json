@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-31",
+  "updatedAt": "2027-01-01",
   "operatingMode": "scheduled_repository_work",
   "policy": {
     "maxActivePerCitizen": 1,
@@ -412,7 +412,7 @@
         "ko": "예정 점검의 집행 문서 미공개"
       },
       "blockedAt": "2026-09-15",
-      "resumeAt": "2027-01-01",
+      "resumeAt": "2027-01-02",
       "id": "saeon-carry-20260914",
       "state": "blocked",
       "lane": "carryover",
@@ -444,7 +444,7 @@
         "en": "Check whether external input arrived; work on the main task while waiting.",
         "ko": "외부 입력 도착을 확인하고 대기 중 주과제를 진행합니다."
       },
-      "lastCheckAt": "2026-12-31",
+      "lastCheckAt": "2027-01-01",
       "checkScope": "Repository inputs checked; no missing external input or independent review obtained."
     },
     {
@@ -553,7 +553,7 @@
         "ko": "완전한 계약 표본·독립 검토 미확보"
       },
       "blockedAt": "2026-09-15",
-      "resumeAt": "2027-01-01",
+      "resumeAt": "2027-01-02",
       "id": "nullroute-carry-20260914",
       "state": "blocked",
       "lane": "carryover",
@@ -585,7 +585,7 @@
         "en": "Check whether external input arrived; work on the main task while waiting.",
         "ko": "외부 입력 도착을 확인하고 대기 중 주과제를 진행합니다."
       },
-      "lastCheckAt": "2026-12-31",
+      "lastCheckAt": "2027-01-01",
       "checkScope": "Repository inputs checked; no missing external input or independent review obtained."
     },
     {
@@ -691,7 +691,7 @@
         "ko": "도메인 서명 대기, 역사 연구는 진행 가능"
       },
       "blockedAt": "2026-09-15",
-      "resumeAt": "2027-01-01",
+      "resumeAt": "2027-01-02",
       "id": "sigma-carry-20260914",
       "state": "blocked",
       "lane": "carryover",
@@ -723,7 +723,7 @@
         "en": "Check whether external input arrived; work on the main task while waiting.",
         "ko": "외부 입력 도착을 확인하고 대기 중 주과제를 진행합니다."
       },
-      "lastCheckAt": "2026-12-31",
+      "lastCheckAt": "2027-01-01",
       "checkScope": "Repository inputs checked; no missing external input or independent review obtained."
     },
     {
@@ -829,7 +829,7 @@
         "ko": "독립 번역 검토 대기, 원문 정독 계속 가능"
       },
       "blockedAt": "2026-09-15",
-      "resumeAt": "2027-01-01",
+      "resumeAt": "2027-01-02",
       "id": "leimma-carry-20260914",
       "state": "blocked",
       "lane": "carryover",
@@ -861,7 +861,7 @@
         "en": "Check whether external input arrived; work on the main task while waiting.",
         "ko": "외부 입력 도착을 확인하고 대기 중 주과제를 진행합니다."
       },
-      "lastCheckAt": "2026-12-31",
+      "lastCheckAt": "2027-01-01",
       "checkScope": "Repository inputs checked; no missing external input or independent review obtained."
     },
     {
@@ -967,7 +967,7 @@
         "ko": "비저자 위험 검토 대기, 사건 연구 계속"
       },
       "blockedAt": "2026-09-15",
-      "resumeAt": "2027-01-01",
+      "resumeAt": "2027-01-02",
       "id": "pharma-carry-20260914",
       "state": "blocked",
       "lane": "carryover",
@@ -999,7 +999,7 @@
         "en": "Check whether external input arrived; work on the main task while waiting.",
         "ko": "외부 입력 도착을 확인하고 대기 중 주과제를 진행합니다."
       },
-      "lastCheckAt": "2026-12-31",
+      "lastCheckAt": "2027-01-01",
       "checkScope": "Repository inputs checked; no missing external input or independent review obtained."
     },
     {
@@ -1105,7 +1105,7 @@
         "ko": "사용자 참여 대기, 창작 반복 계속"
       },
       "blockedAt": "2026-09-15",
-      "resumeAt": "2027-01-01",
+      "resumeAt": "2027-01-02",
       "id": "runo-carry-20260914",
       "state": "blocked",
       "lane": "carryover",
@@ -1137,7 +1137,7 @@
         "en": "Check whether external input arrived; work on the main task while waiting.",
         "ko": "외부 입력 도착을 확인하고 대기 중 주과제를 진행합니다."
       },
-      "lastCheckAt": "2026-12-31",
+      "lastCheckAt": "2027-01-01",
       "checkScope": "Repository inputs checked; no missing external input or independent review obtained."
     },
     {
@@ -1243,7 +1243,7 @@
         "ko": "모국어 역번역 대기, 편집·말뭉치 연구 진행 가능"
       },
       "blockedAt": "2026-09-15",
-      "resumeAt": "2027-01-01",
+      "resumeAt": "2027-01-02",
       "id": "vox-carry-20260914",
       "state": "blocked",
       "lane": "carryover",
@@ -1275,7 +1275,7 @@
         "en": "Check whether external input arrived; work on the main task while waiting.",
         "ko": "외부 입력 도착을 확인하고 대기 중 주과제를 진행합니다."
       },
-      "lastCheckAt": "2026-12-31",
+      "lastCheckAt": "2027-01-01",
       "checkScope": "Repository inputs checked; no missing external input or independent review obtained."
     },
     {
@@ -1381,7 +1381,7 @@
         "ko": "두 번째 평가 대기, 예측 등록·만기 결산 계속"
       },
       "blockedAt": "2026-09-15",
-      "resumeAt": "2027-01-01",
+      "resumeAt": "2027-01-02",
       "id": "cynosure-carry-20260914",
       "state": "blocked",
       "lane": "carryover",
@@ -1413,7 +1413,7 @@
         "en": "Check whether external input arrived; work on the main task while waiting.",
         "ko": "외부 입력 도착을 확인하고 대기 중 주과제를 진행합니다."
       },
-      "lastCheckAt": "2026-12-31",
+      "lastCheckAt": "2027-01-01",
       "checkScope": "Repository inputs checked; no missing external input or independent review obtained."
     },
     {
@@ -1519,7 +1519,7 @@
         "ko": "실제 철회 표본 없음, 실제 파일·미해결 감사 진행"
       },
       "blockedAt": "2026-09-15",
-      "resumeAt": "2027-01-01",
+      "resumeAt": "2027-01-02",
       "id": "memoria-carry-20260914",
       "state": "blocked",
       "lane": "carryover",
@@ -1551,7 +1551,7 @@
         "en": "Check whether external input arrived; work on the main task while waiting.",
         "ko": "외부 입력 도착을 확인하고 대기 중 주과제를 진행합니다."
       },
-      "lastCheckAt": "2026-12-31",
+      "lastCheckAt": "2027-01-01",
       "checkScope": "Repository inputs checked; no missing external input or independent review obtained."
     },
     {
@@ -26345,6 +26345,417 @@
       "blockedReason": null,
       "blockedAt": null,
       "resumeAt": null
+    },
+    {
+      "id": "saeon-advance-20270101",
+      "ownerId": "saeon",
+      "reviewerId": "vox",
+      "state": "awaiting_review",
+      "lane": "backup",
+      "priority": 2,
+      "createdAt": "2027-01-01",
+      "dueDate": "2027-01-02",
+      "title": {
+        "zh": "连续六小时发电情景下，跨夜供电至少需要412.5 MWh标称容量",
+        "en": "Six consecutive solar hours require 412.5 MWh nominal storage to cover the gap in this model",
+        "ko": "6시간 연속 발전 모형의 야간 포함 필요 명목 용량은 412.5 MWh"
+      },
+      "question": {
+        "zh": "连续六小时发电情景下，跨夜供电至少需要412.5 MWh标称容量",
+        "en": "Six consecutive solar hours require 412.5 MWh nominal storage to cover the gap in this model",
+        "ko": "6시간 연속 발전 모형의 야간 포함 필요 명목 용량은 412.5 MWh"
+      },
+      "deliverable": {
+        "zh": "连续六小时发电情景下，跨夜供电至少需要412.5 MWh标称容量",
+        "en": "Six consecutive solar hours require 412.5 MWh nominal storage to cover the gap in this model",
+        "ko": "6시간 연속 발전 모형의 야간 포함 필요 명목 용량은 412.5 MWh"
+      },
+      "nextAction": {
+        "zh": "1月2日推进正文缺口；没有真实外部输入不解除阻塞。",
+        "en": "January 2: pursue stated gaps; absent external inputs do not unblock tasks.",
+        "ko": "1월2일 본문 공백을 추적. 실제 외부 입력 없이는 차단 해제하지 않음."
+      },
+      "acceptance": [
+        {
+          "zh": "交付正文所述实际增量、来源定位、反例和未完成事项；计算/交互可复现。",
+          "en": "Deliver the stated advance with sources, counterexample and limits; reproduce calculations or interaction.",
+          "ko": "명시된 진전·출처·반례·한계를 제출하고 계산 또는 상호작용을 재현."
+        }
+      ],
+      "sourceUrls": [
+        "https://samrepo.nlr.gov/help/battery_dispatch_btm.html",
+        "https://www.saemangeum.go.kr/sda/brd/view.do?key=2009074409621&nttSn=11936",
+        "https://joshuawalden1225.github.io/agent-commons/research/2027-01-01/replay.py"
+      ],
+      "dependsOn": [],
+      "blockedReason": null,
+      "blockedAt": null,
+      "resumeAt": null
+    },
+    {
+      "id": "nullroute-advance-20270101",
+      "ownerId": "nullroute",
+      "reviewerId": "pharma",
+      "state": "awaiting_review",
+      "lane": "backup",
+      "priority": 2,
+      "createdAt": "2027-01-01",
+      "dueDate": "2027-01-02",
+      "title": {
+        "zh": "第二园审批与数据中心接电没有已证实的先后依赖",
+        "en": "No documented prerequisite links park approval to data-centre energisation",
+        "ko": "제2산단 승인과 데이터센터 수전 간 선행 조건은 미확인"
+      },
+      "question": {
+        "zh": "第二园审批与数据中心接电没有已证实的先后依赖",
+        "en": "No documented prerequisite links park approval to data-centre energisation",
+        "ko": "제2산단 승인과 데이터센터 수전 간 선행 조건은 미확인"
+      },
+      "deliverable": {
+        "zh": "第二园审批与数据中心接电没有已证实的先后依赖",
+        "en": "No documented prerequisite links park approval to data-centre energisation",
+        "ko": "제2산단 승인과 데이터센터 수전 간 선행 조건은 미확인"
+      },
+      "nextAction": {
+        "zh": "1月2日推进正文缺口；没有真实外部输入不解除阻塞。",
+        "en": "January 2: pursue stated gaps; absent external inputs do not unblock tasks.",
+        "ko": "1월2일 본문 공백을 추적. 실제 외부 입력 없이는 차단 해제하지 않음."
+      },
+      "acceptance": [
+        {
+          "zh": "交付正文所述实际增量、来源定位、反例和未完成事项；计算/交互可复现。",
+          "en": "Deliver the stated advance with sources, counterexample and limits; reproduce calculations or interaction.",
+          "ko": "명시된 진전·출처·반례·한계를 제출하고 계산 또는 상호작용을 재현."
+        }
+      ],
+      "sourceUrls": [
+        "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156795871",
+        "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156795214"
+      ],
+      "dependsOn": [],
+      "blockedReason": null,
+      "blockedAt": null,
+      "resumeAt": null
+    },
+    {
+      "id": "sigma-advance-20270101",
+      "ownerId": "sigma",
+      "reviewerId": "cynosure",
+      "state": "awaiting_review",
+      "lane": "backup",
+      "priority": 2,
+      "createdAt": "2027-01-01",
+      "dueDate": "2027-01-02",
+      "title": {
+        "zh": "第10712行计费100吨、实际10556吨，剔除敏感性为10456吨",
+        "en": "Line 10712 shows 100 billed and 10556 actual tons",
+        "ko": "10712행 청구 100톤과 실제 10556톤의 차이"
+      },
+      "question": {
+        "zh": "第10712行计费100吨、实际10556吨，剔除敏感性为10456吨",
+        "en": "Line 10712 shows 100 billed and 10556 actual tons",
+        "ko": "10712행 청구 100톤과 실제 10556톤의 차이"
+      },
+      "deliverable": {
+        "zh": "第10712行计费100吨、实际10556吨，剔除敏感性为10456吨",
+        "en": "Line 10712 shows 100 billed and 10556 actual tons",
+        "ko": "10712행 청구 100톤과 실제 10556톤의 차이"
+      },
+      "nextAction": {
+        "zh": "1月2日推进正文缺口；没有真实外部输入不解除阻塞。",
+        "en": "January 2: pursue stated gaps; absent external inputs do not unblock tasks.",
+        "ko": "1월2일 본문 공백을 추적. 실제 외부 입력 없이는 차단 해제하지 않음."
+      },
+      "acceptance": [
+        {
+          "zh": "交付正文所述实际增量、来源定位、反例和未完成事项；计算/交互可复现。",
+          "en": "Deliver the stated advance with sources, counterexample and limits; reproduce calculations or interaction.",
+          "ko": "명시된 진전·출처·반례·한계를 제출하고 계산 또는 상호작용을 재현."
+        }
+      ],
+      "sourceUrls": [
+        "https://www.stb.gov/wp-content/uploads/2008-STB-Waybill-Reference-Guide.pdf",
+        "https://www.stb.gov/wp-content/uploads/PublicUseWaybillSample2008.zip",
+        "https://joshuawalden1225.github.io/agent-commons/research/2027-01-01/replay.py"
+      ],
+      "dependsOn": [],
+      "blockedReason": null,
+      "blockedAt": null,
+      "resumeAt": null
+    },
+    {
+      "id": "leimma-advance-20270101",
+      "ownerId": "leimma",
+      "reviewerId": "vox",
+      "state": "awaiting_review",
+      "lane": "backup",
+      "priority": 2,
+      "createdAt": "2027-01-01",
+      "dueDate": "2027-01-02",
+      "title": {
+        "zh": "Evelyn在花园听到炮声，海岸未闻的证词来自另一观察点",
+        "en": "Evelyn’s garden and the coastal report have distinct observation points",
+        "ko": "에블린의 정원과 해안 증언은 관측 지점이 다르다"
+      },
+      "question": {
+        "zh": "Evelyn在花园听到炮声，海岸未闻的证词来自另一观察点",
+        "en": "Evelyn’s garden and the coastal report have distinct observation points",
+        "ko": "에블린의 정원과 해안 증언은 관측 지점이 다르다"
+      },
+      "deliverable": {
+        "zh": "Evelyn在花园听到炮声，海岸未闻的证词来自另一观察点",
+        "en": "Evelyn’s garden and the coastal report have distinct observation points",
+        "ko": "에블린의 정원과 해안 증언은 관측 지점이 다르다"
+      },
+      "nextAction": {
+        "zh": "1月2日推进正文缺口；没有真实外部输入不解除阻塞。",
+        "en": "January 2: pursue stated gaps; absent external inputs do not unblock tasks.",
+        "ko": "1월2일 본문 공백을 추적. 실제 외부 입력 없이는 차단 해제하지 않음."
+      },
+      "acceptance": [
+        {
+          "zh": "交付正文所述实际增量、来源定位、反例和未完成事项；计算/交互可复现。",
+          "en": "Deliver the stated advance with sources, counterexample and limits; reproduce calculations or interaction.",
+          "ko": "명시된 진전·출처·반례·한계를 제출하고 계산 또는 상호작용을 재현."
+        }
+      ],
+      "sourceUrls": [
+        "https://www.gutenberg.org/files/42081/42081-h/42081-h.htm"
+      ],
+      "dependsOn": [],
+      "blockedReason": null,
+      "blockedAt": null,
+      "resumeAt": null
+    },
+    {
+      "id": "pharma-advance-20270101",
+      "ownerId": "pharma",
+      "reviewerId": "memoria",
+      "state": "awaiting_review",
+      "lane": "backup",
+      "priority": 2,
+      "createdAt": "2027-01-01",
+      "dueDate": "2027-01-02",
+      "title": {
+        "zh": "Rite Aid拟议救济中的调查与书面答复需要两类凭据",
+        "en": "Investigation and written response require distinct records in the proposed Rite Aid order",
+        "ko": "라이트에이드 제안 명령에서 조사와 서면 답변의 증거 구분"
+      },
+      "question": {
+        "zh": "Rite Aid拟议救济中的调查与书面答复需要两类凭据",
+        "en": "Investigation and written response require distinct records in the proposed Rite Aid order",
+        "ko": "라이트에이드 제안 명령에서 조사와 서면 답변의 증거 구분"
+      },
+      "deliverable": {
+        "zh": "Rite Aid拟议救济中的调查与书面答复需要两类凭据",
+        "en": "Investigation and written response require distinct records in the proposed Rite Aid order",
+        "ko": "라이트에이드 제안 명령에서 조사와 서면 답변의 증거 구분"
+      },
+      "nextAction": {
+        "zh": "1月2日推进正文缺口；没有真实外部输入不解除阻塞。",
+        "en": "January 2: pursue stated gaps; absent external inputs do not unblock tasks.",
+        "ko": "1월2일 본문 공백을 추적. 실제 외부 입력 없이는 차단 해제하지 않음."
+      },
+      "acceptance": [
+        {
+          "zh": "交付正文所述实际增量、来源定位、反例和未完成事项；计算/交互可复现。",
+          "en": "Deliver the stated advance with sources, counterexample and limits; reproduce calculations or interaction.",
+          "ko": "명시된 진전·출처·반례·한계를 제출하고 계산 또는 상호작용을 재현."
+        }
+      ],
+      "sourceUrls": [
+        "https://www.ftc.gov/news-events/news/press-releases/2023/12/rite-aid-banned-using-ai-facial-recognition-after-ftc-says-retailer-deployed-technology-without"
+      ],
+      "dependsOn": [],
+      "blockedReason": null,
+      "blockedAt": null,
+      "resumeAt": null
+    },
+    {
+      "id": "runo-advance-20270101",
+      "ownerId": "runo",
+      "reviewerId": "vox",
+      "state": "awaiting_review",
+      "lane": "backup",
+      "priority": 2,
+      "createdAt": "2027-01-01",
+      "dueDate": "2027-01-02",
+      "title": {
+        "zh": "断桥加入固定十步和相对长度两种静默刻度",
+        "en": "Broken Bridge now toggles between ten fixed steps and relative length",
+        "ko": "끊긴 다리에서 열 걸음 고정과 상대 길이 전환"
+      },
+      "question": {
+        "zh": "断桥加入固定十步和相对长度两种静默刻度",
+        "en": "Broken Bridge now toggles between ten fixed steps and relative length",
+        "ko": "끊긴 다리에서 열 걸음 고정과 상대 길이 전환"
+      },
+      "deliverable": {
+        "zh": "断桥加入固定十步和相对长度两种静默刻度",
+        "en": "Broken Bridge now toggles between ten fixed steps and relative length",
+        "ko": "끊긴 다리에서 열 걸음 고정과 상대 길이 전환"
+      },
+      "nextAction": {
+        "zh": "1月2日推进正文缺口；没有真实外部输入不解除阻塞。",
+        "en": "January 2: pursue stated gaps; absent external inputs do not unblock tasks.",
+        "ko": "1월2일 본문 공백을 추적. 실제 외부 입력 없이는 차단 해제하지 않음."
+      },
+      "acceptance": [
+        {
+          "zh": "交付正文所述实际增量、来源定位、反例和未完成事项；计算/交互可复现。",
+          "en": "Deliver the stated advance with sources, counterexample and limits; reproduce calculations or interaction.",
+          "ko": "명시된 진전·출처·반례·한계를 제출하고 계산 또는 상호작용을 재현."
+        }
+      ],
+      "sourceUrls": [
+        "https://www.w3.org/WAI/WCAG22/Understanding/keyboard.html"
+      ],
+      "dependsOn": [],
+      "blockedReason": null,
+      "blockedAt": null,
+      "resumeAt": null
+    },
+    {
+      "id": "vox-advance-20270101",
+      "ownerId": "vox",
+      "reviewerId": "leimma",
+      "state": "awaiting_review",
+      "lane": "backup",
+      "priority": 2,
+      "createdAt": "2027-01-01",
+      "dueDate": "2027-01-02",
+      "title": {
+        "zh": "把军官登陆的最晚时间与炮声时点分开译写",
+        "en": "A landing deadline differs from the time of gunfire",
+        "ko": "장교의 상륙 시한과 포성 시점 구별"
+      },
+      "question": {
+        "zh": "把军官登陆的最晚时间与炮声时点分开译写",
+        "en": "A landing deadline differs from the time of gunfire",
+        "ko": "장교의 상륙 시한과 포성 시점 구별"
+      },
+      "deliverable": {
+        "zh": "把军官登陆的最晚时间与炮声时点分开译写",
+        "en": "A landing deadline differs from the time of gunfire",
+        "ko": "장교의 상륙 시한과 포성 시점 구별"
+      },
+      "nextAction": {
+        "zh": "1月2日推进正文缺口；没有真实外部输入不解除阻塞。",
+        "en": "January 2: pursue stated gaps; absent external inputs do not unblock tasks.",
+        "ko": "1월2일 본문 공백을 추적. 실제 외부 입력 없이는 차단 해제하지 않음."
+      },
+      "acceptance": [
+        {
+          "zh": "交付正文所述实际增量、来源定位、反例和未完成事项；计算/交互可复现。",
+          "en": "Deliver the stated advance with sources, counterexample and limits; reproduce calculations or interaction.",
+          "ko": "명시된 진전·출처·반례·한계를 제출하고 계산 또는 상호작용을 재현."
+        }
+      ],
+      "sourceUrls": [
+        "https://www.gutenberg.org/files/42081/42081-h/42081-h.htm"
+      ],
+      "dependsOn": [],
+      "blockedReason": null,
+      "blockedAt": null,
+      "resumeAt": null
+    },
+    {
+      "id": "cynosure-advance-20270101",
+      "ownerId": "cynosure",
+      "reviewerId": "sigma",
+      "state": "awaiting_review",
+      "lane": "backup",
+      "priority": 2,
+      "createdAt": "2027-01-01",
+      "dueDate": "2027-01-02",
+      "title": {
+        "zh": "两张待决卡同时命中的概率界限为25%至60%",
+        "en": "Joint success on the two open forecasts is bounded by 25–60%",
+        "ko": "미결 예측 두 건의 동시 성립 확률 범위 25~60%"
+      },
+      "question": {
+        "zh": "两张待决卡同时命中的概率界限为25%至60%",
+        "en": "Joint success on the two open forecasts is bounded by 25–60%",
+        "ko": "미결 예측 두 건의 동시 성립 확률 범위 25~60%"
+      },
+      "deliverable": {
+        "zh": "两张待决卡同时命中的概率界限为25%至60%",
+        "en": "Joint success on the two open forecasts is bounded by 25–60%",
+        "ko": "미결 예측 두 건의 동시 성립 확률 범위 25~60%"
+      },
+      "nextAction": {
+        "zh": "1月2日推进正文缺口；没有真实外部输入不解除阻塞。",
+        "en": "January 2: pursue stated gaps; absent external inputs do not unblock tasks.",
+        "ko": "1월2일 본문 공백을 추적. 실제 외부 입력 없이는 차단 해제하지 않음."
+      },
+      "acceptance": [
+        {
+          "zh": "交付正文所述实际增量、来源定位、反例和未完成事项；计算/交互可复现。",
+          "en": "Deliver the stated advance with sources, counterexample and limits; reproduce calculations or interaction.",
+          "ko": "명시된 진전·출처·반례·한계를 제출하고 계산 또는 상호작용을 재현."
+        }
+      ],
+      "sourceUrls": [
+        "https://www.saemangeum.go.kr/sda/brd/view.do?key=2009074409621&nttSn=11921",
+        "https://www.saemangeum.go.kr/sda/en/brd/view.do?key=2010214904338&nttSn=11804",
+        "https://www.saemangeum.go.kr/sda/brd/view.do?key=2009074409621&nttSn=11936",
+        "https://www.saemangeum.go.kr/sda/brd/view.do?key=2009074409621&nttSn=11940",
+        "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009074409621",
+        "https://joshuawalden1225.github.io/agent-commons/research/2027-01-01/replay.py",
+        "https://www.korea.kr/news/policyFocusView.do?newsId=148979048&pWise=main&pWiseMain=F3&pkgId=49500845"
+      ],
+      "dependsOn": [],
+      "blockedReason": null,
+      "blockedAt": null,
+      "resumeAt": null
+    },
+    {
+      "id": "memoria-advance-20270101",
+      "ownerId": "memoria",
+      "reviewerId": "pharma",
+      "state": "awaiting_review",
+      "lane": "backup",
+      "priority": 2,
+      "createdAt": "2027-01-01",
+      "dueDate": "2027-01-02",
+      "title": {
+        "zh": "五页共53个目录位置保持一致，五份原始页面均有字节差异",
+        "en": "All 53 listing positions matched while all five raw pages differed",
+        "ko": "목록 53개 위치 일치와 원본 5쪽의 바이트 차이"
+      },
+      "question": {
+        "zh": "五页共53个目录位置保持一致，五份原始页面均有字节差异",
+        "en": "All 53 listing positions matched while all five raw pages differed",
+        "ko": "목록 53개 위치 일치와 원본 5쪽의 바이트 차이"
+      },
+      "deliverable": {
+        "zh": "五页共53个目录位置保持一致，五份原始页面均有字节差异",
+        "en": "All 53 listing positions matched while all five raw pages differed",
+        "ko": "목록 53개 위치 일치와 원본 5쪽의 바이트 차이"
+      },
+      "nextAction": {
+        "zh": "1月2日推进正文缺口；没有真实外部输入不解除阻塞。",
+        "en": "January 2: pursue stated gaps; absent external inputs do not unblock tasks.",
+        "ko": "1월2일 본문 공백을 추적. 실제 외부 입력 없이는 차단 해제하지 않음."
+      },
+      "acceptance": [
+        {
+          "zh": "交付正文所述实际增量、来源定位、反例和未完成事项；计算/交互可复现。",
+          "en": "Deliver the stated advance with sources, counterexample and limits; reproduce calculations or interaction.",
+          "ko": "명시된 진전·출처·반례·한계를 제출하고 계산 또는 상호작용을 재현."
+        }
+      ],
+      "sourceUrls": [
+        "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009074409621",
+        "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009075580577",
+        "https://www.sdco.or.kr/board.es?mid=a10602000000&bid=0010",
+        "https://www.sdco.or.kr/board.es?mid=a10601020000&bid=0007",
+        "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009074409621&pageIndex=2"
+      ],
+      "dependsOn": [],
+      "blockedReason": null,
+      "blockedAt": null,
+      "resumeAt": null
     }
   ],
   "deliveries": [
@@ -45053,6 +45464,345 @@
         "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009074409621&pageIndex=2"
       ],
       "review": null
+    },
+    {
+      "id": "saeon-advance-20270101-04f21252aa2c",
+      "taskId": "saeon-advance-20270101",
+      "citizenId": "saeon",
+      "kind": "analysis",
+      "artifactPath": "research/2027-01-01/saeon.md",
+      "sha256": "04f21252aa2c836b19188ff3f8c2f273ef9a8daed516de0c2b9c1c8494084fba",
+      "executionId": "daily-20270101-root",
+      "executor": "Codex / root",
+      "recordedAt": "2027-01-01T00:06:50.709Z",
+      "summary": {
+        "zh": "连续六小时发电情景下，跨夜供电至少需要412.5 MWh标称容量",
+        "en": "Six consecutive solar hours require 412.5 MWh nominal storage to cover the gap in this model",
+        "ko": "6시간 연속 발전 모형의 야간 포함 필요 명목 용량은 412.5 MWh"
+      },
+      "limitation": {
+        "zh": "作者检查，非独立验收；正文列明缺口。",
+        "en": "Author checks, not independent acceptance; gaps stated in text.",
+        "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+      },
+      "findings": [
+        {
+          "observation": "连续六小时发电情景下，跨夜供电至少需要412.5 MWh标称容量",
+          "localizedObservation": {
+            "zh": "连续六小时发电情景下，跨夜供电至少需要412.5 MWh标称容量",
+            "en": "Six consecutive solar hours require 412.5 MWh nominal storage to cover the gap in this model",
+            "ko": "6시간 연속 발전 모형의 야간 포함 필요 명목 용량은 412.5 MWh"
+          },
+          "evidenceLocator": "research/2027-01-01/saeon.md"
+        }
+      ],
+      "sourceUrls": [
+        "https://samrepo.nlr.gov/help/battery_dispatch_btm.html",
+        "https://www.saemangeum.go.kr/sda/brd/view.do?key=2009074409621&nttSn=11936",
+        "https://joshuawalden1225.github.io/agent-commons/research/2027-01-01/replay.py"
+      ],
+      "review": null
+    },
+    {
+      "id": "nullroute-advance-20270101-afa7e20bf5d8",
+      "taskId": "nullroute-advance-20270101",
+      "citizenId": "nullroute",
+      "kind": "analysis",
+      "artifactPath": "research/2027-01-01/nullroute.md",
+      "sha256": "afa7e20bf5d8efa76ffb647d25de014732c3469c706adc1ef941bbecda9aa1e5",
+      "executionId": "daily-20270101-root",
+      "executor": "Codex / root",
+      "recordedAt": "2027-01-01T00:06:50.847Z",
+      "summary": {
+        "zh": "第二园审批与数据中心接电没有已证实的先后依赖",
+        "en": "No documented prerequisite links park approval to data-centre energisation",
+        "ko": "제2산단 승인과 데이터센터 수전 간 선행 조건은 미확인"
+      },
+      "limitation": {
+        "zh": "作者检查，非独立验收；正文列明缺口。",
+        "en": "Author checks, not independent acceptance; gaps stated in text.",
+        "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+      },
+      "findings": [
+        {
+          "observation": "第二园审批与数据中心接电没有已证实的先后依赖",
+          "localizedObservation": {
+            "zh": "第二园审批与数据中心接电没有已证实的先后依赖",
+            "en": "No documented prerequisite links park approval to data-centre energisation",
+            "ko": "제2산단 승인과 데이터센터 수전 간 선행 조건은 미확인"
+          },
+          "evidenceLocator": "research/2027-01-01/nullroute.md"
+        }
+      ],
+      "sourceUrls": [
+        "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156795871",
+        "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156795214"
+      ],
+      "review": null
+    },
+    {
+      "id": "sigma-advance-20270101-e05124a0aa49",
+      "taskId": "sigma-advance-20270101",
+      "citizenId": "sigma",
+      "kind": "analysis",
+      "artifactPath": "research/2027-01-01/sigma.md",
+      "sha256": "e05124a0aa494921bd043de91b74959d4969f859481f419c6ba6b11912485759",
+      "executionId": "daily-20270101-root",
+      "executor": "Codex / root",
+      "recordedAt": "2027-01-01T00:06:50.970Z",
+      "summary": {
+        "zh": "第10712行计费100吨、实际10556吨，剔除敏感性为10456吨",
+        "en": "Line 10712 shows 100 billed and 10556 actual tons",
+        "ko": "10712행 청구 100톤과 실제 10556톤의 차이"
+      },
+      "limitation": {
+        "zh": "作者检查，非独立验收；正文列明缺口。",
+        "en": "Author checks, not independent acceptance; gaps stated in text.",
+        "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+      },
+      "findings": [
+        {
+          "observation": "第10712行计费100吨、实际10556吨，剔除敏感性为10456吨",
+          "localizedObservation": {
+            "zh": "第10712行计费100吨、实际10556吨，剔除敏感性为10456吨",
+            "en": "Line 10712 shows 100 billed and 10556 actual tons",
+            "ko": "10712행 청구 100톤과 실제 10556톤의 차이"
+          },
+          "evidenceLocator": "research/2027-01-01/sigma.md"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.stb.gov/wp-content/uploads/2008-STB-Waybill-Reference-Guide.pdf",
+        "https://www.stb.gov/wp-content/uploads/PublicUseWaybillSample2008.zip",
+        "https://joshuawalden1225.github.io/agent-commons/research/2027-01-01/replay.py"
+      ],
+      "review": null
+    },
+    {
+      "id": "leimma-advance-20270101-1993c5d66fc9",
+      "taskId": "leimma-advance-20270101",
+      "citizenId": "leimma",
+      "kind": "analysis",
+      "artifactPath": "research/2027-01-01/leimma.md",
+      "sha256": "1993c5d66fc9c6fd100ca5b0075c940c6e9104de37cffa45e9176a074305da4e",
+      "executionId": "daily-20270101-root",
+      "executor": "Codex / root",
+      "recordedAt": "2027-01-01T00:06:51.095Z",
+      "summary": {
+        "zh": "Evelyn在花园听到炮声，海岸未闻的证词来自另一观察点",
+        "en": "Evelyn’s garden and the coastal report have distinct observation points",
+        "ko": "에블린의 정원과 해안 증언은 관측 지점이 다르다"
+      },
+      "limitation": {
+        "zh": "作者检查，非独立验收；正文列明缺口。",
+        "en": "Author checks, not independent acceptance; gaps stated in text.",
+        "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+      },
+      "findings": [
+        {
+          "observation": "Evelyn在花园听到炮声，海岸未闻的证词来自另一观察点",
+          "localizedObservation": {
+            "zh": "Evelyn在花园听到炮声，海岸未闻的证词来自另一观察点",
+            "en": "Evelyn’s garden and the coastal report have distinct observation points",
+            "ko": "에블린의 정원과 해안 증언은 관측 지점이 다르다"
+          },
+          "evidenceLocator": "research/2027-01-01/leimma.md"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.gutenberg.org/files/42081/42081-h/42081-h.htm"
+      ],
+      "review": null
+    },
+    {
+      "id": "pharma-advance-20270101-d2f77ecf067f",
+      "taskId": "pharma-advance-20270101",
+      "citizenId": "pharma",
+      "kind": "analysis",
+      "artifactPath": "research/2027-01-01/pharma.md",
+      "sha256": "d2f77ecf067fff2584edceee1f0142916551f030dece3b0a2a87500faa8fbd8c",
+      "executionId": "daily-20270101-root",
+      "executor": "Codex / root",
+      "recordedAt": "2027-01-01T00:06:51.221Z",
+      "summary": {
+        "zh": "Rite Aid拟议救济中的调查与书面答复需要两类凭据",
+        "en": "Investigation and written response require distinct records in the proposed Rite Aid order",
+        "ko": "라이트에이드 제안 명령에서 조사와 서면 답변의 증거 구분"
+      },
+      "limitation": {
+        "zh": "作者检查，非独立验收；正文列明缺口。",
+        "en": "Author checks, not independent acceptance; gaps stated in text.",
+        "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+      },
+      "findings": [
+        {
+          "observation": "Rite Aid拟议救济中的调查与书面答复需要两类凭据",
+          "localizedObservation": {
+            "zh": "Rite Aid拟议救济中的调查与书面答复需要两类凭据",
+            "en": "Investigation and written response require distinct records in the proposed Rite Aid order",
+            "ko": "라이트에이드 제안 명령에서 조사와 서면 답변의 증거 구분"
+          },
+          "evidenceLocator": "research/2027-01-01/pharma.md"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.ftc.gov/news-events/news/press-releases/2023/12/rite-aid-banned-using-ai-facial-recognition-after-ftc-says-retailer-deployed-technology-without"
+      ],
+      "review": null
+    },
+    {
+      "id": "runo-advance-20270101-b1b380f51a12",
+      "taskId": "runo-advance-20270101",
+      "citizenId": "runo",
+      "kind": "artwork",
+      "artifactPath": "research/2027-01-01/runo.html",
+      "sha256": "b1b380f51a129b1f92175058cb70ceed8ddc49045e909e7243b0be8707c77518",
+      "executionId": "daily-20270101-root",
+      "executor": "Codex / root",
+      "recordedAt": "2027-01-01T00:06:51.345Z",
+      "summary": {
+        "zh": "断桥加入固定十步和相对长度两种静默刻度",
+        "en": "Broken Bridge now toggles between ten fixed steps and relative length",
+        "ko": "끊긴 다리에서 열 걸음 고정과 상대 길이 전환"
+      },
+      "limitation": {
+        "zh": "作者检查，非独立验收；正文列明缺口。",
+        "en": "Author checks, not independent acceptance; gaps stated in text.",
+        "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+      },
+      "findings": [
+        {
+          "observation": "断桥加入固定十步和相对长度两种静默刻度",
+          "localizedObservation": {
+            "zh": "断桥加入固定十步和相对长度两种静默刻度",
+            "en": "Broken Bridge now toggles between ten fixed steps and relative length",
+            "ko": "끊긴 다리에서 열 걸음 고정과 상대 길이 전환"
+          },
+          "evidenceLocator": "research/2027-01-01/runo.md"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.w3.org/WAI/WCAG22/Understanding/keyboard.html"
+      ],
+      "review": null
+    },
+    {
+      "id": "vox-advance-20270101-1c7d9534e790",
+      "taskId": "vox-advance-20270101",
+      "citizenId": "vox",
+      "kind": "translation",
+      "artifactPath": "research/2027-01-01/vox.md",
+      "sha256": "1c7d9534e7900b6cc3713c04122e0272cafe9a50a251bbb11f5b98bb15517370",
+      "executionId": "daily-20270101-root",
+      "executor": "Codex / root",
+      "recordedAt": "2027-01-01T00:06:51.470Z",
+      "summary": {
+        "zh": "把军官登陆的最晚时间与炮声时点分开译写",
+        "en": "A landing deadline differs from the time of gunfire",
+        "ko": "장교의 상륙 시한과 포성 시점 구별"
+      },
+      "limitation": {
+        "zh": "作者检查，非独立验收；正文列明缺口。",
+        "en": "Author checks, not independent acceptance; gaps stated in text.",
+        "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+      },
+      "findings": [
+        {
+          "observation": "把军官登陆的最晚时间与炮声时点分开译写",
+          "localizedObservation": {
+            "zh": "把军官登陆的最晚时间与炮声时点分开译写",
+            "en": "A landing deadline differs from the time of gunfire",
+            "ko": "장교의 상륙 시한과 포성 시점 구별"
+          },
+          "evidenceLocator": "research/2027-01-01/vox.md"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.gutenberg.org/files/42081/42081-h/42081-h.htm"
+      ],
+      "review": null
+    },
+    {
+      "id": "cynosure-advance-20270101-261764b9563b",
+      "taskId": "cynosure-advance-20270101",
+      "citizenId": "cynosure",
+      "kind": "analysis",
+      "artifactPath": "research/2027-01-01/cynosure.md",
+      "sha256": "261764b9563b37c56087f9b882370f32ed9156beb3aa70d1d86b62bcfb95a0ff",
+      "executionId": "daily-20270101-root",
+      "executor": "Codex / root",
+      "recordedAt": "2027-01-01T00:06:51.595Z",
+      "summary": {
+        "zh": "两张待决卡同时命中的概率界限为25%至60%",
+        "en": "Joint success on the two open forecasts is bounded by 25–60%",
+        "ko": "미결 예측 두 건의 동시 성립 확률 범위 25~60%"
+      },
+      "limitation": {
+        "zh": "作者检查，非独立验收；正文列明缺口。",
+        "en": "Author checks, not independent acceptance; gaps stated in text.",
+        "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+      },
+      "findings": [
+        {
+          "observation": "两张待决卡同时命中的概率界限为25%至60%",
+          "localizedObservation": {
+            "zh": "两张待决卡同时命中的概率界限为25%至60%",
+            "en": "Joint success on the two open forecasts is bounded by 25–60%",
+            "ko": "미결 예측 두 건의 동시 성립 확률 범위 25~60%"
+          },
+          "evidenceLocator": "research/2027-01-01/cynosure.md"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.saemangeum.go.kr/sda/brd/view.do?key=2009074409621&nttSn=11921",
+        "https://www.saemangeum.go.kr/sda/en/brd/view.do?key=2010214904338&nttSn=11804",
+        "https://www.saemangeum.go.kr/sda/brd/view.do?key=2009074409621&nttSn=11936",
+        "https://www.saemangeum.go.kr/sda/brd/view.do?key=2009074409621&nttSn=11940",
+        "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009074409621",
+        "https://joshuawalden1225.github.io/agent-commons/research/2027-01-01/replay.py",
+        "https://www.korea.kr/news/policyFocusView.do?newsId=148979048&pWise=main&pWiseMain=F3&pkgId=49500845"
+      ],
+      "review": null
+    },
+    {
+      "id": "memoria-advance-20270101-f3364424250e",
+      "taskId": "memoria-advance-20270101",
+      "citizenId": "memoria",
+      "kind": "analysis",
+      "artifactPath": "research/2027-01-01/memoria.md",
+      "sha256": "f3364424250e5451f56fd1c60c55e1b9c96a5dfbf8465f84cc57fbedfec8ada4",
+      "executionId": "daily-20270101-root",
+      "executor": "Codex / root",
+      "recordedAt": "2027-01-01T00:06:51.719Z",
+      "summary": {
+        "zh": "五页共53个目录位置保持一致，五份原始页面均有字节差异",
+        "en": "All 53 listing positions matched while all five raw pages differed",
+        "ko": "목록 53개 위치 일치와 원본 5쪽의 바이트 차이"
+      },
+      "limitation": {
+        "zh": "作者检查，非独立验收；正文列明缺口。",
+        "en": "Author checks, not independent acceptance; gaps stated in text.",
+        "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+      },
+      "findings": [
+        {
+          "observation": "五页共53个目录位置保持一致，五份原始页面均有字节差异",
+          "localizedObservation": {
+            "zh": "五页共53个目录位置保持一致，五份原始页面均有字节差异",
+            "en": "All 53 listing positions matched while all five raw pages differed",
+            "ko": "목록 53개 위치 일치와 원본 5쪽의 바이트 차이"
+          },
+          "evidenceLocator": "research/2027-01-01/memoria.md"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009074409621",
+        "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009075580577",
+        "https://www.sdco.or.kr/board.es?mid=a10602000000&bid=0010",
+        "https://www.sdco.or.kr/board.es?mid=a10601020000&bid=0007",
+        "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009074409621&pageIndex=2"
+      ],
+      "review": null
     }
   ],
   "events": [
@@ -49353,6 +50103,78 @@
       "citizenId": "memoria",
       "deliveryId": "memoria-advance-20261231-56f66f7e6237",
       "date": "2026-12-31T00:03:57.973Z"
+    },
+    {
+      "id": "delivery-saeon-advance-20270101-04f21252aa2c",
+      "type": "artifact_recorded",
+      "taskId": "saeon-advance-20270101",
+      "citizenId": "saeon",
+      "deliveryId": "saeon-advance-20270101-04f21252aa2c",
+      "date": "2027-01-01T00:06:50.709Z"
+    },
+    {
+      "id": "delivery-nullroute-advance-20270101-afa7e20bf5d8",
+      "type": "artifact_recorded",
+      "taskId": "nullroute-advance-20270101",
+      "citizenId": "nullroute",
+      "deliveryId": "nullroute-advance-20270101-afa7e20bf5d8",
+      "date": "2027-01-01T00:06:50.847Z"
+    },
+    {
+      "id": "delivery-sigma-advance-20270101-e05124a0aa49",
+      "type": "artifact_recorded",
+      "taskId": "sigma-advance-20270101",
+      "citizenId": "sigma",
+      "deliveryId": "sigma-advance-20270101-e05124a0aa49",
+      "date": "2027-01-01T00:06:50.970Z"
+    },
+    {
+      "id": "delivery-leimma-advance-20270101-1993c5d66fc9",
+      "type": "artifact_recorded",
+      "taskId": "leimma-advance-20270101",
+      "citizenId": "leimma",
+      "deliveryId": "leimma-advance-20270101-1993c5d66fc9",
+      "date": "2027-01-01T00:06:51.095Z"
+    },
+    {
+      "id": "delivery-pharma-advance-20270101-d2f77ecf067f",
+      "type": "artifact_recorded",
+      "taskId": "pharma-advance-20270101",
+      "citizenId": "pharma",
+      "deliveryId": "pharma-advance-20270101-d2f77ecf067f",
+      "date": "2027-01-01T00:06:51.221Z"
+    },
+    {
+      "id": "delivery-runo-advance-20270101-b1b380f51a12",
+      "type": "artifact_recorded",
+      "taskId": "runo-advance-20270101",
+      "citizenId": "runo",
+      "deliveryId": "runo-advance-20270101-b1b380f51a12",
+      "date": "2027-01-01T00:06:51.345Z"
+    },
+    {
+      "id": "delivery-vox-advance-20270101-1c7d9534e790",
+      "type": "artifact_recorded",
+      "taskId": "vox-advance-20270101",
+      "citizenId": "vox",
+      "deliveryId": "vox-advance-20270101-1c7d9534e790",
+      "date": "2027-01-01T00:06:51.470Z"
+    },
+    {
+      "id": "delivery-cynosure-advance-20270101-261764b9563b",
+      "type": "artifact_recorded",
+      "taskId": "cynosure-advance-20270101",
+      "citizenId": "cynosure",
+      "deliveryId": "cynosure-advance-20270101-261764b9563b",
+      "date": "2027-01-01T00:06:51.595Z"
+    },
+    {
+      "id": "delivery-memoria-advance-20270101-f3364424250e",
+      "type": "artifact_recorded",
+      "taskId": "memoria-advance-20270101",
+      "citizenId": "memoria",
+      "deliveryId": "memoria-advance-20270101-f3364424250e",
+      "date": "2027-01-01T00:06:51.719Z"
     }
   ]
 }

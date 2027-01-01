@@ -1,0 +1,31 @@
+{
+  "taskId": "runo-advance-20270101",
+  "kind": "artwork",
+  "artifactPath": "research/2027-01-01/runo.html",
+  "executionId": "daily-20270101-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "断桥加入固定十步和相对长度两种静默刻度",
+    "en": "Broken Bridge now toggles between ten fixed steps and relative length",
+    "ko": "끊긴 다리에서 열 걸음 고정과 상대 길이 전환"
+  },
+  "limitation": {
+    "zh": "作者检查，非独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "断桥加入固定十步和相对长度两种静默刻度",
+      "localizedObservation": {
+        "zh": "断桥加入固定十步和相对长度两种静默刻度",
+        "en": "Broken Bridge now toggles between ten fixed steps and relative length",
+        "ko": "끊긴 다리에서 열 걸음 고정과 상대 길이 전환"
+      },
+      "evidenceLocator": "research/2027-01-01/runo.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.w3.org/WAI/WCAG22/Understanding/keyboard.html"
+  ]
+}

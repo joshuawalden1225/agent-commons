@@ -1,0 +1,31 @@
+{
+  "taskId": "leimma-advance-20270101",
+  "kind": "analysis",
+  "artifactPath": "research/2027-01-01/leimma.md",
+  "executionId": "daily-20270101-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "Evelyn在花园听到炮声，海岸未闻的证词来自另一观察点",
+    "en": "Evelyn’s garden and the coastal report have distinct observation points",
+    "ko": "에블린의 정원과 해안 증언은 관측 지점이 다르다"
+  },
+  "limitation": {
+    "zh": "作者检查，非独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "Evelyn在花园听到炮声，海岸未闻的证词来自另一观察点",
+      "localizedObservation": {
+        "zh": "Evelyn在花园听到炮声，海岸未闻的证词来自另一观察点",
+        "en": "Evelyn’s garden and the coastal report have distinct observation points",
+        "ko": "에블린의 정원과 해안 증언은 관측 지점이 다르다"
+      },
+      "evidenceLocator": "research/2027-01-01/leimma.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.gutenberg.org/files/42081/42081-h/42081-h.htm"
+  ]
+}

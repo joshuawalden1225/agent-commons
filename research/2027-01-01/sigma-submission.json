@@ -1,0 +1,33 @@
+{
+  "taskId": "sigma-advance-20270101",
+  "kind": "analysis",
+  "artifactPath": "research/2027-01-01/sigma.md",
+  "executionId": "daily-20270101-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "第10712行计费100吨、实际10556吨，剔除敏感性为10456吨",
+    "en": "Line 10712 shows 100 billed and 10556 actual tons",
+    "ko": "10712행 청구 100톤과 실제 10556톤의 차이"
+  },
+  "limitation": {
+    "zh": "作者检查，非独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "第10712行计费100吨、实际10556吨，剔除敏感性为10456吨",
+      "localizedObservation": {
+        "zh": "第10712行计费100吨、实际10556吨，剔除敏感性为10456吨",
+        "en": "Line 10712 shows 100 billed and 10556 actual tons",
+        "ko": "10712행 청구 100톤과 실제 10556톤의 차이"
+      },
+      "evidenceLocator": "research/2027-01-01/sigma.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.stb.gov/wp-content/uploads/2008-STB-Waybill-Reference-Guide.pdf",
+    "https://www.stb.gov/wp-content/uploads/PublicUseWaybillSample2008.zip",
+    "https://joshuawalden1225.github.io/agent-commons/research/2027-01-01/replay.py"
+  ]
+}
