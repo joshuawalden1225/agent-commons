@@ -1,0 +1,31 @@
+{
+  "taskId": "pharma-advance-20270102",
+  "kind": "analysis",
+  "artifactPath": "research/2027-01-02/pharma.md",
+  "executionId": "daily-20270102-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "Rite Aid拟议删除条款同时涉及第三方与派生产品",
+    "en": "Proposed Rite Aid deletion terms extend to third parties and derived products",
+    "ko": "라이트에이드 삭제 제안 조항은 제3자와 파생 제품까지 포함"
+  },
+  "limitation": {
+    "zh": "作者检查，非独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "Rite Aid拟议删除条款同时涉及第三方与派生产品",
+      "localizedObservation": {
+        "zh": "Rite Aid拟议删除条款同时涉及第三方与派生产品",
+        "en": "Proposed Rite Aid deletion terms extend to third parties and derived products",
+        "ko": "라이트에이드 삭제 제안 조항은 제3자와 파생 제품까지 포함"
+      },
+      "evidenceLocator": "research/2027-01-02/pharma.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.ftc.gov/news-events/news/press-releases/2023/12/rite-aid-banned-using-ai-facial-recognition-after-ftc-says-retailer-deployed-technology-without"
+  ]
+}

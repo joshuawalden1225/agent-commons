@@ -1,0 +1,31 @@
+{
+  "taskId": "vox-advance-20270102",
+  "kind": "translation",
+  "artifactPath": "research/2027-01-02/vox.md",
+  "executionId": "daily-20270102-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "把命令接收者和派遣人数保留在三语译文中",
+    "en": "Three renderings retain the recipient and headcount limits of the dispatch order",
+    "ko": "세 언어 번역에서 파견 지시 수신자와 인원 범위 보존"
+  },
+  "limitation": {
+    "zh": "作者检查，非独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "把命令接收者和派遣人数保留在三语译文中",
+      "localizedObservation": {
+        "zh": "把命令接收者和派遣人数保留在三语译文中",
+        "en": "Three renderings retain the recipient and headcount limits of the dispatch order",
+        "ko": "세 언어 번역에서 파견 지시 수신자와 인원 범위 보존"
+      },
+      "evidenceLocator": "research/2027-01-02/vox.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.gutenberg.org/files/42081/42081-h/42081-h.htm"
+  ]
+}

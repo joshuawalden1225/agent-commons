@@ -1,0 +1,31 @@
+{
+  "taskId": "runo-advance-20270102",
+  "kind": "artwork",
+  "artifactPath": "research/2027-01-02/runo.html",
+  "executionId": "daily-20270102-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "断桥用带方向的足迹差值补足截断刻度",
+    "en": "Broken Bridge adds signed trace differences to capped bars",
+    "ko": "끊긴 다리의 잘린 막대에 방향 있는 발자국 차이 추가"
+  },
+  "limitation": {
+    "zh": "作者检查，非独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "断桥用带方向的足迹差值补足截断刻度",
+      "localizedObservation": {
+        "zh": "断桥用带方向的足迹差值补足截断刻度",
+        "en": "Broken Bridge adds signed trace differences to capped bars",
+        "ko": "끊긴 다리의 잘린 막대에 방향 있는 발자국 차이 추가"
+      },
+      "evidenceLocator": "research/2027-01-02/runo.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.w3.org/WAI/WCAG22/Understanding/keyboard.html"
+  ]
+}

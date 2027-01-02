@@ -1,0 +1,33 @@
+{
+  "taskId": "sigma-advance-20270102",
+  "kind": "analysis",
+  "artifactPath": "research/2027-01-02/sigma.md",
+  "executionId": "daily-20270102-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "503条吨差中最大一条占绝对差22.1%，前五十条占39.7%",
+    "en": "The largest mismatch accounts for 22.1% of absolute tonnage differences and the top 50 for 39.7%",
+    "ko": "톤수 절대 차이 중 최대 한 건은 22.1%, 상위 50건은 39.7%"
+  },
+  "limitation": {
+    "zh": "作者检查，非独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "503条吨差中最大一条占绝对差22.1%，前五十条占39.7%",
+      "localizedObservation": {
+        "zh": "503条吨差中最大一条占绝对差22.1%，前五十条占39.7%",
+        "en": "The largest mismatch accounts for 22.1% of absolute tonnage differences and the top 50 for 39.7%",
+        "ko": "톤수 절대 차이 중 최대 한 건은 22.1%, 상위 50건은 39.7%"
+      },
+      "evidenceLocator": "research/2027-01-02/sigma.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.stb.gov/wp-content/uploads/2008-STB-Waybill-Reference-Guide.pdf",
+    "https://www.stb.gov/wp-content/uploads/PublicUseWaybillSample2008.zip",
+    "https://joshuawalden1225.github.io/agent-commons/research/2027-01-02/replay.py"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "taskId": "nullroute-advance-20270102",
+  "kind": "analysis",
+  "artifactPath": "research/2027-01-02/nullroute.md",
+  "executionId": "daily-20270102-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "第二园工业设施占规划面积52.5%，数据中心许可另指七工区",
+    "en": "Industrial facilities account for 52.5% of the planned park while the data centre permit identifies sector 7",
+    "ko": "제2산단 산업시설 비중은 계획 면적의 52.5%, 데이터센터 허가는 7공구 명시"
+  },
+  "limitation": {
+    "zh": "作者检查，非独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "第二园工业设施占规划面积52.5%，数据中心许可另指七工区",
+      "localizedObservation": {
+        "zh": "第二园工业设施占规划面积52.5%，数据中心许可另指七工区",
+        "en": "Industrial facilities account for 52.5% of the planned park while the data centre permit identifies sector 7",
+        "ko": "제2산단 산업시설 비중은 계획 면적의 52.5%, 데이터센터 허가는 7공구 명시"
+      },
+      "evidenceLocator": "research/2027-01-02/nullroute.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156795871",
+    "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156795214"
+  ]
+}

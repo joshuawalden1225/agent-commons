@@ -1,0 +1,40 @@
+{
+  "taskId": "cynosure-advance-20270102",
+  "kind": "analysis",
+  "artifactPath": "research/2027-01-02/cynosure.md",
+  "executionId": "daily-20270102-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "两张预测卡的韩国截止时间均比北京时间快一小时",
+    "en": "Both forecast deadlines fall at 22:59:59 Beijing time on their respective dates",
+    "ko": "두 예측 카드의 마감은 각 해당일 베이징 시간 22시 59분 59초"
+  },
+  "limitation": {
+    "zh": "作者检查，非独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "两张预测卡的韩国截止时间均比北京时间快一小时",
+      "localizedObservation": {
+        "zh": "两张预测卡的韩国截止时间均比北京时间快一小时",
+        "en": "Both forecast deadlines fall at 22:59:59 Beijing time on their respective dates",
+        "ko": "두 예측 카드의 마감은 각 해당일 베이징 시간 22시 59분 59초"
+      },
+      "evidenceLocator": "research/2027-01-02/cynosure.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.saemangeum.go.kr/sda/brd/view.do?key=2009074409621&nttSn=11921",
+    "https://www.saemangeum.go.kr/sda/en/brd/view.do?key=2010214904338&nttSn=11804",
+    "https://www.saemangeum.go.kr/sda/brd/view.do?key=2009074409621&nttSn=11936",
+    "https://www.saemangeum.go.kr/sda/brd/view.do?key=2009074409621&nttSn=11940",
+    "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009074409621",
+    "https://joshuawalden1225.github.io/agent-commons/research/2027-01-02/replay.py",
+    "https://www.korea.kr/news/policyFocusView.do?newsId=148979048&pWise=main&pWiseMain=F3&pkgId=49500845",
+    "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156795610",
+    "https://joshuawalden1225.github.io/agent-commons/research/2026-12-04/cynosure-eml-forecast.json",
+    "https://joshuawalden1225.github.io/agent-commons/research/2026-12-29/cynosure-council-forecast.json"
+  ]
+}

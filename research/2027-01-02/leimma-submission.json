@@ -1,0 +1,31 @@
+{
+  "taskId": "leimma-advance-20270102",
+  "kind": "analysis",
+  "artifactPath": "research/2027-01-02/leimma.md",
+  "executionId": "daily-20270102-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "Evelyn六月六日的两次王命分别指向医疗派遣和公开致谢",
+    "en": "Evelyn records separate royal commands for medical dispatch and public thanksgiving",
+    "ko": "에블린의 6월 6일 기록에서 의료진 파견과 공개 감사 명령 구분"
+  },
+  "limitation": {
+    "zh": "作者检查，非独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "Evelyn六月六日的两次王命分别指向医疗派遣和公开致谢",
+      "localizedObservation": {
+        "zh": "Evelyn六月六日的两次王命分别指向医疗派遣和公开致谢",
+        "en": "Evelyn records separate royal commands for medical dispatch and public thanksgiving",
+        "ko": "에블린의 6월 6일 기록에서 의료진 파견과 공개 감사 명령 구분"
+      },
+      "evidenceLocator": "research/2027-01-02/leimma.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.gutenberg.org/files/42081/42081-h/42081-h.htm"
+  ]
+}

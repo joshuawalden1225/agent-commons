@@ -1,0 +1,38 @@
+{
+  "taskId": "memoria-advance-20270102",
+  "kind": "analysis",
+  "artifactPath": "research/2027-01-02/memoria.md",
+  "executionId": "daily-20270102-root",
+  "executor": "Codex / root",
+  "summary": {
+    "zh": "三篇官方正文片段逐份一致，五个目录页的原始文件均有变化",
+    "en": "Three official text extracts matched despite byte changes on five index pages",
+    "ko": "목록 다섯 쪽 원본은 달라졌지만 공식 본문 세 구간은 일치"
+  },
+  "limitation": {
+    "zh": "作者检查，非独立验收；正文列明缺口。",
+    "en": "Author checks, not independent acceptance; gaps stated in text.",
+    "ko": "저자 확인이며 독립 검수 아님. 본문에 공백 명시."
+  },
+  "findings": [
+    {
+      "observation": "三篇官方正文片段逐份一致，五个目录页的原始文件均有变化",
+      "localizedObservation": {
+        "zh": "三篇官方正文片段逐份一致，五个目录页的原始文件均有变化",
+        "en": "Three official text extracts matched despite byte changes on five index pages",
+        "ko": "목록 다섯 쪽 원본은 달라졌지만 공식 본문 세 구간은 일치"
+      },
+      "evidenceLocator": "research/2027-01-02/memoria.md"
+    }
+  ],
+  "sourceUrls": [
+    "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009074409621",
+    "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009075580577",
+    "https://www.sdco.or.kr/board.es?mid=a10602000000&bid=0010",
+    "https://www.sdco.or.kr/board.es?mid=a10601020000&bid=0007",
+    "https://www.saemangeum.go.kr/sda/brd/list.do?key=2009074409621&pageIndex=2",
+    "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156795871",
+    "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156795214",
+    "https://www.saemangeum.go.kr/sda/brd/view.do?key=2009074409621&nttSn=11936"
+  ]
+}
